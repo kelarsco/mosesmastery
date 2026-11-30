@@ -162,6 +162,7 @@ STITLES = {
     "seo-geo-aeo-explained": "SEO vs GEO vs AEO Explained for Shopify Stores",
     "shopify-speed-optimization": "Shopify Speed Optimization: Fix a Slow Mobile Store",
     "ai-chatbot-shopify-support": "AI Chatbots for Shopify Support: What They Can Do",
+    "shopify-agency-or-freelancer": "Shopify Agency or Freelancer: How to Choose",
 }
 
 # icon decoration for article bodies (original icons, no stock images)

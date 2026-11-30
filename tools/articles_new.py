@@ -428,4 +428,74 @@ NEW = [
 <p>Your top repeated questions, up-to-date shipping and returns pages, accurate product details and a rule for when a conversation goes to a person.</p>
 """
 },
+{
+"slug": "shopify-agency-or-freelancer",
+"ctitle": "Shopify agency or freelancer: how to choose",
+"chi": ["Agency", "Freelancer"],
+"title": "Shopify Agency or Freelancer: How to Choose",
+"cover": "Hire", "hi": ["Agency", "Freelancer"], "tag": "Hiring",
+"desc": "Shopify agency or freelancer? How to decide based on scope, budget and risk, what to ask before you pay, and the warning signs to watch for.",
+"mins": 6, "date": "2026-11-30",
+"body": """
+<p>Hire a freelancer or a small studio when the job is clear and limited, such as fixing product pages, speeding up a theme or setting up Merchant Center. Hire a larger agency when you need several skills at once, a team that covers holidays and sick days, and formal project management. Neither is better. The right choice depends on your scope, budget and how much risk you can carry.</p>
+
+<h2 id="difference">1. What is the real difference?</h2>
+<ul>
+<li><strong>Freelancer or solo specialist.</strong> One person does the work. You usually talk to the person who builds. Prices are often lower, but availability depends on one person.</li>
+<li><strong>Small studio.</strong> A few people, often with a lead you speak to directly. A good middle option for focused projects.</li>
+<li><strong>Larger agency.</strong> Account managers, designers, developers and strategists. More process and cover, and usually a higher price.</li>
+</ul>
+
+<h2 id="when-freelancer">2. When does a freelancer or small studio make sense?</h2>
+<ul>
+<li>The job has a clear start and end, for example an audit, a product page rebuild or a speed fix.</li>
+<li>You want to deal with the person doing the work.</li>
+<li>Your budget is limited and you can write a clear brief.</li>
+</ul>
+
+<h2 id="when-agency">3. When does a larger agency make sense?</h2>
+<ul>
+<li>You need design, development, ads and email handled together.</li>
+<li>The project is large, for example a migration with many products and integrations.</li>
+<li>You need a team that keeps working if one person is unavailable.</li>
+</ul>
+
+<h2 id="ask">4. What should you ask before you pay anyone?</h2>
+<ol>
+<li><strong>Who will actually do the work?</strong> The person you meet should not be replaced after you sign.</li>
+<li><strong>Can I see stores you worked on?</strong> Visit them yourself. Be wary of screenshots with no live store.</li>
+<li><strong>What exactly is included?</strong> Ask for the scope in writing: pages, revisions, tools and timeline.</li>
+<li><strong>How and when do I pay?</strong> Clear terms, a written refund policy and a stated revision window are a good sign.</li>
+<li><strong>Who owns the work?</strong> You should own your store, accounts and files. Never hand over passwords you cannot change later; use staff or collaborator access instead.</li>
+<li><strong>How do you report progress?</strong> Ask what you will see and how often.</li>
+</ol>
+
+<h2 id="warning">5. What are the warning signs?</h2>
+<ul>
+<li>A guaranteed sales increase or a guaranteed ranking. No one can promise either.</li>
+<li>No live examples, or examples you cannot verify.</li>
+<li>Vague scope and no written terms.</li>
+<li>Pressure to decide today.</li>
+<li>Requests for your main account password instead of collaborator access.</li>
+</ul>
+
+<h2 id="decide">6. How do you decide?</h2>
+<p>Write down what you need done, your budget and your deadline. If it fits one clear job, ask two or three freelancers or small studios for a written scope and compare. If it spans many skills, ask for agency proposals and compare the same things. Start with a small paid job or a free audit if you can, and judge them on how clear and honest they are.</p>
+
+<h2 id="help">Want a second opinion first?</h2>
+<p>You can run the <a href="../../audit.html">free store audit</a> to see what needs fixing, then <a href="../../contact.html">tell us about your project</a>. We are happy to say plainly if a different kind of provider would suit you better. See our <a href="../../services/shopify-store-design/">Shopify store design</a> and <a href="../../services/shopify-conversion-rate-optimization/">conversion rate optimization</a> services for how we work.</p>
+
+<h2 id="faq">Common questions</h2>
+<h3>Is a freelancer cheaper than a Shopify agency?</h3>
+<p>Often, but not always. Compare the written scope, not just the price, because a cheaper quote that leaves out revisions or testing can cost more later.</p>
+<h3>Is a freelancer riskier?</h3>
+<p>The risk is availability and dependence on one person. You reduce it with clear written terms, collaborator access to your store and documented work.</p>
+<h3>How much should I pay up front?</h3>
+<p>There is no universal number. Whatever the terms are, they should be written down, with a clear refund and revision policy before you pay.</p>
+<h3>Should I give my Shopify password to a designer?</h3>
+<p>No. Invite them as a staff member or collaborator with only the permissions they need, so you can remove access at any time.</p>
+<h3>Can an agency guarantee more sales?</h3>
+<p>No honest provider can. Good work improves the store and the odds, but results depend on your products, traffic and market.</p>
+"""
+},
 ]
