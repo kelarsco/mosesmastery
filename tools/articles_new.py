@@ -498,4 +498,74 @@ NEW = [
 <p>No honest provider can. Good work improves the store and the odds, but results depend on your products, traffic and market.</p>
 """
 },
+{
+"slug": "shopify-cro-audit-cost",
+"ctitle": "Shopify CRO audit cost: what to expect",
+"chi": ["CRO", "Audit", "Cost"],
+"title": "Shopify CRO Audit Cost: What to Expect in 2026",
+"cover": "CRO", "hi": ["CRO", "Audit", "Cost"], "tag": "Pricing",
+"desc": "What a Shopify CRO audit costs, with published prices from agencies, what is included, when you do not need one yet, and questions to ask before you pay.",
+"mins": 7, "date": "2026-12-02",
+"body": """
+<p>Published prices for a Shopify CRO audit range from a few hundred dollars to a few thousand, and many agencies print no audit price at all. One industry guide lists $500 to $2,000 for a CRO audit in its own price table, while a CRO program costs far more per month. These are prices agencies and guides publish, not a quote for your store, and what you get for the money varies a lot.</p>
+
+<h2 id="prices">1. What do published prices look like?</h2>
+<p>We read the figures below on 2 December 2026. Each one comes from the provider or guide named, and we have not verified them with the providers. Treat them as a rough guide.</p>
+<table>
+<thead><tr><th>What</th><th>Published price</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>CRO audit (one off)</td><td>$500 to $3,000</td><td><a href="https://cleancommit.io/blog/shopify-experts-costs/" rel="noopener">Clean Commit, Shopify expert costs guide</a></td></tr>
+<tr><td>CRO audit at one agency</td><td>$3,500, about three to four weeks</td><td>Agency pricing, as reported by <a href="https://ainfluencer.com/shopify-cro-agencies/" rel="noopener">ainfluencer</a></td></tr>
+<tr><td>CRO program (monthly)</td><td>$3,000 to $10,000 a month</td><td><a href="https://cleancommit.io/blog/shopify-experts-costs/" rel="noopener">Clean Commit</a></td></tr>
+<tr><td>CRO retainers at named agencies</td><td>From about $2,700 up to $15,000 a month</td><td><a href="https://ainfluencer.com/shopify-cro-agencies/" rel="noopener">ainfluencer</a>, from each agency's own pricing</td></tr>
+</tbody>
+</table>
+<p>The pattern is clear: audits are cheaper than ongoing programs, and many agencies do not print an audit price at all. Guides also disagree with each other, so always ask for a written quote.</p>
+
+<h2 id="drivers">2. What makes the price go up or down?</h2>
+<ul>
+<li><strong>Size of the store.</strong> More products, templates and apps mean more to review.</li>
+<li><strong>Depth.</strong> A quick review of the main pages costs less than a full audit with analytics, funnel and checkout analysis.</li>
+<li><strong>Access.</strong> Audits that use your analytics data are more useful than a look at the public site alone.</li>
+<li><strong>What comes after.</strong> A written report is one price. Having someone make the fixes is another.</li>
+</ul>
+
+<h2 id="included">3. What should a good audit include?</h2>
+<ol>
+<li><strong>A written report</strong> that points to specific pages and problems, not general advice.</li>
+<li><strong>Priorities.</strong> What to fix first, and why, ranked by likely impact and effort.</li>
+<li><strong>Mobile review.</strong> Most store visits happen on phones.</li>
+<li><strong>Product page, cart and checkout review.</strong> These are where sales are lost.</li>
+<li><strong>Speed and trust checks.</strong> Load time, policies, reviews and clear contact details.</li>
+<li><strong>A walkthrough.</strong> A call or recording where you can ask questions.</li>
+</ol>
+
+<h2 id="not-yet">4. Do you need to pay for one yet?</h2>
+<p>Not always. Testing changes needs traffic. Based on Shopify's A/B testing guide as summarized by <a href="https://ainfluencer.com/shopify-cro-agencies/" rel="noopener">ainfluencer</a>, a test needs roughly 1,000 visitors per variation over about two weeks. If your store gets far less than that, fixing obvious problems on product pages, speed and trust usually comes before formal testing. A free scan can show you those problems first.</p>
+
+<h2 id="questions">5. What should you ask before paying?</h2>
+<ul>
+<li>What exactly will I receive, and in what format?</li>
+<li>Who does the audit, and can I see an example report?</li>
+<li>Is the price fixed, and is it credited if I hire you for the fixes?</li>
+<li>What access do you need? Ask for collaborator access, never your main password.</li>
+<li>What happens if the report is not useful? Ask for the refund and revision terms in writing.</li>
+</ul>
+
+<h2 id="free">6. What can you check for free first?</h2>
+<p>Run our <a href="../../audit.html">free store audit</a>. It scans speed, mobile, SEO basics, trust and conversion signals on your public store, and it needs no signup or email. You can also use the <a href="../../calculator.html">revenue checker</a> to see what a small conversion lift could add. Both are estimates from public data and your own numbers, not promises. If you want a fuller review after that, we quote it after looking at your store. See our <a href="../../services/shopify-conversion-rate-optimization/">Shopify CRO service</a>.</p>
+
+<h2 id="faq">Common questions</h2>
+<h3>How much does a Shopify CRO audit cost?</h3>
+<p>Published figures range from about $500 to $3,500 for a one-off audit, and many agencies do not publish a price. Ask for a written quote based on your store.</p>
+<h3>Is a CRO audit worth it for a small store?</h3>
+<p>It can be if it points to specific fixes you will actually make. If your store has very little traffic, start with a free scan and fix the obvious problems first.</p>
+<h3>Will a CRO audit increase my sales?</h3>
+<p>An audit does not increase sales by itself. It finds problems. Sales change only if the fixes are made, and results depend on your product, traffic and market.</p>
+<h3>How long does an audit take?</h3>
+<p>It depends on depth. One agency states three to four weeks for its audit. A free scan takes seconds but only checks what is visible from outside.</p>
+<h3>Should I buy an audit or a monthly CRO program?</h3>
+<p>If you are unsure, start with the audit. A monthly program makes more sense once you have enough traffic to test changes.</p>
+"""
+},
 ]

@@ -163,6 +163,7 @@ STITLES = {
     "shopify-speed-optimization": "Shopify Speed Optimization: Fix a Slow Mobile Store",
     "ai-chatbot-shopify-support": "AI Chatbots for Shopify Support: What They Can Do",
     "shopify-agency-or-freelancer": "Shopify Agency or Freelancer: How to Choose",
+    "shopify-cro-audit-cost": "Shopify CRO Audit Cost: What to Expect",
 }
 
 # icon decoration for article bodies (original icons, no stock images)

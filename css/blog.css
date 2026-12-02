@@ -109,3 +109,8 @@
 .ar-body #faq ~ h3 { position: relative; padding-left: 2.2rem; }
 .ar-body #faq ~ h3::before { content: "?"; position: absolute; left: 0; top: .02em; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: #ffd000; color: #111; font: 800 .85rem/1.5rem "Inter", sans-serif; text-align: center; }
 @media (max-width: 720px) { .ar-body .ar-ico { width: 2.1rem; height: 2.1rem; font-size: .9rem; } .ar-body h2 { gap: .6rem; } .ar-body .ar-quick { padding: .95rem 1rem; } }
+
+/* article tables: borders, padding, horizontal scroll on phones */
+.ar-body table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:1.2rem 0;font-size:.95em}
+.ar-body th,.ar-body td{border:1px solid rgba(0,0,0,.18);padding:.65rem .8rem;text-align:left;vertical-align:top}
+.ar-body th{background:rgba(0,0,0,.05);font-weight:600}
