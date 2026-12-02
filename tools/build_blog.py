@@ -90,7 +90,7 @@ def head(title, desc, canon, p, og_img, og_type="website", extra="", lang="en", 
 '''
 
 def ld(obj): return '  <script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False) + "</script>\n"
-ORG = {"@type": ["Organization", "ProfessionalService"], "@id": SITE + "/#org", "name": "Moses Mastery", "url": SITE + "/", "logo": SITE + "/asset/icon-512.png", "areaServed": "Worldwide", "email": "info@mosesecom.com", "telephone": "+15818095630", "founder": {"@id": SITE + "/#person"}, "sameAs": ["https://www.linkedin.com/in/moses-daniel-89029b41b/", "https://x.com/moses_mastery", "https://www.instagram.com/moses__mastery", "https://www.producthunt.com/@mosesmastery", "https://maps.google.com/?cid=4546486134499120893"] + [u for _l, _s, _i, u in SOCIALS if "linkedin" not in u and "wa.me" not in u], "knowsAbout": ["Shopify store design", "Shopify conversion rate optimization", "Shopify SEO", "Meta ads for Shopify", "Google ads for Shopify", "AI automation for eCommerce"]}
+ORG = {"@type": ["Organization", "ProfessionalService"], "@id": SITE + "/#org", "name": "Moses Mastery", "url": SITE + "/", "logo": SITE + "/asset/icon-512.png", "areaServed": "Worldwide", "email": "mosesdanielmanagement@gmail.com", "telephone": "+15818095630", "founder": {"@id": SITE + "/#person"}, "sameAs": ["https://www.linkedin.com/in/moses-daniel-89029b41b/", "https://x.com/moses_mastery", "https://www.instagram.com/moses__mastery", "https://www.producthunt.com/@mosesmastery", "https://maps.google.com/?cid=4546486134499120893"] + [u for _l, _s, _i, u in SOCIALS if "linkedin" not in u and "wa.me" not in u], "knowsAbout": ["Shopify store design", "Shopify conversion rate optimization", "Shopify SEO", "Meta ads for Shopify", "Google ads for Shopify", "AI automation for eCommerce"]}
 PERSON = {"@type": "Person", "@id": SITE + "/#person", "name": "Moses Daniel", "url": SITE + "/", "worksFor": {"@id": SITE + "/#org"}}
 TAIL = '''<script src="%sjs/config.js"></script>
 <script src="%sjs/track.js"></script>
@@ -427,10 +427,10 @@ PRIV = """<h2>The short version</h2>
 <ul>
 <li>If your browser sends <strong>Do Not Track</strong>, no analytics are recorded. Automated visitors such as search crawlers and speed-test tools are not counted.</li>
 <li>You can also block the tracker with any content blocker, and the site still works.</li>
-<li>To ask what is held about you, or to have it deleted, email <a href="mailto:info@mosesecom.com">info@mosesecom.com</a> and include the approximate date and device of your visit.</li>
+<li>To ask what is held about you, or to have it deleted, email <a href="mailto:mosesdanielmanagement@gmail.com">mosesdanielmanagement@gmail.com</a> and include the approximate date and device of your visit.</li>
 </ul>
 <h2>Who is responsible</h2>
-<p>Moses Mastery, run by Moses Daniel. Questions: <a href="mailto:info@mosesecom.com">info@mosesecom.com</a>. Last updated 28 October 2026.</p>"""
+<p>Moses Mastery, run by Moses Daniel. Questions: <a href="mailto:mosesdanielmanagement@gmail.com">mosesdanielmanagement@gmail.com</a>. Last updated 28 October 2026.</p>"""
 page = head("Privacy | Moses Mastery", "What Moses Mastery records when you visit this website, why, and how to opt out.", url, p, OG, "website")
 page += f'''<body class="bl-page">
   {header(p, "")}
@@ -475,7 +475,7 @@ ABOUT_BODY = """<p><strong>Moses Mastery is a Shopify growth studio led by Moses
 <p>You can find Moses Mastery on <a href="https://www.linkedin.com/in/moses-daniel-89029b41b/" rel="me noopener" target="_blank">LinkedIn</a>, <a href="https://x.com/moses_mastery" rel="me noopener" target="_blank">X</a>, <a href="https://www.instagram.com/moses__mastery" rel="me noopener" target="_blank">Instagram</a> and <a href="https://www.producthunt.com/@mosesmastery" rel="me noopener" target="_blank">Product Hunt</a>. You can also find our <a href="https://maps.google.com/?cid=4546486134499120893" rel="me noopener" target="_blank">Google Business Profile</a>. Worked with us? We would appreciate a <a href="https://g.page/r/Cf0WDw8NXRg_EBM/review" rel="noopener" target="_blank">review on Google</a>.</p>
 
 <h2>Talk to us</h2>
-<p>Have a store that should be growing faster? <a href="contact.html">Book a free strategy call</a>, run the <a href="audit.html">free store scan</a>, or email <a href="mailto:info@mosesecom.com">info@mosesecom.com</a>.</p>"""
+<p>Have a store that should be growing faster? <a href="contact.html">Book a free strategy call</a>, run the <a href="audit.html">free store scan</a>, or email <a href="mailto:mosesdanielmanagement@gmail.com">mosesdanielmanagement@gmail.com</a>.</p>"""
 p = ""; url = SITE + "/about.html"
 _ab_ld = ld({"@context": "https://schema.org", "@graph": [ORG, dict(PERSON, jobTitle="Founder", image=SITE + "/asset/founder.webp", sameAs=ORG["sameAs"]),
     {"@type": "AboutPage", "@id": url + "#page", "url": url, "name": "About Moses Mastery", "about": {"@id": SITE + "/#org"}, "mainEntity": {"@id": SITE + "/#person"}},
@@ -507,7 +507,7 @@ def legal_page(fname, title, kicker, h1, desc, body):
     W(os.path.join(ROOT, fname), pg)
 
 TERMS = """<h2>1. Who we are</h2>
-<p>These terms apply to this website and to services provided by Moses Mastery, run by Moses Daniel (\u201cI\u201d, \u201cme\u201d, \u201cMoses Mastery\u201d). Contact: <a href="mailto:info@mosesecom.com">info@mosesecom.com</a>. By using the site or hiring me you agree to these terms.</p>
+<p>These terms apply to this website and to services provided by Moses Mastery, run by Moses Daniel (\u201cI\u201d, \u201cme\u201d, \u201cMoses Mastery\u201d). Contact: <a href="mailto:mosesdanielmanagement@gmail.com">mosesdanielmanagement@gmail.com</a>. By using the site or hiring me you agree to these terms.</p>
 <h2>2. What I do</h2>
 <p>I provide Shopify store design and development, conversion-rate optimization and audits, Shopify SEO, Meta and Google advertising management, and AI automation, content and chat set-up. The exact scope, deliverables, timeline and price of any project are agreed in writing (a proposal, quote or message thread) before work starts.</p>
 <h2>3. Quotes, payment and timelines</h2>
@@ -534,7 +534,7 @@ TERMS = """<h2>1. Who we are</h2>
 <h2>11. This website</h2>
 <p>The content, design and code of this site belong to Moses Mastery and may not be copied or resold without permission. The information on the site is general and may change. Please do not misuse the site or try to disrupt it. How your data is handled is explained in the <a href="privacy.html">Privacy Policy</a> and <a href="cookie-policy.html">Cookie Policy</a>.</p>
 <h2>12. Changes and contact</h2>
-<p>I may update these terms; the date at the bottom shows the latest version, and the version you accepted for a project continues to apply to that project. Questions: <a href="mailto:info@mosesecom.com">info@mosesecom.com</a>.</p>"""
+<p>I may update these terms; the date at the bottom shows the latest version, and the version you accepted for a project continues to apply to that project. Questions: <a href="mailto:mosesdanielmanagement@gmail.com">mosesdanielmanagement@gmail.com</a>.</p>"""
 
 REFUND = """<h2>In short</h2>
 <p>I want you to be happy with the work. If something is not right, tell me first and I will fix it. This policy explains what happens if we cannot resolve it, and what is and is not refundable.</p>
@@ -556,7 +556,7 @@ REFUND = """<h2>In short</h2>
 <li>Results that differ from your expectations when the agreed work was delivered as described (see section 5 of the <a href="terms.html">Terms &amp; Conditions</a>).</li>
 </ul>
 <h2>How to ask for a refund</h2>
-<p>Email <a href="mailto:info@mosesecom.com">info@mosesecom.com</a> with your name, the project and what went wrong. I reply within 3 business days. Approved refunds go back to the original payment method and usually arrive within 5 to 10 business days, depending on your bank or payment provider.</p>"""
+<p>Email <a href="mailto:mosesdanielmanagement@gmail.com">mosesdanielmanagement@gmail.com</a> with your name, the project and what went wrong. I reply within 3 business days. Approved refunds go back to the original payment method and usually arrive within 5 to 10 business days, depending on your bank or payment provider.</p>"""
 
 COOKIES = """<h2>The short version</h2>
 <p>This site does not use advertising or tracking cookies, and it does not sell data. It stores a small random identifier in your browser (not a cookie) for its own visit counting, and a few optional services may set cookies of their own, listed below.</p>
@@ -579,7 +579,7 @@ COOKIES = """<h2>The short version</h2>
 <ul>
 <li>If your browser sends <strong>Do Not Track</strong>, this site records no analytics.</li>
 <li>You can block or delete cookies and site data in your browser settings, or use a content blocker. The site keeps working.</li>
-<li>To ask what is held about you or to have it removed, email <a href="mailto:info@mosesecom.com">info@mosesecom.com</a>.</li>
+<li>To ask what is held about you or to have it removed, email <a href="mailto:mosesdanielmanagement@gmail.com">mosesdanielmanagement@gmail.com</a>.</li>
 </ul>"""
 
 legal_page("terms.html", "Terms & Conditions", "Legal", "Terms &amp; <em>Conditions.</em>", "Terms and conditions for using the Moses Mastery website and hiring Moses Mastery for Shopify services.", TERMS)

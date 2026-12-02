@@ -131,7 +131,7 @@
     // closing
     need(120); y += 6; d.setFillColor(247, 203, 26); d.roundedRect(M, y, W - M * 2, 78, 8, 8, 'F');
     d.setFont('helvetica', 'bold'); d.setFontSize(13); d.setTextColor(20, 20, 20); d.text('Want these fixed properly?', M + 16, y + 26);
-    d.setFont('helvetica', 'normal'); d.setFontSize(10); d.text('Book a free call: calendly.com/onwenmoses/30min   |   WhatsApp: +1 581 809 5630', M + 16, y + 46); d.text('info@mosesecom.com   |   www.mosesmastery.com', M + 16, y + 62); y += 96;
+    d.setFont('helvetica', 'normal'); d.setFontSize(10); d.text('Book a free call: calendly.com/onwenmoses/30min   |   WhatsApp: +1 581 809 5630', M + 16, y + 46); d.text('mosesdanielmanagement@gmail.com   |   www.mosesmastery.com', M + 16, y + 62); y += 96;
     need(50); text('Data comes from Google PageSpeed Insights (mobile lab test) plus automated checks of public store pages. Scores vary between runs. This automated report cannot see design quality, offer strength, checkout or private settings, and it does not guarantee sales results.', M, 8, false, [130, 130, 130]);
     d.save('store-audit-' + host.replace(/[^a-z0-9.-]/gi, '') + '-' + new Date().toISOString().slice(0, 10) + '.pdf');
   }

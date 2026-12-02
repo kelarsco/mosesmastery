@@ -66,7 +66,7 @@
         })
         .catch(function () {
           btn.disabled = false; btn.textContent = label;
-          if (st) { st.className = 'cont-status err'; st.textContent = document.documentElement.lang === 'de' ? 'Leider ist das nicht angekommen. Bitte versuchen Sie es erneut oder schreiben Sie an info@mosesecom.com.' : 'Sorry, that did not send. Please try again, or email info@mosesecom.com.'; }
+          if (st) { st.className = 'cont-status err'; st.textContent = document.documentElement.lang === 'de' ? 'Leider ist das nicht angekommen. Bitte versuchen Sie es erneut oder schreiben Sie an mosesdanielmanagement@gmail.com.' : 'Sorry, that did not send. Please try again, or email mosesdanielmanagement@gmail.com.'; }
         });
     });
   }

@@ -50,7 +50,7 @@
       })
       .catch(function () {
         btn.disabled = false; btn.querySelector('.mm-cta-tx').textContent = label;
-        st.className = 'calc-status err'; st.textContent = 'Sorry, that did not send. Please try again, or email info@mosesecom.com.';
+        st.className = 'calc-status err'; st.textContent = 'Sorry, that did not send. Please try again, or email mosesdanielmanagement@gmail.com.';
       });
   });
 })();

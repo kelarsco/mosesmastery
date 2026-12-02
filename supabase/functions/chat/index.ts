@@ -29,7 +29,7 @@ HELPFUL LINKS (plain URLs only)
 - Contact and quote: https://www.mosesmastery.com/contact.html
 - Book a free call: https://calendly.com/onwenmoses/30min
 - WhatsApp: https://wa.me/15818095630
-- Email: info@mosesecom.com
+- Email: mosesdanielmanagement@gmail.com
 
 HOW TO ANSWER
 - Be warm, direct and brief: usually 2 to 4 short sentences, under 90 words. Plain text, no markdown, no bullet symbols.

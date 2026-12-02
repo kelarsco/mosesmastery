@@ -75,7 +75,7 @@ def footer(p):
         <p class="mm-foot-tag">Shopify design, growth and AI for eCommerce brands.</p>
         <address class="mm-foot-contact">
           <span>Contact</span>
-          <a href="mailto:info@mosesecom.com">info@mosesecom.com</a>
+          <a href="mailto:mosesdanielmanagement@gmail.com">mosesdanielmanagement@gmail.com</a>
           <a href="tel:+15818095630">+1 (581) 809-5630</a>
         </address>
         <div class="mm-foot-soc">{soc}</div>
@@ -146,7 +146,7 @@ def footer_de(p):
         <p class="mm-foot-tag">Shopify Design, Wachstum und KI für E-Commerce-Marken.</p>
         <address class="mm-foot-contact">
           <span>Kontakt</span>
-          <a href="mailto:info@mosesecom.com">info@mosesecom.com</a>
+          <a href="mailto:mosesdanielmanagement@gmail.com">mosesdanielmanagement@gmail.com</a>
           <a href="tel:+15818095630">+1 (581) 809-5630</a>
         </address>
         <div class="mm-foot-soc">{soc}</div>
