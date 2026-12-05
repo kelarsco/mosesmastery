@@ -662,7 +662,7 @@ CALC = """
   <h2>Want me to find where <em>your</em> store leaks?</h2>
   <p>Send your store link. I will review it and email you the three biggest fixes I would make first. Free, no obligation.</p>
   <form id="calcLeadForm" class="calc-lf">
-    <input type="hidden" name="access_key" value="fd19a73d-7fdc-4f4a-89e9-0a4c99f1ff1e">
+    <input type="hidden" name="access_key" value="896c5acf-3836-46a7-a264-a2d359446e95">
     <input type="hidden" name="subject" value="Calculator lead: store review request">
     <input type="hidden" name="from_name" value="Moses Mastery calculator">
     <input type="hidden" name="numbers" id="lNum" value="">
