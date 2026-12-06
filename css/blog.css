@@ -114,3 +114,6 @@
 .ar-body table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:1.2rem 0;font-size:.95em}
 .ar-body th,.ar-body td{border:1px solid rgba(0,0,0,.18);padding:.65rem .8rem;text-align:left;vertical-align:top}
 .ar-body th{background:rgba(0,0,0,.05);font-weight:600}
+
+.ar-cta .ar-tools{font-size:.95em;margin:.4rem 0 1rem}
+.ar-cta .ar-tools a{text-decoration:underline}

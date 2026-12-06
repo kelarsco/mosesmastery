@@ -568,4 +568,65 @@ NEW = [
 <p>If you are unsure, start with the audit. A monthly program makes more sense once you have enough traffic to test changes.</p>
 """
 },
+{
+"slug": "shopify-abandoned-cart-emails",
+"ctitle": "Shopify abandoned cart emails: a simple flow that works",
+"chi": ["Abandoned", "Cart", "Emails"],
+"title": "Shopify Abandoned Cart Emails: A Simple 3 Email Flow",
+"cover": "Cart", "hi": ["Cart", "Emails"], "tag": "Email",
+"desc": "How to set up Shopify abandoned cart emails: a simple three email flow, what to write in each, when to send them, and the mistakes that waste the chance.",
+"mins": 6, "date": "2026-12-07",
+"body": """
+<p>An abandoned cart email flow is a short series of automatic emails sent to someone who started checkout but did not finish. A simple version has three emails: a plain reminder soon after, an answer to likely doubts the next day, and a last reminder a couple of days later. Shopify can send basic abandoned checkout emails on its own, so you can start without any extra app.</p>
+
+<h2 id="why">1. Why do abandoned cart emails matter?</h2>
+<p>Many shoppers who reach checkout leave without buying. They get distracted, compare prices or worry about shipping. A reminder costs almost nothing to send and goes to someone who already showed clear interest, so it is usually one of the first email flows worth setting up.</p>
+
+<h2 id="shopify">2. What does Shopify already do for you?</h2>
+<p>In your Shopify admin you can turn on automatic abandoned checkout emails and choose how long after the checkout is left the email is sent. Shopify offers several delay options, such as one hour or one day, and the exact choices can change, so check the current settings in your admin. The built in email can recover some sales, but it is basic. A dedicated email tool lets you send several emails and change the wording.</p>
+
+<h2 id="flow">3. What is a simple three email flow?</h2>
+<ol>
+<li><strong>Email 1: a reminder, about one hour after.</strong> Keep it short. Show the products they left, a clear button back to the cart, and one line that makes it easy to continue. No discount yet.</li>
+<li><strong>Email 2: answer the doubts, about a day after.</strong> People often leave because of shipping cost, delivery time, returns or trust. Answer those directly, add a few real reviews if you have them, and link to your shipping and returns policy.</li>
+<li><strong>Email 3: a final nudge, two to three days after.</strong> Remind them the cart is still saved. If you want to offer an incentive, use it here and make it small, so you do not teach customers to wait for a discount.</li>
+</ol>
+
+<h2 id="writing">4. How should you write them?</h2>
+<ul>
+<li><strong>Subject lines that say what it is.</strong> For example "You left something in your cart". Avoid tricks and fake urgency.</li>
+<li><strong>Show the product.</strong> Photo, name and price, so they remember what they wanted.</li>
+<li><strong>One main button.</strong> "Return to my cart".</li>
+<li><strong>Short and mobile friendly.</strong> Most people read email on their phone.</li>
+<li><strong>A real reply address.</strong> It builds trust and lets people ask a question.</li>
+</ul>
+
+<h2 id="mistakes">5. What mistakes waste the chance?</h2>
+<ul>
+<li>Sending a discount in the very first email, so every customer learns to abandon on purpose.</li>
+<li>Sending too many emails too fast.</li>
+<li>Fake countdowns or "only 2 left" claims that are not true. They damage trust.</li>
+<li>Not checking the emails on a phone before turning them on.</li>
+<li>Ignoring email consent rules in your market. Rules differ between the US, UK and EU, so check the requirements that apply to you. This is not legal advice.</li>
+</ul>
+
+<h2 id="measure">6. How do you know it is working?</h2>
+<p>Look at how many abandoned checkouts turn into orders after the emails start, and compare with the weeks before. Change one thing at a time, such as the subject line or the delay, and give each change enough time. Small stores may have too few abandoned carts to test quickly, so focus on getting the basics right first.</p>
+
+<h2 id="before">What should you fix before the emails?</h2>
+<p>Emails recover shoppers who were interested. If many people leave because the page is slow, shipping is a surprise at checkout or trust is low, fix those first. The <a href="../../audit.html">free store audit</a> shows speed, trust and conversion problems, and the <a href="../../calculator.html">revenue checker</a> shows what a small improvement could add. Our <a href="../../services/shopify-conversion-rate-optimization/">Shopify conversion rate optimization</a> service covers the checkout side, and <a href="../../contact.html">you can contact us</a> if you want help setting up the flow.</p>
+
+<h2 id="faq">Common questions</h2>
+<h3>Are abandoned cart emails worth it for a small store?</h3>
+<p>Usually yes, because the built in Shopify emails cost nothing to turn on. Start there, then improve the wording as you get more traffic.</p>
+<h3>How many abandoned cart emails should I send?</h3>
+<p>Three is a sensible starting point. More can feel pushy, and one alone often leaves sales on the table.</p>
+<h3>Should I offer a discount?</h3>
+<p>Not in the first email. If you offer one, keep it for the last email and keep it small.</p>
+<h3>When should the first email go out?</h3>
+<p>Soon after the checkout is left, often within about an hour, while the shopper still remembers what they wanted. Check what delay options your Shopify admin offers.</p>
+<h3>Can I send these emails to anyone who abandons a cart?</h3>
+<p>It depends on consent and the rules where your customers live. Check the requirements for your markets before turning the flow on.</p>
+"""
+},
 ]

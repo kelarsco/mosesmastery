@@ -164,6 +164,7 @@ STITLES = {
     "ai-chatbot-shopify-support": "AI Chatbots for Shopify Support: What They Can Do",
     "shopify-agency-or-freelancer": "Shopify Agency or Freelancer: How to Choose",
     "shopify-cro-audit-cost": "Shopify CRO Audit Cost: What to Expect",
+    "shopify-abandoned-cart-emails": "Shopify Abandoned Cart Emails: A Simple 3 Email Flow",
 }
 
 # icon decoration for article bodies (original icons, no stock images)
@@ -220,6 +221,7 @@ for idx, a in enumerate(ARTICLES):
         <div class="ar-body prose" itemprop="articleBody">{decorate(a["body"])}</div>
       </div>
       <section class="ar-cta"><h2>Need help with your <em>Shopify store</em>?</h2><p>I design, optimize and grow Shopify stores and set up AI automation for them. Book a free strategy call or send your store link.</p>
+        <p class="ar-tools">Try the free tools first: <a href="{p}audit.html">store audit</a> and <a href="{p}calculator.html">revenue checker</a>.</p>
         <div><a class="bl-btn" href="https://calendly.com/onwenmoses/30min" onclick="Calendly.initPopupWidget({{url: 'https://calendly.com/onwenmoses/30min?hide_gdpr_banner=1&primary_color=f7cb1a'}});return false;">Book a call <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a> <a class="bl-btn bl-btn-ghost" href="{p}contact.html">Contact me</a></div></section>
       <section class="ar-author"><img src="{p}asset/logo.webp" alt="" width="72" height="72" loading="lazy"><div><p class="ar-author-n">Moses Daniel</p><p>Founder of Moses Mastery. I help eCommerce brands with Shopify design, conversion optimization, SEO, ads and AI automation.</p></div></section>
     </article>
