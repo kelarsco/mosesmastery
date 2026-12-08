@@ -91,7 +91,7 @@ def head(title, desc, canon, p, og_img, og_type="website", extra="", lang="en", 
 
 def ld(obj): return '  <script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False) + "</script>\n"
 ORG = {"@type": ["Organization", "ProfessionalService"], "@id": SITE + "/#org", "name": "Moses Mastery", "url": SITE + "/", "logo": SITE + "/asset/icon-512.png", "areaServed": "Worldwide", "email": "mosesdanielmanagement@gmail.com", "telephone": "+15818095630", "founder": {"@id": SITE + "/#person"}, "sameAs": ["https://www.linkedin.com/in/moses-daniel-89029b41b/", "https://x.com/moses_mastery", "https://www.instagram.com/moses__mastery", "https://www.producthunt.com/@mosesmastery", "https://maps.google.com/?cid=4546486134499120893"] + [u for _l, _s, _i, u in SOCIALS if "linkedin" not in u and "wa.me" not in u], "knowsAbout": ["Shopify store design", "Shopify conversion rate optimization", "Shopify SEO", "Meta ads for Shopify", "Google ads for Shopify", "AI automation for eCommerce"]}
-PERSON = {"@type": "Person", "@id": SITE + "/#person", "name": "Moses Daniel", "url": SITE + "/", "worksFor": {"@id": SITE + "/#org"}}
+PERSON = {"@type": "Person", "@id": SITE + "/#person", "name": "Moses Daniel", "url": SITE + "/about.html", "image": SITE + "/asset/founder.webp", "jobTitle": "Founder", "worksFor": {"@id": SITE + "/#org"}, "sameAs": ["https://www.linkedin.com/in/moses-daniel-89029b41b/", "https://x.com/moses_mastery", "https://www.instagram.com/moses__mastery"], "knowsAbout": ["Shopify store design", "Shopify conversion rate optimization", "Shopify SEO", "Meta ads for Shopify", "AI automation for eCommerce"]}
 TAIL = '''<script src="%sjs/config.js"></script>
 <script src="%sjs/track.js"></script>
 <script src="%sjs/index.js"></script>
@@ -188,6 +188,36 @@ def decorate(body):
         body = quick + body[m.end():]
     return body
 
+UPDATED = {a["slug"]: "2026-12-08" for a in ARTICLES if a["date"] < "2026-12-07"}
+_T = {a["slug"]: a["title"] for a in ARTICLES}
+_SV = {"cro": ("shopify-conversion-rate-optimization", "Shopify conversion rate optimization"), "design": ("shopify-store-design", "Shopify store design"), "seo": ("shopify-seo", "Shopify SEO"),
+       "gmc": ("google-merchant-center-optimization", "Google Merchant Center optimization"), "meta": ("meta-ads-for-shopify", "Meta ads for Shopify"), "etsy": ("etsy-seo-and-store-optimization", "Etsy SEO and store optimization"), "ai": ("ai-automation-for-shopify", "AI automation for Shopify")}
+_TOOL = {"audit": ("audit.html", "Run the free store audit"), "calc": ("calculator.html", "Try the free revenue checker")}
+CLUSTERS = {
+ "shopify-conversion-rate-optimization-checklist": ("cro", ["shopify-store-audit-checklist", "shopify-cro-audit-cost"], "audit"),
+ "shopify-store-audit-checklist": ("cro", ["shopify-conversion-rate-optimization-checklist", "shopify-cro-audit-cost"], "audit"),
+ "shopify-cro-audit-cost": ("cro", ["shopify-store-audit-checklist", "shopify-agency-or-freelancer"], "audit"),
+ "shopify-redesign-or-optimize": ("design", ["shopify-store-design-cost", "shopify-conversion-rate-optimization-checklist"], "calc"),
+ "shopify-store-design-cost": ("design", ["shopify-redesign-or-optimize", "shopify-agency-or-freelancer"], "calc"),
+ "shopify-agency-or-freelancer": ("design", ["shopify-store-design-cost", "shopify-cro-audit-cost"], "audit"),
+ "shopify-abandoned-cart-emails": ("cro", ["shopify-conversion-rate-optimization-checklist", "shopify-speed-optimization"], "calc"),
+ "shopify-seo-guide": ("seo", ["shopify-product-page-seo", "seo-geo-aeo-explained"], "audit"),
+ "shopify-product-page-seo": ("seo", ["shopify-seo-guide", "shopify-speed-optimization"], "audit"),
+ "seo-geo-aeo-explained": ("seo", ["shopify-seo-guide", "shopify-product-page-seo"], "audit"),
+ "shopify-speed-optimization": ("cro", ["shopify-seo-guide", "shopify-conversion-rate-optimization-checklist"], "audit"),
+ "etsy-seo-titles-and-tags": ("etsy", ["shopify-seo-guide", "shopify-product-page-seo"], None),
+ "google-merchant-center-suspended": ("gmc", ["shopify-seo-guide", "meta-ads-for-shopify-stores"], "audit"),
+ "meta-ads-for-shopify-stores": ("meta", ["google-merchant-center-suspended", "shopify-conversion-rate-optimization-checklist"], "calc"),
+ "ai-automation-for-shopify-stores": ("ai", ["ai-chatbot-shopify-support", "shopify-abandoned-cart-emails"], None),
+ "ai-chatbot-shopify-support": ("ai", ["ai-automation-for-shopify-stores", "shopify-agency-or-freelancer"], None),
+}
+def cluster_block(a):
+    c = CLUSTERS.get(a["slug"])
+    if not c: return ""
+    sv, rel, tool = c; ss, sl = _SV[sv]
+    li = [f'<li>Service: <a href="../../services/{ss}/">{sl}</a></li>'] + [f'<li>Related guide: <a href="../{r}/">{esc(_T[r])}</a></li>' for r in rel if r in _T]
+    if tool: li.append(f'<li><a href="../../{_TOOL[tool][0]}">{_TOOL[tool][1]}</a></li>')
+    return '<h2 id="next-steps">Related guides and next steps</h2><ul>' + "".join(li) + "</ul>"
 for idx, a in enumerate(ARTICLES):
     p = "../../"; url = f'{SITE}/blog/{a["slug"]}/'; img = f'{SITE}/asset/blog/{a["slug"]}.jpg'
     toc = re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', a["body"])
@@ -195,7 +225,7 @@ for idx, a in enumerate(ARTICLES):
     faq_q = re.findall(r"<h3>(.*?)</h3>\s*<p>(.*?)</p>", a["body"].split('id="faq"')[-1], re.S) if 'id="faq"' in a["body"] else []
     graph = [ORG, PERSON,
         {"@type": "BlogPosting", "@id": url + "#post", "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "headline": a["title"], "description": a["desc"],
-         "image": [img], "datePublished": a["date"], "dateModified": a["date"], "author": {"@id": SITE + "/#person"}, "publisher": {"@id": SITE + "/#org"},
+         "image": [img], "datePublished": a["date"], "dateModified": UPDATED.get(a["slug"], a["date"]), "author": {"@id": SITE + "/#person"}, "publisher": {"@id": SITE + "/#org"},
          "articleSection": a["tag"], "inLanguage": "en", "wordCount": len(re.sub(r"<[^>]+>", " ", a["body"]).split())},
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": SITE + "/blog/"}, {"@type": "ListItem", "position": 3, "name": a["title"], "item": url}]}]
     if faq_q:
@@ -211,19 +241,19 @@ for idx, a in enumerate(ARTICLES):
     <article class="ar" itemscope itemtype="https://schema.org/BlogPosting">
       <header class="ar-head">
         <nav class="ar-crumbs" aria-label="Breadcrumb"><a href="{p}index.html">Home</a><span>/</span><a href="../">Blog</a><span>/</span><span aria-current="page">{esc(a["tag"])}</span></nav>
-        <p class="bl-meta"><span class="bl-tag">{a["tag"]}</span><time datetime="{a["date"]}" itemprop="datePublished">{long_date(a["date"])}</time><span>{a["mins"]} min read</span></p>
+        <p class="bl-meta"><span class="bl-tag">{a["tag"]}</span><time datetime="{a["date"]}" itemprop="datePublished">{long_date(a["date"])}</time>{("<span>Updated <time datetime=" + chr(34) + UPDATED[a["slug"]] + chr(34) + " itemprop=" + chr(34) + "dateModified" + chr(34) + ">" + long_date(UPDATED[a["slug"]]) + "</time></span>") if a["slug"] in UPDATED else ""}<span>{a["mins"]} min read</span></p>
         <h1 itemprop="headline">{esc(a["title"])}</h1>
-        <p class="ar-by">By <strong>Moses Daniel</strong>, founder of Moses Mastery</p>
+        <p class="ar-by">By <strong><a href="{p}about.html">Moses Daniel</a></strong>, founder of Moses Mastery</p>
       </header>
       <figure class="ar-cover">{cover_img(a, p, eager=True)}</figure>
       <div class="ar-wrap">
         <aside class="ar-toc" aria-label="On this page"><p>On this page</p><ol>{toc_html}</ol></aside>
-        <div class="ar-body prose" itemprop="articleBody">{decorate(a["body"])}</div>
+        <div class="ar-body prose" itemprop="articleBody">{decorate(a["body"])}{cluster_block(a)}</div>
       </div>
       <section class="ar-cta"><h2>Need help with your <em>Shopify store</em>?</h2><p>I design, optimize and grow Shopify stores and set up AI automation for them. Book a free strategy call or send your store link.</p>
         <p class="ar-tools">Try the free tools first: <a href="{p}audit.html">store audit</a> and <a href="{p}calculator.html">revenue checker</a>.</p>
         <div><a class="bl-btn" href="https://calendly.com/onwenmoses/30min" onclick="Calendly.initPopupWidget({{url: 'https://calendly.com/onwenmoses/30min?hide_gdpr_banner=1&primary_color=f7cb1a'}});return false;">Book a call <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a> <a class="bl-btn bl-btn-ghost" href="{p}contact.html">Contact me</a></div></section>
-      <section class="ar-author"><img src="{p}asset/logo.webp" alt="" width="72" height="72" loading="lazy"><div><p class="ar-author-n">Moses Daniel</p><p>Founder of Moses Mastery. I help eCommerce brands with Shopify design, conversion optimization, SEO, ads and AI automation.</p></div></section>
+      <section class="ar-author"><img src="{p}asset/founder-600.webp" alt="Moses Daniel, founder of Moses Mastery" width="88" height="88" loading="lazy"><div><p class="ar-author-n">Moses Daniel</p><p>Founder of Moses Mastery. I lead strategy and stay hands-on in every project, from design and conversion optimization to SEO, ads and AI automation for Shopify stores.</p><p class="ar-author-l"><a href="{p}about.html">About me</a> <a href="https://www.linkedin.com/in/moses-daniel-89029b41b/" rel="me noopener" target="_blank">LinkedIn</a> <a href="https://x.com/moses_mastery" rel="me noopener" target="_blank">X</a></p></div></section>
     </article>
     <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid bl-grid-3">{rel}</div></section>
   </main>
@@ -256,7 +286,7 @@ for sv in SERVICES + NICHES:
       <header class="ar-head">
         <nav class="ar-crumbs" aria-label="Breadcrumb"><a href="{p}index.html">Home</a><span>/</span><a href="../">Services</a><span>/</span><span aria-current="page">{esc(sv["title"])}</span></nav>
         <h1>{esc(sv["h1"])}</h1>
-        <p class="ar-by">By <strong>Moses Daniel</strong>, founder of Moses Mastery</p>
+        <p class="ar-by">By <strong><a href="{p}about.html">Moses Daniel</a></strong>, founder of Moses Mastery</p>
         <p class="bl-lead">{esc(sv["lead"])}</p>
       </header>
       <div class="ar-wrap sv-wrap"><div class="ar-body prose">{secs}
@@ -690,7 +720,7 @@ page += f'''<body class="bl-page">
 W(os.path.join(ROOT, "calculator.html"), page)
 
 # ---------- 3. sitemap ----------
-urls = [("/", "1.0", "2026-10-28"), ("/services/", "0.9", "2026-10-28"), ("/projects.html", "0.8", "2026-10-27"), ("/contact.html", "0.7", "2026-10-27"), ("/about.html", "0.7", "2026-11-18"), ("/privacy.html", "0.2", "2026-10-28"), ("/terms.html", "0.2", "2026-11-08"), ("/refund-policy.html", "0.2", "2026-11-08"), ("/cookie-policy.html", "0.2", "2026-11-08"), ("/calculator.html", "0.7", "2026-10-29"), ("/audit.html", "0.8", "2026-11-10"), ("/blog/", "0.9", "2026-10-28")] + [(f'/services/{sv["slug"]}/', "0.9", "2026-10-28") for sv in SERVICES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-11-08") for sv in NICHES] + [(f'/blog/{a["slug"]}/', "0.8", a["date"]) for a in ARTICLES] + [("/de/" + (d["slug"] + "/" if d["slug"] else ""), "0.8", "2026-11-13") for d in DE_PAGES] + [("/de/leistungen/", "0.8", "2026-11-14"), ("/de/kontakt/", "0.7", "2026-11-14")]
+urls = [("/", "1.0", "2026-10-28"), ("/services/", "0.9", "2026-10-28"), ("/projects.html", "0.8", "2026-10-27"), ("/contact.html", "0.7", "2026-10-27"), ("/about.html", "0.7", "2026-11-18"), ("/privacy.html", "0.2", "2026-10-28"), ("/terms.html", "0.2", "2026-11-08"), ("/refund-policy.html", "0.2", "2026-11-08"), ("/cookie-policy.html", "0.2", "2026-11-08"), ("/calculator.html", "0.7", "2026-10-29"), ("/audit.html", "0.8", "2026-11-10"), ("/blog/", "0.9", "2026-10-28")] + [(f'/services/{sv["slug"]}/', "0.9", "2026-10-28") for sv in SERVICES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-11-08") for sv in NICHES] + [(f'/blog/{a["slug"]}/', "0.8", UPDATED.get(a["slug"], a["date"])) for a in ARTICLES] + [("/de/" + (d["slug"] + "/" if d["slug"] else ""), "0.8", "2026-11-13") for d in DE_PAGES] + [("/de/leistungen/", "0.8", "2026-11-14"), ("/de/kontakt/", "0.7", "2026-11-14")]
 W(os.path.join(ROOT, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod><priority>{pr}</priority></url>\n" for u, pr, d in urls) + "</urlset>\n")
 print("built:", len(ARTICLES), "articles; header/footer refreshed on", ", ".join(PAGES))
 

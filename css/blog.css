@@ -117,3 +117,8 @@
 
 .ar-cta .ar-tools{font-size:.95em;margin:.4rem 0 1rem}
 .ar-cta .ar-tools a{text-decoration:underline}
+
+.ar-author img { width: 88px; height: 88px; object-fit: cover; object-position: 50% 18%; }
+.ar-author .ar-author-l { margin-top: .5rem; display: flex; gap: 1rem; flex-wrap: wrap; font-size: .92rem; }
+.ar-author .ar-author-l a { color: #c2410c; text-decoration: underline; }
+.ar-by a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
