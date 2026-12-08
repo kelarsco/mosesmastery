@@ -192,14 +192,14 @@ UPDATED = {a["slug"]: "2026-12-08" for a in ARTICLES if a["date"] < "2026-12-07"
 _T = {a["slug"]: a["title"] for a in ARTICLES}
 _SV = {"cro": ("shopify-conversion-rate-optimization", "Shopify conversion rate optimization"), "design": ("shopify-store-design", "Shopify store design"), "seo": ("shopify-seo", "Shopify SEO"),
        "gmc": ("google-merchant-center-optimization", "Google Merchant Center optimization"), "meta": ("meta-ads-for-shopify", "Meta ads for Shopify"), "etsy": ("etsy-seo-and-store-optimization", "Etsy SEO and store optimization"), "ai": ("ai-automation-for-shopify", "AI automation for Shopify")}
-_TOOL = {"audit": ("audit.html", "Run the free store audit"), "calc": ("calculator.html", "Try the free revenue checker")}
+_TOOL = {"audit": ("audit.html", "Run the free store audit"), "calc": ("calculator.html", "Try the free revenue checker"), "cost": ("shopify-cost-calculator.html", "Estimate your cost with the free Shopify store cost calculator")}
 CLUSTERS = {
  "shopify-conversion-rate-optimization-checklist": ("cro", ["shopify-store-audit-checklist", "shopify-cro-audit-cost"], "audit"),
  "shopify-store-audit-checklist": ("cro", ["shopify-conversion-rate-optimization-checklist", "shopify-cro-audit-cost"], "audit"),
  "shopify-cro-audit-cost": ("cro", ["shopify-store-audit-checklist", "shopify-agency-or-freelancer"], "audit"),
  "shopify-redesign-or-optimize": ("design", ["shopify-store-design-cost", "shopify-conversion-rate-optimization-checklist"], "calc"),
- "shopify-store-design-cost": ("design", ["shopify-redesign-or-optimize", "shopify-agency-or-freelancer"], "calc"),
- "shopify-agency-or-freelancer": ("design", ["shopify-store-design-cost", "shopify-cro-audit-cost"], "audit"),
+ "shopify-store-design-cost": ("design", ["shopify-redesign-or-optimize", "shopify-agency-or-freelancer"], "cost"),
+ "shopify-agency-or-freelancer": ("design", ["shopify-store-design-cost", "shopify-cro-audit-cost"], "cost"),
  "shopify-abandoned-cart-emails": ("cro", ["shopify-conversion-rate-optimization-checklist", "shopify-speed-optimization"], "calc"),
  "shopify-seo-guide": ("seo", ["shopify-product-page-seo", "seo-geo-aeo-explained"], "audit"),
  "shopify-product-page-seo": ("seo", ["shopify-seo-guide", "shopify-speed-optimization"], "audit"),
@@ -251,7 +251,7 @@ for idx, a in enumerate(ARTICLES):
         <div class="ar-body prose" itemprop="articleBody">{decorate(a["body"])}{cluster_block(a)}</div>
       </div>
       <section class="ar-cta"><h2>Need help with your <em>Shopify store</em>?</h2><p>I design, optimize and grow Shopify stores and set up AI automation for them. Book a free strategy call or send your store link.</p>
-        <p class="ar-tools">Try the free tools first: <a href="{p}audit.html">store audit</a> and <a href="{p}calculator.html">revenue checker</a>.</p>
+        <p class="ar-tools">Try the free tools first: <a href="{p}audit.html">store audit</a>, <a href="{p}calculator.html">revenue checker</a> and <a href="{p}shopify-cost-calculator.html">store cost calculator</a>.</p>
         <div><a class="bl-btn" href="https://calendly.com/onwenmoses/30min" onclick="Calendly.initPopupWidget({{url: 'https://calendly.com/onwenmoses/30min?hide_gdpr_banner=1&primary_color=f7cb1a'}});return false;">Book a call <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a> <a class="bl-btn bl-btn-ghost" href="{p}contact.html">Contact me</a></div></section>
       <section class="ar-author"><img src="{p}asset/founder-600.webp" alt="Moses Daniel, founder of Moses Mastery" width="88" height="88" loading="lazy"><div><p class="ar-author-n">Moses Daniel</p><p>Founder of Moses Mastery. I lead strategy and stay hands-on in every project, from design and conversion optimization to SEO, ads and AI automation for Shopify stores.</p><p class="ar-author-l"><a href="{p}about.html">About me</a> <a href="https://www.linkedin.com/in/moses-daniel-89029b41b/" rel="me noopener" target="_blank">LinkedIn</a> <a href="https://x.com/moses_mastery" rel="me noopener" target="_blank">X</a></p></div></section>
     </article>
@@ -655,12 +655,12 @@ AUDIT = """
   <details><summary>Do you guarantee results?</summary><p>No one can honestly promise a sales increase. The scan and review point out real problems and what to fix first; results depend on your product, traffic and market.</p></details>
 </section>
 """
-page = head("Free Ecommerce Audit: Shopify Conversion & SEO Scanner | Moses Mastery", "Free ecommerce and website conversion audit for Shopify: paste your store link and see your score plus speed, mobile, SEO, trust and conversion checks in seconds. No signup, no email.", url, p, OG, "website")
+page = head("Free Shopify CRO Audit Tool & Store Scanner | Moses Mastery", "Free Shopify CRO audit tool: paste your store link and see your score plus speed, mobile, SEO, trust and conversion checks in seconds. No signup, no email.", url, p, OG, "website")
 page += f'''<body class="bl-page">
   {header(p, "")}
   <main id="main">
     <section class="bl-hero"><p class="bl-kicker"><span></span>Free offer</p><h1>Scan your store and see what is <em>costing you sales.</em></h1></section>
-    <section class="ar-wrap sv-wrap legal-wrap" style="padding-bottom:0"><p class="ar-quick"><strong>Free ecommerce audit.</strong> This website conversion audit checks your Shopify store for speed, mobile, SEO, trust and conversion problems, and ranks what to fix first. It reads only your public pages. No signup, no email.</p></section>
+    <section class="ar-wrap sv-wrap legal-wrap" style="padding-bottom:0"><p class="ar-quick"><strong>Free Shopify CRO audit tool.</strong> This automated ecommerce conversion audit checks your Shopify store for speed, mobile, SEO, trust and conversion problems, and ranks what to fix first. It reads only your public pages, so a personal review still adds design, offer and checkout. No signup, no email.</p></section>
     <section class="ar-wrap sv-wrap legal-wrap" style="padding-bottom:4rem">{AUDIT}</section>
   </main>
   {footer(p)}
@@ -719,8 +719,97 @@ page += f'''<body class="bl-page">
 ''' + (TAIL % (p, p, p, p)).replace("</body>", '<script src="js/calculator.js"></script>\n</body>')
 W(os.path.join(ROOT, "calculator.html"), page)
 
+# Shopify store cost calculator page
+p = ""; url = SITE + "/shopify-cost-calculator.html"
+COST_TITLE = "Shopify Store Cost Calculator: Free Estimate | Moses Mastery"
+COST_DESC = "Free Shopify store cost calculator: pick your store size, design level and extras to see a typical build price range, monthly costs and first-year total. No signup."
+COST = """
+<div class="calc calc-cost" id="costCalc">
+  <form class="calc-in" id="costForm" onsubmit="return false" aria-label="Your project">
+    <h2>Your project</h2>
+    <label class="calc-f"><span>What do you need?</span><select id="eType">
+      <option value="new">A new store</option>
+      <option value="redo">A redesign of my store</option>
+      <option value="move">Move my store to Shopify</option></select></label>
+    <label class="calc-f"><span>Store size</span><select id="eSize">
+      <option value="small">Small: up to ~25 products</option>
+      <option value="mid">Mid-sized: ~25 to 250 products</option>
+      <option value="large">Large: 250+ or complex needs</option></select></label>
+    <label class="calc-f"><span>Design level</span><select id="eDesign">
+      <option value="theme">Customized theme</option>
+      <option value="layout">Custom layout and sections</option>
+      <option value="custom">Fully custom design</option></select></label>
+    <fieldset class="calc-x" id="eExtras"><legend>Extras you need</legend>
+      <label class="calc-chk"><input type="checkbox" value="copy"><span>Copywriting for product and brand pages</span></label>
+      <label class="calc-chk"><input type="checkbox" value="multi"><span>Multi-language or multi-currency selling</span></label>
+      <label class="calc-chk"><input type="checkbox" value="subs"><span>Subscriptions or product bundles</span></label>
+      <label class="calc-chk"><input type="checkbox" value="cust"><span>Custom features or app integrations</span></label>
+      <label class="calc-chk"><input type="checkbox" value="mail"><span>Email flows (welcome, abandoned cart)</span></label>
+      <label class="calc-chk"><input type="checkbox" value="seo"><span>SEO setup and redirects</span></label>
+    </fieldset>
+    <p class="calc-note">Nothing here is sent anywhere until you choose to ask for a quote.</p>
+  </form>
+  <div class="calc-out" aria-live="polite">
+    <h2>What it typically costs</h2>
+    <p class="calc-now">One-time build with a freelancer or small studio: <strong id="oFree">$0</strong></p>
+    <div class="calc-rows">
+      <div class="calc-row"><span class="calc-l">Do it yourself <em>theme cost, plus your own time</em></span><span class="calc-v" id="r1">$0</span><i class="calc-bar"><b id="k1"></b></i></div>
+      <div class="calc-row"><span class="calc-l">Freelancer or small studio <em>one-time build</em></span><span class="calc-v" id="r2">$0</span><i class="calc-bar"><b id="k2"></b></i></div>
+      <div class="calc-row"><span class="calc-l">Agency <em>one-time build</em></span><span class="calc-v" id="r3">$0</span><i class="calc-bar"><b id="k3"></b></i></div>
+    </div>
+    <p class="calc-big">First year with a freelancer or small studio, build plus 12 months of running costs: <strong id="oFy">$0</strong></p>
+    <p class="calc-now calc-mo">Monthly running costs (Shopify plan, apps and tools): <strong id="oMo">$0</strong></p>
+    <p class="calc-why" id="oWhy"></p>
+    <p class="calc-note">These are planning ranges from published pricing guides, in US dollars. They are not a quote. Ad spend, payment processing fees (a percentage of each order), photography and Shopify Plus are not included. Shopify&rsquo;s own guide lists plans at $29, $79 and $299 a month on yearly billing, so check Shopify&rsquo;s pricing page for current prices.</p>
+  </div>
+</div>
+<section class="calc-lead" id="costLead">
+  <h2>Want a fixed quote instead of <em>a range?</em></h2>
+  <p>Send your details and I will email a fixed quote for your scope. My <a href="services/shopify-store-design/">store launch packages</a> start at $500, $950 and $1,500, and the final price depends on your products, pages and features. Free, no obligation.</p>
+  <form id="costLeadForm" class="calc-lf">
+    <input type="hidden" name="access_key" value="896c5acf-3836-46a7-a264-a2d359446e95">
+    <input type="hidden" name="subject" value="Cost estimator lead: fixed quote request">
+    <input type="hidden" name="from_name" value="Moses Mastery cost estimator">
+    <input type="checkbox" name="botcheck" class="mm-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label><span>Your name</span><input name="name" required autocomplete="name"></label>
+    <label><span>Email</span><input name="email" type="email" required autocomplete="email"></label>
+    <label class="calc-wide"><span>Current store link (optional)</span><input name="store" type="url" placeholder="https://yourstore.com" autocomplete="url"></label>
+    <button type="submit" class="mm-cta"><span class="mm-cta-tx">Get my fixed quote</span><span class="mm-cta-ar" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+    <p class="calc-status" id="costStatus" role="status"></p>
+  </form>
+</section>
+<section class="aud-how cost-how">
+  <h2>How this estimate works</h2>
+  <p>Each range comes from published pricing guides, not from a guess. Your answers decide where in the range your project lands: a fully custom design, subscriptions or custom integrations push you toward the top, and a customized theme with a small catalogue keeps you near the bottom.</p>
+  <ul>
+    <li><a href="https://www.goodfirms.co/blog/shopify-website-cost-complete-pricing-guide" rel="noopener" target="_blank">GoodFirms (June 2025)</a>: one-time project ranges by store size, for freelancers and for agencies.</li>
+    <li><a href="https://www.designrush.com/agency/shopify/trends/how-much-does-it-cost-to-build-a-shopify-website" rel="noopener" target="_blank">DesignRush (updated November 2025)</a>: agency-built stores at $5,000 to $30,000, and premium themes at $150 to $350.</li>
+    <li><a href="https://www.shopify.com/blog/ecommerce-website-cost" rel="noopener" target="_blank">Shopify (November 2026)</a>: themes at $0 to $500, plan prices and typical monthly budgets by business stage.</li>
+  </ul>
+  <p>Large and complex projects can run above these ranges. For a deeper look at what drives the price, read <a href="blog/shopify-store-design-cost/">How much does Shopify store design cost?</a></p>
+  <h2>Common questions</h2>
+  <details><summary>How much does it cost to build a Shopify store?</summary><p>It depends on size, design and who builds it. Published guides put a basic store built by a freelancer at about $500 to $2,000 and a mid-sized store at about $2,000 to $10,000, with agency builds starting higher. Your Shopify plan, apps and tools come on top as monthly costs.</p></details>
+  <details><summary>Is a freelancer cheaper than an agency?</summary><p>Usually, for the same scope, because there is less overhead. An agency can suit complex projects and larger budgets. Compare written scopes, not only totals. The guide on <a href="blog/shopify-agency-or-freelancer/">choosing between an agency and a freelancer</a> explains how.</p></details>
+  <details><summary>What is not included in this estimate?</summary><p>Ad spend, payment processing fees, photography and Shopify Plus. Apps and tools are counted in the monthly running costs.</p></details>
+  <details><summary>Is this a quote?</summary><p>No. It is a planning range built from public pricing guides and your answers. A real quote depends on your products, pages, features and content. Send the form above and I will reply with a fixed quote.</p></details>
+</section>
+"""
+page = head(COST_TITLE, COST_DESC, url, p, OG, "website", ld({"@context": "https://schema.org", "@graph": [ORG, PERSON,
+    {"@type": "WebApplication", "@id": url + "#app", "name": "Shopify Store Cost Calculator", "url": url, "description": COST_DESC, "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "en", "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@id": SITE + "/#person"}, "publisher": {"@id": SITE + "/#org"}},
+    {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Shopify store cost calculator", "item": url}]}]}))
+page += f'''<body class="bl-page">
+  {header(p, "")}
+  <main id="main">
+    <section class="bl-hero"><p class="bl-kicker"><span></span>Free tool</p><h1>What will your Shopify store <em>really cost?</em></h1></section>
+    <section class="ar-wrap sv-wrap legal-wrap" style="padding-bottom:0"><p class="ar-quick"><strong>Shopify store cost calculator.</strong> Choose your store size, design level and extras to see a typical one-time build price range, monthly running costs and a first-year total. These are planning estimates from published pricing guides, not a quote.</p></section>
+    <section class="ar-wrap sv-wrap legal-wrap" style="padding-bottom:4rem">{COST}</section>
+  </main>
+  {footer(p)}
+''' + (TAIL % (p, p, p, p)).replace("</body>", '<script src="js/cost-estimator.js"></script>\n</body>')
+W(os.path.join(ROOT, "shopify-cost-calculator.html"), page)
+
 # ---------- 3. sitemap ----------
-urls = [("/", "1.0", "2026-10-28"), ("/services/", "0.9", "2026-10-28"), ("/projects.html", "0.8", "2026-10-27"), ("/contact.html", "0.7", "2026-10-27"), ("/about.html", "0.7", "2026-11-18"), ("/privacy.html", "0.2", "2026-10-28"), ("/terms.html", "0.2", "2026-11-08"), ("/refund-policy.html", "0.2", "2026-11-08"), ("/cookie-policy.html", "0.2", "2026-11-08"), ("/calculator.html", "0.7", "2026-10-29"), ("/audit.html", "0.8", "2026-11-10"), ("/blog/", "0.9", "2026-10-28")] + [(f'/services/{sv["slug"]}/', "0.9", "2026-10-28") for sv in SERVICES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-11-08") for sv in NICHES] + [(f'/blog/{a["slug"]}/', "0.8", UPDATED.get(a["slug"], a["date"])) for a in ARTICLES] + [("/de/" + (d["slug"] + "/" if d["slug"] else ""), "0.8", "2026-11-13") for d in DE_PAGES] + [("/de/leistungen/", "0.8", "2026-11-14"), ("/de/kontakt/", "0.7", "2026-11-14")]
+urls = [("/", "1.0", "2026-10-28"), ("/services/", "0.9", "2026-10-28"), ("/projects.html", "0.8", "2026-10-27"), ("/contact.html", "0.7", "2026-10-27"), ("/about.html", "0.7", "2026-11-18"), ("/privacy.html", "0.2", "2026-10-28"), ("/terms.html", "0.2", "2026-11-08"), ("/refund-policy.html", "0.2", "2026-11-08"), ("/cookie-policy.html", "0.2", "2026-11-08"), ("/calculator.html", "0.7", "2026-10-29"), ("/audit.html", "0.8", "2026-12-08"), ("/shopify-cost-calculator.html", "0.8", "2026-12-08"), ("/blog/", "0.9", "2026-10-28")] + [(f'/services/{sv["slug"]}/', "0.9", "2026-10-28") for sv in SERVICES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-11-08") for sv in NICHES] + [(f'/blog/{a["slug"]}/', "0.8", UPDATED.get(a["slug"], a["date"])) for a in ARTICLES] + [("/de/" + (d["slug"] + "/" if d["slug"] else ""), "0.8", "2026-11-13") for d in DE_PAGES] + [("/de/leistungen/", "0.8", "2026-11-14"), ("/de/kontakt/", "0.7", "2026-11-14")]
 W(os.path.join(ROOT, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod><priority>{pr}</priority></url>\n" for u, pr, d in urls) + "</urlset>\n")
 print("built:", len(ARTICLES), "articles; header/footer refreshed on", ", ".join(PAGES))
 

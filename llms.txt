@@ -12,6 +12,11 @@ Social: https://www.instagram.com/moses__mastery, https://x.com/moses_mastery, h
 - [Contact](https://www.mosesmastery.com/contact.html): book a strategy call or request a quote
 - [Blog](https://www.mosesmastery.com/blog/): practical Shopify, CRO, SEO, ads and AI guides
 
+## Free tools
+- [Shopify store cost calculator](https://www.mosesmastery.com/shopify-cost-calculator.html): typical one-time build price range, monthly running costs and first-year total, from published pricing guides
+- [Free Shopify CRO audit tool and store scanner](https://www.mosesmastery.com/audit.html): paste a store link to see speed, mobile, SEO, trust and conversion checks
+- [Shopify revenue checker](https://www.mosesmastery.com/calculator.html): what a better conversion rate could add in revenue
+
 ## Services (one page each)
 - [Shopify store design and development](https://www.mosesmastery.com/services/shopify-store-design/): new stores, theme customization, redesigns
 - [Conversion rate optimization and store audits](https://www.mosesmastery.com/services/shopify-conversion-rate-optimization/)

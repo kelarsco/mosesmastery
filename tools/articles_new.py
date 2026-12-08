@@ -169,7 +169,7 @@ NEW = [
 "desc": "What drives the cost of a Shopify store: platform and theme costs, freelancer vs agency, store size, custom features and ongoing costs, plus how to compare quotes.",
 "mins": 7, "date": "2026-11-16",
 "body": """
-<p>There is no single price for a Shopify store, because it depends on how much you want built and who builds it. The cost has two parts: what you pay Shopify and app providers every month, and what you pay for design and setup. This guide explains what drives each, so you can compare quotes properly. For current platform prices, check Shopify&rsquo;s own pricing page, since plans change.</p>
+<p>There is no single price for a Shopify store, because it depends on how much you want built and who builds it. The cost has two parts: what you pay Shopify and app providers every month, and what you pay for design and setup. This guide explains what drives each, so you can compare quotes properly. For current platform prices, check Shopify&rsquo;s own pricing page, since plans change. To see a range for your own project, try the free <a href="../../shopify-cost-calculator.html">Shopify store cost calculator</a>.</p>
 
 <h2 id="parts">1. The costs that don&rsquo;t depend on who designs it</h2>
 <ul>
@@ -480,7 +480,7 @@ NEW = [
 </ul>
 
 <h2 id="decide">6. How do you decide?</h2>
-<p>Write down what you need done, your budget and your deadline. If it fits one clear job, ask two or three freelancers or small studios for a written scope and compare. If it spans many skills, ask for agency proposals and compare the same things. Start with a small paid job or a free audit if you can, and judge them on how clear and honest they are.</p>
+<p>Write down what you need done, your budget and your deadline. If it fits one clear job, ask two or three freelancers or small studios for a written scope and compare. If it spans many skills, ask for agency proposals and compare the same things. Start with a small paid job or a free audit if you can, and judge them on how clear and honest they are. The <a href="../../shopify-cost-calculator.html">Shopify store cost calculator</a> shows typical price ranges for a freelancer or small studio and for an agency at your store size, so you know what a fair quote looks like.</p>
 
 <h2 id="help">Want a second opinion first?</h2>
 <p>You can run the <a href="../../audit.html">free store audit</a> to see what needs fixing, then <a href="../../contact.html">tell us about your project</a>. We are happy to say plainly if a different kind of provider would suit you better. See our <a href="../../services/shopify-store-design/">Shopify store design</a> and <a href="../../services/shopify-conversion-rate-optimization/">conversion rate optimization</a> services for how we work.</p>
@@ -553,7 +553,7 @@ NEW = [
 </ul>
 
 <h2 id="free">6. What can you check for free first?</h2>
-<p>Run our <a href="../../audit.html">free store audit</a>. It scans speed, mobile, SEO basics, trust and conversion signals on your public store, and it needs no signup or email. You can also use the <a href="../../calculator.html">revenue checker</a> to see what a small conversion lift could add. Both are estimates from public data and your own numbers, not promises. If you want a fuller review after that, we quote it after looking at your store. See our <a href="../../services/shopify-conversion-rate-optimization/">Shopify CRO service</a>.</p>
+<p>Run our <a href="../../audit.html">free Shopify CRO audit tool</a>. It scans speed, mobile, SEO basics, trust and conversion signals on your public store, and it needs no signup or email. You can also use the <a href="../../calculator.html">revenue checker</a> to see what a small conversion lift could add. Both are estimates from public data and your own numbers, not promises. If you want a fuller review after that, we quote it after looking at your store. See our <a href="../../services/shopify-conversion-rate-optimization/">Shopify CRO service</a>.</p>
 
 <h2 id="faq">Common questions</h2>
 <h3>How much does a Shopify CRO audit cost?</h3>
