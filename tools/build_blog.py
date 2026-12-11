@@ -624,7 +624,7 @@ p = ""; url = SITE + "/audit.html"
 AUDIT = """
 <section class="calc-lead aud" id="audit">
   <h2>Paste your store link. <em>See your results in seconds.</em></h2>
-  <p>No signup, no email, no waiting. The scan runs right here and shows your score, what is hurting sales and what to fix first. Free.</p>
+  <p>No signup, no email. The scan runs right here and shows your score, what is hurting sales and what to fix first, in under 15 seconds. Free.</p>
   <form id="auditForm" class="aud-form" aria-label="Free store scan">
     <input name="store" type="text" inputmode="url" required placeholder="yourstore.com" autocomplete="url" autocapitalize="off" spellcheck="false" pattern="[^ ]+\\.[^ ]+" title="Enter your store address, for example yourstore.com" aria-label="Your store link">
     <button type="submit" class="mm-cta"><span class="mm-cta-tx">Scan my store</span><span class="mm-cta-ar" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
@@ -646,7 +646,7 @@ AUDIT = """
   <h2>How it works</h2>
   <ol>
     <li><strong>You paste the link.</strong> Only the public store address. No name, no email.</li>
-    <li><strong>The scan runs on this page.</strong> Within seconds you get an overall score, a score for each area and a ranked list of fixes, powered by Google PageSpeed Insights and my own store checks.</li>
+    <li><strong>The scan runs on this page.</strong> Most of the report appears in under 15 seconds: an overall score, a score for each area and a ranked list of fixes, from my own store checks. The Google PageSpeed score fills in by itself when it finishes.</li>
     <li><strong>Want help with the fixes?</strong> Book a free call or message me on WhatsApp. The scan measures what can be checked from outside; a personal review adds design, offer and checkout.</li>
   </ol>
   <p class="aud-talk">Prefer to talk it through? <a href="https://calendly.com/onwenmoses/30min" rel="noopener" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/onwenmoses/30min?hide_gdpr_banner=1&primary_color=f7cb1a'});return false;">Book a free strategy call</a> instead.</p>
