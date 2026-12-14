@@ -684,7 +684,7 @@ NEW = [
 </ul>
 
 <h2 id="help">Where should you start, and when should you get help?</h2>
-<p>Pick your three most important collections and fix their titles, intro text and meta descriptions first, then your best selling products. To see where your store stands today, run the <a href="../../audit.html">free store audit</a>. If you want it done properly, our <a href="../../services/shopify-seo/">Shopify SEO service</a> and our work for <a href="../../services/shopify-designer-for-apparel-brands/">apparel brands</a> cover this end to end, and you can <a href="../../contact.html">contact us</a> for a quote after a look at your store.</p>
+<p>Pick your three most important collections and fix their titles, intro text and meta descriptions first, then your best selling products. To see where your store stands today, run the <a href="../../audit.html">free store audit</a>. If you want it done properly, our <a href="../../services/shopify-seo/">Shopify SEO service</a> and our work for <a href="../../services/shopify-designer-for-apparel-brands/">apparel brands</a> cover this end to end, including <a href="../../services/shopify-expert-for-print-on-demand-brands/">print-on-demand and made-to-order brands</a>, and you can <a href="../../contact.html">contact us</a> for a quote after a look at your store.</p>
 
 <h2 id="faq">Common questions</h2>
 <h3>How long does Shopify SEO take to work for a clothing store?</h3>

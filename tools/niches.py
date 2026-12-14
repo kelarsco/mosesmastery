@@ -22,7 +22,7 @@ NICHES = [
 <li><strong>Variant and stock handling</strong> that does not frustrate shoppers: sold-out sizes, back-in-stock alerts and drops or pre-orders.</li>
 <li><strong>Clear shipping and returns</strong> shown on the product page and in the cart, since returns are the top worry in online fashion.</li>
 <li><strong>Merchandising and bundles</strong> such as outfits, collections and sets that lift average order value.</li></ul>"""),
-("How I help", """<p>For new stores I handle design and build. For stores already trading, I audit the product page, cart and checkout, fix what loses sales, then support growth with <a href="../meta-ads-for-shopify/">Meta and Google ads</a> and <a href="../shopify-seo/">Shopify SEO</a>. If you are choosing between a rebuild and fixes, read <a href="../../blog/shopify-redesign-or-optimize/">redesign or optimize</a>.</p>"""),
+("How I help", """<p>For new stores I handle design and build. For stores already trading, I audit the product page, cart and checkout, fix what loses sales, then support growth with <a href="../meta-ads-for-shopify/">Meta and Google ads</a> and <a href="../shopify-seo/">Shopify SEO</a>. If you are choosing between a rebuild and fixes, read <a href="../../blog/shopify-redesign-or-optimize/">redesign or optimize</a>. If you print to order or sell custom designs, see my page for <a href="../shopify-expert-for-print-on-demand-brands/">print-on-demand and made-to-order brands</a>.</p>"""),
 ("Apparel stores in my portfolio", _stores([("D42 Multiverse","https://d42multiverse-shop.com/","streetwear"),("WEARELUXE","https://weareluxe.shop/","unisex apparel"),("Aerosoul","https://aerosoul.co.uk/","apparel"),("Incarnie","https://incarnie.com/","apparel")])),
 ("Pricing", PRICE),
 ],
@@ -111,5 +111,32 @@ NICHES = [
 ("What does it cost?", "Store Launch packages start from $500 and growth plans from $2,000 per month, quoted after reviewing your store."),
 ],
 "related": ["shopify-seo-guide", "shopify-store-audit-checklist"],
+},
+{
+"slug": "shopify-expert-for-print-on-demand-brands",
+"nav": "Print-on-demand &amp; made-to-order",
+"title": "Shopify Expert for Print-on-Demand & Made-to-Order Brands",
+"stitle": "Shopify Expert for Print-on-Demand & Made-to-Order Brands | Moses Mastery",
+"h1": "Shopify expert for print-on-demand & made-to-order brands",
+"desc": "Shopify store design and setup for print-on-demand, DTG and made-to-order clothing brands: lead-time messaging, size and color variants, custom design requests and a clear returns policy.",
+"lead": "A made-to-order store works differently from a normal shop: nothing is printed until the order comes in. I set up Shopify stores that make that clear to shoppers, so you get fewer surprises, fewer disputes and an easier daily print queue.",
+"sections": [
+("What made-to-order brands need", """<ul><li><strong>Clear lead times.</strong> A visible \"made to order, ships in X days\" message on product pages, in the cart and at checkout, and in your shipping policy.</li>
+<li><strong>No false stock counts.</strong> Product settings that let you keep selling without tracking shirts you have not printed yet.</li>
+<li><strong>Clean size and color variants</strong> with a size guide, so shoppers pick correctly and returns stay low.</li>
+<li><strong>A returns policy that fits custom items,</strong> written in plain words. You decide the rules; the store shows them where shoppers look.</li>
+<li><strong>An order setup for your print queue,</strong> such as order tags and filters, so you can see what to print each day.</li>
+<li><strong>Optional custom design requests.</strong> A simple page where customers send artwork and details, you review it for print quality and rights, send a quote, and they pay through a secure link.</li></ul>"""),
+("How I help", """<p>For new brands I design and build the store around your products and your production process. For stores already trading, I audit the product page, cart and checkout, then fix what loses sales. If you are not sure whether to rebuild or improve, read <a href="../../blog/shopify-redesign-or-optimize/">redesign or optimize</a>, and see <a href="../../blog/shopify-seo-for-clothing-stores/">Shopify SEO for clothing stores</a> for getting found on Google. For the wider apparel picture, see my page for <a href="../shopify-designer-for-apparel-brands/">apparel and streetwear brands</a>.</p>"""),
+("Pricing", PRICE),
+],
+"faqs": [
+("Can you set up a Shopify store for made-to-order or DTG printing?", "Yes. I set up the store so shoppers see lead times clearly, products are not tied to stock counts, and your orders are easy to organize for production."),
+("Do I need a print-on-demand app if I print my own shirts?", "Not necessarily. Apps connect to outside print partners. If you print in-house, you mainly need the right product, shipping and order settings, which I set up."),
+("Can customers request their own designs?", "Yes. The simple way is a request page where customers upload artwork and details, you review it, send a quote and they pay through a secure link. A live design preview is possible but costs more and usually needs a paid app."),
+("How do you handle copyright on customer designs?", "The request form can ask customers to confirm they own the rights and state that you may refuse a design. Have the exact wording checked for your business. This is not legal advice."),
+("How much does it cost?", "Store Launch packages start from $500. Ongoing growth plans start from $2,000 per month. You receive a fixed quote after sharing your store link and goals."),
+],
+"related": ["shopify-redesign-or-optimize", "shopify-conversion-rate-optimization-checklist"],
 },
 ]
