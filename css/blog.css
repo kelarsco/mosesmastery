@@ -151,3 +151,12 @@
 .aud-soon .aud-pnote{padding-bottom:.6rem}
 .aud-cancel{margin:1.1rem auto 0;display:block;padding:.65rem 1.3rem;border-radius:99px;border:1px solid #3a3a3a;background:transparent;color:#ddd;font:600 .9rem "Inter",sans-serif;cursor:pointer}
 @media(prefers-reduced-motion:reduce){.aud-spin-s{animation:none}}
+
+/* revenue checker: call to action that appears once the tool is used */
+.calc-cta{margin:1.4rem 0 0;padding:1.2rem;border-radius:16px;background:linear-gradient(135deg,#17331f,#0f1f15);border:1px solid #24503a}
+.calc-cta[hidden]{display:none}
+.calc-cta p{margin:0 0 .9rem;color:#cfe8d9;line-height:1.5}.calc-cta strong{color:#fff}
+.calc-cta-row{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center}
+.calc-wa{color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.calc-cta .calc-cta-alt{margin:.9rem 0 0;font-size:.85rem;color:#9fc4af}.calc-cta-alt a{color:#f7cb1a}
+.calc-cta a:not(.mm-cta){font:inherit}.calc-wa{font-weight:600}

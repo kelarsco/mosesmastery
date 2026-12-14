@@ -688,6 +688,11 @@ CALC = """
     </div>
     <p class="calc-big">Extra revenue per year at the realistic level: <strong id="oYear">$0</strong></p>
     <p class="calc-note">These are estimates from simple math (visitors &times; conversion rate &times; order value), not a promise. Real results depend on your traffic quality, product and offer. Many Shopify stores sit between 1% and 3% conversion.</p>
+    <div class="calc-cta" id="calcCta" hidden>
+      <p><strong>Want to know where that money is leaking?</strong> I will review your store and send the three biggest fixes I would make first. Free, no obligation.</p>
+      <div class="calc-cta-row"><a class="mm-cta" href="#calcLead" id="calcCtaBtn"><span class="mm-cta-tx">Get my free review</span></a><a class="calc-wa" id="calcWa" href="https://wa.me/15818095630" target="_blank" rel="noopener">Or message me on WhatsApp</a></div>
+      <p class="calc-cta-alt">Prefer an instant check? <a href="audit.html">Scan your store for free</a> and get a score in seconds.</p>
+    </div>
   </div>
 </div>
 <section class="calc-lead" id="calcLead">

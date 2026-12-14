@@ -22,13 +22,26 @@
     $('oYear').textContent = fmt.format(Math.max(0, (s2 - now) * 12));
     last = { visitors: V, conversion_pct: C, aov: A, monthly_now: Math.round(now), realistic_extra_year: Math.round((s2 - now) * 12) };
     $('lNum').value = JSON.stringify(last);
+    var cta = $('calcCta');
+    if (cta) {
+      cta.hidden = !(used && now > 0);
+      var wa = $('calcWa');
+      if (wa) wa.href = 'https://wa.me/15818095630?text=' + encodeURIComponent('Hi Moses, I used your revenue checker (' + fmt.format(V).replace('$', '') + ' visitors, ' + C + '% conversion, $' + A + ' order value). Can you review my store?');
+    }
   }
   function onInput() {
-    calc();
     if (!used) { used = true; if (window.mmTrack) window.mmTrack('calc_use', { }); }
+    calc();
   }
   [vis, cr, aov].forEach(function (el) { el.addEventListener('input', onInput); });
   calc();
+
+  var cb = $('calcCtaBtn'), cw = $('calcWa');
+  if (cb) cb.addEventListener('click', function (e) {
+    if (window.mmTrack) window.mmTrack('calc_cta', { via: 'form' });
+    var lead = $('calcLead'); if (lead && lead.scrollIntoView) { e.preventDefault(); lead.scrollIntoView({ behavior: 'smooth', block: 'start' }); var nm = lead.querySelector('input[name=name]'); if (nm) setTimeout(function () { nm.focus({ preventScroll: true }); }, 500); }
+  });
+  if (cw) cw.addEventListener('click', function () { if (window.mmTrack) window.mmTrack('calc_cta', { via: 'whatsapp' }); });
 
   var f = $('calcLeadForm'), st = $('calcStatus');
   f.addEventListener('submit', function (e) {
