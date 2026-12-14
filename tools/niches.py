@@ -139,4 +139,43 @@ NICHES = [
 ],
 "related": ["shopify-redesign-or-optimize", "shopify-conversion-rate-optimization-checklist"],
 },
+{
+"slug": "hire-a-shopify-expert",
+"nav": "Hire a Shopify expert",
+"title": "Hire a Shopify Expert: What to Look For and What It Costs",
+"stitle": "Hire a Shopify Expert: What to Look For & Costs | Moses Mastery",
+"h1": "Hire a Shopify expert for design, SEO, ads and conversion",
+"desc": "Looking to hire a Shopify expert? What a good one does, what to ask before you hire, red flags to avoid, real package prices and how to get a fixed quote.",
+"lead": "I am Moses Daniel, a Shopify expert who designs, builds and grows online stores. This page explains what to expect, what to ask any expert before you hire, and how I work, so you can decide with clear information.",
+"sections": [
+("What does a Shopify expert actually do?", """<ul><li><strong>Store design and build:</strong> new stores, theme customization and redesigns.</li>
+<li><strong>Conversion optimization:</strong> finding what stops visitors from buying and fixing it.</li>
+<li><strong>Shopify SEO:</strong> helping the right shoppers find your products on Google.</li>
+<li><strong>Ads:</strong> Meta and Google campaigns with proper tracking.</li>
+<li><strong>Automation and setup:</strong> checkout, shipping, email flows and apps that save you time.</li></ul>
+<p>Most stores need one or two of these, not all. A good expert tells you which ones, and in what order.</p>"""),
+("What should you ask before you hire anyone?", """<ul><li><strong>Can I see stores you worked on?</strong> Open the live sites and judge them yourself.</li>
+<li><strong>What exactly will I get, and by when?</strong> Ask for the scope, timeline and number of revisions in writing.</li>
+<li><strong>Who owns the store and the accounts?</strong> They should be in your name, and the expert should work through collaborator access, never your password.</li>
+<li><strong>How do you handle payment and changes?</strong> Look for a clear deposit and milestone structure.</li>
+<li><strong>What happens after launch?</strong> Ask what support is included and what costs extra.</li></ul>"""),
+("What are the red flags?", """<ul><li>Guaranteed sales, rankings or a fixed revenue increase. Nobody can honestly promise those.</li>
+<li>No live examples, or examples they cannot explain.</li>
+<li>A price with no written scope.</li>
+<li>Asking for your Shopify password instead of collaborator access.</li>
+<li>Pressure to decide today.</li></ul>
+<p>For a deeper comparison, read <a href="../../blog/shopify-agency-or-freelancer/">Shopify agency or freelancer: how to choose</a> and try the <a href="../../shopify-cost-calculator.html">Shopify store cost calculator</a> to see typical price ranges.</p>"""),
+("How I work", """<p>You send your store link and goals. I look at your store and send a fixed quote with a written scope, so you know what you are paying for. Work starts after a deposit, you get revisions, and I do not guarantee sales or rankings. Results depend on your product, traffic and market. You can start with the <a href="../../audit.html">free store audit</a> to see where your store stands, or <a href="../../contact.html">contact me</a> directly.</p>"""),
+("Stores in my portfolio", _stores([("D42 Multiverse","https://d42multiverse-shop.com/","streetwear"),("WEARELUXE","https://weareluxe.shop/","unisex apparel"),("Aerosoul","https://aerosoul.co.uk/","apparel"),("Farmyard Fine Dining","https://farmyardfinedining.com/","food and drink"),("Mewyoo","https://mewyoo.com/","pet products")])),
+("Pricing", PRICE),
+],
+"faqs": [
+("How much does it cost to hire a Shopify expert?", "It depends on the work. My Store Launch packages are one-time projects: Starter from $500, Growth from $950 and Premium from $1,500. Growth Marketing plans start from $2,000 per month. You receive a fixed quote after I see your store and goals."),
+("Should I hire a Shopify expert or an agency?", "A solo expert often suits a clear, focused job and gives you direct contact. An agency suits large projects needing many skills. Compare the same scope, timeline and support from each."),
+("How do I know a Shopify expert is good?", "Check live stores they worked on, ask for a written scope and timeline, and be wary of guaranteed results or requests for your password."),
+("Do you need access to my store?", "For work on an existing store I use Shopify collaborator access, which you can remove at any time. You never need to share your password."),
+("How fast can you start?", "After you accept the quote and pay the deposit. Timing depends on my current workload and the size of the project, and I give you the dates in the quote."),
+],
+"related": ["shopify-agency-or-freelancer", "shopify-store-design-cost"],
+},
 ]
