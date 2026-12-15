@@ -6,6 +6,7 @@
     "skincare": "Skincare",
     "food": "Food & Drink",
     "pet": "Pet",
+    "beauty": "Beauty",
     "other": "More brands"
   },
   "brands": [
@@ -86,6 +87,12 @@
       "name": "LushStonez",
       "url": "https://www.lushstonez.com/",
       "category": "jewelry"
+    },
+    {
+      "slug": "prettyplanstudio",
+      "name": "Prettyplanstudio",
+      "url": "https://prettyplanstudio.com/",
+      "category": "beauty"
     }
   ]
 }

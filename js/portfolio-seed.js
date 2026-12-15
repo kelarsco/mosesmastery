@@ -157,6 +157,18 @@ window.MM_PORTFOLIO_SEED = [
   "alt": "Mewyoo Shopify store homepage"
  },
  {
+  "kind": "store",
+  "sort": 135,
+  "visible": true,
+  "title": "Prettyplanstudio",
+  "subtitle": "prettyplanstudio.com",
+  "tag": "Beauty",
+  "url": "https://prettyplanstudio.com/",
+  "media_url": "asset/brands/prettyplanstudio.jpg",
+  "poster_url": "",
+  "alt": "Prettyplanstudio Shopify store homepage"
+ },
+ {
   "kind": "video",
   "sort": 140,
   "visible": true,
