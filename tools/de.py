@@ -9,10 +9,10 @@ DE_PAGES = [
 "slug": "",  # /de/
 "en_twin": "",  # English home
 "nav": "Start",
-"title": "Shopify Agentur für Design, SEO und Wachstum",
-"stitle": "Shopify Agentur: Design, SEO & Wachstum | Moses Mastery",
-"h1": "Shopify Agentur für Design, SEO, Conversion und KI",
-"desc": "Moses Mastery baut und optimiert Shopify-Shops: Webdesign, SEO, Conversion-Optimierung, Werbung und KI-Automatisierung. Festpreis-Angebot nach kurzer Prüfung.",
+"title": "Shopify Designer und Marketing für Online-Shops",
+"stitle": "Shopify Designer & Marketing für Online-Shops | Moses Mastery",
+"h1": "Shopify Designer für Design, Conversion, Werbung und KI",
+"desc": "Moses Daniel gestaltet, baut und optimiert Shopify-Shops für Marken in Deutschland, den USA, Großbritannien und Australien. Festpreis-Angebot nach kurzer Prüfung.",
 "lead": "Ein Shop, der gut aussieht, aber Besucher nicht zum Kauf führt, ist nur ein teurer Katalog. Moses Mastery hilft Online-Händlern, Shopify-Shops zu gestalten, zu optimieren und zu skalieren, damit aus Besuchern Kunden werden.",
 "sections": [
 ("Was wir für Online-Shops tun", """<ul>

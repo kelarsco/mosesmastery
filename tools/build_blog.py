@@ -657,7 +657,7 @@ AUDIT = """
   <details><summary>Do you guarantee results?</summary><p>No one can honestly promise a sales increase. The scan and review point out real problems and what to fix first; results depend on your product, traffic and market.</p></details>
 </section>
 """
-page = head("Free Shopify CRO Audit Tool & Store Scanner | Moses Mastery", "Free Shopify CRO audit tool: paste your store link and see your score plus speed, mobile, SEO, trust and conversion checks in seconds. No signup, no email.", url, p, OG, "website")
+page = head("Free Shopify Store Audit & Speed Scanner | Moses Mastery", "Free Shopify store audit and speed scanner: paste your store link and see your score plus speed, mobile, SEO, trust and conversion checks in seconds. No signup, no email.", url, p, OG, "website")
 page += f'''<body class="bl-page">
   {header(p, "")}
   <main id="main">

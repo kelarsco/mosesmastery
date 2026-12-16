@@ -70,9 +70,9 @@ SERVICES = [
 {
 "slug": "shopify-seo",
 "nav": "Shopify SEO",
-"title": "Shopify SEO & Google Merchant Center",
-"stitle": "Shopify SEO & Google Merchant Center | Moses Mastery",
-"h1": "Shopify SEO & Google Merchant Center",
+"title": "Shopify SEO Services",
+"stitle": "Shopify SEO Services: Collections & Product Pages | Moses Mastery",
+"h1": "Shopify SEO services for collections, products and technical fixes",
 "desc": "Shopify SEO that fixes technical issues, structures collections and product pages, and sets up Google Merchant Center so your products can be found.",
 "lead": "Search traffic is the cheapest customer source once it works, but it takes time and a clean foundation. I set up your Shopify store so Google can crawl it, understand it and show your products.",
 "sections": [
