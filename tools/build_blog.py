@@ -479,14 +479,14 @@ W(os.path.join(ROOT, "privacy.html"), page)
 
 
 # ---------- 2f. About page ----------
-ABOUT_BODY = """<p><strong>Moses Mastery is a Shopify design and growth business founded by Moses Daniel in March 2024.</strong> Moses works remotely from Lagos State, Nigeria, with eCommerce brands in the USA, UK, Germany and Australia. He designs, optimizes and grows online stores: better design, faster pages, clearer offers, search visibility and paid ads that send the right people to a store that is ready for them.</p>
+ABOUT_BODY = """<p><strong>Moses Mastery is a Shopify design and growth business founded by Moses Daniel in March 2024.</strong> We work remotely from Lagos State, Nigeria, with eCommerce brands in the USA, UK, Germany, Australia etc. We design, optimize and grow online stores: better design, faster pages, clearer offers, search visibility and paid ads that send the right people to a store that is ready for them.</p>
 <figure style="margin:1.6rem 0"><img src="asset/founder.webp" srcset="asset/founder-600.webp 600w, asset/founder.webp 1000w" sizes="(max-width: 720px) 92vw, 520px" width="1000" height="1333" alt="Moses Daniel, founder of Moses Mastery" loading="lazy" decoding="async" style="max-width:100%;height:auto;border-radius:18px"><figcaption>Moses Daniel, founder of Moses Mastery</figcaption></figure>
 
 <h2>Who is behind Moses Mastery?</h2>
-<p>I&rsquo;m Moses Daniel, the founder. I started Moses Mastery to help online brands get more from the store they already have, through strategic branding, conversion-focused design and high-performance development.</p>
-<p>Strategy, conversion optimization, user experience and brand have to work together as one system. I stay hands-on in every project, from strategy to design to marketing, and bring in a specialist only when a project needs one.</p>
+<p>Moses Mastery was founded by Moses Daniel, our CEO. We help online brands get more from the store they already have, through strategic branding, conversion-focused design and high-performance development.</p>
+<p>Strategy, conversion optimization, user experience and brand have to work together as one system. Our CEO stays hands-on in every project, from strategy to design to marketing.</p>
 
-<h2>What do I do?</h2>
+<h2>What do we do?</h2>
 <ul>
 <li><a href="services/shopify-store-design/">Shopify store design and development</a></li>
 <li><a href="services/shopify-conversion-rate-optimization/">Conversion rate optimization and store audits</a></li>
@@ -515,7 +515,7 @@ p = ""; url = SITE + "/about.html"
 _ab_ld = ld({"@context": "https://schema.org", "@graph": [ORG, dict(PERSON, jobTitle="Founder", image=SITE + "/asset/founder.webp", sameAs=ORG["sameAs"]),
     {"@type": "AboutPage", "@id": url + "#page", "url": url, "name": "About Moses Mastery", "about": {"@id": SITE + "/#org"}, "mainEntity": {"@id": SITE + "/#person"}},
     {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "About", "item": url}]}]})
-pg = head("About Moses Mastery | Shopify Designer in Lagos, Nigeria", "Moses Mastery was founded in March 2024 by Moses Daniel, a Shopify designer and marketer in Lagos State, Nigeria working with brands in the USA, UK, Germany and Australia.", url, p, OG, "website", _ab_ld)
+pg = head("About Moses Mastery | Shopify Agency in Lagos, Nigeria", "Moses Mastery was founded in March 2024 by Moses Daniel (CEO). We work remotely from Lagos State, Nigeria with eCommerce brands in the USA, UK, Germany, Australia etc.", url, p, OG, "website", _ab_ld)
 pg += f'''<body class="bl-page">
   {header(p, "")}
   <main id="main">

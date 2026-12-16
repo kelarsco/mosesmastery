@@ -16,9 +16,9 @@ def fix(n):
         n["foundingDate"] = "2024-03"; n["address"] = LOC; n["areaServed"] = AREA
         n.setdefault("sameAs", [])
         n["sameAs"] = SAME + [u for u in n["sameAs"] if u not in SAME and "pin.it" not in u]
-        n["description"] = "Moses Mastery is a Shopify design and growth business founded in March 2024 by Moses Daniel, working remotely from Lagos State, Nigeria with clients in the USA, UK, Germany and Australia."
+        n["description"] = "Moses Mastery is a Shopify design and growth agency founded in March 2024 and led by Moses Daniel, CEO. We work remotely from Lagos State, Nigeria with clients in the USA, UK, Germany, Australia etc."
     if i.endswith("#founder") or i.endswith("#person"):
-        n["jobTitle"] = "Founder"; n["homeLocation"] = LOC
+        n["jobTitle"] = "Founder and CEO"; n["homeLocation"] = LOC
         n["sameAs"] = SAME + [u for u in n.get("sameAs", []) if u not in SAME]
     return n
 pat = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.S)
