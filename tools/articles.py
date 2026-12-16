@@ -265,12 +265,12 @@ ARTICLES = [
 
 <h2 id="prioritize">11. Prioritize the fixes</h2>
 <p>List what you found and rank each item by likely impact and effort. Do the high-impact, low-effort items first, such as fixing a broken checkout step or compressing hero images, then plan larger projects like a product page redesign.</p>
-<p>If you&rsquo;d like a second pair of eyes, <a href="../../contact.html">send me your store link</a> and I&rsquo;ll review it.</p>
+<p>If you&rsquo;d like a second pair of eyes, <a href="../../contact.html">send us your store link</a> and we&rsquo;ll review it.</p>
 
 <h2 id="faq">Common questions</h2>
 <h3>How often should I audit my store?</h3>
 <p>A full audit once or twice a year, and a lighter check after any major theme, app or tracking change.</p>
-<h3>Can I audit my own store?</h3>
+<h3>Can I audit our own store?</h3>
 <p>Yes, but an outside view is useful because you&rsquo;re too familiar with your own site to see what confuses new visitors.</p>
 """
 },

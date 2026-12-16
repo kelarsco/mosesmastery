@@ -689,7 +689,7 @@ NEW = [
 <h2 id="faq">Common questions</h2>
 <h3>How long does Shopify SEO take to work for a clothing store?</h3>
 <p>Usually months, not days. Results depend on your competition, your site and how much good content you publish. Nobody can honestly promise a ranking or a date.</p>
-<h3>Should I write my own product descriptions?</h3>
+<h3>Should I write our own product descriptions?</h3>
 <p>Yes, where you can. Original descriptions that cover fit, fabric, print and care help your pages stand out from stores using the same supplier text.</p>
 <h3>Do I need a blog for a clothing store?</h3>
 <p>Not at the start. Fix your collections and product pages first. A blog helps later with size guides, care guides and style content.</p>

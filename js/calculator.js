@@ -26,7 +26,7 @@
     if (cta) {
       cta.hidden = !(used && now > 0);
       var wa = $('calcWa');
-      if (wa) wa.href = 'https://wa.me/15818095630?text=' + encodeURIComponent('Hi Moses, I used your revenue checker (' + fmt.format(V).replace('$', '') + ' visitors, ' + C + '% conversion, $' + A + ' order value). Can you review my store?');
+      if (wa) wa.href = 'https://wa.me/15818095630?text=' + encodeURIComponent('Hi Moses, we used your revenue checker (' + fmt.format(V).replace('$', '') + ' visitors, ' + C + '% conversion, $' + A + ' order value). Can you review my store?');
     }
   }
   function onInput() {
@@ -59,7 +59,7 @@
       .then(function (j) {
         if (!j.success) throw new Error(j.message || 'fail');
         if (window.mmTrack) window.mmTrack('form_submit', { form: 'calculator' });
-        f.innerHTML = '<p class="calc-ok"><strong>Thank you, ' + String(data.name).split(/\s+/)[0].replace(/[<>&"]/g, '') + '.</strong> I will review your store and email you the three biggest fixes within 2 business days.</p>';
+        f.innerHTML = '<p class="calc-ok"><strong>Thank you, ' + String(data.name).split(/\s+/)[0].replace(/[<>&"]/g, '') + '.</strong> We will review your store and email you the three biggest fixes within 2 business days.</p>';
       })
       .catch(function () {
         btn.disabled = false; btn.querySelector('.mm-cta-tx').textContent = label;

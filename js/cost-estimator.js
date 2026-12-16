@@ -100,7 +100,7 @@
       .then(function (j) {
         if (!j.success) throw new Error(j.message || 'fail');
         if (window.mmTrack) window.mmTrack('form_submit', { form: 'cost-estimator' });
-        f.innerHTML = '<p class="calc-ok"><strong>Thank you, ' + String(data.name).split(/\s+/)[0].replace(/[<>&"]/g, '') + '.</strong> I will read your scope and email you a fixed quote, or a few questions first, within 2 business days.</p>';
+        f.innerHTML = '<p class="calc-ok"><strong>Thank you, ' + String(data.name).split(/\s+/)[0].replace(/[<>&"]/g, '') + '.</strong> We will read your scope and email you a fixed quote, or a few questions first, within 2 business days.</p>';
       })
       .catch(function () {
         btn.disabled = false; btn.querySelector('.mm-cta-tx').textContent = label;

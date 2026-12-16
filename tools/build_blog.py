@@ -139,7 +139,7 @@ page += f'''<body class="bl-page">
     </section>
     <section class="bl-cta">
       <h2>Want these ideas applied to <em>your store</em>?</h2>
-      <p>Send me your store link and I&rsquo;ll tell you where I&rsquo;d start.</p>
+      <p>Send us your store link and we&rsquo;ll tell you where we&rsquo;d start.</p>
       <a class="bl-btn" href="../contact.html">Request a store review <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
     </section>
   </main>
@@ -252,10 +252,10 @@ for idx, a in enumerate(ARTICLES):
         <aside class="ar-toc" aria-label="On this page"><p>On this page</p><ol>{toc_html}</ol></aside>
         <div class="ar-body prose" itemprop="articleBody">{decorate(a["body"])}{cluster_block(a)}</div>
       </div>
-      <section class="ar-cta"><h2>Need help with your <em>Shopify store</em>?</h2><p>I design, optimize and grow Shopify stores and set up AI automation for them. Book a free strategy call or send your store link.</p>
+      <section class="ar-cta"><h2>Need help with your <em>Shopify store</em>?</h2><p>We design, optimize and grow Shopify stores and set up AI automation for them. Book a free strategy call or send your store link.</p>
         <p class="ar-tools">Try the free tools first: <a href="{p}audit.html">store audit</a>, <a href="{p}calculator.html">revenue checker</a> and <a href="{p}shopify-cost-calculator.html">store cost calculator</a>.</p>
-        <div><a class="bl-btn" href="https://calendly.com/onwenmoses/30min" onclick="Calendly.initPopupWidget({{url: 'https://calendly.com/onwenmoses/30min?hide_gdpr_banner=1&primary_color=f7cb1a'}});return false;">Book a call <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a> <a class="bl-btn bl-btn-ghost" href="{p}contact.html">Contact me</a></div></section>
-      <section class="ar-author"><img src="{p}asset/founder-600.webp" alt="Moses Daniel, founder of Moses Mastery" width="88" height="88" loading="lazy"><div><p class="ar-author-n">Moses Daniel</p><p>Founder of Moses Mastery. I lead strategy and stay hands-on in every project, from design and conversion optimization to SEO, ads and AI automation for Shopify stores.</p><p class="ar-author-l"><a href="{p}about.html">About me</a> <a href="https://www.linkedin.com/in/moses-daniel-onwen/" rel="me noopener" target="_blank">LinkedIn</a> <a href="https://x.com/moses_mastery" rel="me noopener" target="_blank">X</a></p></div></section>
+        <div><a class="bl-btn" href="https://calendly.com/onwenmoses/30min" onclick="Calendly.initPopupWidget({{url: 'https://calendly.com/onwenmoses/30min?hide_gdpr_banner=1&primary_color=f7cb1a'}});return false;">Book a call <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a> <a class="bl-btn bl-btn-ghost" href="{p}contact.html">Contact us</a></div></section>
+      <section class="ar-author"><img src="{p}asset/founder-600.webp" alt="Moses Daniel, founder of Moses Mastery" width="88" height="88" loading="lazy"><div><p class="ar-author-n">Moses Daniel</p><p>Founder of Moses Mastery. We lead strategy and stay hands-on in every project, from design and conversion optimization to SEO, ads and AI automation for Shopify stores.</p><p class="ar-author-l"><a href="{p}about.html">About us</a> <a href="https://www.linkedin.com/in/moses-daniel-onwen/" rel="me noopener" target="_blank">LinkedIn</a> <a href="https://x.com/moses_mastery" rel="me noopener" target="_blank">X</a></p></div></section>
     </article>
     <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid bl-grid-3">{rel}</div></section>
   </main>
@@ -295,7 +295,7 @@ for sv in SERVICES + NICHES:
         <h2 id="faq">Frequently asked questions</h2><div class="sv-faq">{faq}</div>
         <h2 id="more">Other services</h2><ul>{others}</ul>
       </div></div>
-      <section class="ar-cta"><h2>Ready to <em>get started</em>?</h2><p>Send your store link and goals. You will get a clear reply with where I would start and a fixed quote.</p>
+      <section class="ar-cta"><h2>Ready to <em>get started</em>?</h2><p>Send your store link and goals. You will get a clear reply with where we would start and a fixed quote.</p>
         <div><a class="bl-btn" href="{p}contact.html">Request a quote <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a> <a class="bl-btn bl-btn-ghost" href="https://calendly.com/onwenmoses/30min" onclick="Calendly.initPopupWidget({{url: 'https://calendly.com/onwenmoses/30min?hide_gdpr_banner=1&primary_color=f7cb1a'}});return false;">Book a call</a></div></section>
     </article>
     <section class="bl-related" aria-label="Related guides"><h2>Related guides</h2><div class="bl-grid bl-grid-3">{relh}</div></section>
@@ -336,7 +336,7 @@ for d in DE_PAGES:
       <div class="ar-wrap sv-wrap"><div class="ar-body prose">{secs}
         <h2 id="faq">Häufige Fragen</h2><div class="sv-faq">{faq}</div>
       </div></div>
-      <section class="ar-cta"><h2>Bereit für den <em>nächsten Schritt</em>?</h2><p>Senden Sie den Link zu Ihrem Shop und Ihre Ziele. Sie erhalten eine klare Antwort, wo ich anfangen würde, und ein Festpreis-Angebot.</p>
+      <section class="ar-cta"><h2>Bereit für den <em>nächsten Schritt</em>?</h2><p>Senden Sie den Link zu Ihrem Shop und Ihre Ziele. Sie erhalten eine klare Antwort, wo wir anfangen würden, und ein Festpreis-Angebot.</p>
         <div><a class="bl-btn" href="{p}contact.html">Angebot anfragen <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a> <a class="bl-btn bl-btn-ghost" href="{p}audit.html">Kostenloser Store-Scan</a></div></section>
     </article>
   </main>
@@ -356,9 +356,9 @@ page += f'''<body class="bl-page">
   {header_de(_p, "leist", "services/")}
   <main id="main">
     <section class="bl-hero"><p class="bl-kicker"><span></span>Leistungen</p><h1>Shopify <em>Leistungen.</em></h1>
-      <p class="bl-lead">Design, Conversion, Suche, Werbung und KI-Automatisierung für Shopify-Shops, von einem Spezialisten. Wählen Sie, was Sie brauchen, oder senden Sie den Link zu Ihrem Shop, dann sage ich Ihnen, wo ich anfangen würde. Projekte und Support laufen auf Englisch.</p></section>
+      <p class="bl-lead">Design, Conversion, Suche, Werbung und KI-Automatisierung für Shopify-Shops, von einem Spezialisten. Wählen Sie, was Sie brauchen, oder senden Sie den Link zu Ihrem Shop, dann sagen wir Ihnen, wo wir anfangen würden. Projekte und Support laufen auf Englisch.</p></section>
     <section class="bl-list" aria-label="Leistungen"><div class="bl-grid">{_cards}</div></section>
-    <section class="bl-cta"><h2>Unsicher, wo Sie <em>anfangen</em> sollen?</h2><p>Senden Sie mir den Link zu Ihrem Shop, dann sage ich Ihnen, was ich zuerst beheben würde.</p><a class="bl-btn" href="{_p}de/kontakt/">Shop-Check anfragen <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></section>
+    <section class="bl-cta"><h2>Unsicher, wo Sie <em>anfangen</em> sollen?</h2><p>Senden Sie uns den Link zu Ihrem Shop, dann sagen wir Ihnen, was wir zuerst beheben würden.</p><a class="bl-btn" href="{_p}de/kontakt/">Shop-Check anfragen <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></section>
   </main>
   {footer_de(_p)}
 ''' + TAIL % (_p, _p, _p, _p)
@@ -432,10 +432,10 @@ page += f'''<body class="bl-page">
   {header(p, "services")}
   <main id="main">
     <section class="bl-hero"><p class="bl-kicker"><span></span>Services</p><h1>Shopify <em>services.</em></h1>
-      <p class="bl-lead">Design, conversion, search, ads and AI automation for Shopify stores, from one specialist. Choose what you need, or send your store link and I will tell you where I would start.</p></section>
+      <p class="bl-lead">Design, conversion, search, ads and AI automation for Shopify stores, from one specialist. Choose what you need, or send your store link and we will tell you where we would start.</p></section>
     <section class="bl-list" aria-label="Services"><div class="bl-grid">{cards}</div></section>
     <section class="bl-list" aria-label="By industry"><h2 style="max-width:1100px;margin:0 auto 1rem;padding:0 1.4rem">By industry</h2><div class="bl-grid">{ncards}</div></section>
-    <section class="bl-cta"><h2>Not sure where to <em>start</em>?</h2><p>Send me your store link and I will tell you what I would fix first.</p><a class="bl-btn" href="{p}contact.html">Request a store review <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></section>
+    <section class="bl-cta"><h2>Not sure where to <em>start</em>?</h2><p>Send us your store link and we will tell you what we would fix first.</p><a class="bl-btn" href="{p}contact.html">Request a store review <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></section>
   </main>
   {footer(p)}
 ''' + TAIL % (p, p, p, p)
@@ -444,20 +444,20 @@ W(os.path.join(ROOT, "services", "index.html"), page)
 # privacy page (plain-language; keep in step with js/track.js)
 p = ""; url = SITE + "/privacy.html"
 PRIV = """<h2>The short version</h2>
-<p>This site counts visits so I can see what works. It does not use advertising cookies, it does not sell data, and it never records what you type into a form.</p>
+<p>This site counts visits so we can see what works. It does not use advertising cookies, it does not sell data, and it never records what you type into a form.</p>
 <h2>What is recorded when you visit</h2>
 <ul>
 <li>The pages you open, how long you stay, and how far you scroll.</li>
 <li>Which buttons and links you click (for example Book a call, WhatsApp or email), and whether you start or send the contact form. The text you type is never recorded.</li>
 <li>Your device type, browser, operating system, screen width, time zone, and the site you came from.</li>
-<li>Your approximate location (country, region and city). To work this out, your browser asks a geolocation service (ipwho.is, or geojs.io or ipapi.co if the first is unavailable), which sees your IP address as any website you visit would. I never receive or store your IP address.</li>
-<li>Technical signals that help me fix the site: page speed, and errors your browser hits.</li>
+<li>Your approximate location (country, region and city). To work this out, your browser asks a geolocation service (ipwho.is, or geojs.io or ipapi.co if the first is unavailable), which sees your IP address as any website you visit would. We never receive or store your IP address.</li>
+<li>Technical signals that help us fix the site: page speed, and errors your browser hits.</li>
 </ul>
-<p>This data is stored in a database I control (Supabase). It carries a random identifier kept in your browser storage, not your name or email. The identifier is not a cookie and is not shared with advertisers.</p>
+<p>This data is stored in a database we control (Supabase). It carries a random identifier kept in your browser storage, not your name or email. The identifier is not a cookie and is not shared with advertisers.</p>
 <h2>Session recordings and heatmaps</h2>
-<p>If switched on, this site uses Microsoft Clarity to show me anonymised recordings and heatmaps of how pages are used. Everything typed into form fields is masked. Clarity is not started for visitors in European time zones. Microsoft\u2019s privacy statement is at <a href="https://privacy.microsoft.com/privacystatement" rel="noopener noreferrer">privacy.microsoft.com</a>.</p>
-<h2>When you contact me</h2>
-<p>The free store scan needs only a public store link, which is checked through Google PageSpeed Insights and my scanning function and is not tied to your name or email. If you send the contact form or the calculator review form, your answers, name and email are delivered to me by Web3Forms and are also saved in my database (Supabase) so a request is never lost. They are used only to reply to you. Please do not share passwords or card details in the forms. If you book a call, Calendly handles that booking under its own privacy policy.</p>
+<p>If switched on, this site uses Microsoft Clarity to show us anonymised recordings and heatmaps of how pages are used. Everything typed into form fields is masked. Clarity is not started for visitors in European time zones. Microsoft\u2019s privacy statement is at <a href="https://privacy.microsoft.com/privacystatement" rel="noopener noreferrer">privacy.microsoft.com</a>.</p>
+<h2>When you contact us</h2>
+<p>The free store scan needs only a public store link, which is checked through Google PageSpeed Insights and our scanning function and is not tied to your name or email. If you send the contact form or the calculator review form, your answers, name and email are delivered to us by Web3Forms and are also saved in our database (Supabase) so a request is never lost. They are used only to reply to you. Please do not share passwords or card details in the forms. If you book a call, Calendly handles that booking under its own privacy policy.</p>
 <h2>Your choices</h2>
 <ul>
 <li>If your browser sends <strong>Do Not Track</strong>, no analytics are recorded. Automated visitors such as search crawlers and speed-test tools are not counted.</li>
@@ -542,56 +542,56 @@ def legal_page(fname, title, kicker, h1, desc, body):
     W(os.path.join(ROOT, fname), pg)
 
 TERMS = """<h2>1. Who we are</h2>
-<p>These terms apply to this website and to services provided by Moses Mastery, run by Moses Daniel (\u201cI\u201d, \u201cme\u201d, \u201cMoses Mastery\u201d). Contact: <a href="mailto:mosesdanielmanagement@gmail.com">mosesdanielmanagement@gmail.com</a>. By using the site or hiring me you agree to these terms.</p>
-<h2>2. What I do</h2>
-<p>I provide Shopify store design and development, conversion-rate optimization and audits, Shopify SEO, Meta and Google advertising management, and AI automation, content and chat set-up. The exact scope, deliverables, timeline and price of any project are agreed in writing (a proposal, quote or message thread) before work starts.</p>
+<p>These terms apply to this website and to services provided by Moses Mastery, run by Moses Daniel (\u201cwe\u201d, \u201cus\u201d, \u201cMoses Mastery\u201d). Contact: <a href="mailto:mosesdanielmanagement@gmail.com">mosesdanielmanagement@gmail.com</a>. By using the site or hiring us you agree to these terms.</p>
+<h2>2. What we do</h2>
+<p>We provide Shopify store design and development, conversion-rate optimization and audits, Shopify SEO, Meta and Google advertising management, and AI automation, content and chat set-up. The exact scope, deliverables, timeline and price of any project are agreed in writing (a proposal, quote or message thread) before work starts.</p>
 <h2>3. Quotes, payment and timelines</h2>
 <ul>
 <li>A quote stays valid for the period stated on it. Work begins when you accept it and any agreed deposit or first payment is received.</li>
 <li>Invoices are due by the date shown on them. Work may be paused while an invoice is overdue.</li>
 <li>Timelines depend on you providing content, access and feedback promptly. Delays on your side move the dates.</li>
-<li>Ad spend is paid by you directly to the ad platform and is never part of my fee unless the quote says so.</li>
+<li>Ad spend is paid by you directly to the ad platform and is never part of our fee unless the quote says so.</li>
 </ul>
 <h2>4. Your responsibilities</h2>
-<p>You confirm that you own or have the right to use the content, products, images, trademarks and accounts you give me. You are responsible for your store\u2019s products, prices, shipping, taxes, refunds to your own customers and compliance with the laws and platform rules (Shopify, Meta, Google) that apply to your business.</p>
+<p>You confirm that you own or have the right to use the content, products, images, trademarks and accounts you give us. You are responsible for your store\u2019s products, prices, shipping, taxes, refunds to your own customers and compliance with the laws and platform rules (Shopify, Meta, Google) that apply to your business.</p>
 <h2>5. Results</h2>
-<p>I work to improve your store\u2019s design, speed, conversion and traffic, but I cannot promise a specific increase in sales, rankings or return on ad spend. Results depend on your product, market, budget, competition and platform changes outside my control. Past work shown on this site is not a guarantee of future results.</p>
+<p>We work to improve your store\u2019s design, speed, conversion and traffic, but we cannot promise a specific increase in sales, rankings or return on ad spend. Results depend on your product, market, budget, competition and platform changes outside our control. Past work shown on this site is not a guarantee of future results.</p>
 <h2>6. Ownership</h2>
-<p>Once a project is paid in full, you own the final deliverables made specifically for you (such as your store design, copy and custom assets). I keep ownership of my own tools, templates, code snippets and know-how, and of third-party items such as themes, apps and fonts, which stay under their own licences. Unless you ask otherwise, I may mention the project and show non-confidential screenshots in my portfolio.</p>
+<p>Once a project is paid in full, you own the final deliverables made specifically for you (such as your store design, copy and custom assets). We keep ownership of our own tools, templates, code snippets and know-how, and of third-party items such as themes, apps and fonts, which stay under their own licences. Unless you ask otherwise, we may mention the project and show non-confidential screenshots in our portfolio.</p>
 <h2>7. Confidentiality and access</h2>
-<p>I treat your business information and any store or account access you give me as confidential and use it only to do the agreed work. Please give access through each platform\u2019s proper collaborator or staff invitation rather than sharing passwords, and remove my access when the work ends.</p>
+<p>We treat your business information and any store or account access you give us as confidential and use it only to do the agreed work. Please give access through each platform\u2019s proper collaborator or staff invitation rather than sharing passwords, and remove our access when the work ends.</p>
 <h2>8. Third-party services</h2>
-<p>Your store runs on third-party platforms and apps (for example Shopify, Meta, Google, Klaviyo or app developers). Their availability, pricing, policies and outages are outside my control and their own terms apply.</p>
+<p>Your store runs on third-party platforms and apps (for example Shopify, Meta, Google, Klaviyo or app developers). Their availability, pricing, policies and outages are outside our control and their own terms apply.</p>
 <h2>9. Liability</h2>
-<p>To the fullest extent the law allows, I am not liable for indirect or consequential loss, such as lost profit, lost sales or lost data. My total liability for any claim relating to a project is limited to the fees you paid me for that project. Nothing in these terms limits liability that cannot be limited by law.</p>
+<p>To the fullest extent the law allows, we are not liable for indirect or consequential loss, such as lost profit, lost sales or lost data. Our total liability for any claim relating to a project is limited to the fees you paid us for that project. Nothing in these terms limits liability that cannot be limited by law.</p>
 <h2>10. Ending a project</h2>
 <p>Either of us may end a project by written notice. You pay for work completed up to that point. Refunds are covered in the <a href="refund-policy.html">Refund Policy</a>.</p>
 <h2>11. This website</h2>
 <p>The content, design and code of this site belong to Moses Mastery and may not be copied or resold without permission. The information on the site is general and may change. Please do not misuse the site or try to disrupt it. How your data is handled is explained in the <a href="privacy.html">Privacy Policy</a> and <a href="cookie-policy.html">Cookie Policy</a>.</p>
 <h2>12. Changes and contact</h2>
-<p>I may update these terms; the date at the bottom shows the latest version, and the version you accepted for a project continues to apply to that project. Questions: <a href="mailto:mosesdanielmanagement@gmail.com">mosesdanielmanagement@gmail.com</a>.</p>"""
+<p>We may update these terms; the date at the bottom shows the latest version, and the version you accepted for a project continues to apply to that project. Questions: <a href="mailto:mosesdanielmanagement@gmail.com">mosesdanielmanagement@gmail.com</a>.</p>"""
 
 REFUND = """<h2>In short</h2>
-<p>I want you to be happy with the work. If something is not right, tell me first and I will fix it. This policy explains what happens if we cannot resolve it, and what is and is not refundable.</p>
+<p>We want you to be happy with the work. If something is not right, tell us first and we will fix it. This policy explains what happens if we cannot resolve it, and what is and is not refundable.</p>
 <h2>Free items</h2>
 <p>The strategy call, the store review and the revenue calculator are free, so there is nothing to refund.</p>
 <h2>Fixed-price projects</h2>
 <ul>
-<li><strong>Before work starts:</strong> if you cancel after paying a deposit but before I begin, the deposit is refunded in full, less any payment-processor fees.</li>
+<li><strong>Before work starts:</strong> if you cancel after paying a deposit but before we begin, the deposit is refunded in full, less any payment-processor fees.</li>
 <li><strong>During the project:</strong> if you cancel part-way, you pay for the work completed up to that point and the remainder of any prepayment is refunded.</li>
-<li><strong>After delivery:</strong> I will correct anything that does not match the agreed scope, free of charge, for 14 days after delivery. Once the project is approved and delivered, fees are non-refundable.</li>
+<li><strong>After delivery:</strong> We will correct anything that does not match the agreed scope, free of charge, for 14 days after delivery. Once the project is approved and delivered, fees are non-refundable.</li>
 </ul>
 <h2>Monthly and retainer services</h2>
 <p>Monthly services (such as ad management or ongoing optimization) can be cancelled with 14 days\u2019 written notice before the next billing date. The current month is not refunded once the work for it has started, and there are no refunds for past months.</p>
 <h2>What is not refundable</h2>
 <ul>
-<li>Ad spend paid to Meta, Google or any other platform, which is charged by them and not by me.</li>
+<li>Ad spend paid to Meta, Google or any other platform, which is charged by them and not by us.</li>
 <li>Third-party costs such as themes, apps, domains, licences and stock assets.</li>
-<li>Work you asked me to stop using, or changes outside the agreed scope.</li>
+<li>Work you asked us to stop using, or changes outside the agreed scope.</li>
 <li>Results that differ from your expectations when the agreed work was delivered as described (see section 5 of the <a href="terms.html">Terms &amp; Conditions</a>).</li>
 </ul>
 <h2>How to ask for a refund</h2>
-<p>Email <a href="mailto:mosesdanielmanagement@gmail.com">mosesdanielmanagement@gmail.com</a> with your name, the project and what went wrong. I reply within 3 business days. Approved refunds go back to the original payment method and usually arrive within 5 to 10 business days, depending on your bank or payment provider.</p>"""
+<p>Email <a href="mailto:mosesdanielmanagement@gmail.com">mosesdanielmanagement@gmail.com</a> with your name, the project and what went wrong. We reply within 3 business days. Approved refunds go back to the original payment method and usually arrive within 5 to 10 business days, depending on your bank or payment provider.</p>"""
 
 COOKIES = """<h2>The short version</h2>
 <p>This site does not use advertising or tracking cookies, and it does not sell data. It stores a small random identifier in your browser (not a cookie) for its own visit counting, and a few optional services may set cookies of their own, listed below.</p>
@@ -599,7 +599,7 @@ COOKIES = """<h2>The short version</h2>
 <p>A cookie is a small file a website saves on your device. Browser storage (localStorage and sessionStorage) works in a similar way. Both let a site remember something between pages or visits.</p>
 <h2>What this site stores</h2>
 <ul>
-<li><strong>Visit counting (browser storage, not a cookie).</strong> A random identifier and a session marker, so I can count visitors and pages without knowing who you are. It holds no name or email. Details are in the <a href="privacy.html">Privacy Policy</a>.</li>
+<li><strong>Visit counting (browser storage, not a cookie).</strong> A random identifier and a session marker, so we can count visitors and pages without knowing who you are. It holds no name or email. Details are in the <a href="privacy.html">Privacy Policy</a>.</li>
 <li><strong>Preferences (browser storage).</strong> Small conveniences such as a remembered choice. Nothing here identifies you.</li>
 <li><strong>Sign-in (browser storage).</strong> Only if you or an admin sign in to an account area, to keep you signed in.</li>
 </ul>
@@ -648,11 +648,11 @@ AUDIT = """
   <h2>How it works</h2>
   <ol>
     <li><strong>You paste the link.</strong> Only the public store address. No name, no email.</li>
-    <li><strong>The scan runs on this page.</strong> Most of the report appears in under 15 seconds: an overall score, a score for each area and a ranked list of fixes, from my own store checks. The Google PageSpeed score fills in by itself when it finishes.</li>
-    <li><strong>Want help with the fixes?</strong> Book a free call or message me on WhatsApp. The scan measures what can be checked from outside; a personal review adds design, offer and checkout.</li>
+    <li><strong>The scan runs on this page.</strong> Most of the report appears in under 15 seconds: an overall score, a score for each area and a ranked list of fixes, from our own store checks. The Google PageSpeed score fills in by itself when it finishes.</li>
+    <li><strong>Want help with the fixes?</strong> Book a free call or message us on WhatsApp. The scan measures what can be checked from outside; a personal review adds design, offer and checkout.</li>
   </ol>
   <p class="aud-talk">Prefer to talk it through? <a href="https://calendly.com/onwenmoses/30min" rel="noopener" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/onwenmoses/30min?hide_gdpr_banner=1&primary_color=f7cb1a'});return false;">Book a free strategy call</a> instead.</p>
-  <details><summary>Is it really free?</summary><p>Yes. The scan is free and there is no obligation. If you want help with the fixes, I will send a fixed quote, and you can say no.</p></details>
+  <details><summary>Is it really free?</summary><p>Yes. The scan is free and there is no obligation. If you want help with the fixes, we will send a fixed quote, and you can say no.</p></details>
   <details><summary>Will you need access to my store?</summary><p>No. The scan only reads your public store. Never share passwords with anyone.</p></details>
   <details><summary>Do you guarantee results?</summary><p>No one can honestly promise a sales increase. The scan and review point out real problems and what to fix first; results depend on your product, traffic and market.</p></details>
 </section>
@@ -691,15 +691,15 @@ CALC = """
     <p class="calc-big">Extra revenue per year at the realistic level: <strong id="oYear">$0</strong></p>
     <p class="calc-note">These are estimates from simple math (visitors &times; conversion rate &times; order value), not a promise. Real results depend on your traffic quality, product and offer. Many Shopify stores sit between 1% and 3% conversion.</p>
     <div class="calc-cta" id="calcCta" hidden>
-      <p><strong>Want to know where that money is leaking?</strong> I will review your store and send the three biggest fixes I would make first. Free, no obligation.</p>
-      <div class="calc-cta-row"><a class="mm-cta" href="#calcLead" id="calcCtaBtn"><span class="mm-cta-tx">Get my free review</span></a><a class="calc-wa" id="calcWa" href="https://wa.me/15818095630" target="_blank" rel="noopener">Or message me on WhatsApp</a></div>
+      <p><strong>Want to know where that money is leaking?</strong> We will review your store and send the three biggest fixes we would make first. Free, no obligation.</p>
+      <div class="calc-cta-row"><a class="mm-cta" href="#calcLead" id="calcCtaBtn"><span class="mm-cta-tx">Get my free review</span></a><a class="calc-wa" id="calcWa" href="https://wa.me/15818095630" target="_blank" rel="noopener">Or message us on WhatsApp</a></div>
       <p class="calc-cta-alt">Prefer an instant check? <a href="audit.html">Scan your store for free</a> and get a score in seconds.</p>
     </div>
   </div>
 </div>
 <section class="calc-lead" id="calcLead">
-  <h2>Want me to find where <em>your</em> store leaks?</h2>
-  <p>Send your store link. I will review it and email you the three biggest fixes I would make first. Free, no obligation.</p>
+  <h2>Want us to find where <em>your</em> store leaks?</h2>
+  <p>Send your store link. We will review it and email you the three biggest fixes we would make first. Free, no obligation.</p>
   <form id="calcLeadForm" class="calc-lf">
     <input type="hidden" name="access_key" value="896c5acf-3836-46a7-a264-a2d359446e95">
     <input type="hidden" name="subject" value="Calculator lead: store review request">
@@ -772,7 +772,7 @@ COST = """
 </div>
 <section class="calc-lead" id="costLead">
   <h2>Want a fixed quote instead of <em>a range?</em></h2>
-  <p>Send your details and I will email a fixed quote for your scope. My <a href="services/shopify-store-design/">store launch packages</a> start at $500, $950 and $1,500, and the final price depends on your products, pages and features. Free, no obligation.</p>
+  <p>Send your details and we will email a fixed quote for your scope. Our <a href="services/shopify-store-design/">store launch packages</a> start at $500, $950 and $1,500, and the final price depends on your products, pages and features. Free, no obligation.</p>
   <form id="costLeadForm" class="calc-lf">
     <input type="hidden" name="access_key" value="896c5acf-3836-46a7-a264-a2d359446e95">
     <input type="hidden" name="subject" value="Cost estimator lead: fixed quote request">
@@ -781,7 +781,7 @@ COST = """
     <label><span>Your name</span><input name="name" required autocomplete="name"></label>
     <label><span>Email</span><input name="email" type="email" required autocomplete="email"></label>
     <label class="calc-wide"><span>Current store link (optional)</span><input name="store" type="url" placeholder="https://yourstore.com" autocomplete="url"></label>
-    <button type="submit" class="mm-cta"><span class="mm-cta-tx">Get my fixed quote</span><span class="mm-cta-ar" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+    <button type="submit" class="mm-cta"><span class="mm-cta-tx">Get our fixed quote</span><span class="mm-cta-ar" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
     <p class="calc-status" id="costStatus" role="status"></p>
   </form>
 </section>
@@ -798,7 +798,7 @@ COST = """
   <details><summary>How much does it cost to build a Shopify store?</summary><p>It depends on size, design and who builds it. Published guides put a basic store built by a freelancer at about $500 to $2,000 and a mid-sized store at about $2,000 to $10,000, with agency builds starting higher. Your Shopify plan, apps and tools come on top as monthly costs.</p></details>
   <details><summary>Is a freelancer cheaper than an agency?</summary><p>Usually, for the same scope, because there is less overhead. An agency can suit complex projects and larger budgets. Compare written scopes, not only totals. The guide on <a href="blog/shopify-agency-or-freelancer/">choosing between an agency and a freelancer</a> explains how.</p></details>
   <details><summary>What is not included in this estimate?</summary><p>Ad spend, payment processing fees, photography and Shopify Plus. Apps and tools are counted in the monthly running costs.</p></details>
-  <details><summary>Is this a quote?</summary><p>No. It is a planning range built from public pricing guides and your answers. A real quote depends on your products, pages, features and content. Send the form above and I will reply with a fixed quote.</p></details>
+  <details><summary>Is this a quote?</summary><p>No. It is a planning range built from public pricing guides and your answers. A real quote depends on your products, pages, features and content. Send the form above and we will reply with a fixed quote.</p></details>
 </section>
 """
 page = head(COST_TITLE, COST_DESC, url, p, OG, "website", ld({"@context": "https://schema.org", "@graph": [ORG, PERSON,

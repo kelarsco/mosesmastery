@@ -178,7 +178,7 @@
     if (p.state === 'pending') return p.where === 'psi' ? 'Google\'s speed test is still running. This fills in by itself.' : 'Still checking. This fills in by itself.';
     return p.where === 'psi' ? 'Google\'s speed test did not finish this time. Scan again later to fill this in.' : 'Could not read this part of your store this time.';
   }
-  function waLink(S) { return 'https://wa.me/15818095630?text=' + encodeURIComponent('Hi Moses, I just scanned ' + S.host + ' on your site (score ' + S.overall + '). Can you help me fix it?'); }
+  function waLink(S) { return 'https://wa.me/15818095630?text=' + encodeURIComponent('Hi Moses, I just scanned ' + S.host + ' on your site (score ' + S.overall + '). Can you help us fix it?'); }
 
   /* draws (or redraws) the report from whatever data has arrived so far; the extra blocks below it are built once */
   function paint(S) {
@@ -254,9 +254,9 @@
     box.appendChild(rv);
 
     var cta = el('div', 'aud-cta'); cta.appendChild(el('h3', null, 'Want these fixed properly?'));
-    cta.appendChild(el('p', null, 'I will walk through your results, show what matters most for your store and give you a fixed quote. No obligation.'));
+    cta.appendChild(el('p', null, 'we will walk through your results, show what matters most for your store and give you a fixed quote. No obligation.'));
     var row = el('div', 'aud-ctarow'); row.appendChild(calBtn('Book a free strategy call'));
-    var wa = el('a', 'aud-btn2', 'Message me on WhatsApp'); wa.href = waLink(S); wa.target = '_blank'; wa.rel = 'noopener'; row.appendChild(wa); S.wa = wa;
+    var wa = el('a', 'aud-btn2', 'Message us on WhatsApp'); wa.href = waLink(S); wa.target = '_blank'; wa.rel = 'noopener'; row.appendChild(wa); S.wa = wa;
     var dl = el('button', 'aud-btn2', 'Download full report (PDF)'); dl.type = 'button'; dl.onclick = function () { var o = dl.textContent; dl.textContent = 'Preparing PDF...'; dl.disabled = true; loadPdf().then(function () { makePdf(S.res, S.host, S.overall, S.fx); if (window.mmTrack) window.mmTrack('audit_pdf', { store: S.host }); }).catch(function () { alert('Could not create the PDF. Please try again.'); }).then(function () { dl.textContent = o; dl.disabled = false; }); }; row.appendChild(dl);
     var again = el('button', 'aud-btn2', 'Scan another store'); again.type = 'button'; again.onclick = function () { S.quit(); box.remove(); f.style.display = ''; f.elements.store.value = ''; f.elements.store.focus(); running = false; }; row.appendChild(again);
     cta.appendChild(row); box.appendChild(cta);
@@ -282,9 +282,9 @@
   function failMsg(code) {
     if (code === 'password') return 'That store is password-protected, so it cannot be scanned. Turn off the storefront password and try again.';
     if (code === 'bad_url') return 'That does not look like a public store link. Try yourstore.com';
-    if (code === 'timeout') return 'That store took too long to answer, so the scan stopped. Please try again, or message me on WhatsApp and I will run it for you.';
+    if (code === 'timeout') return 'That store took too long to answer, so the scan stopped. Please try again, or message us on WhatsApp and we will run it for you.';
     var quota = /quota|429|rate|limit/i.test(lastErr);
-    return (quota ? 'The free Google speed test is busy right now. ' : 'The scan could not read that store this time. ') + 'Please try again in a minute, or message me on WhatsApp and I will run it for you.' + (lastErr ? ' (Details: ' + lastErr + ')' : '');
+    return (quota ? 'The free Google speed test is busy right now. ' : 'The scan could not read that store this time. ') + 'Please try again in a minute, or message us on WhatsApp and we will run it for you.' + (lastErr ? ' (Details: ' + lastErr + ')' : '');
   }
 
   f.addEventListener('submit', function (e) {
