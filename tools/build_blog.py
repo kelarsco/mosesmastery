@@ -90,8 +90,8 @@ def head(title, desc, canon, p, og_img, og_type="website", extra="", lang="en", 
 '''
 
 def ld(obj): return '  <script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False) + "</script>\n"
-ORG = {"@type": ["Organization", "ProfessionalService"], "@id": SITE + "/#org", "name": "Moses Mastery", "url": SITE + "/", "logo": SITE + "/asset/icon-512.png", "areaServed": "Worldwide", "email": "mosesdanielmanagement@gmail.com", "telephone": "+15818095630", "founder": {"@id": SITE + "/#person"}, "sameAs": ["https://www.linkedin.com/in/moses-daniel-89029b41b/", "https://x.com/moses_mastery", "https://www.instagram.com/moses__mastery", "https://www.producthunt.com/@mosesmastery", "https://maps.google.com/?cid=4546486134499120893"] + [u for _l, _s, _i, u in SOCIALS if "linkedin" not in u and "wa.me" not in u], "knowsAbout": ["Shopify store design", "Shopify conversion rate optimization", "Shopify SEO", "Meta ads for Shopify", "Google ads for Shopify", "AI automation for eCommerce"]}
-PERSON = {"@type": "Person", "@id": SITE + "/#person", "name": "Moses Daniel", "url": SITE + "/about.html", "image": SITE + "/asset/founder.webp", "jobTitle": "Founder", "worksFor": {"@id": SITE + "/#org"}, "sameAs": ["https://www.linkedin.com/in/moses-daniel-89029b41b/", "https://x.com/moses_mastery", "https://www.instagram.com/moses__mastery"], "knowsAbout": ["Shopify store design", "Shopify conversion rate optimization", "Shopify SEO", "Meta ads for Shopify", "AI automation for eCommerce"]}
+ORG = {"@type": ["Organization", "ProfessionalService"], "@id": SITE + "/#org", "name": "Moses Mastery", "url": SITE + "/", "logo": SITE + "/asset/icon-512.png", "areaServed": "Worldwide", "email": "mosesdanielmanagement@gmail.com", "telephone": "+15818095630", "founder": {"@id": SITE + "/#person"}, "sameAs": ["https://www.linkedin.com/in/moses-daniel-onwen/", "https://x.com/moses_mastery", "https://www.instagram.com/moses__mastery", "https://www.producthunt.com/@mosesmastery", "https://maps.google.com/?cid=4546486134499120893"] + [u for _l, _s, _i, u in SOCIALS if "linkedin" not in u and "wa.me" not in u], "knowsAbout": ["Shopify store design", "Shopify conversion rate optimization", "Shopify SEO", "Meta ads for Shopify", "Google ads for Shopify", "AI automation for eCommerce"]}
+PERSON = {"@type": "Person", "@id": SITE + "/#person", "name": "Moses Daniel", "url": SITE + "/about.html", "image": SITE + "/asset/founder.webp", "jobTitle": "Founder", "worksFor": {"@id": SITE + "/#org"}, "sameAs": ["https://www.linkedin.com/in/moses-daniel-onwen/", "https://x.com/moses_mastery", "https://www.instagram.com/moses__mastery"], "knowsAbout": ["Shopify store design", "Shopify conversion rate optimization", "Shopify SEO", "Meta ads for Shopify", "AI automation for eCommerce"]}
 TAIL = '''<script src="%sjs/config.js"></script>
 <script src="%sjs/track.js"></script>
 <script src="%sjs/index.js"></script>
@@ -255,7 +255,7 @@ for idx, a in enumerate(ARTICLES):
       <section class="ar-cta"><h2>Need help with your <em>Shopify store</em>?</h2><p>I design, optimize and grow Shopify stores and set up AI automation for them. Book a free strategy call or send your store link.</p>
         <p class="ar-tools">Try the free tools first: <a href="{p}audit.html">store audit</a>, <a href="{p}calculator.html">revenue checker</a> and <a href="{p}shopify-cost-calculator.html">store cost calculator</a>.</p>
         <div><a class="bl-btn" href="https://calendly.com/onwenmoses/30min" onclick="Calendly.initPopupWidget({{url: 'https://calendly.com/onwenmoses/30min?hide_gdpr_banner=1&primary_color=f7cb1a'}});return false;">Book a call <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a> <a class="bl-btn bl-btn-ghost" href="{p}contact.html">Contact me</a></div></section>
-      <section class="ar-author"><img src="{p}asset/founder-600.webp" alt="Moses Daniel, founder of Moses Mastery" width="88" height="88" loading="lazy"><div><p class="ar-author-n">Moses Daniel</p><p>Founder of Moses Mastery. I lead strategy and stay hands-on in every project, from design and conversion optimization to SEO, ads and AI automation for Shopify stores.</p><p class="ar-author-l"><a href="{p}about.html">About me</a> <a href="https://www.linkedin.com/in/moses-daniel-89029b41b/" rel="me noopener" target="_blank">LinkedIn</a> <a href="https://x.com/moses_mastery" rel="me noopener" target="_blank">X</a></p></div></section>
+      <section class="ar-author"><img src="{p}asset/founder-600.webp" alt="Moses Daniel, founder of Moses Mastery" width="88" height="88" loading="lazy"><div><p class="ar-author-n">Moses Daniel</p><p>Founder of Moses Mastery. I lead strategy and stay hands-on in every project, from design and conversion optimization to SEO, ads and AI automation for Shopify stores.</p><p class="ar-author-l"><a href="{p}about.html">About me</a> <a href="https://www.linkedin.com/in/moses-daniel-onwen/" rel="me noopener" target="_blank">LinkedIn</a> <a href="https://x.com/moses_mastery" rel="me noopener" target="_blank">X</a></p></div></section>
     </article>
     <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid bl-grid-3">{rel}</div></section>
   </main>
@@ -479,14 +479,14 @@ W(os.path.join(ROOT, "privacy.html"), page)
 
 
 # ---------- 2f. About page ----------
-ABOUT_BODY = """<p><strong>Moses Mastery is a Shopify growth studio led by Moses Daniel.</strong> We design, optimize and grow online stores: better design, faster pages, clearer offers, search visibility and paid ads that send the right people to a store that is ready for them.</p>
+ABOUT_BODY = """<p><strong>Moses Mastery is a Shopify design and growth business founded by Moses Daniel in March 2024.</strong> Moses works remotely from Lagos State, Nigeria, with eCommerce brands in the USA, UK, Germany and Australia. He designs, optimizes and grows online stores: better design, faster pages, clearer offers, search visibility and paid ads that send the right people to a store that is ready for them.</p>
 <figure style="margin:1.6rem 0"><img src="asset/founder.webp" srcset="asset/founder-600.webp 600w, asset/founder.webp 1000w" sizes="(max-width: 720px) 92vw, 520px" width="1000" height="1333" alt="Moses Daniel, founder of Moses Mastery" loading="lazy" decoding="async" style="max-width:100%;height:auto;border-radius:18px"><figcaption>Moses Daniel, founder of Moses Mastery</figcaption></figure>
 
 <h2>Who is behind Moses Mastery?</h2>
 <p>I&rsquo;m Moses Daniel, the founder. I started Moses Mastery to help online brands get more from the store they already have, through strategic branding, conversion-focused design and high-performance development.</p>
-<p>I started solo and now work with a team of specialists, because strategy, conversion optimization, user experience and brand have to work together as one system. I stay hands-on in every project, leading strategy and getting into design and marketing, because that is where a store&rsquo;s results are decided.</p>
+<p>Strategy, conversion optimization, user experience and brand have to work together as one system. I stay hands-on in every project, from strategy to design to marketing, and bring in a specialist only when a project needs one.</p>
 
-<h2>What do we do?</h2>
+<h2>What do I do?</h2>
 <ul>
 <li><a href="services/shopify-store-design/">Shopify store design and development</a></li>
 <li><a href="services/shopify-conversion-rate-optimization/">Conversion rate optimization and store audits</a></li>
@@ -507,7 +507,7 @@ ABOUT_BODY = """<p><strong>Moses Mastery is a Shopify growth studio led by Moses
 </ul>
 
 <h2>Where to find us</h2>
-<p>You can find Moses Mastery on <a href="https://www.linkedin.com/in/moses-daniel-89029b41b/" rel="me noopener" target="_blank">LinkedIn</a>, <a href="https://x.com/moses_mastery" rel="me noopener" target="_blank">X</a>, <a href="https://www.instagram.com/moses__mastery" rel="me noopener" target="_blank">Instagram</a> and <a href="https://www.producthunt.com/@mosesmastery" rel="me noopener" target="_blank">Product Hunt</a>. You can also find our <a href="https://maps.google.com/?cid=4546486134499120893" rel="me noopener" target="_blank">Google Business Profile</a>. Worked with us? We would appreciate a <a href="https://g.page/r/Cf0WDw8NXRg_EBM/review" rel="noopener" target="_blank">review on Google</a>.</p>
+<p>You can find Moses Mastery on <a href="https://www.linkedin.com/in/moses-daniel-onwen/" rel="me noopener" target="_blank">LinkedIn</a>, <a href="https://x.com/moses_mastery" rel="me noopener" target="_blank">X</a>, <a href="https://www.instagram.com/moses__mastery" rel="me noopener" target="_blank">Instagram</a> and <a href="https://www.producthunt.com/@mosesmastery" rel="me noopener" target="_blank">Product Hunt</a>. You can also find our <a href="https://maps.google.com/?cid=4546486134499120893" rel="me noopener" target="_blank">Google Business Profile</a>. Worked with us? We would appreciate a <a href="https://g.page/r/Cf0WDw8NXRg_EBM/review" rel="noopener" target="_blank">review on Google</a>.</p>
 
 <h2>Talk to us</h2>
 <p>Have a store that should be growing faster? <a href="contact.html">Book a free strategy call</a>, run the <a href="audit.html">free store scan</a>, or email <a href="mailto:mosesdanielmanagement@gmail.com">mosesdanielmanagement@gmail.com</a>.</p>"""
@@ -515,7 +515,7 @@ p = ""; url = SITE + "/about.html"
 _ab_ld = ld({"@context": "https://schema.org", "@graph": [ORG, dict(PERSON, jobTitle="Founder", image=SITE + "/asset/founder.webp", sameAs=ORG["sameAs"]),
     {"@type": "AboutPage", "@id": url + "#page", "url": url, "name": "About Moses Mastery", "about": {"@id": SITE + "/#org"}, "mainEntity": {"@id": SITE + "/#person"}},
     {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "About", "item": url}]}]})
-pg = head("About Moses Mastery | Shopify Growth Studio", "Moses Mastery is a Shopify growth studio led by founder Moses Daniel. Who we are, what we do, who we work with and how we work.", url, p, OG, "website", _ab_ld)
+pg = head("About Moses Mastery | Shopify Designer in Lagos, Nigeria", "Moses Mastery was founded in March 2024 by Moses Daniel, a Shopify designer and marketer in Lagos State, Nigeria working with brands in the USA, UK, Germany and Australia.", url, p, OG, "website", _ab_ld)
 pg += f'''<body class="bl-page">
   {header(p, "")}
   <main id="main">
