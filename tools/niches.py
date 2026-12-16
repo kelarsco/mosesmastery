@@ -5,7 +5,7 @@ def _stores(items):
     li = "".join(f'<li><a href="{u}" target="_blank" rel="noopener noreferrer"><strong>{n}</strong></a> ({d})</li>' for n, u, d in items)
     return f'<p>Stores from our portfolio in this space (open any to see the live site):</p><ul>{li}</ul><p>See more on the <a href="../../projects.html">projects page</a>.</p>'
 
-PRICE = "<p>Store Launch packages are one-time projects: Starter from $500, Growth from $950 and Premium from $1,500. Growth Marketing plans (ads, CRO and ongoing optimization) start from $2,000 per month, and ad spend is paid directly to Meta and Google. After you send your store link and goals, you receive a fixed quote. See the <a href=\"../../index.html#price\">package details</a>.</p>"
+PRICE = "<p>Store Launch packages are one-time projects: Starter from $500, Growth from $950 and Premium from $1,500. Growth Marketing plans (ads, CRO and ongoing optimization) start from $2,000 per month, and ad spend is paid directly to Meta, Google and TikTok. After you send your store link and goals, you receive a fixed quote. See the <a href=\"../../index.html#price\">package details</a>.</p>"
 
 NICHES = [
 {
@@ -22,14 +22,14 @@ NICHES = [
 <li><strong>Variant and stock handling</strong> that does not frustrate shoppers: sold-out sizes, back-in-stock alerts and drops or pre-orders.</li>
 <li><strong>Clear shipping and returns</strong> shown on the product page and in the cart, since returns are the top worry in online fashion.</li>
 <li><strong>Merchandising and bundles</strong> such as outfits, collections and sets that lift average order value.</li></ul>"""),
-("How we help", """<p>For new stores we handle design and build. For stores already trading, we audit the product page, cart and checkout, fix what loses sales, then support growth with <a href="../meta-ads-for-shopify/">Meta and Google ads</a> and <a href="../shopify-seo/">Shopify SEO</a>. If you are choosing between a rebuild and fixes, read <a href="../../blog/shopify-redesign-or-optimize/">redesign or optimize</a>. If you print to order or sell custom designs, see our page for <a href="../shopify-expert-for-print-on-demand-brands/">print-on-demand and made-to-order brands</a>.</p>"""),
+("How we help", """<p>For new stores we handle design and build. For stores already trading, we audit the product page, cart and checkout, fix what loses sales, then support growth with <a href="../meta-ads-for-shopify/">Meta, Google and TikTok ads</a> and <a href="../shopify-seo/">Shopify SEO</a>. If you are choosing between a rebuild and fixes, read <a href="../../blog/shopify-redesign-or-optimize/">redesign or optimize</a>. If you print to order or sell custom designs, see our page for <a href="../shopify-expert-for-print-on-demand-brands/">print-on-demand and made-to-order brands</a>.</p>"""),
 ("Apparel stores in our portfolio", _stores([("D42 Multiverse","https://d42multiverse-shop.com/","streetwear"),("WEARELUXE","https://weareluxe.shop/","unisex apparel"),("Aerosoul","https://aerosoul.co.uk/","apparel"),("Incarnie","https://incarnie.com/","apparel")])),
 ("Pricing", PRICE),
 ],
 "faqs": [
 ("Can you design a Shopify store for a clothing brand?", "Yes. We design and build Shopify stores for apparel and streetwear brands, including collection pages, size guides, variants and returns information."),
 ("How do you reduce returns and size questions?", "By putting fit information where shoppers need it: size guides, model measurements, fabric details and clear photos on every product page."),
-("Do you run ads for fashion brands too?", "Yes. We set up Meta and Google campaigns with tracking, creative direction and retargeting. Ad spend is paid directly to the platforms."),
+("Do you run ads for fashion brands too?", "Yes. We set up Meta, Google and TikTok campaigns with tracking, creative direction and retargeting. Ad spend is paid directly to the platforms."),
 ("How much does it cost?", "Store Launch packages start from $500. Ongoing growth plans start from $2,000 per month. You receive a fixed quote after sharing your store link and goals."),
 ],
 "related": ["shopify-redesign-or-optimize", "shopify-conversion-rate-optimization-checklist"],
@@ -48,7 +48,7 @@ NICHES = [
 <li><strong>Higher order value</strong>: sets, pairs, gift options, engraving or sizing add-ons and "complete the look" suggestions.</li>
 <li><strong>Gifting flow</strong>: gift wrap, messages and delivery dates, since many purchases are gifts.</li>
 <li><strong>Speed with heavy images</strong>: sharp photos that still load fast on mobile.</li></ul>"""),
-("How we help", """<p>We build or rebuild the store, then improve conversion with a page-by-page <a href="../shopify-conversion-rate-optimization/">CRO audit</a> and bring in buyers through <a href="../meta-ads-for-shopify/">Meta and Google ads</a> and <a href="../shopify-seo/">Shopify SEO</a>, including Google Merchant Center so your products can appear in Shopping results.</p>"""),
+("How we help", """<p>We build or rebuild the store, then improve conversion with a page-by-page <a href="../shopify-conversion-rate-optimization/">CRO audit</a> and bring in buyers through <a href="../meta-ads-for-shopify/">Meta, Google and TikTok ads</a> and <a href="../shopify-seo/">Shopify SEO</a>, including Google Merchant Center so your products can appear in Shopping results.</p>"""),
 ("Jewelry stores in our portfolio", _stores([("Rosie Ray","https://rosieray.com/","jewelry"),("Si'bella Atelier","https://sibellaatelier.com/","jewelry"),("Diamond Land","https://diamond-land.be/","diamonds and jewelry"),("LushStonez","https://www.lushstonez.com/","gemstone jewelry")])),
 ("Pricing", PRICE),
 ],
@@ -74,7 +74,7 @@ NICHES = [
 <li><strong>Subscriptions and refills</strong>: subscribe-and-save so repeat orders happen without extra ads.</li>
 <li><strong>Bundles and routines</strong> that raise average order value, such as starter kits and full regimens.</li>
 <li><strong>Compliant claims</strong>: ad platforms and regulators are strict on health claims, so copy and creative need care. Check your own local rules.</li></ul>"""),
-("How we help", """<p>We design the store, set up retention basics and run <a href="../meta-ads-for-shopify/">Meta and Google ads</a> with tracking in place first. A <a href="../shopify-conversion-rate-optimization/">CRO audit</a> finds where shoppers drop off between the product page and checkout.</p>"""),
+("How we help", """<p>We design the store, set up retention basics and run <a href="../meta-ads-for-shopify/">Meta, Google and TikTok ads</a> with tracking in place first. A <a href="../shopify-conversion-rate-optimization/">CRO audit</a> finds where shoppers drop off between the product page and checkout.</p>"""),
 ("Stores in our portfolio", _stores([("Ritual","https://ritual.com/","wellness and supplements"),("Levels","https://www.levels.com/","health and wellness"),("NOTOX Skin Lab","https://notoxskinlab.com/","skincare")])),
 ("Pricing", PRICE),
 ],
@@ -100,7 +100,7 @@ NICHES = [
 <li><strong>Appetising, honest product pages</strong>: ingredients, allergens, sizes and serving or feeding guidance.</li>
 <li><strong>Gift and bundle options</strong> that lift order value around holidays and seasons.</li>
 <li><strong>Local and regional intent</strong>: collection pages and SEO for the places you deliver to.</li></ul>"""),
-("How we help", """<p>We design and build the store, fix the product page and checkout, and bring in customers with <a href="../meta-ads-for-shopify/">Meta and Google ads</a> and <a href="../shopify-seo/">Shopify SEO</a>.</p>"""),
+("How we help", """<p>We design and build the store, fix the product page and checkout, and bring in customers with <a href="../meta-ads-for-shopify/">Meta, Google and TikTok ads</a> and <a href="../shopify-seo/">Shopify SEO</a>.</p>"""),
 ("Stores in our portfolio", _stores([("Farmyard Fine Dining","https://farmyardfinedining.com/","food and drink"),("Mewyoo","https://mewyoo.com/","pet products")])),
 ("Pricing", PRICE),
 ],
@@ -151,7 +151,7 @@ NICHES = [
 ("What does a Shopify expert actually do?", """<ul><li><strong>Store design and build:</strong> new stores, theme customization and redesigns.</li>
 <li><strong>Conversion optimization:</strong> finding what stops visitors from buying and fixing it.</li>
 <li><strong>Shopify SEO:</strong> helping the right shoppers find your products on Google.</li>
-<li><strong>Ads:</strong> Meta and Google campaigns with proper tracking.</li>
+<li><strong>Ads:</strong> Meta, Google and TikTok campaigns with proper tracking.</li>
 <li><strong>Automation and setup:</strong> checkout, shipping, email flows and apps that save you time.</li></ul>
 <p>Most stores need one or two of these, not all. A good expert tells you which ones, and in what order.</p>"""),
 ("What should you ask before you hire anyone?", """<ul><li><strong>Can I see stores you worked on?</strong> Open the live sites and judge them yourself.</li>

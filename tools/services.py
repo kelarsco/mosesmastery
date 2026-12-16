@@ -96,12 +96,12 @@ SERVICES = [
 },
 {
 "slug": "meta-ads-for-shopify",
-"nav": "Meta &amp; Google ads",
-"title": "Meta & Google Ads for Shopify Stores",
-"stitle": "Shopify Marketing Agency: Meta & Google Ads | Moses Mastery",
-"h1": "Shopify marketing agency: Meta & Google ads for your store",
+"nav": "Meta, Google &amp; TikTok ads",
+"title": "Meta, Google & TikTok Ads for Shopify Stores",
+"stitle": "Shopify Marketing Agency: Meta, Google & TikTok Ads | Moses Mastery",
+"h1": "Shopify marketing agency: Meta, Google & TikTok ads for your store",
 "desc": "Shopify marketing agency and expert: Meta (Facebook, Instagram) and Google ad campaigns with tracking, creative, retargeting and reporting. From $2,000 per month.",
-"lead": "Ads work when the store, the tracking and the creative are ready for them. We set up and manage Meta and Google campaigns for Shopify stores so your budget goes to the audiences and products that actually sell.",
+"lead": "Ads work when the store, the tracking and the creative are ready for them. We set up and manage Meta, Google and TikTok campaigns for Shopify stores so your budget goes to the audiences and products that actually sell.",
 "sections": [
 ("What is included", """<ul><li><strong>Tracking first</strong>: Meta pixel and conversions API, Google tags and purchase tracking, checked before spending.</li>
 <li><strong>Campaign structure</strong>: prospecting, retargeting and product catalog campaigns.</li>
@@ -109,12 +109,12 @@ SERVICES = [
 <li><strong>Retargeting funnels</strong>: reaching visitors who viewed products or added to cart.</li>
 <li><strong>Reporting</strong>: clear monthly numbers: spend, revenue, cost per purchase and what to do next.</li></ul>"""),
 ("Before you spend on ads", "<p>Ads send traffic to your store, so a weak product page or slow site wastes money. We usually check conversion basics first. Read the <a href=\"../../blog/meta-ads-for-shopify-stores/\">Meta ads setup, creative and scaling guide</a> for how we approach it.</p>"),
-("Pricing and ad spend", "<p>Growth Marketing plans start from $2,000 per month: Launch from $2,000, Accelerate from $6,000 and Elite from $10,500. Ad spend is paid directly to Meta and Google and is not included in these prices. Plans are quoted to your store and goals through the <a href=\"../../contact.html\">contact page</a>.</p>"),
+("Pricing and ad spend", "<p>Growth Marketing plans start from $2,000 per month: Launch from $2,000, Accelerate from $6,000 and Elite from $10,500. Ad spend is paid directly to Meta, Google and TikTok and is not included in these prices. Plans are quoted to your store and goals through the <a href=\"../../contact.html\">contact page</a>.</p>"),
 ],
 "faqs": [
 ("How much should I spend on Meta ads for a Shopify store?", "It depends on your margins and goals. Many stores start with a modest test budget, learn what creative and audiences work, then scale. A quote after reviewing your store gives a realistic range."),
-("Is ad spend included in your price?", "No. Ad spend is paid directly to Meta and Google. Management fees are separate."),
-("Do you manage both Meta and Google ads?", "Yes. Meta covers Facebook and Instagram, and Google covers Search and Shopping, including Merchant Center setup."),
+("Is ad spend included in your price?", "No. Ad spend is paid directly to Meta, Google and TikTok. Management fees are separate."),
+("Do you manage Meta, Google and TikTok ads?", "Yes. Meta covers Facebook and Instagram, Google covers Search and Shopping, including Merchant Center setup, and TikTok ads run in the TikTok feed."),
 ("Can you promise a return on ad spend?", "No. Results depend on the product, the offer, the store and competition. We set clear tracking and report real numbers so decisions are based on data."),
 ],
 "related": ["meta-ads-for-shopify-stores", "shopify-conversion-rate-optimization-checklist"],

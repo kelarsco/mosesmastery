@@ -255,7 +255,7 @@ for idx, a in enumerate(ARTICLES):
       <section class="ar-cta"><h2>Need help with your <em>Shopify store</em>?</h2><p>We design, optimize and grow Shopify stores and set up AI automation for them. Book a free strategy call or send your store link.</p>
         <p class="ar-tools">Try the free tools first: <a href="{p}audit.html">store audit</a>, <a href="{p}calculator.html">revenue checker</a> and <a href="{p}shopify-cost-calculator.html">store cost calculator</a>.</p>
         <div><a class="bl-btn" href="https://calendly.com/onwenmoses/30min" onclick="Calendly.initPopupWidget({{url: 'https://calendly.com/onwenmoses/30min?hide_gdpr_banner=1&primary_color=f7cb1a'}});return false;">Book a call <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a> <a class="bl-btn bl-btn-ghost" href="{p}contact.html">Contact us</a></div></section>
-      <section class="ar-author"><img src="{p}asset/founder-600.webp" alt="Moses Daniel, founder of Moses Mastery" width="88" height="88" loading="lazy"><div><p class="ar-author-n">Moses Daniel</p><p>Founder of Moses Mastery. We lead strategy and stay hands-on in every project, from design and conversion optimization to SEO, ads and AI automation for Shopify stores.</p><p class="ar-author-l"><a href="{p}about.html">About us</a> <a href="https://www.linkedin.com/in/moses-daniel-onwen/" rel="me noopener" target="_blank">LinkedIn</a> <a href="https://x.com/moses_mastery" rel="me noopener" target="_blank">X</a></p></div></section>
+      <section class="ar-author"><img src="{p}asset/founder-600.webp" alt="Moses Daniel, founder of Moses Mastery" width="88" height="88" loading="lazy"><div><p class="ar-author-n">Moses Daniel</p><p>Founder of Moses Mastery. We lead strategy and stay hands-on in every project, from design and conversion optimization to SEO, ads and AI automation for Shopify stores.</p><p class="ar-author-l"><a href="{p}about.html">About us</a> <a href="https://www.linkedin.com/in/moses-daniel-onwen/" rel="me noopener" target="_blank">LinkedIn</a> <a href="https://www.linkedin.com/in/moses-daniel-89029b41b/" rel="me noopener" target="_blank">LinkedIn (original)</a> <a href="https://x.com/moses_mastery" rel="me noopener" target="_blank">X</a></p></div></section>
     </article>
     <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid bl-grid-3">{rel}</div></section>
   </main>
@@ -351,7 +351,7 @@ _cards = "".join('<article class="bl-card"><div class="bl-card-body"><h2><a href
 _graph = [ORG, PERSON, {"@type": "CollectionPage", "@id": _url + "#page", "name": "Shopify-Leistungen", "url": _url, "inLanguage": "de", "isPartOf": {"@id": SITE + "/#org"}},
     {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + "/de/" + d["slug"] + "/", "name": d["title"]} for i, d in enumerate(_svc)]},
     {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": SITE + "/de/"}, {"@type": "ListItem", "position": 2, "name": "Leistungen", "item": _url}]}]
-page = head("Shopify Leistungen: Design, CRO, SEO, Werbung & KI | Moses Mastery", "Shopify Webdesign, Conversion-Optimierung, SEO, Meta- und Google-Werbung, Google Merchant Center, Etsy SEO und KI-Automatisierung für E-Commerce-Marken, von Moses Mastery.", _url, _p, OG, "website", hreflang(SITE + "/services/", _url) + ld({"@context": "https://schema.org", "@graph": _graph}), lang="de", locale="de_DE")
+page = head("Shopify Leistungen: Design, CRO, SEO, Werbung & KI | Moses Mastery", "Shopify Webdesign, Conversion-Optimierung, SEO, Meta-, Google- und TikTok-Werbung, Google Merchant Center, Etsy SEO und KI-Automatisierung für E-Commerce-Marken, von Moses Mastery.", _url, _p, OG, "website", hreflang(SITE + "/services/", _url) + ld({"@context": "https://schema.org", "@graph": _graph}), lang="de", locale="de_DE")
 page += f'''<body class="bl-page">
   {header_de(_p, "leist", "services/")}
   <main id="main">
@@ -426,7 +426,7 @@ hub_ld = {"@context": "https://schema.org", "@graph": [ORG, PERSON,
     {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f'{SITE}/services/{sv["slug"]}/', "name": sv["title"]} for i, sv in enumerate(SERVICES)]},
     {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": url}]}]}
 ncards = "".join(f'''<article class="bl-card"><div class="bl-card-body"><h2><a href="{n["slug"]}/">{esc(n["title"])}</a></h2><p>{esc(n["desc"])}</p><a class="bl-more" href="{n["slug"]}/">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div></article>''' for n in NICHES)
-page = head("Shopify Services: Design, CRO, SEO, Ads & AI | Moses Mastery", "Shopify store design, conversion optimization, SEO, Meta and Google ads, and AI automation for eCommerce brands, from Moses Mastery.", url, p, OG, "website", hreflang(url, SITE + "/de/leistungen/") + ld(hub_ld))
+page = head("Shopify Services: Design, CRO, SEO, Ads & AI | Moses Mastery", "Shopify store design, conversion optimization, SEO, Meta, Google and TikTok ads, and AI automation for eCommerce brands, from Moses Mastery.", url, p, OG, "website", hreflang(url, SITE + "/de/leistungen/") + ld(hub_ld))
 cards = "".join(f'''<article class="bl-card"><div class="bl-card-body"><h2><a href="{sv["slug"]}/">{esc(sv["title"])}</a></h2><p>{esc(sv["desc"])}</p><a class="bl-more" href="{sv["slug"]}/">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div></article>''' for sv in SERVICES)
 page += f'''<body class="bl-page">
   {header(p, "services")}
@@ -491,7 +491,7 @@ ABOUT_BODY = """<p><strong>Moses Mastery is a Shopify design and growth business
 <li><a href="services/shopify-store-design/">Shopify store design and development</a></li>
 <li><a href="services/shopify-conversion-rate-optimization/">Conversion rate optimization and store audits</a></li>
 <li><a href="services/shopify-seo/">Shopify SEO</a> and <a href="services/google-merchant-center-optimization/">Google Merchant Center</a></li>
-<li><a href="services/meta-ads-for-shopify/">Meta and Google ads</a></li>
+<li><a href="services/meta-ads-for-shopify/">Meta, Google and TikTok ads</a></li>
 <li><a href="services/etsy-seo-and-store-optimization/">Etsy SEO and shop optimization</a></li>
 <li><a href="services/ai-automation-for-shopify/">AI automation for eCommerce stores</a></li>
 </ul>
@@ -544,7 +544,7 @@ def legal_page(fname, title, kicker, h1, desc, body):
 TERMS = """<h2>1. Who we are</h2>
 <p>These terms apply to this website and to services provided by Moses Mastery, run by Moses Daniel (\u201cwe\u201d, \u201cus\u201d, \u201cMoses Mastery\u201d). Contact: <a href="mailto:mosesdanielmanagement@gmail.com">mosesdanielmanagement@gmail.com</a>. By using the site or hiring us you agree to these terms.</p>
 <h2>2. What we do</h2>
-<p>We provide Shopify store design and development, conversion-rate optimization and audits, Shopify SEO, Meta and Google advertising management, and AI automation, content and chat set-up. The exact scope, deliverables, timeline and price of any project are agreed in writing (a proposal, quote or message thread) before work starts.</p>
+<p>We provide Shopify store design and development, conversion-rate optimization and audits, Shopify SEO, Meta, Google and TikTok advertising management, and AI automation, content and chat set-up. The exact scope, deliverables, timeline and price of any project are agreed in writing (a proposal, quote or message thread) before work starts.</p>
 <h2>3. Quotes, payment and timelines</h2>
 <ul>
 <li>A quote stays valid for the period stated on it. Work begins when you accept it and any agreed deposit or first payment is received.</li>

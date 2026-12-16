@@ -19,7 +19,7 @@ DE_PAGES = [
 <li><strong><a href="{p}de/shopify-agentur/">Shopify Webdesign und Entwicklung</a></strong>: neue Shops, Theme-Anpassungen und Relaunches, mobil zuerst gedacht.</li>
 <li><strong><a href="{p}de/shopify-seo-agentur/">Shopify SEO</a></strong>: technische Basis, Produkt- und Kategorieseiten, strukturierte Daten und Inhalte, die zu den Suchanfragen Ihrer Kunden passen.</li>
 <li><strong><a href="{p}services/shopify-conversion-rate-optimization/">Conversion-Optimierung und Shop-Audits</a></strong> (Seite auf Englisch): Wo springen Besucher ab, und welche Änderungen bringen am meisten?</li>
-<li><strong><a href="{p}services/meta-ads-for-shopify/">Meta- und Google-Werbung</a></strong> (Seite auf Englisch): Kampagnen mit sauberem Tracking, Kreativ-Tests und Retargeting.</li>
+<li><strong><a href="{p}services/meta-ads-for-shopify/">Meta-, Google- und TikTok-Werbung</a></strong> (Seite auf Englisch): Kampagnen mit sauberem Tracking, Kreativ-Tests und Retargeting.</li>
 <li><strong><a href="{p}services/google-merchant-center-optimization/">Google Merchant Center</a></strong> (Seite auf Englisch): Einrichtung, Produktfeed und Hilfe bei abgelehnten Produkten oder gesperrten Konten.</li>
 <li><strong><a href="{p}services/ai-automation-for-shopify/">KI-Automatisierung</a></strong> (Seite auf Englisch): Produkttexte, Support-Antworten und wiederkehrende Abläufe.</li></ul>"""),
 ("Für wen ist das gedacht?", "<p>Für Gründer, die ihren ersten Shopify-Shop starten, für Marken, die von einer anderen Plattform zu Shopify wechseln, und für Shop-Betreiber, deren Design oder Zahlen nicht mehr zur Qualität der Produkte passen. Erfahrung besteht unter anderem in den Bereichen Mode und Streetwear, Schmuck, Nahrungsergänzung und Wellness, Hautpflege, Food und Getränke sowie Haustierbedarf.</p>"),
@@ -33,7 +33,7 @@ DE_PAGES = [
 ("In welcher Sprache läuft die Zusammenarbeit?", "<p>Projekte, Angebote und Support laufen auf Englisch. Diese deutschen Seiten gibt es, damit Sie Leistungen, Ablauf und Preise vorab in Ruhe auf Deutsch nachlesen können.</p>"),
 ],
 "faqs": [
-("Was macht Moses Mastery?", "Moses Mastery gestaltet, baut und optimiert Shopify-Shops. Dazu gehören Webdesign und Entwicklung, SEO, Conversion-Optimierung, Meta- und Google-Werbung, Google Merchant Center und KI-Automatisierung."),
+("Was macht Moses Mastery?", "Moses Mastery gestaltet, baut und optimiert Shopify-Shops. Dazu gehören Webdesign und Entwicklung, SEO, Conversion-Optimierung, Meta-, Google- und TikTok-Werbung, Google Merchant Center und KI-Automatisierung."),
 ("Arbeiten Sie nur mit Shopify?", "Der Schwerpunkt liegt auf Shopify. Zusätzlich gibt es Unterstützung bei der Optimierung von Etsy-Shops."),
 ("Was kostet ein Shopify-Shop bei Moses Mastery?", "Store-Launch-Pakete beginnen bei 500 US-Dollar (Starter), 950 US-Dollar (Growth) und 1.500 US-Dollar (Premium). Der endgültige Preis hängt von Anzahl der Produkte, Seiten und Funktionen ab und wird als Festpreis angeboten."),
 ("Kann ich meinen bestehenden Shop prüfen lassen?", "Ja. Nutzen Sie den kostenlosen Store-Scan oder senden Sie Ihren Shop-Link über die Kontaktseite. Sie sehen, wo wir anfangen würden."),
@@ -135,12 +135,12 @@ DE_PAGES = [
 {
 "slug": "meta-google-werbung-shopify",
 "en_twin": "services/meta-ads-for-shopify/",
-"nav": "Meta- & Google-Werbung",
-"title": "Meta- und Google-Werbung für Shopify-Shops",
-"stitle": "Shopify Marketing Agentur: Meta & Google Ads | Moses Mastery",
-"h1": "Shopify Marketing Agentur: Meta- und Google-Werbung für Ihren Shop",
+"nav": "Meta-, Google- & TikTok-Werbung",
+"title": "Meta-, Google- und TikTok-Werbung für Shopify-Shops",
+"stitle": "Shopify Marketing Agentur: Meta, Google & TikTok Ads | Moses Mastery",
+"h1": "Shopify Marketing Agentur: Meta-, Google- und TikTok-Werbung für Ihren Shop",
 "desc": "Meta- (Facebook, Instagram) und Google-Kampagnen für Shopify mit Tracking, Kreation, Retargeting und Reporting. Ab 2.000 US-Dollar pro Monat.",
-"lead": "Werbung funktioniert, wenn Shop, Tracking und Kreation dafür bereit sind. Wir richten Meta- und Google-Kampagnen für Shopify-Shops ein und betreue sie, damit Ihr Budget dorthin fließt, wo wirklich verkauft wird.",
+"lead": "Werbung funktioniert, wenn Shop, Tracking und Kreation dafür bereit sind. Wir richten Meta-, Google- und TikTok-Kampagnen für Shopify-Shops ein und betreue sie, damit Ihr Budget dorthin fließt, wo wirklich verkauft wird.",
 "sections": [
 ("Das ist enthalten", """<ul><li><strong>Erst das Tracking</strong>: Meta-Pixel und Conversions API, Google-Tags und Kauf-Tracking, geprüft, bevor Geld ausgegeben wird.</li>
 <li><strong>Kampagnenstruktur</strong>: Neukunden-, Retargeting- und Produktkatalog-Kampagnen.</li>
@@ -153,7 +153,7 @@ DE_PAGES = [
 "faqs": [
 ("Wie viel sollte ich für Meta-Werbung bei einem Shopify-Shop ausgeben?", "Das hängt von Ihren Margen und Zielen ab. Viele Shops starten mit einem moderaten Testbudget, lernen, welche Kreation und welche Zielgruppen funktionieren, und skalieren dann. Ein Angebot nach Prüfung Ihres Shops nennt einen realistischen Rahmen."),
 ("Ist das Werbebudget im Preis enthalten?", "Nein. Das Werbebudget zahlen Sie direkt an Meta und Google. Die Betreuungsgebühren kommen separat dazu."),
-("Betreuen Sie Meta- und Google-Werbung?", "Ja. Meta umfasst Facebook und Instagram, Google umfasst Suche und Shopping, einschließlich der Einrichtung des Merchant Centers."),
+("Betreuen Sie Meta-, Google- und TikTok-Werbung?", "Ja. Meta umfasst Facebook und Instagram, Google umfasst Suche und Shopping, einschließlich der Einrichtung des Merchant Centers."),
 ("Können Sie einen Return on Ad Spend versprechen?", "Nein. Ergebnisse hängen von Produkt, Angebot, Shop und Wettbewerb ab. Wir richten sauberes Tracking ein und berichten echte Zahlen, damit Entscheidungen auf Daten beruhen."),
 ],
 "related": [],

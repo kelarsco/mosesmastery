@@ -1,10 +1,10 @@
 # Moses Mastery
 
-> Moses Mastery is a Shopify design and growth agency founded in March 2024 and led by Moses Daniel, CEO. We work remotely from Lagos State, Nigeria, with eCommerce brands in the USA, UK, Germany, Australia etc. We design, build and grow Shopify stores: store design and development, conversion rate optimization (CRO), Meta and Google Ads, eCommerce SEO, brand design and AI automation for online stores.
+> Moses Mastery is a Shopify design and growth agency founded in March 2024 and led by Moses Daniel, CEO. We work remotely from Lagos State, Nigeria, with eCommerce brands in the USA, UK, Germany, Australia etc. We design, build and grow Shopify stores: store design and development, conversion rate optimization (CRO), Meta, Google and TikTok Ads, eCommerce SEO, brand design and AI automation for online stores.
 
 Website: https://www.mosesmastery.com/
 Contact: mosesdanielmanagement@gmail.com, +1 (581) 809-5630, https://www.mosesmastery.com/contact.html
-Social: https://www.linkedin.com/in/moses-daniel-onwen/, https://www.instagram.com/moses__mastery, https://x.com/moses_mastery, https://t.me/moses_mastery, https://pin.it/7k7AHvYYQ
+Social: https://www.linkedin.com/in/moses-daniel-onwen/, https://www.linkedin.com/in/moses-daniel-89029b41b/, https://www.instagram.com/moses__mastery, https://x.com/moses_mastery, https://t.me/moses_mastery, https://pin.it/7k7AHvYYQ
 
 ## Main pages
 - [Home](https://www.mosesmastery.com/): services, packages and FAQ
@@ -21,7 +21,7 @@ Social: https://www.linkedin.com/in/moses-daniel-onwen/, https://www.instagram.c
 - [Shopify store design and development](https://www.mosesmastery.com/services/shopify-store-design/): new stores, theme customization, redesigns
 - [Conversion rate optimization and store audits](https://www.mosesmastery.com/services/shopify-conversion-rate-optimization/)
 - [Shopify SEO and Google Merchant Center](https://www.mosesmastery.com/services/shopify-seo/)
-- [Meta and Google ads for Shopify](https://www.mosesmastery.com/services/meta-ads-for-shopify/)
+- [Meta, Google and TikTok ads for Shopify](https://www.mosesmastery.com/services/meta-ads-for-shopify/)
 - [Google Merchant Center setup and suspension help](https://www.mosesmastery.com/services/google-merchant-center-optimization/)
 - [Etsy SEO and shop optimization](https://www.mosesmastery.com/services/etsy-seo-and-store-optimization/)
 - [AI automation, AI content and chatbots for Shopify](https://www.mosesmastery.com/services/ai-automation-for-shopify/)
@@ -62,7 +62,7 @@ Social: https://www.linkedin.com/in/moses-daniel-onwen/, https://www.instagram.c
 - [Shopify SEO Agentur](https://www.mosesmastery.com/de/shopify-seo-agentur/)
 - [Leistungen (Übersicht)](https://www.mosesmastery.com/de/leistungen/)
 - [Conversion-Optimierung](https://www.mosesmastery.com/de/shopify-conversion-optimierung/)
-- [Meta- und Google-Werbung](https://www.mosesmastery.com/de/meta-google-werbung-shopify/)
+- [Meta-, Google- und TikTok-Werbung](https://www.mosesmastery.com/de/meta-google-werbung-shopify/)
 - [KI-Automatisierung](https://www.mosesmastery.com/de/ki-automatisierung-shopify/)
 - [Google Merchant Center Hilfe](https://www.mosesmastery.com/de/google-merchant-center-hilfe/)
 - [Etsy SEO und Shop-Optimierung](https://www.mosesmastery.com/de/etsy-seo-und-shop-optimierung/)
