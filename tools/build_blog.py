@@ -717,13 +717,23 @@ CALC = """
   </form>
 </section>
 """
-page = head("Shopify Revenue Checker: Free Conversion Calculator | Moses Mastery", "Free Shopify revenue checker: enter your traffic, conversion rate and order value to see how much more revenue a better conversion rate could add. Plus a free store review.", url, p, OG, "website")
+CALC_FAQ = [
+ ("Can this check another store's revenue from its URL?", "No. A Shopify store's real revenue is private, so no tool can read it from a web address. Tools that claim to do this give estimates from traffic data, and those can be far off. This checker works from your own numbers: visitors, conversion rate and average order value."),
+ ("How is the revenue calculated?", "Monthly revenue is visitors multiplied by conversion rate multiplied by average order value. The checker then shows what a small conversion lift would add, so you can see what improving your store could be worth."),
+ ("Where do I find my conversion rate?", "In your Shopify admin, open Analytics and look at the online store conversion rate for the period you want. Use the same period for your visitors and average order value."),
+ ("What is a good conversion rate?", "It depends on your product, price, traffic source and device mix, so one number does not fit every store. The useful comparison is your own rate before and after a change."),
+ ("Does a higher conversion rate guarantee more revenue?", "No. The result is an estimate from the numbers you enter, not a prediction or a promise. Real results depend on traffic quality, product, price and how well changes are made."),
+]
+CALC_FAQ_HTML = '<section class="ar-wrap sv-wrap legal-wrap" style="padding-bottom:3rem"><h2 id="faq">Revenue checker questions</h2><div class="sv-faq">' + "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in CALC_FAQ) + "</div></section>"
+CALC_FAQ_LD = ld({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in CALC_FAQ]})
+page = head("Shopify Revenue Checker (Free): See What Your Store Could Earn | Moses Mastery", "Free Shopify revenue checker. Enter your own traffic, conversion rate and order value to see monthly revenue and what a small conversion lift could add. An estimate, no signup.", url, p, OG, "website", extra=CALC_FAQ_LD)
 page += f'''<body class="bl-page">
   {header(p, "")}
   <main id="main">
     <section class="bl-hero"><p class="bl-kicker"><span></span>Free tool</p><h1>How much is your store <em>leaving on the table?</em></h1></section>
     <section class="ar-wrap sv-wrap legal-wrap" style="padding-bottom:0"><p class="ar-quick"><strong>Shopify revenue checker.</strong> Enter your monthly visitors, conversion rate and average order value to see what a small conversion lift could add in revenue. These are estimates from your own numbers, not a promise of results.</p></section>
-    <section class="ar-wrap sv-wrap legal-wrap" style="padding-bottom:4rem">{CALC}</section>
+    <section class="ar-wrap sv-wrap legal-wrap" style="padding-bottom:2rem">{CALC}</section>
+    {CALC_FAQ_HTML}
   </main>
   {footer(p)}
 ''' + (TAIL % (p, p, p, p)).replace("</body>", '<script src="js/calculator.js"></script>\n</body>')
