@@ -1,3 +1,4 @@
+import sys
 #!/usr/bin/env python3
 """Builds the blog (blog/index.html + blog/<slug>/index.html), refreshes the shared header/menu/footer on every page,
 and rewrites sitemap.xml.   Run from the project root:   python3 tools/build_blog.py [--covers]
@@ -817,6 +818,24 @@ W(os.path.join(ROOT, "shopify-cost-calculator.html"), page)
 
 # ---------- 3. sitemap ----------
 urls = [("/", "1.0", "2026-10-28"), ("/services/", "0.9", "2026-10-28"), ("/projects.html", "0.8", "2026-10-27"), ("/contact.html", "0.7", "2026-10-27"), ("/about.html", "0.7", "2026-11-18"), ("/privacy.html", "0.2", "2026-10-28"), ("/terms.html", "0.2", "2026-11-08"), ("/refund-policy.html", "0.2", "2026-11-08"), ("/cookie-policy.html", "0.2", "2026-11-08"), ("/calculator.html", "0.7", "2026-10-29"), ("/audit.html", "0.8", "2026-12-08"), ("/shopify-cost-calculator.html", "0.8", "2026-12-08"), ("/blog/", "0.9", "2026-10-28")] + [(f'/services/{sv["slug"]}/', "0.9", "2026-10-28") for sv in SERVICES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-11-08") for sv in NICHES] + [(f'/blog/{a["slug"]}/', "0.8", UPDATED.get(a["slug"], a["date"])) for a in ARTICLES] + [("/de/" + (d["slug"] + "/" if d["slug"] else ""), "0.8", "2026-11-13") for d in DE_PAGES] + [("/de/leistungen/", "0.8", "2026-11-14"), ("/de/kontakt/", "0.7", "2026-11-14")]
+# lastmod from real file history: last git commit date of the page, or today if it has uncommitted changes
+import subprocess, datetime
+subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'entity_pass.py')], cwd=ROOT)  # keep entity schema in every build
+def _git(*a):
+    try: return subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True, timeout=30).stdout
+    except Exception: return ""
+_dirty = {l[3:].strip().strip('"') for l in _git("status", "--porcelain").splitlines()}
+_ignore = [l.strip() for l in open(os.path.join(ROOT, 'tools', 'lastmod-ignore.txt')) if l.strip() and not l.startswith('#')]
+def _lastmod(u, fallback):
+    if u.startswith("/blog/") and u != "/blog/": return fallback   # articles keep their own content date
+    p = "index.html" if u == "/" else (u[1:] + "index.html" if u.endswith("/") else u[1:])
+    if not os.path.exists(os.path.join(ROOT, p)): return fallback
+    if p in _dirty: return datetime.date.today().isoformat()
+    for l in _git("log", "--format=%h %cs", "--", p).splitlines():
+        h, d = l.split()
+        if not any(h.startswith(x) for x in _ignore): return d
+    return fallback
+urls = [(u, pr, _lastmod(u, d)) for u, pr, d in urls]
 W(os.path.join(ROOT, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod><priority>{pr}</priority></url>\n" for u, pr, d in urls) + "</urlset>\n")
 print("built:", len(ARTICLES), "articles; header/footer refreshed on", ", ".join(PAGES))
 
