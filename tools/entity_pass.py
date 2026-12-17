@@ -4,7 +4,7 @@ import re, json, glob
 SITE = "https://www.mosesmastery.com"
 AREA = [{"@type": "Country", "name": n} for n in ("United States", "United Kingdom", "Germany", "Australia")]
 LOC = {"@type": "PostalAddress", "addressRegion": "Lagos State", "addressCountry": "NG"}
-SAME = ["https://www.linkedin.com/in/mosesmastery/", "https://www.instagram.com/moses__mastery", "https://x.com/moses_mastery", "https://t.me/moses_mastery"]
+SAME = ["https://www.linkedin.com/in/mosesmastery/", "https://www.instagram.com/moses__mastery", "https://x.com/moses_mastery", "https://t.me/moses_mastery", "https://maps.google.com/?cid=4546486134499120893"]
 def fix(n):
     if isinstance(n, list): return [fix(x) for x in n]
     if not isinstance(n, dict): return n

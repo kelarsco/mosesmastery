@@ -8,6 +8,7 @@ SOCIALS = [  # (label, short, icon class, url)
     ("Pinterest", "PIN", "fa-brands fa-pinterest-p", "https://pin.it/7k7AHvYYQ"),
     ("Telegram", "TG", "fa-brands fa-telegram", "https://t.me/moses_mastery"),
     ("LinkedIn", "IN", "fa-brands fa-linkedin-in", "https://www.linkedin.com/in/mosesmastery/"),
+    ("Google Business Profile", "G", "fa-brands fa-google", "https://maps.google.com/?cid=4546486134499120893"),
     ("WhatsApp", "WA", "fa-brands fa-whatsapp", "https://wa.me/15818095630"),
 ]
 
