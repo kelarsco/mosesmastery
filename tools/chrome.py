@@ -29,7 +29,7 @@ def header(p, active=""):
   <header class="header">
     <div class="hd-cont">
       <div class="logo">
-        <a href="{p}index.html" aria-label="Moses Mastery home"><img src="{p}asset/logo.webp" class="des_loo" alt="Moses Mastery logo"><img src="{p}asset/logo.webp" class="mob_loo" alt=""></a>
+        <a href="{p}index.html" aria-label="Moses Mastery home"><img src="{p}asset/logo.webp" class="des_loo" alt="Moses Mastery logo" width="192" height="192"><img src="{p}asset/logo.webp" class="mob_loo" alt="" width="192" height="192"></a>
       </div>
       <nav class="nav-menu_des" aria-label="Main">{des}</nav>
       <div class="rgt-hd">
@@ -103,7 +103,7 @@ def header_de(p, active="", en_url="index.html"):
   <header class="header">
     <div class="hd-cont">
       <div class="logo">
-        <a href="{p}de/" aria-label="Moses Mastery Startseite"><img src="{p}asset/logo.webp" class="des_loo" alt="Moses Mastery Logo"><img src="{p}asset/logo.webp" class="mob_loo" alt=""></a>
+        <a href="{p}de/" aria-label="Moses Mastery Startseite"><img src="{p}asset/logo.webp" class="des_loo" alt="Moses Mastery Logo" width="192" height="192"><img src="{p}asset/logo.webp" class="mob_loo" alt="" width="192" height="192"></a>
       </div>
       <nav class="nav-menu_des" aria-label="Hauptmenü">{des}</nav>
       <div class="rgt-hd">
