@@ -45,7 +45,7 @@ TXT = {
 "Grow": "Wachstum",
 "Selected Work": "Ausgewählte Projekte",
 "stores from": "Shops aus",
-"my portfolio": "unserem Portfolio",
+"our portfolio": "unserem Portfolio",
 "Store Design & Conversion Optimization for a Premium Fragrance Brand": "Store-Design und Conversion-Optimierung für eine Premium-Duftmarke",
 "Store Design & Development for a Home Brewing Kit Brand": "Store-Design und Entwicklung für eine Marke für Heimbrau-Sets",
 "Store Design & Growth Optimization for a Natural Skincare Brand": "Store-Design und Wachstumsoptimierung für eine Naturkosmetik-Marke",
