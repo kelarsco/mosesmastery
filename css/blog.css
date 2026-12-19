@@ -11,7 +11,7 @@
 .bl-kicker span { width: 12px; height: 12px; background: #ff5b00; display: inline-block; }
 .bl-hero { max-width: 1280px; margin: 0 auto; padding: 3rem 2rem 2.5rem; }
 .bl-hero h1 { font: 800 clamp(3rem, 9vw, 7rem)/.98 "Inter", sans-serif; letter-spacing: -.05em; margin: 1rem 0; text-transform: none; color: #111; }
-.bl-hero h1 em, .bl-cta em, .ar-cta em { font-style: normal; color: #ff5b00; }
+.bl-hero h1 em, .bl-cta em, .ar-cta em { font-style: normal; color: #d94e00; }
 .bl-lead { max-width: 560px; color: #4b4540; font-size: 1.1rem; line-height: 1.6; }
 .bl-list { max-width: 1280px; margin: 0 auto; padding: 1rem 2rem 4rem; }
 .bl-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2.4rem 1.8rem; }
@@ -25,7 +25,7 @@
 .bl-card-body { padding-top: 1rem; }
 .bl-card:first-child .bl-card-body { padding-top: 0; }
 .bl-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; font: 500 .82rem "Inter", sans-serif; color: #6d655d; margin-bottom: .6rem; }
-.bl-tag { background: #ff5b00; color: #fff; font-weight: 700; letter-spacing: .08em; padding: .25rem .6rem; border-radius: 999px; font-size: .7rem; }
+.bl-tag { background: #c24200; color: #fff; font-weight: 700; letter-spacing: .08em; padding: .25rem .6rem; border-radius: 999px; font-size: .7rem; }
 .bl-card h2, .bl-card h3 { font: 700 1.35rem/1.25 "Inter", sans-serif; letter-spacing: -.02em; text-transform: none; margin: 0 0 .6rem; color: #111; }
 .bl-card:first-child h2 { font-size: clamp(1.7rem, 3vw, 2.5rem); line-height: 1.12; }
 .bl-card h2 a, .bl-card h3 a { font: inherit; letter-spacing: inherit; text-transform: none; color: inherit; text-decoration: none; }
@@ -88,7 +88,7 @@
 
 /* ---- service pages ---- */
 .prose ul, .prose ol { margin: 0 0 1.4rem; padding-left: 1.3rem; } .prose li { margin-bottom: .6rem; }
-.prose a { color: #c24200; text-underline-offset: 3px; }
+.prose a { color: #a83800; text-underline-offset: 3px; }
 .sv-faq details { border-bottom: 1px solid rgba(0,0,0,.14); padding: .2rem 0; }
 .sv-faq summary { cursor: pointer; font-weight: 700; padding: .9rem 0; min-height: 44px; }
 .sv-faq details p { margin: 0 0 1rem; }

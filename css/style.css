@@ -3717,7 +3717,7 @@ body:not(.bl-page) .hd-sign:hover { color: var(--secondary); }
 .proc-list::before,.proc-list::after{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:3px;border-radius:3px}
 .proc-list::before{background:#262626}
 .proc-list::after{background:linear-gradient(#ffe04d,#f7cb1a);transform-origin:top;transform:scaleY(var(--p));will-change:transform}
-.proc-step{position:relative;opacity:.45;transition:opacity .4s ease}
+.proc-step{position:relative;opacity:.62;transition:opacity .4s ease}
 .proc-step.on{opacity:1}
 .proc-step::before{content:"";position:absolute;left:-2.4rem;top:.25rem;width:25px;height:25px;border-radius:50%;background:#0d0d0d;border:3px solid #333;transition:border-color .4s,background .4s,box-shadow .4s}
 .proc-step.on::before{border-color:#f7cb1a;background:#f7cb1a;box-shadow:0 0 0 6px rgba(247,203,26,.18)}
