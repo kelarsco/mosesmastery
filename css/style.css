@@ -632,7 +632,7 @@ padding-bottom: 3rem;}
 @media screen and (max-width: 769px){
 .qb-box{
   display: flex;
-  flex-wrap: wrap-reverse;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
   width: 100%;
