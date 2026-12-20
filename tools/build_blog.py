@@ -543,6 +543,48 @@ pg += f'''<body class="bl-page">
 ''' + TAIL % (p, p, p, p)
 W(os.path.join(ROOT, "about.html"), pg)
 
+# our approach page (helps Google understand the site structure; honest process, no results claims)
+APPROACH_BODY = """<p>Every store is different, but the way we work is the same. We start by finding out what is actually holding your store back, we fix the biggest things first, and we measure what changed. Here is how a project runs from the first message to the first results report.</p>
+
+<h2>1. Audit: we look before we touch anything</h2>
+<p>We review your store, your traffic and your numbers to find where visitors drop off and why. You can start with the <a href="audit.html">free store audit</a>, which checks speed and common issues, and then we go deeper with you on a call. At the end you get a short list of what we would change first and why.</p>
+
+<h2>2. Quote: a clear scope and a fixed price</h2>
+<p>We agree the scope, the deliverables, the timeline and the price in writing before any work starts. Ad spend is paid by you straight to the ad platform and is never hidden inside our fee. You can read the details in our <a href="terms.html">terms</a> and <a href="refund-policy.html">refund policy</a>.</p>
+
+<h2>3. Build: we design and fix the store</h2>
+<p>We work on the parts that affect sales first: product pages, collection pages, the cart and checkout path, mobile layout and page speed. We ask you to give us access through each platform\u2019s proper collaborator or staff invitation, never by sharing a password. Depending on the project this is <a href="services/shopify-store-design/">store design and development</a>, <a href="services/shopify-conversion-rate-optimization/">conversion rate optimization</a> or <a href="services/shopify-seo/">Shopify SEO</a>.</p>
+
+<h2>4. Launch: we ship and set up tracking</h2>
+<p>We publish the changes carefully, check them on real phones and desktops, and set up tracking so every change can be measured. Nothing goes live that we have not tested.</p>
+
+<h2>5. Grow: ads, testing and reporting</h2>
+<p>Once the store is ready to convert, we can run <a href="services/meta-ads-for-shopify/">Meta, Google and TikTok ads</a> and keep testing improvements. You get plain language updates on what we changed, what the numbers show and what we plan to do next.</p>
+
+<h2>What you can expect from us</h2>
+<ul>
+<li><strong>Honest scope.</strong> We tell you when something will not help, and we do not sell work you do not need.</li>
+<li><strong>No invented numbers.</strong> We do not promise a specific rise in sales, rankings or return on ad spend, because results depend on your product, price, traffic and market.</li>
+<li><strong>Clear communication.</strong> One main contact and regular updates, from our base in Lagos State, Nigeria, working remotely with brands in the USA, UK, Germany, Australia etc.</li>
+<li><strong>You own the result.</strong> Once a project is paid in full, you own the deliverables made for you.</li>
+</ul>
+
+<h2>Ready to start?</h2>
+<p>See the full list of <a href="services/">services</a>, look at <a href="projects.html">projects we have worked on</a>, or <a href="contact.html">contact us</a> for a free strategy call.</p>"""
+p = ""; url = SITE + "/approach.html"
+_ap_ld = ld({"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": url + "#page", "url": url, "name": "Our Approach | Moses Mastery", "isPartOf": {"@id": SITE + "/#website"}, "about": {"@id": SITE + "/#org"}},
+    {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Our Approach", "item": url}]}]})
+pg = head("Our Approach | How Moses Mastery Works on Shopify Stores", "How we work at Moses Mastery: audit, clear quote, build, launch with tracking, then grow with ads and testing. Honest scope and no invented promises.", url, p, OG, "website", extra=_ap_ld)
+pg += f'''<body class="bl-page">
+  {header(p, "approach")}
+  <main id="main">
+    <section class="bl-hero"><p class="bl-kicker"><span></span>How we work</p><h1>Our Approach</h1></section>
+    <section class="ar-wrap sv-wrap legal-wrap" style="padding-bottom:4rem"><div class="prose">{APPROACH_BODY}</div></section>
+  </main>
+  {footer(p)}
+''' + TAIL % (p, p, p, p)
+W(os.path.join(ROOT, "approach.html"), pg)
+
 # legal pages (terms, refund, cookies) -- plain-language, kept consistent with privacy.html
 LEGAL_UPDATED = "8 November 2026"
 def legal_page(fname, title, kicker, h1, desc, body):
@@ -843,7 +885,7 @@ page += f'''<body class="bl-page">
 W(os.path.join(ROOT, "shopify-cost-calculator.html"), page)
 
 # ---------- 3. sitemap ----------
-urls = [("/", "1.0", "2026-10-28"), ("/services/", "0.9", "2026-10-28"), ("/projects.html", "0.8", "2026-10-27"), ("/contact.html", "0.7", "2026-10-27"), ("/about.html", "0.7", "2026-11-18"), ("/privacy.html", "0.2", "2026-10-28"), ("/terms.html", "0.2", "2026-11-08"), ("/refund-policy.html", "0.2", "2026-11-08"), ("/cookie-policy.html", "0.2", "2026-11-08"), ("/calculator.html", "0.7", "2026-10-29"), ("/audit.html", "0.8", "2026-12-08"), ("/shopify-cost-calculator.html", "0.8", "2026-12-08"), ("/blog/", "0.9", "2026-10-28")] + [(f'/services/{sv["slug"]}/', "0.9", "2026-10-28") for sv in SERVICES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-11-08") for sv in NICHES] + [(f'/blog/{a["slug"]}/', "0.8", UPDATED.get(a["slug"], a["date"])) for a in ARTICLES] + [("/de/" + (d["slug"] + "/" if d["slug"] else ""), "0.8", "2026-11-13") for d in DE_PAGES] + [("/de/leistungen/", "0.8", "2026-11-14"), ("/de/kontakt/", "0.7", "2026-11-14")]
+urls = [("/", "1.0", "2026-10-28"), ("/services/", "0.9", "2026-10-28"), ("/projects.html", "0.8", "2026-10-27"), ("/contact.html", "0.7", "2026-10-27"), ("/about.html", "0.7", "2026-11-18"), ("/approach.html", "0.8", "2026-12-20"), ("/privacy.html", "0.2", "2026-10-28"), ("/terms.html", "0.2", "2026-11-08"), ("/refund-policy.html", "0.2", "2026-11-08"), ("/cookie-policy.html", "0.2", "2026-11-08"), ("/calculator.html", "0.7", "2026-10-29"), ("/audit.html", "0.8", "2026-12-08"), ("/shopify-cost-calculator.html", "0.8", "2026-12-08"), ("/blog/", "0.9", "2026-10-28")] + [(f'/services/{sv["slug"]}/', "0.9", "2026-10-28") for sv in SERVICES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-11-08") for sv in NICHES] + [(f'/blog/{a["slug"]}/', "0.8", UPDATED.get(a["slug"], a["date"])) for a in ARTICLES] + [("/de/" + (d["slug"] + "/" if d["slug"] else ""), "0.8", "2026-11-13") for d in DE_PAGES] + [("/de/leistungen/", "0.8", "2026-11-14"), ("/de/kontakt/", "0.7", "2026-11-14")]
 # lastmod from real file history: last git commit date of the page, or today if it has uncommitted changes
 import subprocess, datetime
 subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'entity_pass.py')], cwd=ROOT)  # keep entity schema in every build

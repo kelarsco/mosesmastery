@@ -3908,3 +3908,5 @@ body:not(.bl-page) .hd-sign:hover { color: var(--secondary); }
   .about-se { margin-top: 0; }
   .project-cta { margin: 0; }
 }
+
+@media (min-width:801px) and (max-width:1250px){.nav-menu_des{width:52%;padding:0 6px}.nav-menu_des a{font-size:.88rem;white-space:nowrap}}

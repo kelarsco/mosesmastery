@@ -16,6 +16,7 @@ def links(p):
     return [
         ("Home", p + "index.html", "home"),
         ("Services", p + "services/", "services"),
+        ("Our Approach", p + "approach.html", "approach"),
         ("Projects", p + "projects.html", "projects"),
         ("Pricing", p + "index.html#price", "price"),
         ("Blog", p + "blog/", "blog"),
