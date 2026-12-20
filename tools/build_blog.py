@@ -168,6 +168,7 @@ STITLES = {
     "shopify-abandoned-cart-emails": "Shopify Abandoned Cart Emails: A Simple 3 Email Flow",
     "shopify-seo-for-clothing-stores": "Shopify SEO for Clothing Stores: What to Fix First",
     "tiktok-ads-for-shopify": "TikTok Ads for Shopify: Set Up Your First Campaign",
+    "shopify-mobile-optimization": "Shopify Mobile Optimization: Fix Low Mobile Conversion",
 }
 
 # icon decoration for article bodies (original icons, no stock images)
@@ -204,6 +205,7 @@ CLUSTERS = {
  "shopify-store-design-cost": ("design", ["shopify-redesign-or-optimize", "shopify-agency-or-freelancer"], "cost"),
  "shopify-agency-or-freelancer": ("design", ["shopify-store-design-cost", "shopify-cro-audit-cost"], "cost"),
  "shopify-abandoned-cart-emails": ("cro", ["shopify-conversion-rate-optimization-checklist", "shopify-speed-optimization"], "calc"),
+ "shopify-mobile-optimization": ("cro", ["shopify-speed-optimization", "shopify-conversion-rate-optimization-checklist"], "audit"),
  "tiktok-ads-for-shopify": ("meta", ["meta-ads-for-shopify-stores", "shopify-speed-optimization"], "audit"),
  "shopify-seo-for-clothing-stores": ("seo", ["shopify-product-page-seo", "shopify-speed-optimization"], "audit"),
  "shopify-seo-guide": ("seo", ["shopify-product-page-seo", "seo-geo-aeo-explained"], "audit"),
