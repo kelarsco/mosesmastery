@@ -216,6 +216,18 @@ CLUSTERS = {
  "ai-automation-for-shopify-stores": ("ai", ["ai-chatbot-shopify-support", "shopify-abandoned-cart-emails"], None),
  "ai-chatbot-shopify-support": ("ai", ["ai-automation-for-shopify-stores", "shopify-agency-or-freelancer"], None),
 }
+CTA_WHAT = {"cro": "turning more visitors into buyers", "design": "your Shopify store design", "seo": "your Shopify SEO", "gmc": "Google Merchant Center", "meta": "your ads", "etsy": "your Etsy shop", "ai": "automating your store"}
+def cta_svc(a):
+    c = CLUSTERS.get(a["slug"]); k = c[0] if c else "design"
+    ss, sl = _SV[k]; return ss, sl
+def cta_what(a):
+    c = CLUSTERS.get(a["slug"]); return CTA_WHAT[c[0] if c else "design"]
+def mid_cta(body, a, p):
+    parts = re.split(r'(?=<h2 id=")', body)
+    if len(parts) < 6: return body
+    ss, sl = cta_svc(a)
+    box = f'<aside class="ar-mid"><p><strong>Short on time?</strong> We can do this for you. <a href="{p}contact.html">Get a free quote</a> or <a href="{p}services/{ss}/">see our {sl.lower() if sl[:3] not in ("Goo","Met","Ets","Sho") else sl} service</a>.</p></aside>'
+    parts.insert(3, box); return "".join(parts)
 def cluster_block(a):
     c = CLUSTERS.get(a["slug"])
     if not c: return ""
@@ -253,11 +265,11 @@ for idx, a in enumerate(ARTICLES):
       <figure class="ar-cover">{cover_img(a, p, eager=True)}</figure>
       <div class="ar-wrap">
         <aside class="ar-toc" aria-label="On this page"><p>On this page</p><ol>{toc_html}</ol></aside>
-        <div class="ar-body prose" itemprop="articleBody">{decorate(a["body"])}{cluster_block(a)}</div>
+        <div class="ar-body prose" itemprop="articleBody">{mid_cta(decorate(a["body"]), a, p)}{cluster_block(a)}</div>
       </div>
-      <section class="ar-cta"><h2>Need help with your <em>Shopify store</em>?</h2><p>We design, optimize and grow Shopify stores and set up AI automation for them. Book a free strategy call or send your store link.</p>
-        <p class="ar-tools">Try the free tools first: <a href="{p}audit.html">store audit</a>, <a href="{p}calculator.html">revenue checker</a> and <a href="{p}shopify-cost-calculator.html">store cost calculator</a>.</p>
-        <div><a class="bl-btn" href="https://calendly.com/onwenmoses/30min" onclick="Calendly.initPopupWidget({{url: 'https://calendly.com/onwenmoses/30min?hide_gdpr_banner=1&primary_color=f7cb1a'}});return false;">Book a call <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a> <a class="bl-btn bl-btn-ghost" href="{p}contact.html">Contact us</a></div></section>
+      <section class="ar-cta"><h2>Need help with <em>{cta_what(a)}</em>? Let us do it for you.</h2><p>You have read the guide. If you would rather have it done properly, send us your store link. We will tell you what we would change first and give you a fixed quote, with no obligation.</p>
+        <p class="ar-tools">Or try the free tools first: <a href="{p}audit.html">store audit</a>, <a href="{p}calculator.html">revenue checker</a> and <a href="{p}shopify-cost-calculator.html">store cost calculator</a>.</p>
+        <div><a class="bl-btn" href="{p}services/{cta_svc(a)[0]}/">Hire us for {cta_svc(a)[1]} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a> <a class="bl-btn bl-btn-ghost" href="https://calendly.com/onwenmoses/30min" onclick="Calendly.initPopupWidget({{url: 'https://calendly.com/onwenmoses/30min?hide_gdpr_banner=1&primary_color=f7cb1a'}});return false;">Book a free call</a> <a class="bl-btn bl-btn-ghost" href="{p}contact.html">Get a free quote</a></div></section>
       <section class="ar-author"><img src="{p}asset/founder-600.webp" alt="Moses Daniel, founder of Moses Mastery" width="88" height="88" loading="lazy"><div><p class="ar-author-n">Moses Daniel</p><p>Founder of Moses Mastery. We lead strategy and stay hands-on in every project, from design and conversion optimization to SEO, ads and AI automation for Shopify stores.</p><p class="ar-author-l"><a href="{p}about.html">About us</a> <a href="https://www.linkedin.com/in/mosesmastery/" rel="me noopener" target="_blank">LinkedIn</a> <a href="https://x.com/moses_mastery" rel="me noopener" target="_blank">X</a></p></div></section>
     </article>
     <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid bl-grid-3">{rel}</div></section>
