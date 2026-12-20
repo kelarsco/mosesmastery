@@ -100,6 +100,7 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
     var h = a.getAttribute('href') || '', lab = a.getAttribute('data-track') || (a.textContent || '').trim().slice(0, 60);
+    var cta = a.getAttribute('data-cta'); if (cta) send('cta_click', { label: cta, href: h.slice(0, 200) });
     for (var i = 0; i < KEYS.length; i++) if (h.indexOf(KEYS[i][0]) !== -1) { send(KEYS[i][1], { label: lab, href: h.slice(0, 200) }); return; }
     if (a.classList.contains('bg-tile') || a.classList.contains('pj-store')) send('store_click', { label: lab, href: h.slice(0, 200) });
   }, true);
