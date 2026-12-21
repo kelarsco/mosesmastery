@@ -3764,6 +3764,7 @@ body:not(.bl-page) .hd-sign:hover { color: var(--secondary); }
 .rvw-row{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.4rem 1.4rem 1.2rem;align-items:flex-start;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#f7cb1a #1c1c1c}
 .rvw-card{flex:0 0 min(78vw,320px);margin:0;scroll-snap-align:center;border-radius:18px;overflow:hidden;border:1px solid #2a2a2a;background:#000}
 .rvw-card img{display:block;width:100%;height:auto}
+.rvw-card figcaption{padding:.95rem 1.1rem 1.15rem;font:500 .92rem/1.5 "Inter",sans-serif;color:#e8e8e8;background:#0d0d0d;border-top:1px solid #2a2a2a}
 .rvw-note{max-width:1100px;margin:1rem auto 0;padding:0 1.4rem;color:#8d8d8d;font-size:.82rem;line-height:1.5}
 @media(min-width:1000px){.rvw-row{max-width:1180px;margin:0 auto;overflow:visible;flex-wrap:nowrap;padding:.4rem 1.4rem 1rem}.rvw-card{flex:1 1 0;min-width:0}}
 
