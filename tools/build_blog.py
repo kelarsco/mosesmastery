@@ -889,6 +889,7 @@ urls = [("/", "1.0", "2026-10-28"), ("/services/", "0.9", "2026-10-28"), ("/proj
 # lastmod from real file history: last git commit date of the page, or today if it has uncommitted changes
 import subprocess, datetime
 subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'entity_pass.py')], cwd=ROOT)  # keep entity schema in every build
+subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'splash_pass.py')], cwd=ROOT)  # brand logo splash on every page
 def _git(*a):
     try: return subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True, timeout=30).stdout
     except Exception: return ""
