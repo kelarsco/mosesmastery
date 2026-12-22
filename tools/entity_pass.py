@@ -1,9 +1,8 @@
 """Idempotent entity pass over every built HTML page: sets founding date, location, service area and sameAs in JSON-LD.
-Run after tools/build_blog.py. Facts come from the owner: founded March 2024, Lagos State Nigeria, serves USA, UK, Germany, Australia."""
+Run after tools/build_blog.py. Facts come from the owner: founded March 2024, works worldwide. No public location (owner request, Dec 2026)."""
 import re, json, glob
 SITE = "https://www.mosesmastery.com"
-AREA = [{"@type": "Country", "name": n} for n in ("United States", "United Kingdom", "Germany", "Australia")]
-LOC = {"@type": "PostalAddress", "addressRegion": "Lagos State", "addressCountry": "NG"}
+AREA = [{"@type": "Country", "name": n} for n in ("United States", "United Kingdom", "Canada", "Germany", "Australia")] + [{"@type": "AdministrativeArea", "name": "Worldwide"}]
 SAME = ["https://www.linkedin.com/in/mosesmastery/", "https://www.instagram.com/moses__mastery", "https://x.com/moses_mastery", "https://t.me/moses_mastery", "https://maps.google.com/?cid=4546486134499120893"]
 def fix(n):
     if isinstance(n, list): return [fix(x) for x in n]
@@ -13,12 +12,15 @@ def fix(n):
         else: n[k] = fix(v)
     i = str(n.get("@id", ""))
     if i.endswith("#org"):
-        n["foundingDate"] = "2024-03"; n["address"] = LOC; n["areaServed"] = AREA
+        n["foundingDate"] = "2024-03"; n.pop("address", None); n["areaServed"] = AREA
         n.setdefault("sameAs", [])
         n["sameAs"] = SAME + [u for u in n["sameAs"] if u not in SAME and "pin.it" not in u]
-        n["description"] = "Moses Mastery is a Shopify design and growth agency founded in March 2024 and led by Moses Daniel, CEO. We work remotely from Lagos State, Nigeria with clients in the USA, UK, Germany, Australia etc."
+        n["description"] = "Moses Mastery is a Shopify design and growth agency founded in March 2024 and led by Moses Daniel, CEO. We work with ecommerce brands worldwide, including the USA, UK, Canada, Germany, Australia, etc. Contact mosesdanielmanagement@gmail.com +1 (581) 809-5630"
+    if n.get("@type") == "OfferCatalog" and isinstance(n.get("itemListElement"), list):
+        if not any("TikTok Shop" in json.dumps(x) for x in n["itemListElement"]):
+            n["itemListElement"].append({"@type": "Offer", "itemOffered": {"@type": "Service", "name": "TikTok Shop Setup & Management", "description": "TikTok Shop seller setup, Shopify catalog connection, listings, creative direction and TikTok ads for ecommerce brands.", "url": SITE + "/services/tiktok-shop-setup-and-management/"}})
     if i.endswith("#founder") or i.endswith("#person"):
-        n["jobTitle"] = "Founder and CEO"; n["homeLocation"] = LOC
+        n["jobTitle"] = "Founder and CEO"; n.pop("homeLocation", None)
         n["sameAs"] = SAME + [u for u in n.get("sameAs", []) if u not in SAME]
     return n
 pat = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.S)

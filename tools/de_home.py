@@ -76,7 +76,7 @@ TXT = {
 "Screen recordings and snapshots": "Bildschirmaufnahmen und Ausschnitte aus Shopify- und Triple-Whale-Dashboards von Shops, an denen wir gearbeitet haben.",
 "About me": "Über uns",
 "Who’s Behind Moses Mastery": "Wer hinter Moses Mastery steht",
-"Moses Mastery was founded": "Moses Mastery wurde im März 2024 von Moses Daniel gegründet. Wir gestalten und bauen Shopify-Shops und arbeiten remote von Lagos State, Nigeria aus mit E-Commerce-Marken in den USA, Großbritannien, Kanada, Australien und Europa.",
+"Moses Mastery was founded": "Moses Mastery wurde im März 2024 von Moses Daniel gegründet. Wir gestalten und bauen Shopify-Shops und arbeiten remote mit E-Commerce-Marken weltweit, darunter die USA, Großbritannien, Kanada, Deutschland, Australien usw.",
 "In eCommerce, strategy": "Im E-Commerce müssen Strategie, Conversion, UX und Marke wie ein System zusammenarbeiten. Wir übernehmen Shop-Design, Conversion-Arbeit, Werbung und SEO.",
 "Our CEO stays": "Unser CEO bleibt in jedem Projekt selbst beteiligt, von der Strategie über das Design bis zum Marketing.",
 "Founder & CEO": "Gründer & CEO",

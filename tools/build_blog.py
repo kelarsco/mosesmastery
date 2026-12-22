@@ -496,7 +496,7 @@ W(os.path.join(ROOT, "privacy.html"), page)
 
 
 # ---------- 2f. About page ----------
-ABOUT_BODY = """<p><strong>Moses Mastery is a Shopify design and growth business founded by Moses Daniel in March 2024.</strong> We work remotely from Lagos State, Nigeria, with eCommerce brands in the USA, UK, Germany, Australia etc. We design, optimize and grow online stores: better design, faster pages, clearer offers, search visibility and paid ads that send the right people to a store that is ready for them.</p>
+ABOUT_BODY = """<p><strong>Moses Mastery is a Shopify design and growth business founded by Moses Daniel in March 2024.</strong> We work with eCommerce brands worldwide, including the USA, UK, Canada, Germany, Australia, etc. We design, optimize and grow online stores: better design, faster pages, clearer offers, search visibility and paid ads that send the right people to a store that is ready for them.</p>
 <figure style="margin:1.6rem 0"><img src="asset/founder.webp" srcset="asset/founder-600.webp 600w, asset/founder.webp 1000w" sizes="(max-width: 720px) 92vw, 520px" width="1000" height="1333" alt="Moses Daniel, founder of Moses Mastery" loading="lazy" decoding="async" style="max-width:100%;height:auto;border-radius:18px"><figcaption>Moses Daniel, founder of Moses Mastery</figcaption></figure>
 
 <h2>Who is behind Moses Mastery?</h2>
@@ -509,6 +509,7 @@ ABOUT_BODY = """<p><strong>Moses Mastery is a Shopify design and growth business
 <li><a href="services/shopify-conversion-rate-optimization/">Conversion rate optimization and store audits</a></li>
 <li><a href="services/shopify-seo/">Shopify SEO</a> and <a href="services/google-merchant-center-optimization/">Google Merchant Center</a></li>
 <li><a href="services/meta-ads-for-shopify/">Meta, Google and TikTok ads</a></li>
+<li><a href="services/tiktok-shop-setup-and-management/">TikTok Shop setup and management</a></li>
 <li><a href="services/etsy-seo-and-store-optimization/">Etsy SEO and shop optimization</a></li>
 <li><a href="services/ai-automation-for-shopify/">AI automation for eCommerce stores</a></li>
 </ul>
@@ -532,7 +533,7 @@ p = ""; url = SITE + "/about.html"
 _ab_ld = ld({"@context": "https://schema.org", "@graph": [ORG, dict(PERSON, jobTitle="Founder", image=SITE + "/asset/founder.webp", sameAs=ORG["sameAs"]),
     {"@type": "AboutPage", "@id": url + "#page", "url": url, "name": "About Moses Mastery", "about": {"@id": SITE + "/#org"}, "mainEntity": {"@id": SITE + "/#person"}},
     {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "About", "item": url}]}]})
-pg = head("About Moses Mastery | Shopify Agency in Lagos, Nigeria", "Moses Mastery was founded in March 2024 by Moses Daniel (CEO). We work remotely from Lagos State, Nigeria with eCommerce brands in the USA, UK, Germany, Australia etc.", url, p, OG, "website", _ab_ld)
+pg = head("About Moses Mastery | Shopify Design and Growth Agency", "Moses Mastery is a Shopify design and growth agency founded in March 2024 and led by Moses Daniel, CEO. We work with ecommerce brands worldwide, including the USA, UK, Canada, Germany, Australia, etc.", url, p, OG, "website", _ab_ld)
 pg += f'''<body class="bl-page">
   {header(p, "")}
   <main id="main">
@@ -565,7 +566,7 @@ APPROACH_BODY = """<p>Every store is different, but the way we work is the same.
 <ul>
 <li><strong>Honest scope.</strong> We tell you when something will not help, and we do not sell work you do not need.</li>
 <li><strong>No invented numbers.</strong> We do not promise a specific rise in sales, rankings or return on ad spend, because results depend on your product, price, traffic and market.</li>
-<li><strong>Clear communication.</strong> One main contact and regular updates, from our base in Lagos State, Nigeria, working remotely with brands in the USA, UK, Germany, Australia etc.</li>
+<li><strong>Clear communication.</strong> One main contact and regular updates, working remotely with brands worldwide, including the USA, UK, Canada, Germany, Australia, etc.</li>
 <li><strong>You own the result.</strong> Once a project is paid in full, you own the deliverables made for you.</li>
 </ul>
 
@@ -636,7 +637,7 @@ def legal_page(fname, title, kicker, h1, desc, body):
 TERMS = """<h2>1. Who we are</h2>
 <p>These terms apply to this website and to services provided by Moses Mastery, run by Moses Daniel (\u201cwe\u201d, \u201cus\u201d, \u201cMoses Mastery\u201d). Contact: <a href="mailto:mosesdanielmanagement@gmail.com">mosesdanielmanagement@gmail.com</a>. By using the site or hiring us you agree to these terms.</p>
 <h2>2. What we do</h2>
-<p>We provide Shopify store design and development, conversion-rate optimization and audits, Shopify SEO, Meta, Google and TikTok advertising management, and AI automation, content and chat set-up. The exact scope, deliverables, timeline and price of any project are agreed in writing (a proposal, quote or message thread) before work starts.</p>
+<p>We provide Shopify store design and development, conversion-rate optimization and audits, Shopify SEO, Meta, Google and TikTok advertising management, TikTok Shop setup and management, and AI automation, content and chat set-up. The exact scope, deliverables, timeline and price of any project are agreed in writing (a proposal, quote or message thread) before work starts.</p>
 <h2>3. Quotes, payment and timelines</h2>
 <ul>
 <li>A quote stays valid for the period stated on it. Work begins when you accept it and any agreed deposit or first payment is received.</li>

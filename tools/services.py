@@ -172,6 +172,37 @@ SERVICES = [
 "related": ["google-merchant-center-suspended", "meta-ads-for-shopify-stores", "shopify-seo-guide"],
 },
 {
+"slug": "tiktok-shop-setup-and-management",
+"nav": "TikTok Shop",
+"title": "TikTok Shop Setup & Management for Shopify Brands",
+"stitle": "TikTok Shop Setup & Management for Shopify Brands | Moses Mastery",
+"h1": "TikTok Shop setup & management for Shopify brands",
+"desc": "TikTok Shop setup and management for ecommerce brands: seller account, Shopify product sync, listings, creative direction and TikTok ads. Quoted to your store.",
+"lead": "TikTok Shop lets shoppers discover and buy products without leaving TikTok. We help ecommerce brands set it up properly, connect it to their Shopify catalog and run it alongside their other sales channels.",
+"sections": [
+("What we do", """<ul><li><strong>Seller account setup</strong>: guiding you through TikTok Shop registration and the documents TikTok asks for in your country.</li>
+<li><strong>Shopify connection</strong>: linking your catalog so products, prices and inventory stay in step across channels.</li>
+<li><strong>Product listings</strong>: titles, descriptions, images, categories and variants written for TikTok shoppers.</li>
+<li><strong>Creative direction</strong>: briefs for short product videos and live shopping, since content is how products are found on TikTok.</li>
+<li><strong>Ads and promotion</strong>: TikTok ad campaigns that send people to your Shop or your store, with tracking in place first.</li>
+<li><strong>Ongoing management</strong>: listing updates, offers, order and performance review.</li></ul>"""),
+("Before you start", "<p>TikTok Shop is not open in every country, and each market has its own seller requirements, fees and product rules set by TikTok. We check what applies to your business first, so you know what is possible before you spend time or money. A fast, clear <a href=\"../shopify-store-design/\">Shopify store</a> also helps, because many TikTok visitors will still land on your site.</p>"),
+("How it works", """<ol><li><strong>Eligibility check.</strong> We confirm your country, product categories and TikTok's current seller requirements.</li>
+<li><strong>Setup.</strong> Seller account, Shopify connection, shipping and policy details.</li>
+<li><strong>Catalog.</strong> We prepare and publish your listings.</li>
+<li><strong>Content and ads.</strong> Creative briefs and campaigns, with tracking checked before spend.</li>
+<li><strong>Review.</strong> We report real numbers from TikTok and Shopify and adjust.</li></ol>"""),
+("Pricing", "<p>TikTok Shop work is quoted to your store, catalog size and goals. Ad spend is paid directly to TikTok and is not included. Send your store link through the <a href=\"../../contact.html\">contact page</a> and we will reply with a quote.</p>"),
+],
+"faqs": [
+("What is TikTok Shop?", "TikTok Shop is TikTok's built-in shopping feature, where sellers list products that people can buy inside the app through videos, live streams and a shop tab."),
+("Is TikTok Shop available in my country?", "Not everywhere. TikTok decides which countries and sellers can use it, and the rules change. We check the current requirements for your market before any work starts."),
+("Can you guarantee sales on TikTok Shop?", "No. Sales depend on your product, price, content, reviews and competition. We set up the channel properly and report real numbers, but nobody can promise a result."),
+("Do you manage TikTok ads too?", "Yes. We run TikTok ads as part of our Meta, Google and TikTok advertising service, and can connect them to your TikTok Shop."),
+],
+"related": ["tiktok-ads-for-shopify", "meta-ads-for-shopify-stores"],
+},
+{
 "slug": "etsy-seo-and-store-optimization",
 "nav": "Etsy SEO",
 "title": "Etsy SEO Services & Shop Optimization",
