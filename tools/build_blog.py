@@ -1,4 +1,4 @@
-import sys
+import html, sys
 #!/usr/bin/env python3
 """Builds the blog (blog/index.html + blog/<slug>/index.html), refreshes the shared header/menu/footer on every page,
 and rewrites sitemap.xml.   Run from the project root:   python3 tools/build_blog.py [--covers]
@@ -585,6 +585,38 @@ pg += f'''<body class="bl-page">
 ''' + TAIL % (p, p, p, p)
 W(os.path.join(ROOT, "approach.html"), pg)
 
+# case study pages: only entries with published=true in tools/case_studies.json are built (never invent content)
+import json as _json
+_cs = _json.load(open(os.path.join(ROOT, "tools", "case_studies.json"), encoding="utf-8"))["cases"]
+CASE_URLS = []
+def _esc(t): return html.escape(str(t))
+for c in _cs:
+    if not c.get("published"): continue
+    p = "../../"; url = f"{SITE}/case-studies/{c['slug']}/"
+    sec = ""
+    if c.get("problem"): sec += f"<h2>The problem</h2><p>{_esc(c['problem'])}</p>"
+    if c.get("changes"): sec += "<h2>What we did</h2><ul>" + "".join(f"<li>{_esc(x)}</li>" for x in c["changes"]) + "</ul>"
+    if c.get("result"): sec += f"<h2>Result</h2><p>{_esc(c['result'])}</p>"
+    if c.get("quote"): sec += f"<blockquote>\u201c{_esc(c['quote'])}\u201d</blockquote>"
+    facts = [("Niche", c.get("niche")), ("Country", c.get("country")), ("Our role", c.get("role")), ("Timeline", c.get("duration"))]
+    fl = "".join(f"<li><strong>{k}:</strong> {_esc(v)}</li>" for k, v in facts if v)
+    if c.get("store_url"): fl += f'<li><strong>Store:</strong> <a href="{_esc(c["store_url"])}" rel="noopener nofollow" target="_blank">{_esc(c["store_url"])}</a></li>'
+    svc = f' See our <a href="{p}services/{c["service_slug"]}/">service</a>.' if c.get("service_slug") else ""
+    body = f"<p>{_esc(c['summary'])}.</p><ul class='cs-facts'>{fl}</ul>{sec}<h2>Want similar work?</h2><p>Send us your store link and we will tell you what we would change first, with a fixed quote.{svc} <a href=\"{p}contact.html\">Get a free quote</a> or <a href=\"{p}projects.html\">see more projects</a>.</p>"
+    ld_ = ld({"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": url + "#page", "url": url, "name": f"{c['name']} Shopify case study", "isPartOf": {"@id": SITE + "/#website"}, "about": {"@id": SITE + "/#org"}},
+        {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Projects", "item": SITE + "/projects.html"}, {"@type": "ListItem", "position": 3, "name": c["name"], "item": url}]}]})
+    pg = head(f"{c['name']} Shopify Case Study | Moses Mastery", f"{c['summary']}. What Moses Mastery did on the {c['name']} Shopify project.", url, p, OG, "website", extra=ld_)
+    pg += f'''<body class="bl-page">
+  {header(p, "projects")}
+  <main id="main">
+    <section class="bl-hero"><p class="bl-kicker"><span></span>Case study</p><h1>{_esc(c['name'])}: Shopify case study</h1></section>
+    <section class="ar-wrap sv-wrap legal-wrap" style="padding-bottom:4rem"><div class="prose">{body}</div></section>
+  </main>
+  {footer(p)}
+''' + TAIL % (p, p, p, p)
+    os.makedirs(os.path.join(ROOT, "case-studies", c["slug"]), exist_ok=True)
+    W(os.path.join(ROOT, "case-studies", c["slug"], "index.html"), pg); CASE_URLS.append((f"/case-studies/{c['slug']}/", "0.7", "2026-12-22"))
+
 # legal pages (terms, refund, cookies) -- plain-language, kept consistent with privacy.html
 LEGAL_UPDATED = "8 November 2026"
 def legal_page(fname, title, kicker, h1, desc, body):
@@ -885,7 +917,7 @@ page += f'''<body class="bl-page">
 W(os.path.join(ROOT, "shopify-cost-calculator.html"), page)
 
 # ---------- 3. sitemap ----------
-urls = [("/", "1.0", "2026-10-28"), ("/services/", "0.9", "2026-10-28"), ("/projects.html", "0.8", "2026-10-27"), ("/contact.html", "0.7", "2026-10-27"), ("/about.html", "0.7", "2026-11-18"), ("/approach.html", "0.8", "2026-12-20"), ("/privacy.html", "0.2", "2026-10-28"), ("/terms.html", "0.2", "2026-11-08"), ("/refund-policy.html", "0.2", "2026-11-08"), ("/cookie-policy.html", "0.2", "2026-11-08"), ("/calculator.html", "0.7", "2026-10-29"), ("/audit.html", "0.8", "2026-12-08"), ("/shopify-cost-calculator.html", "0.8", "2026-12-08"), ("/blog/", "0.9", "2026-10-28")] + [(f'/services/{sv["slug"]}/', "0.9", "2026-10-28") for sv in SERVICES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-11-08") for sv in NICHES] + [(f'/blog/{a["slug"]}/', "0.8", UPDATED.get(a["slug"], a["date"])) for a in ARTICLES] + [("/de/" + (d["slug"] + "/" if d["slug"] else ""), "0.8", "2026-11-13") for d in DE_PAGES] + [("/de/leistungen/", "0.8", "2026-11-14"), ("/de/kontakt/", "0.7", "2026-11-14")]
+urls = CASE_URLS + [("/", "1.0", "2026-10-28"), ("/services/", "0.9", "2026-10-28"), ("/projects.html", "0.8", "2026-10-27"), ("/contact.html", "0.7", "2026-10-27"), ("/about.html", "0.7", "2026-11-18"), ("/approach.html", "0.8", "2026-12-20"), ("/privacy.html", "0.2", "2026-10-28"), ("/terms.html", "0.2", "2026-11-08"), ("/refund-policy.html", "0.2", "2026-11-08"), ("/cookie-policy.html", "0.2", "2026-11-08"), ("/calculator.html", "0.7", "2026-10-29"), ("/audit.html", "0.8", "2026-12-08"), ("/shopify-cost-calculator.html", "0.8", "2026-12-08"), ("/blog/", "0.9", "2026-10-28")] + [(f'/services/{sv["slug"]}/', "0.9", "2026-10-28") for sv in SERVICES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-11-08") for sv in NICHES] + [(f'/blog/{a["slug"]}/', "0.8", UPDATED.get(a["slug"], a["date"])) for a in ARTICLES] + [("/de/" + (d["slug"] + "/" if d["slug"] else ""), "0.8", "2026-11-13") for d in DE_PAGES] + [("/de/leistungen/", "0.8", "2026-11-14"), ("/de/kontakt/", "0.7", "2026-11-14")]
 # lastmod from real file history: last git commit date of the page, or today if it has uncommitted changes
 import subprocess, datetime
 subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'entity_pass.py')], cwd=ROOT)  # keep entity schema in every build

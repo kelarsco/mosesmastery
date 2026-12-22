@@ -1,0 +1,73 @@
+{
+ "_how_to": "Fill the fields with TRUE information only, then set published to true. Empty fields are not shown. result and quote must come from proof (screenshot or client message).",
+ "cases": [
+  {
+   "slug": "kayali",
+   "name": "Kayali",
+   "niche": "Premium fragrance",
+   "summary": "Store Design & Conversion Optimization for a Premium Fragrance Brand",
+   "published": false,
+   "country": "",
+   "role": "",
+   "areas": [],
+   "problem": "",
+   "changes": [],
+   "duration": "",
+   "result": "",
+   "quote": "",
+   "store_url": "",
+   "service_slug": ""
+  },
+  {
+   "slug": "craft-a-brew",
+   "name": "Craft a Brew",
+   "niche": "Home brewing kits",
+   "summary": "Store Design & Development for a Home Brewing Kit Brand",
+   "published": false,
+   "country": "",
+   "role": "",
+   "areas": [],
+   "problem": "",
+   "changes": [],
+   "duration": "",
+   "result": "",
+   "quote": "",
+   "store_url": "",
+   "service_slug": ""
+  },
+  {
+   "slug": "aunt-mars",
+   "name": "Aunt Mar's",
+   "niche": "Natural skincare",
+   "summary": "Store Design & Growth Optimization for a Natural Skincare Brand",
+   "published": false,
+   "country": "",
+   "role": "",
+   "areas": [],
+   "problem": "",
+   "changes": [],
+   "duration": "",
+   "result": "",
+   "quote": "",
+   "store_url": "",
+   "service_slug": ""
+  },
+  {
+   "slug": "fody-foods",
+   "name": "Fody Foods",
+   "niche": "Gut friendly specialty food",
+   "summary": "Store Design & Development for a Gut Friendly Specialty Food Brand",
+   "published": false,
+   "country": "",
+   "role": "",
+   "areas": [],
+   "problem": "",
+   "changes": [],
+   "duration": "",
+   "result": "",
+   "quote": "",
+   "store_url": "",
+   "service_slug": ""
+  }
+ ]
+}
