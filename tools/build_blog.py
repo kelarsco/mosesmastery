@@ -605,11 +605,12 @@ for c in _cs:
     body = f"<p>{_esc(c['summary'])}.</p><ul class='cs-facts'>{fl}</ul>{sec}<h2>Want similar work?</h2><p>Send us your store link and we will tell you what we would change first, with a fixed quote.{svc} <a href=\"{p}contact.html\">Get a free quote</a> or <a href=\"{p}projects.html\">see more projects</a>.</p>"
     ld_ = ld({"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": url + "#page", "url": url, "name": f"{c['name']} Shopify case study", "isPartOf": {"@id": SITE + "/#website"}, "about": {"@id": SITE + "/#org"}},
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Projects", "item": SITE + "/projects.html"}, {"@type": "ListItem", "position": 3, "name": c["name"], "item": url}]}]})
-    pg = head(f"{c['name']} Shopify Case Study | Moses Mastery", f"{c['summary']}. What Moses Mastery did on the {c['name']} Shopify project.", url, p, OG, "website", extra=ld_)
+    ttl = c.get("title") or f"{c['name']}: Shopify case study"
+    pg = head(f"{ttl} | Moses Mastery", f"{c['summary']}. What Moses Mastery changed and why.", url, p, OG, "website", extra=ld_)
     pg += f'''<body class="bl-page">
   {header(p, "projects")}
   <main id="main">
-    <section class="bl-hero"><p class="bl-kicker"><span></span>Case study</p><h1>{_esc(c['name'])}: Shopify case study</h1></section>
+    <section class="bl-hero"><p class="bl-kicker"><span></span>Case study</p><h1>{_esc(ttl)}</h1></section>
     <section class="ar-wrap sv-wrap legal-wrap" style="padding-bottom:4rem"><div class="prose">{body}</div></section>
   </main>
   {footer(p)}

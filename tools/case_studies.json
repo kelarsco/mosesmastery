@@ -68,6 +68,30 @@
    "quote": "",
    "store_url": "",
    "service_slug": ""
+  },
+  {
+   "slug": "australian-store-redesign",
+   "name": "Australian Shopify store",
+   "title": "Store redesign and social media management for an Australian Shopify store",
+   "niche": "",
+   "summary": "Store redesign, conversion rate optimization and social media management for an Australian Shopify store",
+   "country": "Australia",
+   "role": "Store design, conversion rate optimization and social media management",
+   "areas": [],
+   "problem": "The store looked unpolished and was not getting sales.",
+   "changes": [
+    "Changed the store's appearance and overall look",
+    "Moved the store to a premium theme",
+    "Added more products to the store",
+    "Worked on conversion rate optimization across the store",
+    "Managed the brand's social media"
+   ],
+   "duration": "",
+   "result": "",
+   "quote": "",
+   "store_url": "",
+   "service_slug": "shopify-store-design",
+   "published": true
   }
  ]
 }
