@@ -93,6 +93,66 @@
       "name": "Prettyplanstudio",
       "url": "https://prettyplanstudio.com/",
       "category": "beauty"
+    },
+    {
+      "slug": "kayownutrition",
+      "name": "Kayow Nutrition",
+      "url": "https://www.kayownutrition.com/",
+      "category": "wellness"
+    },
+    {
+      "slug": "munkpack",
+      "name": "Munk Pack",
+      "url": "https://munkpack.com/",
+      "category": "food"
+    },
+    {
+      "slug": "larkellenfarm",
+      "name": "Lark Ellen Farm",
+      "url": "https://www.larkellenfarm.com/",
+      "category": "food"
+    },
+    {
+      "slug": "katesrealfood",
+      "name": "Kate's Real Food",
+      "url": "https://katesrealfood.com/",
+      "category": "food"
+    },
+    {
+      "slug": "mavunoharvest",
+      "name": "Mavuno Harvest",
+      "url": "https://www.mavunoharvest.com/",
+      "category": "food"
+    },
+    {
+      "slug": "gimmyvitamins",
+      "name": "Gimmy",
+      "url": "https://gimmyvitamins.com/",
+      "category": "wellness"
+    },
+    {
+      "slug": "nutriburstvitamins",
+      "name": "Nutriburst",
+      "url": "https://nutriburstvitamins.com/",
+      "category": "wellness"
+    },
+    {
+      "slug": "vegums",
+      "name": "Vegums",
+      "url": "https://vegums.com/",
+      "category": "wellness"
+    },
+    {
+      "slug": "circurasupplements",
+      "name": "Circura Supplements",
+      "url": "https://circurasupplements.com/",
+      "category": "wellness"
+    },
+    {
+      "slug": "undogummies",
+      "name": "Undo Gummies",
+      "url": "https://www.undogummies.com/",
+      "category": "wellness"
     }
   ]
 }
