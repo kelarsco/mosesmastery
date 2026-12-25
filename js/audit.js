@@ -14,7 +14,7 @@
   /* ---------- data sources ---------- */
   // The report appears as soon as the fast server checks finish (target: under 15 s).
   // Google's slow speed test keeps running in the background and fills in its own areas when it is done.
-  var FIRST_MS = 15000, HARD_MS = 40000, PSI_MS = 90000, SRV_MS = 13000;
+  var FIRST_MS = 15000, HARD_MS = 40000, PSI_MS = 60000, SRV_MS = 13000;
   var lastErr = '';
   function mkCtl() { return ('AbortController' in window) ? new AbortController() : { signal: undefined, abort: function () {} }; }
   function psi(url, ctl, tries) {
@@ -175,8 +175,8 @@
   }
 
   function pendNote(p) {
-    if (p.state === 'pending') return p.where === 'psi' ? 'Google\'s speed test is still running. This fills in by itself.' : 'Still checking. This fills in by itself.';
-    return p.where === 'psi' ? 'Google\'s speed test did not finish this time. Scan again later to fill this in.' : 'Could not read this part of your store this time.';
+    if (p.state === 'pending') return p.where === 'psi' ? 'Google\'s speed test is still running. It usually takes 20 to 60 seconds, then this fills in by itself.' : 'Still waiting on the speed test. This fills in when it finishes.';
+    return p.where === 'psi' ? 'Google\'s speed test did not finish in time. Scan again in a minute to fill this in.' : 'Could not read this part of your store this time. Scan again to retry.';
   }
   function waLink(S) { return 'https://wa.me/15818095630?text=' + encodeURIComponent('Hi Moses, I just scanned ' + S.host + ' on your site (score ' + S.overall + '). Can you help us fix it?'); }
 
