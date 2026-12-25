@@ -3920,8 +3920,8 @@ body:not(.bl-page) .hd-sign:hover { color: var(--secondary); }
 .svc-links a{display:inline-block;padding:.6rem 1rem;border:1px solid #2f2f2f;border-radius:999px;color:#fff;text-decoration:none;font:500 .92rem/1.2 "Inter",sans-serif;background:#111;transition:border-color .25s,background .25s}
 .svc-links a:hover,.svc-links a:focus-visible{border-color:#ff6a00;background:#1a1a1a;outline:none}
 
-.cont-reach{margin:0 0 1.4rem;font:400 1rem/1.6 "Inter",sans-serif;color:#d9d9d9}
-.cont-reach a{color:#ff8a3d;text-decoration:underline;text-underline-offset:3px}
+.cont-reach{margin:2rem 0 0;padding-top:1.4rem;border-top:1px solid #e3e3e3;font:400 1rem/1.65 "Inter",sans-serif;color:#222}
+.cont-reach a{color:#c2410c;font-weight:600;text-decoration:underline;text-underline-offset:3px}
 
 .aud-mail{margin:1.4rem 0 0;display:grid;gap:.7rem;max-width:520px}
 .aud-mail label{font:600 .95rem/1.4 "Inter",sans-serif;color:#fff}
