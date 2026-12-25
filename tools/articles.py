@@ -14,11 +14,16 @@ ARTICLES = [
 <p>Most Shopify stores don&rsquo;t have a traffic problem first. They have a conversion problem. If a store sends 10,000 visitors a month and 1 in 100 buys, getting to 1.5 in 100 is worth the same as finding 5,000 more visitors, and it usually costs far less. Conversion rate optimization (CRO) is the work of finding why visitors leave and removing those reasons one at a time.</p>
 <p>This checklist is ordered by where shoppers typically drop off. Work through it from the top, measure after each change, and don&rsquo;t change five things at once or you won&rsquo;t know what worked.</p>
 
-<h2 id="measure">1. Start by measuring the funnel, not guessing</h2>
+<h2 id="measure">How do you find where a Shopify store loses buyers?</h2>
+<p><strong>Short answer:</strong> Compare each funnel step, from sessions to product views, add to cart, checkout and purchase, and look for the biggest drop.</p>
+<table><thead><tr><th>Where the drop is</th><th>What it often means</th><th>First thing to check</th></tr></thead><tbody><tr><td>Sessions to product views</td><td>Landing pages or navigation do not match what people want</td><td>Ad and search landing pages, menu labels</td></tr><tr><td>Product view to add to cart</td><td>The product page is not convincing</td><td>Price clarity, photos, delivery info, reviews</td></tr><tr><td>Add to cart to checkout</td><td>Surprise costs or a weak cart</td><td>Shipping costs shown early, cart layout</td></tr><tr><td>Checkout to purchase</td><td>Friction or lack of trust in payment</td><td>Payment methods, form length, errors</td></tr></tbody></table>
+
 <p>Before touching the design, open your Shopify analytics and look at the steps: sessions, product page views, add to cart, reached checkout, completed. The step with the biggest drop tells you where to work. A weak add-to-cart rate points to product pages and traffic quality. A weak checkout completion rate points to shipping costs, payment options and trust.</p>
 <p>Add a session recording or heatmap tool for a few weeks. Watching real visitors tap the wrong thing, scroll past the buy button or abandon on a confusing variant picker is more useful than any best-practice list.</p>
 
-<h2 id="speed">2. Fix mobile speed first</h2>
+<h2 id="speed">Why does mobile speed matter for conversion?</h2>
+<p><strong>Short answer:</strong> Most store traffic arrives on phones, and slow pages lose visitors before they see a single product.</p>
+
 <p>Most store traffic arrives on phones, and slow pages lose visitors before they see a single product. Compress hero images, serve modern formats, lazy-load anything below the fold, and remove apps that load scripts you no longer use. Google&rsquo;s Core Web Vitals (LCP, INP and CLS) give you three concrete numbers to improve, and PageSpeed Insights shows the exact elements dragging them down.</p>
 
 <h2 id="hero">3. Make the first screen answer three questions</h2>
@@ -36,7 +41,9 @@ ARTICLES = [
 <h2 id="proof">7. Place social proof where doubt appears</h2>
 <p>Real reviews belong close to the price and add-to-cart button, not buried in the footer. Show photo reviews when you have them, and answer negative reviews publicly and politely. Never fabricate reviews or testimonials. They are easy to spot, they can break advertising and consumer-protection rules in many countries, and they cost you trust when found out.</p>
 
-<h2 id="policies">8. Make shipping and returns impossible to miss</h2>
+<h2 id="policies">How should a store show shipping and returns?</h2>
+<p><strong>Short answer:</strong> Put delivery costs, delivery times and the returns rule where shoppers decide, on product pages and in the cart, not only in the footer.</p>
+
 <p>Unexpected shipping costs are one of the most common reasons carts are abandoned. State shipping costs and delivery times early, on the product page and in the cart. If you offer free shipping over a threshold, show progress toward it. Put your return policy in plain language near the buy button.</p>
 
 <h2 id="cart">9. Tighten the cart</h2>
@@ -45,10 +52,14 @@ ARTICLES = [
 <h2 id="checkout">10. Reduce friction at checkout</h2>
 <p>Enable the payment methods your customers actually use, including wallets such as Shop Pay, Apple Pay and Google Pay where available. Ask only for what you need. Show trust signals such as secure payment and your contact details. Check that discount code fields and shipping options work correctly on mobile.</p>
 
-<h2 id="email">11. Recover the shoppers who leave</h2>
+<h2 id="email">How do you win back shoppers who abandon their cart?</h2>
+<p><strong>Short answer:</strong> Send a short abandoned cart and abandoned checkout email sequence that reminds, answers an objection and makes it easy to return.</p>
+
 <p>Set up abandoned cart and abandoned checkout emails (and SMS where you have consent). A short sequence that reminds, answers an objection and then offers help works better than one aggressive discount. Also add a browse-abandonment flow and a post-purchase flow that asks for reviews and suggests complementary products.</p>
 
-<h2 id="test">12. Test one change at a time</h2>
+<h2 id="test">How do you test conversion changes properly?</h2>
+<p><strong>Short answer:</strong> Change one thing at a time and give it enough time and traffic to read the result.</p>
+
 <p>Run A/B tests only when you have enough traffic to reach a reliable result. With smaller stores, make one change, give it a few weeks, and compare against the previous period while accounting for seasonality and ad spend changes. Keep a simple log of what you changed, when, and what happened.</p>
 
 <h2 id="faq">Common questions</h2>
@@ -70,25 +81,36 @@ ARTICLES = [
 "body": """
 <p>Search is one of the few traffic sources you don&rsquo;t pay for on every click. When a Shopify store ranks for the terms its buyers search, it keeps sending visitors long after an ad campaign ends. Shopify handles a lot of the technical basics for you, but ranking still depends on the decisions you make about structure, content and speed.</p>
 
-<h2 id="foundations">What Shopify already does for you</h2>
+<h2 id="foundations">What does Shopify already do for SEO?</h2>
+<p><strong>Short answer:</strong> Shopify automatically creates a sitemap, adds canonical tags and generates a robots file, so your job is the content and structure on top.</p>
+
 <p>Shopify automatically generates a sitemap, adds canonical tags to reduce duplicate-content problems, creates a robots file, and serves your store over HTTPS. That means your effort should go into the parts it can&rsquo;t do for you: choosing what to target, writing pages worth ranking, and keeping the store fast.</p>
 
-<h2 id="keywords">1. Do keyword research by intent</h2>
+<h2 id="keywords">How do you do keyword research for a Shopify store?</h2>
+<p><strong>Short answer:</strong> Start with the words buyers type when they are ready to buy, then group them by intent: buying, comparing and learning.</p>
+
 <p>List what your customers type when they are ready to buy, comparing options, or just learning. Transactional searches (&ldquo;waterproof dog bed large&rdquo;) fit collection and product pages. Informational searches (&ldquo;how to wash a dog bed&rdquo;) fit blog articles. Use a keyword tool or Google Search Console to see what you already appear for, then look at what the top results are and what format they use before deciding how to compete.</p>
 
-<h2 id="structure">2. Build a clear site structure</h2>
+<h2 id="structure">How should a Shopify store be structured for SEO?</h2>
+<p><strong>Short answer:</strong> Give every page type one job and keep important pages within a few clicks of the homepage.</p>
+<table><thead><tr><th>Page type</th><th>Search intent it should serve</th><th>What to put in the title</th></tr></thead><tbody><tr><td>Homepage</td><td>Brand and main category</td><td>Brand name plus what you sell</td></tr><tr><td>Collection page</td><td>Category searches, for example &ldquo;women&rsquo;s running shoes&rdquo;</td><td>The category and a clear qualifier</td></tr><tr><td>Product page</td><td>Specific product searches</td><td>Product name, key attribute and brand</td></tr><tr><td>Blog guide</td><td>Questions and comparisons</td><td>The question or topic in plain words</td></tr></tbody></table>
+
 <p>Keep your important pages within a few clicks of the homepage. A simple structure works best: homepage, main collections, sub-collections where useful, then products. Collections are usually your best ranking pages for broad commercial terms, so give each one its own targeted keyword and don&rsquo;t let two collections compete for the same phrase.</p>
 
 <h2 id="collections">3. Optimize collection pages</h2>
 <p>Many stores leave collection pages as a bare grid of products. Add a short, helpful introduction above or below the grid that explains who the collection is for and how to choose. Write a unique title tag and meta description, use one clear H1, and link to related collections and guides.</p>
 
-<h2 id="products">4. Optimize product pages</h2>
+<h2 id="products">How do you optimize a Shopify product page for SEO?</h2>
+<p><strong>Short answer:</strong> Write an original description, put the main keyword in the title and opening lines, and use clear images with descriptive alt text.</p>
+
 <p>Write original product descriptions instead of copying the manufacturer&rsquo;s text, which other stores use too. Put the main keyword naturally in the title, description and image alt text. Use descriptive file names for images. Add the details shoppers want (materials, sizing, compatibility) and an FAQ for common questions. Keep URLs short and readable.</p>
 
 <h2 id="meta">5. Write titles and descriptions for humans</h2>
 <p>Your title tag should include the main keyword and read clearly in a results list. Meta descriptions don&rsquo;t directly affect rankings, but a clear description that matches the page can improve how many people click. Avoid repeating the same title across many pages, and review the pages Search Console shows with many impressions but few clicks.</p>
 
-<h2 id="speed">6. Keep the store fast</h2>
+<h2 id="speed">How fast does a Shopify store need to be for SEO?</h2>
+<p><strong>Short answer:</strong> Fast enough to load without delay on a phone, because Google treats page experience, including Core Web Vitals, as part of how it evaluates pages.</p>
+
 <p>Page experience, including Core Web Vitals, is part of how Google evaluates pages. Compress images, limit the number of apps, avoid heavy sliders and autoplay video above the fold, and test on a real phone. A faster store helps both rankings and conversion.</p>
 
 <h2 id="content">7. Publish content that answers real questions</h2>
@@ -97,13 +119,17 @@ ARTICLES = [
 <h2 id="structured-data">8. Use structured data</h2>
 <p>Structured data helps search engines understand your pages and can make them eligible for rich results, such as price and availability on products or star ratings from genuine reviews. Most Shopify themes include basic product markup. Check it with Google&rsquo;s Rich Results Test, and make sure any review markup reflects real reviews on the page.</p>
 
-<h2 id="merchant">9. Connect Google Merchant Center</h2>
+<h2 id="merchant">Does Google Merchant Center help Shopify SEO?</h2>
+<p><strong>Short answer:</strong> It does not change your organic rankings directly, but it makes your products eligible for Shopping results and free listings.</p>
+
 <p>Submitting your products to Google Merchant Center can make them eligible to appear in Shopping results and free listings. Accurate titles, images, prices and stock information are important, and mismatches between your feed and your site can get products disapproved.</p>
 
 <h2 id="links">10. Earn links the honest way</h2>
 <p>Links from relevant, trusted sites still matter. Good sources include suppliers and partners, local or industry directories, press and creators who have used your product, and content others want to reference. Avoid buying link packages, which can do more harm than good.</p>
 
-<h2 id="measure">11. Track what&rsquo;s working</h2>
+<h2 id="measure">How do you track Shopify SEO results?</h2>
+<p><strong>Short answer:</strong> Use Google Search Console to see which queries and pages gain impressions and clicks, and check indexing errors regularly.</p>
+
 <p>Set up Google Search Console and submit your sitemap. Watch which queries and pages grow, fix any indexing errors, and improve pages that sit just off the first page. SEO compounds slowly, so judge progress over months, not days.</p>
 
 <h2 id="faq">Common questions</h2>

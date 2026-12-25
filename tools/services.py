@@ -232,3 +232,12 @@ SERVICES = [
 "related": ["etsy-seo-titles-and-tags", "shopify-seo-guide", "shopify-store-audit-checklist"],
 },
 ]
+
+
+# long form money page content overrides (tools/money_pages.py)
+try:
+    from money_pages import MONEY as _MONEY
+except ImportError:
+    from tools.money_pages import MONEY as _MONEY
+for _s in SERVICES:
+    _s.update(_MONEY.get(_s["slug"], {}))

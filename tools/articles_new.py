@@ -14,7 +14,11 @@ NEW = [
 <h2 id="read">1. Read the reason Google gives you</h2>
 <p>Open your Merchant Center account and look at the notification and the Diagnostics or &ldquo;Needs attention&rdquo; area. Google names the issue, for example a policy violation, a missing detail on your website or a problem with your products. Every fix below depends on that message, so write it down before you change anything. Fixing a different problem than the one Google flagged is the most common reason a review fails.</p>
 
-<h2 id="causes">2. The most common causes</h2>
+<h2 id="causes">Why does Google suspend Merchant Center accounts?</h2>
+<p><strong>Short answer:</strong> Most suspensions come from a policy problem named in Google&rsquo;s email, often Misrepresentation or Website needs improvement, caused by unclear business information or data that does not match the store.</p>
+<table><thead><tr><th>Cause</th><th>What Google wants to see</th><th>Where to fix it on Shopify</th></tr></thead><tbody><tr><td>Missing contact information</td><td>A real email, phone number and business address</td><td>Footer and contact page, plus Merchant Center business info</td></tr><tr><td>Missing return and refund policy</td><td>A clear policy, or a clear statement that returns are not accepted</td><td>Shopify Settings, Policies</td></tr><tr><td>Missing shipping information</td><td>Costs, delivery times and regions</td><td>Shipping policy page and shipping settings</td></tr><tr><td>Feed and page mismatch</td><td>The same price, availability and shipping in both places</td><td>Product data and the Google &amp; YouTube channel</td></tr></tbody></table>
+<p>Sources: Google Merchant Center Help on the <a href="https://support.google.com/merchants/answer/6150127" target="_blank" rel="noopener noreferrer">Misrepresentation policy</a> and on <a href="https://support.google.com/merchants/answer/13693195" target="_blank" rel="noopener noreferrer">fixing policy warnings and issues</a>.</p>
+
 <ul>
 <li><strong>Missing or unclear business information.</strong> Shoppers and Google need to be able to see who you are: a real contact email or phone number, a business name and an easy way to reach you.</li>
 <li><strong>Missing or vague policies.</strong> A clear return and refund policy, shipping information and terms should be easy to find in your footer and written in plain words.</li>
@@ -24,13 +28,19 @@ NEW = [
 <li><strong>Restricted or prohibited products.</strong> Some categories are limited or not allowed in Shopping. Check Google&rsquo;s current policy list for your products.</li>
 </ul>
 
-<h2 id="fix">3. Fix the store and the feed at the source</h2>
+<h2 id="fix">How do you fix a Merchant Center suspension?</h2>
+<p><strong>Short answer:</strong> Update the website first, because that is what Google crawls, then correct the feed so the two match.</p>
+
 <p>Update the website first, because that is what Google crawls. Add or clarify contact details, policies and shipping information. Make sure every product page shows the same price and availability as your feed. Then fix the feed: titles, descriptions, images and identifiers. If you use Shopify&rsquo;s Google &amp; YouTube channel, confirm the products are syncing and review any warnings listed there.</p>
 
-<h2 id="review">4. Request a review, once</h2>
+<h2 id="review">How do you request a Merchant Center review?</h2>
+<p><strong>Short answer:</strong> Fix the issues first, then request the review once in Merchant Center and describe briefly what you changed.</p>
+
 <p>When the fixes are live, request a review in Merchant Center and explain briefly what you changed. Don&rsquo;t submit repeated requests while one is pending, and don&rsquo;t open a new account to get around a suspension, since that can lead to further problems. Google makes the final decision and the timing varies, so no one can promise a result or a deadline.</p>
 
-<h2 id="prevent">5. Prevent it happening again</h2>
+<h2 id="prevent">How do you stop it happening again?</h2>
+<p><strong>Short answer:</strong> Check the Diagnostics tab weekly, especially after price changes, sales or theme updates.</p>
+
 <ul>
 <li>Check the Diagnostics tab weekly, especially after price changes, sales or theme updates.</li>
 <li>Keep policies, contact details and shipping information current.</li>
@@ -180,7 +190,9 @@ NEW = [
 <li><strong>Payment fees.</strong> A percentage per order from your payment provider.</li>
 </ul>
 
-<h2 id="design">2. What drives the design and setup price</h2>
+<h2 id="design">What makes a Shopify store design cost more?</h2>
+<p><strong>Short answer:</strong> More products, more customization, more features and more migration work all raise the price.</p>
+
 <ul>
 <li><strong>Number of products and collections.</strong> Uploading, organizing and writing for a catalogue takes time.</li>
 <li><strong>Customization.</strong> Light theme styling is far less work than a custom layout or unique features.</li>
@@ -190,13 +202,18 @@ NEW = [
 <li><strong>SEO and tracking.</strong> Proper analytics, structured data and redirects are easy to forget and costly to skip.</li>
 </ul>
 
-<h2 id="who">3. Template, freelancer, agency or DIY</h2>
+<h2 id="who">Should you use a template, a freelancer, an agency or DIY?</h2>
+<p><strong>Short answer:</strong> DIY costs the least money and the most time, a freelancer or small studio usually balances price and quality, and an agency suits large or complex projects.</p>
+<table><thead><tr><th>Option</th><th>Money</th><th>Your time</th><th>Best for</th></tr></thead><tbody><tr><td>DIY with a theme</td><td>Lowest</td><td>Highest</td><td>Small catalogues and tight budgets</td></tr><tr><td>Freelancer or small studio</td><td>Low to medium</td><td>Medium</td><td>Clear, defined jobs</td></tr><tr><td>Agency</td><td>Higher</td><td>Lower</td><td>Large, complex or multi service projects</td></tr></tbody></table>
+
 <p><strong>DIY with a theme</strong> costs the least in money and the most in time. <strong>A freelancer or small studio</strong> usually offers a good balance of quality, communication and price. <strong>A larger agency</strong> suits complex projects and bigger budgets, but you pay for their overheads. If you&rsquo;re deciding between the last two, read the guide on <a href="../shopify-redesign-or-optimize/">redesigning versus optimizing</a> before you spend.</p>
 
 <h2 id="ours">4. What we charge</h2>
 <p>For transparency, our store launch packages are one-time projects starting at <strong>$500 (Starter), $950 (Growth) and $1,500 (Premium)</strong>. They are starting points, and the final fixed quote depends on products, pages and features. Monthly growth plans for marketing start at $2,000, and ad spend is paid directly to the ad platforms. Prices are in US dollars. See <a href="../../services/shopify-store-design/">Shopify store design</a> for what is included.</p>
 
-<h2 id="compare">5. How to compare quotes</h2>
+<h2 id="compare">How do you compare Shopify design quotes?</h2>
+<p><strong>Short answer:</strong> Compare the written scope, what is excluded and the number of revisions, not only the total.</p>
+
 <ol>
 <li>Ask for the scope in writing: pages, products, features and revisions.</li>
 <li>Ask what is not included, such as photography, copywriting, apps and migration.</li>
@@ -206,7 +223,9 @@ NEW = [
 <li>Be wary of very low quotes that skip the basics, and of anyone promising specific sales results.</li>
 </ol>
 
-<h2 id="ongoing">6. Ongoing costs to plan for</h2>
+<h2 id="ongoing">What does a Shopify store cost after launch?</h2>
+<p><strong>Short answer:</strong> Budget for the Shopify plan, apps, ads if you use them, content and occasional improvements.</p>
+
 <p>A launch is the start. Budget for the Shopify plan, apps, ads if you use them, content and occasional improvements. A store that is measured and improved earns more than one that is built once and left alone, so see our <a href="../shopify-store-audit-checklist/">store audit checklist</a> for what to check after launch.</p>
 
 <h2 id="help">Want a fixed quote?</h2>
@@ -246,7 +265,9 @@ NEW = [
 <p><strong>AEO (Answer Engine Optimization) is writing your content so that it can be used as the direct answer to a specific question, in featured snippets, voice assistants and AI answer boxes.</strong></p>
 <p>It works through question-style headings, a short direct answer straight after each heading, and FAQ sections. Success looks like your sentence being the answer shown, instead of one blue link among many. This page is written that way on purpose: each heading asks the question and the first line answers it.</p>
 
-<h2 id="difference">4. How do they differ?</h2>
+<h2 id="difference">What is the difference between SEO, GEO and AEO?</h2>
+<p><strong>Short answer:</strong> SEO earns rankings in search results, GEO earns mentions in AI answers and AEO earns the direct answer to a specific question.</p>
+
 <table>
 <thead><tr><th></th><th>SEO</th><th>GEO</th><th>AEO</th></tr></thead>
 <tbody>
@@ -257,7 +278,9 @@ NEW = [
 </table>
 <p>The newer two are less proven than SEO. The tools change often and there is no settled playbook, so be wary of anyone who sells guaranteed results.</p>
 
-<h2 id="first">5. Which should a Shopify store focus on first?</h2>
+<h2 id="first">Which should a Shopify store focus on first?</h2>
+<p><strong>Short answer:</strong> SEO fundamentals, because GEO and AEO build on them.</p>
+
 <p><strong>Start with SEO fundamentals, because GEO and AEO build on them.</strong> A store that is slow, unclear or missing basic information will struggle in all three. A sensible order:</p>
 <ul>
 <li><strong>Fix the basics.</strong> Page speed, mobile layout, clear titles and descriptions, and working policies. A free <a href="../../audit.html">store scan</a> shows where you stand.</li>
@@ -440,7 +463,10 @@ NEW = [
 "body": """
 <p>Hire a freelancer or a small studio when the job is clear and limited, such as fixing product pages, speeding up a theme or setting up Merchant Center. Hire a larger agency when you need several skills at once, a team that covers holidays and sick days, and formal project management. Neither is better. The right choice depends on your scope, budget and how much risk you can carry.</p>
 
-<h2 id="difference">1. What is the real difference?</h2>
+<h2 id="difference">What is the difference between a Shopify agency and a freelancer?</h2>
+<p><strong>Short answer:</strong> A freelancer is one person who does the work, while an agency is a team that splits design, development and marketing between specialists.</p>
+<table><thead><tr><th></th><th>Freelancer</th><th>Small studio</th><th>Larger agency</th></tr></thead><tbody><tr><td>Who does the work</td><td>One person</td><td>A small team</td><td>Specialists in different roles</td></tr><tr><td>Typical price</td><td>Often lower</td><td>Medium</td><td>Often higher</td></tr><tr><td>Best for</td><td>Clear, defined jobs</td><td>Design plus some marketing</td><td>Complex projects and ongoing growth</td></tr><tr><td>Watch out for</td><td>Availability and single point of failure</td><td>Scope creep</td><td>Account managers instead of makers</td></tr></tbody></table>
+
 <ul>
 <li><strong>Freelancer or solo specialist.</strong> One person does the work. You usually talk to the person who builds. Prices are often lower, but availability depends on one person.</li>
 <li><strong>Small studio.</strong> A few people, often with a lead you speak to directly. A good middle option for focused projects.</li>
@@ -461,7 +487,9 @@ NEW = [
 <li>You need a team that keeps working if one person is unavailable.</li>
 </ul>
 
-<h2 id="ask">4. What should you ask before you pay anyone?</h2>
+<h2 id="ask">What should you ask before hiring a Shopify expert?</h2>
+<p><strong>Short answer:</strong> Ask who will actually do the work, to see stores they worked on, what is in writing and what is not included.</p>
+
 <ol>
 <li><strong>Who will actually do the work?</strong> The person you meet should not be replaced after you sign.</li>
 <li><strong>Can I see stores you worked on?</strong> Visit them yourself. Be wary of screenshots with no live store.</li>
@@ -471,7 +499,9 @@ NEW = [
 <li><strong>How do you report progress?</strong> Ask what you will see and how often.</li>
 </ol>
 
-<h2 id="warning">5. What are the warning signs?</h2>
+<h2 id="warning">What are the warning signs when hiring a Shopify agency?</h2>
+<p><strong>Short answer:</strong> A guaranteed sales increase or ranking, no verifiable examples and no written scope are the main ones.</p>
+
 <ul>
 <li>A guaranteed sales increase or a guaranteed ranking. No one can promise either.</li>
 <li>No live examples, or examples you cannot verify.</li>

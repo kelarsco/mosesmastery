@@ -193,6 +193,7 @@ def decorate(body):
     return body
 
 UPDATED = {a["slug"]: "2026-12-08" for a in ARTICLES if a["date"] < "2026-12-07"}
+UPDATED.update({s: "2026-12-25" for s in ("shopify-seo-guide","shopify-conversion-rate-optimization-checklist","shopify-store-design-cost","google-merchant-center-suspended","seo-geo-aeo-explained","shopify-agency-or-freelancer")})
 _T = {a["slug"]: a["title"] for a in ARTICLES}
 _SV = {"cro": ("shopify-conversion-rate-optimization", "Shopify conversion rate optimization"), "design": ("shopify-store-design", "Shopify store design"), "seo": ("shopify-seo", "Shopify SEO"),
        "gmc": ("google-merchant-center-optimization", "Google Merchant Center optimization"), "meta": ("meta-ads-for-shopify", "Meta ads for Shopify"), "etsy": ("etsy-seo-and-store-optimization", "Etsy SEO and store optimization"), "ai": ("ai-automation-for-shopify", "AI automation for Shopify")}
@@ -631,6 +632,19 @@ PRICING_BODY = """<h2 id="store">Store launch packages (one time)</h2>
 <h2 id="next">Next step</h2>
 <p><a href="../audit.html">Run the free scan</a>, <a href="https://calendly.com/onwenmoses/30min" target="_blank" rel="noopener noreferrer" data-cta="Pricing: Calendly">book a free strategy call</a>, or <a href="https://wa.me/15818095630?text=PRICING" target="_blank" rel="noopener noreferrer" data-cta="Pricing: WhatsApp">message us on WhatsApp</a>. You can also <a href="../contact.html">request a quote</a>.</p>
 """
+def _stack(h):
+    def one(m):
+        t = m.group(0)
+        heads = re.findall(r"<th>(.*?)</th>", t)
+        body = t.split("<tbody>")[1]
+        rows = re.findall(r"<tr>(.*?)</tr>", body, re.S)
+        out = ""
+        for r in rows:
+            cells = re.findall(r"<td>(.*?)</td>", r, re.S)
+            out += "<tr>" + "".join(f'<td data-label="{heads[i]}">{c}</td>' for i, c in enumerate(cells)) + "</tr>"
+        return '<table class="stack"><thead><tr>' + "".join(f"<th>{x}</th>" for x in heads) + "</tr></thead><tbody>" + out + "</tbody></table>"
+    return re.sub(r"<table>.*?</table>", one, h, flags=re.S)
+PRICING_BODY = _stack(PRICING_BODY)
 p = "../"; url = SITE + "/pricing/"
 _pr_ld = ld({"@context": "https://schema.org", "@graph": [
     {"@type": "WebPage", "@id": url + "#page", "url": url, "name": "Shopify Agency Pricing: Fixed Quotes | Moses Mastery", "isPartOf": {"@id": SITE + "/#website"}, "about": {"@id": SITE + "/#org"}},
