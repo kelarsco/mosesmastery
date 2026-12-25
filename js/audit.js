@@ -15,7 +15,7 @@
   // The report appears as soon as the fast server checks finish (target: under 15 s).
   // Google's slow speed test keeps running in the background and fills in its own areas when it is done.
   var FIRST_MS = 15000, HARD_MS = 40000, PSI_MS = 60000, SRV_MS = 13000;
-  var lastErr = '';
+  var lastErr = '', lastSrv = '';
   function mkCtl() { return ('AbortController' in window) ? new AbortController() : { signal: undefined, abort: function () {} }; }
   function psi(url, ctl, tries) {
     tries = tries || 0;
@@ -316,7 +316,7 @@
     if (code === 'bad_url') return 'That does not look like a public store link. Try yourstore.com';
     if (code === 'timeout') return 'That store took too long to answer, so the scan stopped. Please try again, or message us on WhatsApp and we will run it for you.';
     var quota = /quota|429|rate|limit/i.test(lastErr);
-    return (quota ? 'The free Google speed test is busy right now. ' : 'The scan could not read that store this time. ') + 'Please try again in a minute, or message us on WhatsApp and we will run it for you.' + (lastErr ? ' (Details: ' + lastErr + ')' : '');
+    return (quota ? 'The free Google speed test is busy right now. ' : 'The scan could not read that store this time. ') + 'Please try again in a minute, or message us on WhatsApp and we will run it for you.' + ((lastErr || lastSrv) ? ' (Details: ' + (lastSrv ? 'store check ' + lastSrv + '; ' : '') + (lastErr || '') + ')' : '');
   }
 
   f.addEventListener('submit', function (e) {
@@ -355,7 +355,7 @@
 
     server(url).then(function (j) {
       if (S.dead) return;
-      if (j.ok) { S.srv = j; S.ss = 'ok'; } else { S.ss = 'failed'; S.err = j.error || ''; if (S.err === 'password' || S.err === 'bad_url') return fail(S.err); }
+      if (j.ok) { S.srv = j; S.ss = 'ok'; } else { S.ss = 'failed'; S.err = j.error || ''; lastSrv = S.err; if (S.err === 'password' || S.err === 'bad_url') return fail(S.err); }
       step();
     });
     psi(url, ctl).then(function (lr) { S.psi = lr; S.ps = 'ok'; }, function () { S.ps = 'failed'; }).then(function () {
