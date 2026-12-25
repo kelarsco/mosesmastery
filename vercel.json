@@ -48,5 +48,10 @@
       "destination": "https://www.mosesmastery.com/:path*",
       "permanent": true
     }
-  ]
+  ],
+  "functions": {
+    "api/scan.js": {
+      "maxDuration": 15
+    }
+  }
 }

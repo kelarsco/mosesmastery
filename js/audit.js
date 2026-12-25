@@ -28,14 +28,20 @@
     }); }, function (e) { lastErr = 'network: ' + (e && e.message || 'blocked'); throw e; });
   }
   // always resolves: {ok:true, ...checks} or {ok:false, error:code}
-  function server(url) {
-    if (!C.supabaseUrl) return Promise.resolve({ ok: false, error: 'noserver' });
+  function post(endpoint, headers, url) {
     var ctl = mkCtl(), t = setTimeout(function () { ctl.abort(); }, SRV_MS);
-    return fetch(C.supabaseUrl.replace(/\/$/, '') + '/functions/v1/scan', { method: 'POST', signal: ctl.signal, headers: { 'Content-Type': 'application/json', apikey: C.supabaseAnonKey || '', Authorization: 'Bearer ' + (C.supabaseAnonKey || '') }, body: JSON.stringify({ url: url }) })
+    return fetch(endpoint, { method: 'POST', signal: ctl.signal, headers: headers, body: JSON.stringify({ url: url }) })
       .then(function (r) { return r.json().catch(function () { return null; }); })
       .then(function (j) { return j && j.ok === true ? j : { ok: false, error: (j && j.error) || 'http' }; })
       .catch(function () { return { ok: false, error: 'network' }; })
       .then(function (v) { clearTimeout(t); return v; });
+  }
+  // same-site function first (deploys with the site), then the Supabase function if that is not available
+  function server(url) {
+    return post('/api/scan', { 'Content-Type': 'application/json' }, url).then(function (j) {
+      if (j.ok || ['password', 'bad_url', 'unreachable'].indexOf(j.error) > -1 || !C.supabaseUrl) return j;
+      return post(C.supabaseUrl.replace(/\/$/, '') + '/functions/v1/scan', { 'Content-Type': 'application/json', apikey: C.supabaseAnonKey || '', Authorization: 'Bearer ' + (C.supabaseAnonKey || '') }, url);
+    });
   }
 
   /* ---------- scoring ---------- */
