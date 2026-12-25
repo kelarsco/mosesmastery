@@ -91,7 +91,20 @@
         headers: { apikey: C.supabaseAnonKey, 'Content-Type': 'application/json', Prefer: 'return=minimal' }, body: JSON.stringify(body) }).catch(function () {});
     } catch (_) {}
   }
-  window.mmTrack = send;
+  /* mirror key events to GA4 and Clarity when those are installed on the page (safe no-ops otherwise) */
+  function mirror(n, p) {
+    try { if (typeof window.gtag === 'function') window.gtag('event', n, p || {}); } catch (_) {}
+    try { if (typeof window.clarity === 'function') window.clarity('event', n); } catch (_) {}
+  }
+  window.mmTrack = function (n, p) {
+    send(n, p);
+    var x = null;
+    if (n === 'form_submit' && p && p.form === 'audit') x = 'scan_start';
+    else if (n === 'form_submit' && p && p.form === 'contact') x = 'contact_submit';
+    else if (n === 'audit_scan' && p && p.ok) x = 'scan_complete';
+    if (x) send(x, p);
+    mirror(x || n, p);
+  };
   send('page_view');
 
   // clicks on calls-to-action and outbound social/contact links
@@ -101,7 +114,7 @@
     var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
     var h = a.getAttribute('href') || '', lab = a.getAttribute('data-track') || (a.textContent || '').trim().slice(0, 60);
     var cta = a.getAttribute('data-cta'); if (cta) send('cta_click', { label: cta, href: h.slice(0, 200) });
-    for (var i = 0; i < KEYS.length; i++) if (h.indexOf(KEYS[i][0]) !== -1) { send(KEYS[i][1], { label: lab, href: h.slice(0, 200) }); return; }
+    for (var i = 0; i < KEYS.length; i++) if (h.indexOf(KEYS[i][0]) !== -1) { send(KEYS[i][1], { label: lab, href: h.slice(0, 200) }); if (KEYS[i][1] === 'book_call') { send('calendly_click', { label: lab, href: h.slice(0, 200) }); mirror('calendly_click'); } else if (KEYS[i][1] === 'whatsapp_click') mirror('whatsapp_click'); return; }
     if (a.classList.contains('bg-tile') || a.classList.contains('pj-store')) send('store_click', { label: lab, href: h.slice(0, 200) });
   }, true);
 

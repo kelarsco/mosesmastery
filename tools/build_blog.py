@@ -313,7 +313,8 @@ for sv in SERVICES + NICHES:
         <h2 id="more">Other services</h2><ul>{others}</ul>
       </div></div>
       <section class="ar-cta"><h2>Ready to <em>get started</em>?</h2><p>Send your store link and goals. You will get a clear reply with where we would start and a fixed quote.</p>
-        <div><a class="bl-btn" href="{p}contact.html">Request a quote <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a> <a class="bl-btn bl-btn-ghost" href="https://calendly.com/onwenmoses/30min" onclick="Calendly.initPopupWidget({{url: 'https://calendly.com/onwenmoses/30min?hide_gdpr_banner=1&primary_color=f7cb1a'}});return false;">Book a call</a></div></section>
+        <div><a class="bl-btn" href="{p}contact.html">Request a quote <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a> <a class="bl-btn bl-btn-ghost" href="https://calendly.com/onwenmoses/30min" onclick="Calendly.initPopupWidget({{url: 'https://calendly.com/onwenmoses/30min?hide_gdpr_banner=1&primary_color=f7cb1a'}});return false;">Book a call</a> <a class="bl-btn bl-btn-ghost" href="{p}audit.html" data-cta="Service: Free scan">Free store scan</a> <a class="bl-btn bl-btn-ghost" href="https://wa.me/15818095630?text=Hi%20Moses%2C%20I%20am%20interested%20in%20{esc(sv['nav']).replace('&amp;','and')}" target="_blank" rel="noopener noreferrer" data-cta="Service: WhatsApp">WhatsApp</a></div>
+        <p class="ar-cta-fine">See <a href="{p}pricing/">pricing and what affects your quote</a>. No guaranteed sales or rankings.</p></section>
     </article>
     <section class="bl-related" aria-label="Related guides"><h2>Related guides</h2><div class="bl-grid bl-grid-3">{relh}</div></section>
   </main>
@@ -585,6 +586,73 @@ pg += f'''<body class="bl-page">
   {footer(p)}
 ''' + TAIL % (p, p, p, p)
 W(os.path.join(ROOT, "approach.html"), pg)
+
+# ---------- pricing page (/pricing/) ----------
+PRICING_FAQS = [
+ ("How much does a Shopify designer charge?", "Our one time store packages start at $500 (Starter), $950 (Growth) and $1,500 (Premium). The final figure depends on the number of products, pages and features, and you get it as a fixed written quote before any work starts."),
+ ("Do you offer payment plans?", "Payment terms are written into your scope before work starts. If you need a larger project split into stages, mention it when you request your quote and we will confirm in writing what is possible."),
+ ("What is not included in the price?", "Your Shopify plan, domain, paid apps or a paid theme licence, product photography, and ad spend are paid by you directly to the provider. Anything outside the written scope is quoted separately before we do it."),
+ ("How fast can we start?", "Once you accept the written scope and the first payment is made, we confirm a start date in writing. The date depends on our current workload and on how ready your products, images and copy are."),
+ ("What if I only need an audit?", "Start with the free store scan, which needs no signup. If you want a written, human review of your store, a paid deep audit is available, and its price is stated in your written quote before you pay."),
+ ("Do you guarantee sales or rankings?", "No. Nobody can honestly promise sales or search rankings. We agree the work in writing, do it properly and report real numbers."),
+]
+_pr_faq = "".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a_)}</p></details>" for q, a_ in PRICING_FAQS)
+PRICING_BODY = """<h2 id="store">Store launch packages (one time)</h2>
+<p>Prices are starting points. Your fixed quote depends on the number of products, pages and features.</p>
+<table><thead><tr><th>Package</th><th>From</th><th>Included</th><th>Not included</th></tr></thead><tbody>
+<tr><td><strong>Starter</strong></td><td>$500</td><td>Conversion focused store design, product and niche research, payment gateway setup, SSL certificate setup.</td><td>Premium design and UX work, multilanguage and multicurrency setup, advanced custom features.</td></tr>
+<tr><td><strong>Growth</strong></td><td>$950</td><td>Everything in Starter, plus premium store design and UX, and multilanguage and multicurrency setup.</td><td>Advanced custom features, privacy, terms and policy pages setup.</td></tr>
+<tr><td><strong>Premium</strong></td><td>$1,500</td><td>Everything in Growth, plus advanced custom features and privacy, terms and policy pages setup.</td><td>Ongoing marketing, ad spend, and anything outside the written scope.</td></tr>
+</tbody></table>
+<h2 id="growth">Growth marketing plans (monthly)</h2>
+<p>Monthly plans are quoted to your store and goals. Ad spend is paid directly to Meta, Google and TikTok and is not included in these prices.</p>
+<table><thead><tr><th>Plan</th><th>From per month</th><th>Included</th></tr></thead><tbody>
+<tr><td><strong>Launch</strong></td><td>$2,000</td><td>Conversion rate optimization, content strategy, search engine optimization, automated email flows, and Meta, Google and TikTok ad campaigns.</td></tr>
+<tr><td><strong>Accelerate</strong></td><td>$6,000</td><td>Everything in Launch, plus advanced email marketing and a social proof and review strategy.</td></tr>
+<tr><td><strong>Elite</strong></td><td>$10,500</td><td>Everything in Accelerate, plus continuous performance optimization, multiplatform ad management and advanced retargeting funnels.</td></tr>
+</tbody></table>
+<h2 id="quote">What affects your quote</h2>
+<ul><li><strong>Size of the catalogue:</strong> the number of products, collections and variants.</li>
+<li><strong>Pages and features:</strong> custom sections, bundles, subscriptions, quizzes or integrations.</li>
+<li><strong>Markets:</strong> extra languages, currencies, taxes and shipping zones.</li>
+<li><strong>Migration:</strong> moving products, customers and orders from another platform, and redirecting old URLs.</li>
+<li><strong>Content readiness:</strong> whether your photos, product facts and copy are ready or need work.</li>
+<li><strong>Deadline:</strong> a tight launch date can limit what fits.</li></ul>
+<h2 id="payment">How payment and access work</h2>
+<ol><li><strong>Written scope.</strong> You send your store link and goals. We reply with a written scope and a fixed quote.</li>
+<li><strong>Payment before work starts.</strong> Work begins after you accept the scope and the first payment is made.</li>
+<li><strong>Revisions as scoped.</strong> The number of revision rounds is stated in your scope.</li>
+<li><strong>Collaborator access.</strong> You give us access through a Shopify collaborator request, so your login stays yours.</li>
+<li><strong>Never share passwords.</strong> We never need your passwords. If anyone asks you to send one in our name, do not.</li></ol>
+<h2 id="audit">Audits</h2>
+<p>The <a href="../audit.html">free store scan</a> checks speed, mobile setup, SEO basics and trust signals with no signup. If you want a written review by a person, a paid deep audit is available. Its price is stated in your written quote before you pay anything.</p>
+<h2 id="faq">Pricing questions</h2>
+<div class="sv-faq">""" + _pr_faq + """</div>
+<h2 id="next">Next step</h2>
+<p><a href="../audit.html">Run the free scan</a>, <a href="https://calendly.com/onwenmoses/30min" target="_blank" rel="noopener noreferrer" data-cta="Pricing: Calendly">book a free strategy call</a>, or <a href="https://wa.me/15818095630?text=PRICING" target="_blank" rel="noopener noreferrer" data-cta="Pricing: WhatsApp">message us on WhatsApp</a>. You can also <a href="../contact.html">request a quote</a>.</p>
+"""
+p = "../"; url = SITE + "/pricing/"
+_pr_ld = ld({"@context": "https://schema.org", "@graph": [
+    {"@type": "WebPage", "@id": url + "#page", "url": url, "name": "Shopify Agency Pricing: Fixed Quotes | Moses Mastery", "isPartOf": {"@id": SITE + "/#website"}, "about": {"@id": SITE + "/#org"}},
+    {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Pricing", "item": url}]},
+    {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a_}} for q, a_ in PRICING_FAQS]}]})
+pg = head("Shopify Agency Pricing: Fixed Quotes | Moses Mastery", "Moses Mastery store packages from $500, $950 and $1,500, and monthly growth plans from $2,000. Written scope and a fixed quote before work starts. No guaranteed sales or rankings.", url, p, OG, "website", extra=_pr_ld)
+pg += f'''<body class="bl-page">
+  {header(p, "price")}
+  <main id="main">
+    <article class="ar">
+      <header class="ar-head">
+        <nav class="ar-crumbs" aria-label="Breadcrumb"><a href="{p}">Home</a><span>/</span><span aria-current="page">Pricing</span></nav>
+        <h1>Clear pricing. Fixed quote before work starts.</h1>
+        <p class="ar-by">By <strong><a href="{p}about.html">Moses Daniel</a></strong>, founder of Moses Mastery</p>
+        <p class="bl-lead">Moses Mastery store packages are one time projects from $500 (Starter), $950 (Growth) and $1,500 (Premium). Growth marketing plans are monthly from $2,000, ad spend paid directly to platforms and not included. Every project gets a written scope and fixed quote before work starts. No guaranteed sales or rankings.</p>
+      </header>
+      <div class="ar-wrap sv-wrap"><div class="ar-body prose">{PRICING_BODY}</div></div>
+    </article>
+  </main>
+  {footer(p)}
+''' + TAIL % (p, p, p, p)
+W(os.path.join(ROOT, "pricing", "index.html"), pg)
 
 # case study pages: only entries with published=true in tools/case_studies.json are built (never invent content)
 import json as _json
@@ -919,7 +987,7 @@ page += f'''<body class="bl-page">
 W(os.path.join(ROOT, "shopify-cost-calculator.html"), page)
 
 # ---------- 3. sitemap ----------
-urls = CASE_URLS + [("/", "1.0", "2026-10-28"), ("/services/", "0.9", "2026-10-28"), ("/projects.html", "0.8", "2026-10-27"), ("/contact.html", "0.7", "2026-10-27"), ("/about.html", "0.7", "2026-11-18"), ("/approach.html", "0.8", "2026-12-20"), ("/privacy.html", "0.2", "2026-10-28"), ("/terms.html", "0.2", "2026-11-08"), ("/refund-policy.html", "0.2", "2026-11-08"), ("/cookie-policy.html", "0.2", "2026-11-08"), ("/calculator.html", "0.7", "2026-10-29"), ("/audit.html", "0.8", "2026-12-08"), ("/shopify-cost-calculator.html", "0.8", "2026-12-08"), ("/blog/", "0.9", "2026-10-28")] + [(f'/services/{sv["slug"]}/', "0.9", "2026-10-28") for sv in SERVICES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-11-08") for sv in NICHES] + [(f'/blog/{a["slug"]}/', "0.8", UPDATED.get(a["slug"], a["date"])) for a in ARTICLES] + [("/de/" + (d["slug"] + "/" if d["slug"] else ""), "0.8", "2026-11-13") for d in DE_PAGES] + [("/de/leistungen/", "0.8", "2026-11-14"), ("/de/kontakt/", "0.7", "2026-11-14")]
+urls = CASE_URLS + [("/", "1.0", "2026-10-28"), ("/services/", "0.9", "2026-10-28"), ("/projects.html", "0.8", "2026-10-27"), ("/contact.html", "0.7", "2026-10-27"), ("/about.html", "0.7", "2026-11-18"), ("/approach.html", "0.8", "2026-12-20"), ("/privacy.html", "0.2", "2026-10-28"), ("/terms.html", "0.2", "2026-11-08"), ("/refund-policy.html", "0.2", "2026-11-08"), ("/cookie-policy.html", "0.2", "2026-11-08"), ("/calculator.html", "0.7", "2026-10-29"), ("/audit.html", "0.8", "2026-12-08"), ("/pricing/", "0.9", "2026-12-24"), ("/shopify-cost-calculator.html", "0.8", "2026-12-08"), ("/blog/", "0.9", "2026-10-28")] + [(f'/services/{sv["slug"]}/', "0.9", "2026-10-28") for sv in SERVICES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-11-08") for sv in NICHES] + [(f'/blog/{a["slug"]}/', "0.8", UPDATED.get(a["slug"], a["date"])) for a in ARTICLES] + [("/de/" + (d["slug"] + "/" if d["slug"] else ""), "0.8", "2026-11-13") for d in DE_PAGES] + [("/de/leistungen/", "0.8", "2026-11-14"), ("/de/kontakt/", "0.7", "2026-11-14")]
 # lastmod from real file history: last git commit date of the page, or today if it has uncommitted changes
 import subprocess, datetime
 subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'entity_pass.py')], cwd=ROOT)  # keep entity schema in every build
@@ -939,7 +1007,7 @@ def _lastmod(u, fallback):
         if not any(h.startswith(x) for x in _ignore): return d
     return fallback
 urls = [(u, pr, _lastmod(u, d)) for u, pr, d in urls]
-W(os.path.join(ROOT, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod><priority>{pr}</priority></url>\n" for u, pr, d in urls) + "</urlset>\n")
+W(os.path.join(ROOT, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, pr, d in urls) + "</urlset>\n")
 print("built:", len(ARTICLES), "articles; header/footer refreshed on", ", ".join(PAGES))
 
 # ---------- 4. optional: cover images ----------

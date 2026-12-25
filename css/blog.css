@@ -162,3 +162,5 @@
 .calc-cta a:not(.mm-cta){font:inherit}.calc-wa{font-weight:600}
 
 .ar-mid{margin:2.2rem 0;padding:1.1rem 1.3rem;border-left:4px solid #ff5b00;background:rgba(255,91,0,.08);border-radius:0 12px 12px 0}.ar-mid p{margin:0;line-height:1.55}
+
+.ar-cta-fine{margin:1rem 0 0;font-size:.92rem;opacity:.9}.ar-cta-fine a{color:inherit;text-decoration:underline}

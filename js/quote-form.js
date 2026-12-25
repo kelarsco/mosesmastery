@@ -19,6 +19,14 @@
     var top = f.getBoundingClientRect().top;
     if (top < 0) window.scrollBy({ top: top - 90, behavior: 'smooth' });
   }
+  function syncLink() {
+    var link = f.querySelector('input[name=link]'), lab = document.getElementById('qfLinkLab');
+    if (!link || !lab) return;
+    var need = !!f.querySelector('input[data-needs-link]:checked');
+    link.required = need;
+    lab.textContent = need ? 'Store link (required for an audit or quote)' : 'Store link (optional)';
+  }
+  f.addEventListener('change', syncLink);
   function ok(n) {
     var p = panes[n - 1];
     if (n === 1) {
@@ -43,5 +51,6 @@
     if (e.key === 'Enter' && e.target.tagName !== 'TEXTAREA' && step < N) { e.preventDefault(); next.click(); }
   });
   f.addEventListener('submit', function (e) { if (!ok(step)) { e.preventDefault(); e.stopImmediatePropagation(); } }, true);
+  f.addEventListener('submit', function () { if (window.mmTrack) window.mmTrack('form_submit', { form: 'contact' }); });
   show(1);
 })();

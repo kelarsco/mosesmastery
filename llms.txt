@@ -1,15 +1,16 @@
 # Moses Mastery
 
-> Moses Mastery is a Shopify design and growth agency founded in March 2024 and led by Moses Daniel, CEO. We work with ecommerce brands worldwide, including the USA, UK, Canada, Germany, Australia, etc. Contact mosesdanielmanagement@gmail.com +1 (581) 809-5630. We design, build and grow Shopify stores: store design and development, conversion rate optimization (CRO), Meta, Google and TikTok Ads, eCommerce SEO, brand design and AI automation for online stores.
+> Moses Mastery is a Shopify design and growth agency founded in March 2024 and led by Moses Daniel, CEO. We work with ecommerce brands worldwide, including the USA, UK, Canada, Germany, Australia, etc. Contact mosesdanielmanagement@gmail.com +1 (581) 809-5630. We design, build and grow Shopify stores: store design and development, conversion rate optimization (CRO), Meta, Google and TikTok Ads, TikTok Shop setup and management, eCommerce SEO, Etsy SEO, brand design and AI automation for online stores.
 
 Website: https://www.mosesmastery.com/
 Contact: mosesdanielmanagement@gmail.com, +1 (581) 809-5630, https://www.mosesmastery.com/contact.html
-Social: https://www.linkedin.com/in/mosesmastery/, https://www.instagram.com/moses__mastery, https://x.com/moses_mastery, https://t.me/moses_mastery, Google Business Profile: https://maps.google.com/?cid=4546486134499120893, https://pin.it/7k7AHvYYQ
+Social: https://www.linkedin.com/in/mosesmastery/, https://www.instagram.com/moses__mastery, https://www.linkedin.com/company/moses-mastery/, https://x.com/moses_mastery, https://t.me/moses_mastery, https://www.pinterest.com/moses_mastery/, Google Business Profile: https://maps.google.com/?cid=4546486134499120893
 
 ## Main pages
 - [Home](https://www.mosesmastery.com/): services, packages and FAQ
 - [Projects](https://www.mosesmastery.com/projects.html): Shopify stores, analytics dashboards and screen recordings
 - [Contact](https://www.mosesmastery.com/contact.html): book a strategy call or request a quote
+- [Pricing](https://www.mosesmastery.com/pricing/): packages, what is included and what affects a fixed quote
 - [Blog](https://www.mosesmastery.com/blog/): practical Shopify, CRO, SEO, ads and AI guides
 
 ## Free tools
@@ -34,7 +35,7 @@ Social: https://www.linkedin.com/in/mosesmastery/, https://www.instagram.com/mos
 - [Hire a Shopify expert: what to look for and costs](https://www.mosesmastery.com/services/hire-a-shopify-expert/)
 - [All services](https://www.mosesmastery.com/services/)
 
-## Pricing (starting points, quoted per project)
+## Pricing (starting points, quoted per project; details at https://www.mosesmastery.com/pricing/)
 - Store Launch packages (one-time): Starter from $500, Growth from $950, Premium from $1,500
 - Growth Marketing packages (monthly, ad spend not included): Launch from $2,000, Accelerate from $6,000, Elite from $10,500
 

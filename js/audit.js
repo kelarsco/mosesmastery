@@ -259,7 +259,33 @@
     var wa = el('a', 'aud-btn2', 'Message us on WhatsApp'); wa.href = waLink(S); wa.target = '_blank'; wa.rel = 'noopener'; row.appendChild(wa); S.wa = wa;
     var dl = el('button', 'aud-btn2', 'Download full report (PDF)'); dl.type = 'button'; dl.onclick = function () { var o = dl.textContent; dl.textContent = 'Preparing PDF...'; dl.disabled = true; loadPdf().then(function () { makePdf(S.res, S.host, S.overall, S.fx); if (window.mmTrack) window.mmTrack('audit_pdf', { store: S.host }); }).catch(function () { alert('Could not create the PDF. Please try again.'); }).then(function () { dl.textContent = o; dl.disabled = false; }); }; row.appendChild(dl);
     var again = el('button', 'aud-btn2', 'Scan another store'); again.type = 'button'; again.onclick = function () { S.quit(); box.remove(); f.style.display = ''; f.elements.store.value = ''; f.elements.store.focus(); running = false; }; row.appendChild(again);
-    cta.appendChild(row); box.appendChild(cta);
+    cta.appendChild(row);
+    var em = el('form', 'aud-mail'); em.setAttribute('novalidate', '');
+    var emL = el('label', null, 'Email me the full PDF report and fix checklist (optional)'); emL.setAttribute('for', 'aud-mail-in');
+    var emI = el('input'); emI.type = 'email'; emI.id = 'aud-mail-in'; emI.name = 'email'; emI.placeholder = 'you@yourstore.com'; emI.autocomplete = 'email'; emI.setAttribute('data-clarity-mask', 'True');
+    var emC = el('label', 'aud-mail-ck'); var emK = el('input'); emK.type = 'checkbox'; emK.name = 'consent'; emC.appendChild(emK);
+    emC.appendChild(el('span', null, ' I agree that Moses Mastery may email me this report and contact me about my store. No spam, and you can ask us to stop at any time.'));
+    var emB = el('button', 'aud-btn2', 'Email me the report'); emB.type = 'submit';
+    var emS = el('p', 'aud-mail-st'); emS.setAttribute('role', 'status'); emS.setAttribute('aria-live', 'polite');
+    [emL, emI, emC, emB, emS].forEach(function (n) { em.appendChild(n); });
+    em.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var v = emI.value.trim();
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)) { emS.className = 'aud-mail-st err'; emS.textContent = 'Please enter a valid email address.'; return; }
+      if (!emK.checked) { emS.className = 'aud-mail-st err'; emS.textContent = 'Please tick the box to agree.'; return; }
+      emB.disabled = true; emS.className = 'aud-mail-st'; emS.textContent = 'Sending...';
+      fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({
+        access_key: '896c5acf-3836-46a7-a264-a2d359446e95', subject: 'Scanner: report request from ' + S.host, from_name: 'Moses Mastery scanner',
+        email: v, store: S.host, score: String(S.overall), consent: 'Agreed to receive the report and be contacted' }) })
+        .then(function (r) { return r.json(); })
+        .then(function (j) {
+          if (!j || !j.success) throw 0;
+          emS.className = 'aud-mail-st ok'; emS.textContent = 'Thank you. We will email your full report and fix checklist within one business day. You can also download the PDF above right now.';
+          if (window.mmTrack) window.mmTrack('email_capture', { store: S.host });
+        })
+        .catch(function () { emB.disabled = false; emS.className = 'aud-mail-st err'; emS.textContent = 'That did not send. Please try again, or email mosesdanielmanagement@gmail.com.'; });
+    });
+    cta.appendChild(em); box.appendChild(cta);
     box.appendChild(el('p', 'aud-fine', 'Page speed comes from Google PageSpeed Insights (mobile, lab test). The other checks read your public store pages directly. Scores shift a little between runs. This is an automated check of what can be measured from outside your store, not a guarantee of sales.'));
   }
 
