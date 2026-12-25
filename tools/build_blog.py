@@ -677,33 +677,47 @@ import json as _json
 _cs = _json.load(open(os.path.join(ROOT, "tools", "case_studies.json"), encoding="utf-8"))["cases"]
 CASE_URLS = []
 def _esc(t): return html.escape(str(t))
-for c in _cs:
-    if not c.get("published"): continue
+def _cs_page(c):
     p = "../../"; url = f"{SITE}/case-studies/{c['slug']}/"
-    sec = ""
-    if c.get("problem"): sec += f"<h2>The problem</h2><p>{_esc(c['problem'])}</p>"
-    if c.get("changes"): sec += "<h2>What we did</h2><ul>" + "".join(f"<li>{_esc(x)}</li>" for x in c["changes"]) + "</ul>"
-    if c.get("result"): sec += f"<h2>Result</h2><p>{_esc(c['result'])}</p>"
-    if c.get("quote"): sec += f"<blockquote>\u201c{_esc(c['quote'])}\u201d</blockquote>"
-    facts = [("Niche", c.get("niche")), ("Country", c.get("country")), ("Our role", c.get("role")), ("Timeline", c.get("duration"))]
-    fl = "".join(f"<li><strong>{k}:</strong> {_esc(v)}</li>" for k, v in facts if v)
-    if c.get("store_url"): fl += f'<li><strong>Store:</strong> <a href="{_esc(c["store_url"])}" rel="noopener nofollow" target="_blank">{_esc(c["store_url"])}</a></li>'
+    shot = c.get("screenshot") or (f"asset/brands/{c['slug']}.webp" if os.path.exists(os.path.join(ROOT, "asset", "brands", c["slug"] + ".webp")) else "")
+    facts = [("Website", f'<a href="{_esc(c["store_url"])}" rel="noopener nofollow" target="_blank">{_esc(re.sub(r"^https?://(www\\.)?", "", c["store_url"]).rstrip("/"))}</a>' if c.get("store_url") else ""),
+             ("Platform", _esc(c.get("platform", "Shopify"))), ("Industry", _esc(c.get("niche", ""))), ("Country", _esc(c.get("country", ""))),
+             ("Our role", _esc(c.get("role", ""))), ("Timeline", _esc(c.get("duration", "")))]
+    fl = "".join(f'<div class="cs-f"><dt>{k}</dt><dd>{v}</dd></div>' for k, v in facts if v)
+    if c.get("areas"): fl += '<div class="cs-f"><dt>Services</dt><dd><ul>' + "".join(f"<li>{_esc(x)}</li>" for x in c["areas"]) + "</ul></dd></div>"
+    img = f'<figure class="cs-shot"><img src="{p}{shot}" alt="{_esc(c["name"])} Shopify store homepage" width="1200" height="800" loading="eager" decoding="async"></figure>' if shot else ""
+    s = f'<section class="cs-top"><dl class="cs-facts">{fl}</dl>{img}</section>'
+    s += f'<div class="cs-wrap"><h2 class="cs-lead">{_esc(c.get("headline") or c["summary"])}</h2>' + (f'<p>{_esc(c["intro"])}</p>' if c.get("intro") else "") + '</div>'
+    if c.get("stats"):
+        s += '<section class="cs-wrap"><p class="cs-k">Impact</p><div class="cs-stats">' + "".join(f'<div class="cs-stat"><b>{_esc(x["value"])}</b><span>{_esc(x["label"])}</span></div>' for x in c["stats"] if x.get("value") and x.get("label")) + '</div></section>'
+    if c.get("quote"):
+        by = f'<cite>{_esc(c["quote_by"])}</cite>' if c.get("quote_by") else ""
+        s += f'<section class="cs-quote"><p class="cs-k">Client feedback</p><blockquote>\u201c{_esc(c["quote"])}\u201d</blockquote>{by}</section>'
+    cols = ""
+    if c.get("problem"): cols += f'<div class="cs-col"><h2>Challenge</h2><p>{_esc(c["problem"])}</p></div>'
+    if c.get("changes"): cols += '<div class="cs-col"><h2>What we did</h2><ul>' + "".join(f"<li>{_esc(x)}</li>" for x in c["changes"]) + "</ul></div>"
+    if cols: s += f'<section class="cs-cols">{cols}</section>'
+    if c.get("approach"): s += '<section class="cs-wrap"><p class="cs-k">Our approach</p><ol class="cs-steps">' + "".join(f"<li>{_esc(x)}</li>" for x in c["approach"]) + "</ol></section>"
+    if c.get("result"): s += f'<section class="cs-result"><h2>Result</h2><p>{_esc(c["result"])}</p></section>'
     svc = f' See our <a href="{p}services/{c["service_slug"]}/">service</a>.' if c.get("service_slug") else ""
-    body = f"<p>{_esc(c['summary'])}.</p><ul class='cs-facts'>{fl}</ul>{sec}<h2>Want similar work?</h2><p>Send us your store link and we will tell you what we would change first, with a fixed quote.{svc} <a href=\"{p}contact.html\">Get a free quote</a> or <a href=\"{p}projects.html\">see more projects</a>.</p>"
+    s += f'<section class="cs-cta"><h2>Want similar work?</h2><p>Send us your store link and we will tell you what we would change first, with a fixed quote.{svc}</p><a class="bl-btn" href="{p}contact.html">Get a free quote <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a> <a class="bl-btn bl-btn-ghost" href="{p}projects.html">See more projects</a></section>'
     ld_ = ld({"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": url + "#page", "url": url, "name": f"{c['name']} Shopify case study", "isPartOf": {"@id": SITE + "/#website"}, "about": {"@id": SITE + "/#org"}},
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Projects", "item": SITE + "/projects.html"}, {"@type": "ListItem", "position": 3, "name": c["name"], "item": url}]}]})
     ttl = c.get("title") or f"{c['name']}: Shopify case study"
     pg = head(f"{ttl} | Moses Mastery", f"{c['summary']}. What Moses Mastery changed and why.", url, p, OG, "website", extra=ld_)
     pg += f'''<body class="bl-page">
   {header(p, "projects")}
-  <main id="main">
+  <main id="main" class="cs-page">
     <section class="bl-hero"><p class="bl-kicker"><span></span>Case study</p><h1>{_esc(ttl)}</h1></section>
-    <section class="ar-wrap sv-wrap legal-wrap" style="padding-bottom:4rem"><div class="prose">{body}</div></section>
+    {s}
   </main>
   {footer(p)}
 ''' + TAIL % (p, p, p, p)
     os.makedirs(os.path.join(ROOT, "case-studies", c["slug"]), exist_ok=True)
-    W(os.path.join(ROOT, "case-studies", c["slug"], "index.html"), pg); CASE_URLS.append((f"/case-studies/{c['slug']}/", "0.7", "2026-12-22"))
+    W(os.path.join(ROOT, "case-studies", c["slug"], "index.html"), pg)
+for c in _cs:
+    if not c.get("published"): continue
+    _cs_page(c); CASE_URLS.append((f"/case-studies/{c['slug']}/", "0.7", "2026-12-22"))
 
 # legal pages (terms, refund, cookies) -- plain-language, kept consistent with privacy.html
 LEGAL_UPDATED = "8 November 2026"
