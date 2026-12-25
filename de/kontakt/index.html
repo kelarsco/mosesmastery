@@ -252,5 +252,10 @@
 <script src="../../js/sections.js"></script>
 <script src="../../js/quote-form.js"></script>
 <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<script>
+(function(){var b=[].slice.call(document.querySelectorAll('.titleb input[type=checkbox]'));if(b.length<4)return;var all=b[b.length-1],rest=b.slice(0,-1);
+all.addEventListener('change',function(){rest.forEach(function(x){x.checked=all.checked})});
+rest.forEach(function(x){x.addEventListener('change',function(){all.checked=rest.every(function(y){return y.checked})})});})();
+</script>
 </body>
 </html>
