@@ -9,7 +9,7 @@ from chrome import header, footer, header_de, footer_de, SOCIALS
 from de import DE_PAGES
 from de_home import translate as de_translate
 from articles import ARTICLES
-from services import SERVICES
+from services import SERVICES, MIGRATIONS
 from niches import NICHES
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -284,7 +284,7 @@ for idx, a in enumerate(ARTICLES):
 # ---------- 2b. service landing pages ----------
 def strip_tags(t): return re.sub(r"<[^>]+>", "", html.unescape(t)).strip()
 TODAY = "2026-10-28"
-for sv in SERVICES + NICHES:
+for sv in SERVICES + NICHES + MIGRATIONS:
     p = "../../"; url = f'{SITE}/services/{sv["slug"]}/'
     graph = [ORG, PERSON,
         {"@type": "Service", "@id": url + "#service", "name": sv["title"], "description": sv["desc"], "url": url, "provider": {"@id": SITE + "/#org"}, "areaServed": "Worldwide", "serviceType": sv["title"]},
@@ -446,7 +446,11 @@ hub_ld = {"@context": "https://schema.org", "@graph": [ORG, PERSON,
     {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": url}]}]}
 ncards = "".join(f'''<article class="bl-card"><div class="bl-card-body"><h2><a href="{n["slug"]}/">{esc(n["title"])}</a></h2><p>{esc(n["desc"])}</p><a class="bl-more" href="{n["slug"]}/">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div></article>''' for n in NICHES)
 page = head("Shopify Services: Design, CRO, SEO, Ads & AI | Moses Mastery", "Shopify store design, conversion optimization, SEO, Meta, Google and TikTok ads, and AI automation for eCommerce brands, from Moses Mastery.", url, p, OG, "website", hreflang(url, SITE + "/de/leistungen/") + ld(hub_ld))
-cards = "".join(f'''<article class="bl-card"><div class="bl-card-body"><h2><a href="{sv["slug"]}/">{esc(sv["title"])}</a></h2><p>{esc(sv["desc"])}</p><a class="bl-more" href="{sv["slug"]}/">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div></article>''' for sv in SERVICES)
+def _drop(sv):
+    if not sv.get("drop"): return ""
+    li = "".join(f'<li><a href="{m["slug"]}/">{esc(m["nav"])}</a></li>' for m in MIGRATIONS)
+    return f'<details class="svc-drop"><summary>All platform migrations ({len(MIGRATIONS)})</summary><ul>{li}</ul></details>'
+cards = "".join(f'''<article class="bl-card"><div class="bl-card-body"><h2><a href="{sv["slug"]}/">{esc(sv["title"])}</a></h2><p>{esc(sv["desc"])}</p><a class="bl-more" href="{sv["slug"]}/">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>{_drop(sv)}</div></article>''' for sv in SERVICES)
 page += f'''<body class="bl-page">
   {header(p, "services")}
   <main id="main">
@@ -1001,7 +1005,7 @@ page += f'''<body class="bl-page">
 W(os.path.join(ROOT, "shopify-cost-calculator.html"), page)
 
 # ---------- 3. sitemap ----------
-urls = CASE_URLS + [("/", "1.0", "2026-10-28"), ("/services/", "0.9", "2026-10-28"), ("/projects.html", "0.8", "2026-10-27"), ("/contact.html", "0.7", "2026-10-27"), ("/about.html", "0.7", "2026-11-18"), ("/approach.html", "0.8", "2026-12-20"), ("/privacy.html", "0.2", "2026-10-28"), ("/terms.html", "0.2", "2026-11-08"), ("/refund-policy.html", "0.2", "2026-11-08"), ("/cookie-policy.html", "0.2", "2026-11-08"), ("/calculator.html", "0.7", "2026-10-29"), ("/audit.html", "0.8", "2026-12-08"), ("/pricing/", "0.9", "2026-12-24"), ("/shopify-cost-calculator.html", "0.8", "2026-12-08"), ("/blog/", "0.9", "2026-10-28")] + [(f'/services/{sv["slug"]}/', "0.9", "2026-10-28") for sv in SERVICES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-11-08") for sv in NICHES] + [(f'/blog/{a["slug"]}/', "0.8", UPDATED.get(a["slug"], a["date"])) for a in ARTICLES] + [("/de/" + (d["slug"] + "/" if d["slug"] else ""), "0.8", "2026-11-13") for d in DE_PAGES] + [("/de/leistungen/", "0.8", "2026-11-14"), ("/de/kontakt/", "0.7", "2026-11-14")]
+urls = CASE_URLS + [("/", "1.0", "2026-10-28"), ("/services/", "0.9", "2026-10-28"), ("/projects.html", "0.8", "2026-10-27"), ("/contact.html", "0.7", "2026-10-27"), ("/about.html", "0.7", "2026-11-18"), ("/approach.html", "0.8", "2026-12-20"), ("/privacy.html", "0.2", "2026-10-28"), ("/terms.html", "0.2", "2026-11-08"), ("/refund-policy.html", "0.2", "2026-11-08"), ("/cookie-policy.html", "0.2", "2026-11-08"), ("/calculator.html", "0.7", "2026-10-29"), ("/audit.html", "0.8", "2026-12-08"), ("/pricing/", "0.9", "2026-12-24"), ("/shopify-cost-calculator.html", "0.8", "2026-12-08"), ("/blog/", "0.9", "2026-10-28")] + [(f'/services/{sv["slug"]}/', "0.9", "2026-10-28") for sv in SERVICES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-11-08") for sv in NICHES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-12-25") for sv in MIGRATIONS] + [(f'/blog/{a["slug"]}/', "0.8", UPDATED.get(a["slug"], a["date"])) for a in ARTICLES] + [("/de/" + (d["slug"] + "/" if d["slug"] else ""), "0.8", "2026-11-13") for d in DE_PAGES] + [("/de/leistungen/", "0.8", "2026-11-14"), ("/de/kontakt/", "0.7", "2026-11-14")]
 # lastmod from real file history: last git commit date of the page, or today if it has uncommitted changes
 import subprocess, datetime
 subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'entity_pass.py')], cwd=ROOT)  # keep entity schema in every build

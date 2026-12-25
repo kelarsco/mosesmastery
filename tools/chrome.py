@@ -1,4 +1,19 @@
 """Shared header, mobile menu and footer markup for every page (used by build_blog.py)."""
+try:
+    from migrations import PLATFORMS as _PL, slug as _mslug, title as _mtitle
+except ImportError:
+    from tools.migrations import PLATFORMS as _PL, slug as _mslug, title as _mtitle
+SVC_MENU = [("shopify-store-design", "Shopify design &amp; development"), ("shopify-conversion-rate-optimization", "Conversion optimization &amp; audits"), ("shopify-seo", "Shopify SEO"),
+    ("meta-ads-for-shopify", "Meta, Google &amp; TikTok ads"), ("tiktok-shop-setup-and-management", "TikTok Shop"), ("google-merchant-center-optimization", "Google Merchant Center"),
+    ("etsy-seo-and-store-optimization", "Etsy SEO"), ("ai-automation-for-shopify", "AI automation &amp; content")]
+
+def svc_menu(p, cls="dd"):
+    """Services list with a Website Migration drop-down inside it (used by the desktop menu and the phone menu)."""
+    plain = "".join(f'<li><a href="{p}services/{sl}/">{t}</a></li>' for sl, t in SVC_MENU)
+    mig = f'<li><a href="{p}services/website-migration/">Migrate to Shopify overview</a></li>' + "".join(f'<li><a href="{p}services/{_mslug(x)}/">{_mtitle(x)}</a></li>' for x in _PL)
+    return (f'<ul class="svc-{cls}">{plain}<li class="svc-mig"><details><summary>Website Migration</summary><ul>{mig}</ul></details></li>'
+            f'<li class="svc-all"><a href="{p}services/">All services</a></li></ul>')
+
 CAL = "https://calendly.com/onwenmoses/30min"
 CAL_ONCLICK = ("Calendly.initPopupWidget({url: '%s?hide_gdpr_banner=1&primary_color=f7cb1a'});return false;" % CAL)
 
@@ -25,7 +40,10 @@ def links(p):
     ]
 
 def header(p, active=""):
-    des = "".join(f'<a href="{h}"{" aria-current=\"page\"" if k == active else ""}>{t}</a>' for t, h, k in [(("Calculator" if k == "calc" else t), h, k) for t, h, k in links(p)[1:]])
+    def _d(t, h, k):
+        a = f'<a href="{h}"{" aria-current=\"page\"" if k == active else ""}>{t}</a>'
+        return f'<div class="nav-dd">{a}<div class="nav-dd-menu">{svc_menu(p, "dd")}</div></div>' if k == "services" else a
+    des = "".join(_d(("Calculator" if k == "calc" else t), h, k) for t, h, k in links(p)[1:])
     return f'''<!-- mm-header -->
   <header class="header">
     <div class="hd-cont">
@@ -52,7 +70,7 @@ def header(p, active=""):
       <button type="button" class="mm-menu-close" aria-label="Close menu" onclick="toggleMenu(event)"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
     </div>
     <nav class="mm-menu-links" aria-label="Menu">
-      {"".join(f'<a href="{h}"{" class=\"is-active\" aria-current=\"page\"" if k == active else ""} style="--i:{i}">{t}</a>' for i, (t, h, k) in enumerate(links(p)))}
+      {"".join((f'<a href="{h}"{" class=\"is-active\" aria-current=\"page\"" if k == active else ""} style="--i:{i}">{t}</a>' + (f'<button type="button" class="mm-sub-t" aria-expanded="false" aria-controls="mmSub" onclick="mmSub(this)" style="--i:{i}">Show all services</button><div class="mm-sub" id="mmSub" hidden>{svc_menu(p, "mm")}</div>' if k == "services" else "")) for i, (t, h, k) in enumerate(links(p)))}
       <a href="{p}audit.html" class="mm-menu-cta" style="--i:7">Free store audit <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
       <div class="mm-menu-auth" style="--i:7"><a href="{p}account.html">Sign in</a><span>/</span><a href="{p}account.html?mode=signup">Sign up</a></div>
     </nav>
@@ -68,7 +86,7 @@ def footer(p):
     co = "".join(f'<li><a href="{h}">{t}</a></li>' for t, h, k in links(p)) + f'<li><a href="{p}shopify-cost-calculator.html">Store cost calculator</a></li><li><a href="{p}about.html">About</a></li><li><a href="https://g.page/r/Cf0WDw8NXRg_EBM/review" target="_blank" rel="noopener">Review us on Google</a></li><li><a href="{p}de/" hreflang="de" lang="de">Deutsch</a></li>'
     sv = "".join(f'<li><a href="{p}services/{sl}/">{t}</a></li>' for sl, t in (
         ("shopify-store-design", "Shopify design &amp; development"), ("shopify-conversion-rate-optimization", "Conversion optimization &amp; audits"), ("shopify-seo", "Shopify SEO"),
-        ("meta-ads-for-shopify", "Meta, Google &amp; TikTok ads"), ("tiktok-shop-setup-and-management", "TikTok Shop"), ("google-merchant-center-optimization", "Google Merchant Center"), ("ai-automation-for-shopify", "AI automation, content &amp; chat")))
+        ("website-migration", "Website migration to Shopify"), ("meta-ads-for-shopify", "Meta, Google &amp; TikTok ads"), ("tiktok-shop-setup-and-management", "TikTok Shop"), ("google-merchant-center-optimization", "Google Merchant Center"), ("ai-automation-for-shopify", "AI automation, content &amp; chat")))
     return f'''<!-- mm-footer -->
   <footer class="mm-foot">
     <div class="mm-foot-in">

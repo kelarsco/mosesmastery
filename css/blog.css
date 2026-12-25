@@ -172,3 +172,16 @@
  .ar-body table.stack td{border:0;padding:.4rem .8rem}
  .ar-body table.stack td::before{content:attr(data-label);display:block;font-weight:700;font-size:.78em;letter-spacing:.06em;text-transform:uppercase;opacity:.7;margin-bottom:.1rem}
 }
+
+/* Website Migration drop-down on the services page and platform lists */
+.svc-drop{margin-top:1rem;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:.2rem .9rem;background:rgba(128,128,128,.06)}
+.svc-drop summary{cursor:pointer;font-weight:600;padding:.7rem 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:.6rem}
+.svc-drop summary::-webkit-details-marker{display:none}
+.svc-drop summary::after{content:"";width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .2s;margin-right:.2rem}
+.svc-drop[open] summary::after{transform:rotate(-135deg)}
+.svc-drop ul{list-style:none;margin:0 0 .6rem;padding:0}
+.svc-drop li a{display:block;padding:.55rem 0;border-top:1px solid rgba(128,128,128,.2);text-decoration:none}
+.mig-list{columns:2;column-gap:2rem;padding-left:1.1rem}
+.mig-list li{margin:.3rem 0;break-inside:avoid}
+@media(max-width:640px){.mig-list{columns:1}}
+.ar-body table code{white-space:normal;word-break:break-all}

@@ -241,3 +241,11 @@ except ImportError:
     from tools.money_pages import MONEY as _MONEY
 for _s in SERVICES:
     _s.update(_MONEY.get(_s["slug"], {}))
+
+
+# Website Migration hub (a service card) and platform pages (reached from the hub and the menu)
+try:
+    from migrations import HUB_PAGE as _HUB, MIGRATIONS
+except ImportError:
+    from tools.migrations import HUB_PAGE as _HUB, MIGRATIONS
+SERVICES.append(_HUB)

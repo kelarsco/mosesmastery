@@ -127,3 +127,11 @@ items.forEach(li=>{
     document.getElementById("p-desc").textContent = li.dataset.desc;
   });
 });
+
+function mmSub(btn) {
+    var box = document.getElementById('mmSub'); if (!box) return;
+    var open = box.hasAttribute('hidden');
+    if (open) box.removeAttribute('hidden'); else box.setAttribute('hidden', '');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? 'Hide services' : 'Show all services';
+}

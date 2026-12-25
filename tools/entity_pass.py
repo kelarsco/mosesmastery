@@ -19,6 +19,9 @@ def fix(n):
     if n.get("@type") == "OfferCatalog" and isinstance(n.get("itemListElement"), list):
         if not any("TikTok Shop" in json.dumps(x) for x in n["itemListElement"]):
             n["itemListElement"].append({"@type": "Offer", "itemOffered": {"@type": "Service", "name": "TikTok Shop Setup & Management", "description": "TikTok Shop seller setup, Shopify catalog connection, listings, creative direction and TikTok ads for ecommerce brands.", "url": SITE + "/services/tiktok-shop-setup-and-management/"}})
+    if n.get("@type") == "OfferCatalog" and isinstance(n.get("itemListElement"), list):
+        if not any("Website Migration" in json.dumps(x) for x in n["itemListElement"]):
+            n["itemListElement"].append({"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Website Migration to Shopify", "description": "Migration of stores from Wix, Squarespace, Webflow, WooCommerce, WordPress, Magento, PrestaShop, Shopware, OpenCart, BigCommerce, Square and other Shopify stores, with products, content and redirects.", "url": SITE + "/services/website-migration/"}})
     if n.get("@type") == "WebApplication" and isinstance(n.get("offers"), dict) and str(n["offers"].get("price")) == "0":
         n.pop("offers")  # no zero price Offer markup
     if i.endswith("#person"):
