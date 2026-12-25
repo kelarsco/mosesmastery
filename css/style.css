@@ -3931,3 +3931,6 @@ body:not(.bl-page) .hd-sign:hover { color: var(--secondary); }
 .aud-mail-ck input{margin-top:.25rem}
 .aud-mail-st{min-height:1.3em;margin:0;font:400 .9rem/1.4 "Inter",sans-serif;color:#cfcfcf}
 .aud-mail-st.err{color:#ff8a8a}.aud-mail-st.ok{color:#8fe3a0}
+
+/* FAQ blocks placed directly in a legal-wrap section (revenue checker): side padding on phones */
+.legal-wrap > h2,.legal-wrap > .sv-faq{max-width:760px;margin-left:auto;margin-right:auto;padding-left:1.4rem;padding-right:1.4rem;box-sizing:border-box}
