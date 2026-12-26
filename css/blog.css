@@ -218,3 +218,14 @@
 @media(max-width:800px){.cs-top{grid-template-columns:1fr}.cs-cols{grid-template-columns:1fr}}
 .cs-cta .bl-btn-ghost{color:#111;border:1.5px solid #111;background:transparent}
 .cs-cta .bl-btn-ghost:hover{background:#111;color:#fff}
+
+/* Listicle: best Shopify agencies under $2M */
+.lst-disc{background:#fff7ed;border:1px solid #fed7aa;border-radius:14px;padding:1rem 1.1rem;font-size:.98rem;line-height:1.6}
+.lst-toc{background:#fff;border:1px solid #e6e1d8;border-radius:14px;padding:1rem 1.1rem;margin:1.2rem 0}
+.lst-toc p{margin:0 0 .4rem;font:700 .78rem/1 "Inter",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#c2410c}
+.lst-toc ul{margin:0;padding-left:1.1rem;columns:2}.lst-toc li{margin:.25rem 0}
+@media(max-width:640px){.lst-toc ul{columns:1}}
+.lst .lst-table{overflow-x:auto}
+.lst-note{font-size:.95rem;color:#555}
+.lst table.stack td a{overflow-wrap:anywhere}
+@media(min-width:861px){.lst table.stack{min-width:980px;font-size:.92rem}.lst table.stack td,.lst table.stack th{vertical-align:top;padding:.7rem .6rem}}

@@ -9,6 +9,10 @@ from chrome import header, footer, header_de, footer_de, SOCIALS
 from de import DE_PAGES
 from de_home import translate as de_translate
 from articles import ARTICLES
+# cross links to the agencies guide from related posts (not a content edit, so UPDATED dates stay as they are)
+for _a in ARTICLES:
+    if _a["slug"] in ("shopify-agency-or-freelancer", "shopify-store-design-cost", "shopify-cro-audit-cost") and "best-shopify-agencies-under-2m" not in _a["body"]:
+        _a["body"] += '<p>Comparing agencies by price and proof? See our guide to the <a href="../../best-shopify-agencies-under-2m/">best Shopify agencies for stores under $2M</a>, which includes our own disclosure.</p>'
 from services import SERVICES, MIGRATIONS
 from niches import NICHES
 
@@ -455,7 +459,7 @@ page += f'''<body class="bl-page">
   {header(p, "services")}
   <main id="main">
     <section class="bl-hero"><p class="bl-kicker"><span></span>Services</p><h1>Shopify <em>services.</em></h1>
-      <p class="bl-lead">Design, conversion, search, ads and AI automation for Shopify stores, from one specialist. Choose what you need, or send your store link and we will tell you where we would start.</p></section>
+      <p class="bl-lead">Design, conversion, search, ads and AI automation for Shopify stores, from one specialist. Choose what you need, or send your store link and we will tell you where we would start. Comparing agencies? Read our <a href="../best-shopify-agencies-under-2m/">guide to the best Shopify agencies under $2M</a>.</p></section>
     <section class="bl-list" aria-label="Services"><div class="bl-grid">{cards}</div></section>
     <section class="bl-list" aria-label="By industry"><h2 style="max-width:1100px;margin:0 auto 1rem;padding:0 1.4rem">By industry</h2><div class="bl-grid">{ncards}</div></section>
     <section class="bl-cta"><h2>Not sure where to <em>start</em>?</h2><p>Send us your store link and we will tell you what we would fix first.</p><a class="bl-btn" href="{p}contact.html">Request a store review <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></section>
@@ -671,6 +675,36 @@ pg += f'''<body class="bl-page">
   {footer(p)}
 ''' + TAIL % (p, p, p, p)
 W(os.path.join(ROOT, "pricing", "index.html"), pg)
+
+# listicle: Best Shopify Agencies for Stores Under $2M (facts and sources in tools/listicle.py)
+import listicle as _L
+p = "../"; url = f"{SITE}/{_L.SLUG}/"
+_l_title = "Best Shopify Agencies for Stores Under $2M (2027) | Moses Mastery"
+_l_desc = f"Compare Shopify agencies for stores under $2M by pricing, minimums, proof and best fit. Checked {_L.CHECKED}, with transparent disclosure."
+_l_img = f"{SITE}/asset/blog/{_L.SLUG}.jpg"
+_l_ld = ld({"@context": "https://schema.org", "@graph": [
+    {"@type": "BlogPosting", "@id": url + "#post", "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "headline": "Best Shopify Agencies for Stores Under $2M (2027)", "description": _l_desc,
+     "image": _l_img, "datePublished": "2026-12-26", "dateModified": "2026-12-26", "author": {"@type": "Person", "name": "Moses Daniel", "url": SITE + "/about.html"},
+     "publisher": {"@id": SITE + "/#org"}, "isPartOf": {"@id": SITE + "/#website"}},
+    {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": SITE + "/blog/"}, {"@type": "ListItem", "position": 3, "name": "Best Shopify Agencies for Stores Under $2M", "item": url}]},
+    {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a_}} for q, a_ in _L.FAQS]}]})
+pg = head(_l_title, _l_desc, url, p, _l_img, "article", extra=_l_ld)
+pg += f'''<body class="bl-page">
+  {header(p, "blog")}
+  <main id="main">
+    <article class="ar lst">
+      <header class="ar-head">
+        <nav class="ar-crumbs" aria-label="Breadcrumb"><a href="{p}">Home</a><span>/</span><a href="{p}blog/">Guides</a><span>/</span><span aria-current="page">Best Shopify agencies under $2M</span></nav>
+        <h1>Best Shopify Agencies for Stores Under $2M (2027)</h1>
+        <p class="ar-by">By <strong><a href="{p}about.html">Moses Daniel</a></strong>, founder of Moses Mastery &middot; Checked {_L.CHECKED}</p>
+      </header>
+      <div class="ar-wrap sv-wrap"><div class="ar-body prose">{_L.body(p)}</div></div>
+      <section class="ar-author"><img src="{p}asset/founder-600.webp" alt="Moses Daniel, founder of Moses Mastery" width="88" height="88" loading="lazy"><div><p class="ar-author-n">Moses Daniel</p><p>Founder of Moses Mastery. This guide includes our own agency, which we disclose at the top.</p><p class="ar-author-l"><a href="{p}about.html">About us</a> <a href="https://www.linkedin.com/in/mosesmastery/" rel="me noopener" target="_blank">LinkedIn</a></p></div></section>
+    </article>
+  </main>
+  {footer(p)}
+''' + TAIL % (p, p, p, p)
+W(os.path.join(ROOT, _L.SLUG, "index.html"), pg)
 
 # case study pages: only entries with published=true in tools/case_studies.json are built (never invent content)
 import json as _json
@@ -1019,7 +1053,7 @@ page += f'''<body class="bl-page">
 W(os.path.join(ROOT, "shopify-cost-calculator.html"), page)
 
 # ---------- 3. sitemap ----------
-urls = CASE_URLS + [("/", "1.0", "2026-10-28"), ("/services/", "0.9", "2026-10-28"), ("/projects.html", "0.8", "2026-10-27"), ("/contact.html", "0.7", "2026-10-27"), ("/about.html", "0.7", "2026-11-18"), ("/approach.html", "0.8", "2026-12-20"), ("/privacy.html", "0.2", "2026-10-28"), ("/terms.html", "0.2", "2026-11-08"), ("/refund-policy.html", "0.2", "2026-11-08"), ("/cookie-policy.html", "0.2", "2026-11-08"), ("/calculator.html", "0.7", "2026-10-29"), ("/audit.html", "0.8", "2026-12-08"), ("/pricing/", "0.9", "2026-12-24"), ("/shopify-cost-calculator.html", "0.8", "2026-12-08"), ("/blog/", "0.9", "2026-10-28")] + [(f'/services/{sv["slug"]}/', "0.9", "2026-10-28") for sv in SERVICES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-11-08") for sv in NICHES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-12-25") for sv in MIGRATIONS] + [(f'/blog/{a["slug"]}/', "0.8", UPDATED.get(a["slug"], a["date"])) for a in ARTICLES] + [("/de/" + (d["slug"] + "/" if d["slug"] else ""), "0.8", "2026-11-13") for d in DE_PAGES] + [("/de/leistungen/", "0.8", "2026-11-14"), ("/de/kontakt/", "0.7", "2026-11-14")]
+urls = CASE_URLS + [("/", "1.0", "2026-10-28"), ("/services/", "0.9", "2026-10-28"), ("/projects.html", "0.8", "2026-10-27"), ("/contact.html", "0.7", "2026-10-27"), ("/about.html", "0.7", "2026-11-18"), ("/approach.html", "0.8", "2026-12-20"), ("/privacy.html", "0.2", "2026-10-28"), ("/terms.html", "0.2", "2026-11-08"), ("/refund-policy.html", "0.2", "2026-11-08"), ("/cookie-policy.html", "0.2", "2026-11-08"), ("/calculator.html", "0.7", "2026-10-29"), ("/audit.html", "0.8", "2026-12-08"), ("/pricing/", "0.9", "2026-12-24"), ("/best-shopify-agencies-under-2m/", "0.9", "2026-12-26"), ("/shopify-cost-calculator.html", "0.8", "2026-12-08"), ("/blog/", "0.9", "2026-10-28")] + [(f'/services/{sv["slug"]}/', "0.9", "2026-10-28") for sv in SERVICES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-11-08") for sv in NICHES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-12-25") for sv in MIGRATIONS] + [(f'/blog/{a["slug"]}/', "0.8", UPDATED.get(a["slug"], a["date"])) for a in ARTICLES] + [("/de/" + (d["slug"] + "/" if d["slug"] else ""), "0.8", "2026-11-13") for d in DE_PAGES] + [("/de/leistungen/", "0.8", "2026-11-14"), ("/de/kontakt/", "0.7", "2026-11-14")]
 # lastmod from real file history: last git commit date of the page, or today if it has uncommitted changes
 import subprocess, datetime
 subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'entity_pass.py')], cwd=ROOT)  # keep entity schema in every build
