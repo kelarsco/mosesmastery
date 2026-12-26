@@ -175,3 +175,7 @@
 .ld-dl dd { margin: 0; overflow-wrap: anywhere; }
 .ld-dl a { color: #ff5b00; }
 .ld-msg { margin: .8rem 0 0; padding: .7rem .9rem; background: #f6f2ed; border-radius: 10px; font-size: .9rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+/* tidy: empty status lines no longer leave a gap; Sign out stays on one line */
+.ad-note:empty { min-height: 0; margin: 0; }
+#adOut { white-space: nowrap; }
