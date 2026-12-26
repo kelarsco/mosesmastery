@@ -1044,30 +1044,6 @@ print("built:", len(ARTICLES), "articles; header/footer refreshed on", ", ".join
 
 # ---------- 4. optional: cover images ----------
 if "--covers" in sys.argv:
-    from playwright.sync_api import sync_playwright
-    font = os.environ.get("COVER_FONT", "")
-    face = f"@font-face{{font-family:'CoverInter';src:url('file://{font}');font-weight:100 900}}" if font else ""
-    logo = "file://" + os.path.join(ROOT, "asset", "logo.png")
-    def title_html(a):
-        t = esc(a["ctitle"])
-        for w in a["chi"]: t = t.replace(esc(w), f'<b>{esc(w)}</b>', 1)
-        return t
-    tpl = """<html><style>{face}*{{margin:0;box-sizing:border-box}}body{{width:1200px;height:630px;background:#0c0806;font-family:'CoverInter','Inter',Arial,sans-serif;position:relative;overflow:hidden;color:#fff}}
-.glow{{position:absolute;inset:0;background:radial-gradient(900px 520px at 85% 0%,rgba(255,91,0,.85),transparent 60%),radial-gradient(700px 420px at 0% 100%,rgba(255,91,0,.35),transparent 65%)}}
-.big{{position:absolute;right:-10px;top:-90px;font-size:{gsize}px;font-weight:900;letter-spacing:-.06em;color:#ff6a00;opacity:.95;line-height:1;text-shadow:0 0 80px rgba(255,91,0,.35)}}
-.logo{{position:absolute;left:56px;top:48px;display:flex;align-items:center;gap:16px;font-weight:700;font-size:30px}}.logo img{{width:56px;height:56px;border-radius:50%}}
-.panel{{position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(to top,rgba(8,5,4,.96),rgba(8,5,4,.78));backdrop-filter:blur(2px);padding:44px 56px}}
-.tag{{display:inline-block;background:#ffd000;color:#111;font-weight:800;font-size:20px;letter-spacing:.12em;padding:8px 16px;border-radius:999px;margin-bottom:20px}}
-h1{{font-size:62px;line-height:1.06;font-weight:800;letter-spacing:-.035em;max-width:1000px}}h1 b{{color:#ff6a00}}
-.edge{{position:absolute;left:0;bottom:0;width:100%;height:8px;background:linear-gradient(90deg,#ff5b00,#ffd000)}}</style>
-<body><div class="glow"></div><div class="big">{glyph}</div><div class="logo"><img src="{logo}"><span>Moses Mastery</span></div>
-<div class="panel"><span class="tag">{tag}</span><h1>{title}</h1></div><div class="edge"></div></body></html>"""
-    os.makedirs(os.path.join(ROOT, "asset", "blog"), exist_ok=True)
-    with sync_playwright() as pw:
-        b = pw.chromium.launch(); pg = b.new_page(viewport={"width": 1200, "height": 630}, device_scale_factor=1)
-        for a in ARTICLES:
-            open("/tmp/_cover.html", "w", encoding="utf8").write(tpl.format(face=face, glyph=esc(a["cover"]), gsize={1: 600, 2: 600}.get(len(a["cover"]), 430), logo=logo, tag=a["tag"], title=title_html(a)))
-            pg.goto("file:///tmp/_cover.html"); pg.wait_for_timeout(400)
-            pg.screenshot(path=os.path.join(ROOT, "asset", "blog", a["slug"] + ".jpg"), type="jpeg", quality=88)
-        b.close()
+    import covers
+    covers.render(ARTICLES, ROOT)
     print("covers rendered")

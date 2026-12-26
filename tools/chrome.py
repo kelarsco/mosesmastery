@@ -52,7 +52,6 @@ def header(p, active=""):
       </div>
       <nav class="nav-menu_des" aria-label="Main">{des}</nav>
       <div class="rgt-hd">
-        <a class="hd-sign" href="{p}account.html"><i class="fa-regular fa-user" aria-hidden="true"></i> Sign in</a>
         <div class="hd-cll">
           <a href="{p}audit.html"><i class="fa-solid fa-circle"><span></span></i> Free Audit</a>
         </div>
@@ -72,7 +71,6 @@ def header(p, active=""):
     <nav class="mm-menu-links" aria-label="Menu">
       {"".join((f'<a href="{h}"{" class=\"is-active\" aria-current=\"page\"" if k == active else ""} style="--i:{i}">{t}</a>' + (f'<button type="button" class="mm-sub-t" aria-expanded="false" aria-controls="mmSub" onclick="mmSub(this)" style="--i:{i}">Show all services</button><div class="mm-sub" id="mmSub" hidden>{svc_menu(p, "mm")}</div>' if k == "services" else "")) for i, (t, h, k) in enumerate(links(p)))}
       <a href="{p}audit.html" class="mm-menu-cta" style="--i:7">Free store audit <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-      <div class="mm-menu-auth" style="--i:7"><a href="{p}account.html">Sign in</a><span>/</span><a href="{p}account.html?mode=signup">Sign up</a></div>
     </nav>
     <div class="mm-menu-foot">
       <div class="mm-menu-soc">{"".join(f'<a href="{u}" target="_blank" rel="noopener noreferrer" aria-label="{l}">{s}</a>' for l, s, i, u in SOCIALS)}</div>
@@ -105,7 +103,7 @@ def footer(p):
       <nav class="mm-foot-col" aria-label="Legal"><h3>Legal</h3><ul><li><a href="{p}privacy.html">Privacy Policy</a></li><li><a href="{p}terms.html">Terms &amp; Conditions</a></li><li><a href="{p}refund-policy.html">Refund Policy</a></li><li><a href="{p}cookie-policy.html">Cookie Policy</a></li></ul></nav>
       <div class="mm-foot-col mm-foot-book"><h3>Let&rsquo;s talk</h3><p>Have a store to grow? Get a free audit with 3 specific fixes.</p><a class="mm-foot-btn" href="{p}audit.html">Get my free audit <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
     </div>
-    <div class="mm-foot-bar"><p>&copy; 2026 Moses Mastery. All rights reserved. <a href="{p}account.html" class="mm-foot-sign">Sign in</a><a href="{p}privacy.html" class="mm-foot-sign">Privacy</a></p><button type="button" class="mm-totop" aria-label="Back to top" onclick="window.scrollTo({{top:0,behavior:'smooth'}})">Back to top <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button></div>
+    <div class="mm-foot-bar"><p>&copy; 2026 Moses Mastery. All rights reserved. <a href="{p}privacy.html" class="mm-foot-sign">Privacy</a></p><button type="button" class="mm-totop" aria-label="Back to top" onclick="window.scrollTo({{top:0,behavior:'smooth'}})">Back to top <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button></div>
   </footer>
   <a class="mm-wa" href="https://wa.me/15818095630?text=Hi%20Moses%2C%20I%27d%20like%20to%20talk%20about%20my%20Shopify%20store." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" fill="currentColor"><path d="M16.04 3C9.4 3 4 8.4 4 15.03c0 2.12.55 4.19 1.6 6.01L4 29l8.14-1.56a12 12 0 0 0 3.9.65C22.68 28.09 28 22.7 28 16.06 28 9.4 22.68 3 16.04 3zm0 22.1c-1.2 0-2.38-.3-3.42-.9l-.25-.14-4.83.93.96-4.71-.16-.26a9.1 9.1 0 0 1-1.4-4.9c0-5.04 4.1-9.14 9.14-9.14 5.02 0 9.1 4.1 9.1 9.15 0 5.02-4.08 9.13-9.14 9.13zm5.03-6.84c-.28-.14-1.63-.8-1.88-.9-.25-.09-.43-.14-.62.14-.18.27-.7.89-.86 1.07-.16.18-.32.2-.6.07-.27-.14-1.15-.42-2.2-1.35-.8-.72-1.35-1.6-1.5-1.88-.16-.27-.02-.42.12-.55.12-.12.27-.32.4-.48.14-.16.18-.27.27-.46.09-.18.05-.34-.02-.48-.07-.14-.62-1.5-.85-2.05-.22-.54-.45-.46-.62-.47h-.53c-.18 0-.48.07-.73.34-.25.27-.96.94-.96 2.3 0 1.37.99 2.69 1.13 2.87.14.18 1.95 2.98 4.73 4.18.66.28 1.18.45 1.58.58.66.21 1.27.18 1.75.11.53-.08 1.63-.67 1.86-1.31.23-.64.23-1.19.16-1.31-.07-.11-.25-.18-.53-.32z"/></svg></a>
   <!-- /mm-footer -->'''
