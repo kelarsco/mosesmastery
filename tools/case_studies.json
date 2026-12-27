@@ -71,6 +71,7 @@
   },
   {
    "slug": "nutritiongo",
+   "card": {"text": "The brand sold only on eBay. We moved it to a store of its own, then set up its sales channels, ads and automated emails."},
    "name": "NutritionGo",
    "title": "Moving a UK supplement brand from eBay to Shopify",
    "niche": "Natural supplements",
@@ -148,6 +149,7 @@
   },
   {
    "slug": "prince-supplements",
+   "card": {"text": "A full store redesign, 16 new products uploaded, and work on Meta and TikTok ads."},
    "name": "Prince Supplements",
    "title": "Shopify redesign and ads for a UK supplement brand",
    "niche": "Supplements",
@@ -216,6 +218,7 @@
   },
   {
    "slug": "australian-store-redesign",
+   "card": {"title": "Redesign and social media for a store that looked unpolished", "text": "A premium theme, more products, conversion work and social media management."},
    "name": "Australian Shopify store",
    "title": "Store redesign and social media management for an Australian Shopify store",
    "niche": "",

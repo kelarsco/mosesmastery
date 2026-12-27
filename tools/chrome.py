@@ -33,6 +33,7 @@ def links(p):
         ("Services", p + "services/", "services"),
         ("Our Approach", p + "approach.html", "approach"),
         ("Projects", p + "projects.html", "projects"),
+        ("Case Studies", p + "case-studies/", "cases"),
         ("Pricing", p + "pricing/", "price"),
         ("Blog", p + "blog/", "blog"),
         ("Free Calculator", p + "calculator.html", "calc"),
@@ -70,7 +71,7 @@ def header(p, active=""):
     </div>
     <nav class="mm-menu-links" aria-label="Menu">
       {"".join((f'<a href="{h}"{" class=\"is-active\" aria-current=\"page\"" if k == active else ""} style="--i:{i}">{t}</a>' + (f'<button type="button" class="mm-sub-t" aria-expanded="false" aria-controls="mmSub" onclick="mmSub(this)" style="--i:{i}">Show all services</button><div class="mm-sub" id="mmSub" hidden>{svc_menu(p, "mm")}</div>' if k == "services" else "")) for i, (t, h, k) in enumerate(links(p)))}
-      <a href="{p}audit.html" class="mm-menu-cta" style="--i:7">Free store audit <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a href="{p}audit.html" class="mm-menu-cta" style="--i:9">Free store audit <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
     </nav>
     <div class="mm-menu-foot">
       <div class="mm-menu-soc">{"".join(f'<a href="{u}" target="_blank" rel="noopener noreferrer" aria-label="{l}">{s}</a>' for l, s, i, u in SOCIALS)}</div>

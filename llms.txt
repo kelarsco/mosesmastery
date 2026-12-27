@@ -9,6 +9,7 @@ Social: https://www.linkedin.com/in/mosesmastery/, https://www.instagram.com/mos
 ## Main pages
 - [Home](https://www.mosesmastery.com/): services, packages and FAQ
 - [Projects](https://www.mosesmastery.com/projects.html): Shopify stores, analytics dashboards and screen recordings
+- [Case studies](https://www.mosesmastery.com/case-studies/): an eBay to Shopify move, a UK supplement store redesign and an Australian store redesign, with the work done
 - [Contact](https://www.mosesmastery.com/contact.html): book a strategy call or request a quote
 - [Pricing](https://www.mosesmastery.com/pricing/): packages, what is included and what affects a fixed quote
 - [Blog](https://www.mosesmastery.com/blog/): practical Shopify, CRO, SEO, ads and AI guides
