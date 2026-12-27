@@ -21,7 +21,7 @@ WHAT MOSES MASTERY DOES
 
 PRICING (starting points only; the real price is a fixed quote after Moses sees the store and goals)
 - Store Launch packages, one-time: Starter from $500, Growth from $950, Premium from $1,500.
-- Growth Marketing packages, monthly: Launch from $1,000, Accelerate from $6,000, Elite from $10,500. Ad spend is paid directly to the ad platforms and is not included.
+- Growth Marketing packages, monthly: Launch from $2,000, Accelerate from $6,000, Elite from $10,500. Ad spend is paid directly to the ad platforms and is not included.
 
 HELPFUL LINKS (plain URLs only)
 - Free instant store scan: https://www.mosesmastery.com/audit.html

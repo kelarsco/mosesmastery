@@ -38,7 +38,7 @@ SERVICES = [
 "title": "Shopify Conversion Rate Optimization (CRO)",
 "stitle": "Shopify CRO Audit & Conversion Optimization | Moses Mastery",
 "h1": "Shopify CRO audit & conversion rate optimization",
-"desc": "Shopify CRO audit and conversion rate optimization: find where visitors drop off and fix product pages, cart, checkout, speed and trust. Growth plans from $1,000 per month.",
+"desc": "Shopify CRO audit and conversion rate optimization: find where visitors drop off and fix product pages, cart, checkout, speed and trust. Growth plans from $2,000 per month.",
 "lead": "If your store already gets traffic but few orders, the fastest win is usually not more ads. It is fixing the steps where shoppers leave. We audit your funnel, find the biggest leaks and fix them in order of impact.",
 "sections": [
 ("What a CRO engagement covers", """<ul><li><strong>Funnel analysis</strong>: sessions, product views, add to cart, checkout and purchase, to see where people drop off.</li>
@@ -55,7 +55,7 @@ SERVICES = [
 <p>We do not promise a specific increase in sales. An audit shows where the problems are, and results depend on your store, your traffic and which fixes are made.</p>"""),
 ("Typical problems we find", """<p>Slow mobile pages, product pages that bury the add-to-cart button, unclear shipping and returns, weak product photography, reviews placed far from the price, and checkouts with unnecessary friction. The <a href="../../blog/shopify-conversion-rate-optimization-checklist/">12-fix Shopify CRO checklist</a> and the <a href="../../blog/shopify-store-audit-checklist/">store audit checklist</a> show the approach in detail.</p>"""),
 ("What I need from you", "<p>Your store link and, ideally, read-only access to Shopify analytics. If you have no tracking set up yet, setting it up is the first step, because it is impossible to improve what is not measured.</p>"),
-("Pricing", "<p>Audits and one-off optimization fixes are quoted to your store. Ongoing Growth Marketing plans, which include conversion optimization, start from $1,000 per month (ad spend is paid directly to the ad platforms and is not included). <a href=\"../../contact.html\">Send your store link</a> for a quote.</p>"),
+("Pricing", "<p>Audits and one-off optimization fixes are quoted to your store. Ongoing Growth Marketing plans, which include conversion optimization, start from $2,000 per month (ad spend is paid directly to the ad platforms and is not included). <a href=\"../../contact.html\">Send your store link</a> for a quote.</p>"),
 ],
 "faqs": [
 ("What is conversion rate optimization for Shopify?", "Conversion rate optimization (CRO) is improving your store so a bigger share of visitors become customers, by fixing product pages, navigation, cart, checkout, speed and trust, using your own store data."),
@@ -84,7 +84,7 @@ SERVICES = [
 <li><strong>Content</strong>: guides and buying advice that answer questions shoppers search for.</li></ul>"""),
 ("Honest expectations", "<p>SEO is slow. New or changed pages usually take months to settle, and results depend on competition and links. Anyone who promises a number-one ranking is guessing. What we can do is remove technical barriers, match your pages to real search demand and track progress with Search Console data. Our <a href=\"../../blog/shopify-seo-guide/\">Shopify SEO guide</a> explains the full process.</p>"),
 ("How it works", """<ol><li>Technical and content audit of your store.</li><li>A prioritized plan: fixes first, content second.</li><li>Implementation of on-page and technical changes.</li><li>Merchant Center setup or repair.</li><li>Monthly review of Search Console data.</li></ol>"""),
-("Pricing", "<p>SEO is quoted to the size of your store and competition. It is also part of the Growth Marketing plans, which start from $1,000 per month. <a href=\"../../contact.html\">Request a quote</a>.</p>"),
+("Pricing", "<p>SEO is quoted to the size of your store and competition. It is also part of the Growth Marketing plans, which start from $2,000 per month. <a href=\"../../contact.html\">Request a quote</a>.</p>"),
 ],
 "faqs": [
 ("Is Shopify good for SEO?", "Yes, with some setup. Shopify handles basics like SSL and sitemaps, but duplicate URLs, thin collection pages, slow apps and poor titles still need attention."),
@@ -100,7 +100,7 @@ SERVICES = [
 "title": "Meta, Google & TikTok Ads for Shopify Stores",
 "stitle": "Shopify Marketing Agency: Meta, Google & TikTok Ads | Moses Mastery",
 "h1": "Shopify marketing agency: Meta, Google & TikTok ads for your store",
-"desc": "Shopify marketing agency and expert: Meta (Facebook, Instagram) and Google ad campaigns with tracking, creative, retargeting and reporting. From $1,000 per month.",
+"desc": "Shopify marketing agency and expert: Meta (Facebook, Instagram) and Google ad campaigns with tracking, creative, retargeting and reporting. From $2,000 per month.",
 "lead": "Ads work when the store, the tracking and the creative are ready for them. We set up and manage Meta, Google and TikTok campaigns for Shopify stores so your budget goes to the audiences and products that actually sell.",
 "sections": [
 ("What is included", """<ul><li><strong>Tracking first</strong>: Meta pixel and conversions API, Google tags and purchase tracking, checked before spending.</li>
@@ -109,7 +109,7 @@ SERVICES = [
 <li><strong>Retargeting funnels</strong>: reaching visitors who viewed products or added to cart.</li>
 <li><strong>Reporting</strong>: clear monthly numbers: spend, revenue, cost per purchase and what to do next.</li></ul>"""),
 ("Before you spend on ads", "<p>Ads send traffic to your store, so a weak product page or slow site wastes money. We usually check conversion basics first. Read the <a href=\"../../blog/meta-ads-for-shopify-stores/\">Meta ads setup, creative and scaling guide</a> for how we approach it.</p>"),
-("Pricing and ad spend", "<p>Growth Marketing plans start from $1,000 per month: Launch from $1,000, Accelerate from $6,000 and Elite from $10,500. Ad spend is paid directly to Meta, Google and TikTok and is not included in these prices. Plans are quoted to your store and goals through the <a href=\"../../contact.html\">contact page</a>.</p>"),
+("Pricing and ad spend", "<p>Growth Marketing plans start from $2,000 per month: Launch from $2,000, Accelerate from $6,000 and Elite from $10,500. Ad spend is paid directly to Meta, Google and TikTok and is not included in these prices. Plans are quoted to your store and goals through the <a href=\"../../contact.html\">contact page</a>.</p>"),
 ],
 "faqs": [
 ("How much should I spend on Meta ads for a Shopify store?", "It depends on your margins and goals. Many stores start with a modest test budget, learn what creative and audiences work, then scale. A quote after reviewing your store gives a realistic range."),
@@ -161,7 +161,7 @@ SERVICES = [
 <li><strong>Fix list.</strong> You get a plain list of what is wrong and what will change.</li>
 <li><strong>Implement.</strong> We make the fixes in Shopify and in Merchant Center.</li>
 <li><strong>Monitor.</strong> We watch the account for new warnings after the changes.</li></ol>"""),
-("Pricing", "<p>Merchant Center work is quoted to your store, because an account with a few products is very different from a large catalog. Ongoing Google Shopping and ad management is part of the <a href=\"../meta-ads-for-shopify/\">Growth Marketing plans</a>, which start from $1,000 per month (ad spend is paid directly to Google and is not included).</p>"),
+("Pricing", "<p>Merchant Center work is quoted to your store, because an account with a few products is very different from a large catalog. Ongoing Google Shopping and ad management is part of the <a href=\"../meta-ads-for-shopify/\">Growth Marketing plans</a>, which start from $2,000 per month (ad spend is paid directly to Google and is not included).</p>"),
 ],
 "faqs": [
 ("What is Google Merchant Center?", "Google Merchant Center is where you upload your product data so your products can appear in Google free listings and Shopping ads. For Shopify stores it is usually connected through the Google and YouTube channel."),

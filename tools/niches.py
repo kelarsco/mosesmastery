@@ -5,7 +5,7 @@ def _stores(items):
     li = "".join(f'<li><a href="{u}" target="_blank" rel="noopener noreferrer"><strong>{n}</strong></a> ({d})</li>' for n, u, d in items)
     return f'<p>Stores from our portfolio in this space (open any to see the live site):</p><ul>{li}</ul><p>See more on the <a href="../../projects.html">projects page</a>.</p>'
 
-PRICE = "<p>Store Launch packages are one-time projects: Starter from $500, Growth from $950 and Premium from $1,500. Growth Marketing plans (ads, CRO and ongoing optimization) start from $1,000 per month, and ad spend is paid directly to Meta, Google and TikTok. After you send your store link and goals, you receive a fixed quote. See the <a href=\"../../index.html#price\">package details</a>.</p>"
+PRICE = "<p>Store Launch packages are one-time projects: Starter from $500, Growth from $950 and Premium from $1,500. Growth Marketing plans (ads, CRO and ongoing optimization) start from $2,000 per month, and ad spend is paid directly to Meta, Google and TikTok. After you send your store link and goals, you receive a fixed quote. See the <a href=\"../../index.html#price\">package details</a>.</p>"
 
 NICHES = [
 {
@@ -30,7 +30,7 @@ NICHES = [
 ("Can you design a Shopify store for a clothing brand?", "Yes. We design and build Shopify stores for apparel and streetwear brands, including collection pages, size guides, variants and returns information."),
 ("How do you reduce returns and size questions?", "By putting fit information where shoppers need it: size guides, model measurements, fabric details and clear photos on every product page."),
 ("Do you run ads for fashion brands too?", "Yes. We set up Meta, Google and TikTok campaigns with tracking, creative direction and retargeting. Ad spend is paid directly to the platforms."),
-("How much does it cost?", "Store Launch packages start from $500. Ongoing growth plans start from $1,000 per month. You receive a fixed quote after sharing your store link and goals."),
+("How much does it cost?", "Store Launch packages start from $500. Ongoing growth plans start from $2,000 per month. You receive a fixed quote after sharing your store link and goals."),
 ],
 "related": ["shopify-redesign-or-optimize", "shopify-conversion-rate-optimization-checklist"],
 },
@@ -56,7 +56,7 @@ NICHES = [
 ("Do you design Shopify stores for jewelry brands?", "Yes. We design and build Shopify jewelry stores with detail-rich product pages, trust signals and gifting options."),
 ("How do you build trust for a new jewelry brand?", "With reviews, clear materials and certification information, visible return and warranty terms, secure checkout and consistent, high-quality photography."),
 ("Can you help jewelry stores appear on Google Shopping?", "Yes. Google Merchant Center setup is part of our Shopify SEO and Google ads work."),
-("What does it cost?", "Store Launch packages start from $500 and growth plans from $1,000 per month. You receive a fixed quote after reviewing your store."),
+("What does it cost?", "Store Launch packages start from $500 and growth plans from $2,000 per month. You receive a fixed quote after reviewing your store."),
 ],
 "related": ["shopify-conversion-rate-optimization-checklist", "shopify-seo-guide"],
 },
@@ -82,7 +82,7 @@ NICHES = [
 ("Do you work with supplement and skincare brands?", "Yes. We design, optimize and market Shopify stores for wellness, supplement and skincare brands."),
 ("Can you set up subscriptions on Shopify?", "Yes. Subscribe-and-save and refill flows can be set up with Shopify subscription apps, and we design the product page around them."),
 ("Can you promise sales results?", "No. Results depend on product, offer, budget and competition. We set up clear tracking and report real numbers."),
-("What does it cost?", "Store Launch packages start from $500 and growth plans from $1,000 per month, quoted to your store and goals."),
+("What does it cost?", "Store Launch packages start from $500 and growth plans from $2,000 per month, quoted to your store and goals."),
 ],
 "related": ["meta-ads-for-shopify-stores", "shopify-conversion-rate-optimization-checklist"],
 },
@@ -108,7 +108,7 @@ NICHES = [
 ("Do you work with food and pet brands?", "Yes. We design, optimize and market Shopify stores for food, drink and pet brands."),
 ("Can you set up subscriptions for repeat orders?", "Yes. Subscription and reorder flows can be added with Shopify apps, and the product pages are designed around them."),
 ("Can you help with shipping information for perishable products?", "Yes. We make delivery areas, dates and rules clear on product pages, the cart and checkout. Your carrier and regulations decide what is possible."),
-("What does it cost?", "Store Launch packages start from $500 and growth plans from $1,000 per month, quoted after reviewing your store."),
+("What does it cost?", "Store Launch packages start from $500 and growth plans from $2,000 per month, quoted after reviewing your store."),
 ],
 "related": ["shopify-seo-guide", "shopify-store-audit-checklist"],
 },
@@ -135,7 +135,7 @@ NICHES = [
 ("Do I need a print-on-demand app if I print our own shirts?", "Not necessarily. Apps connect to outside print partners. If you print in-house, you mainly need the right product, shipping and order settings, which we set up."),
 ("Can customers request their own designs?", "Yes. The simple way is a request page where customers upload artwork and details, you review it, send a quote and they pay through a secure link. A live design preview is possible but costs more and usually needs a paid app."),
 ("How do you handle copyright on customer designs?", "The request form can ask customers to confirm they own the rights and state that you may refuse a design. Have the exact wording checked for your business. This is not legal advice."),
-("How much does it cost?", "Store Launch packages start from $500. Ongoing growth plans start from $1,000 per month. You receive a fixed quote after sharing your store link and goals."),
+("How much does it cost?", "Store Launch packages start from $500. Ongoing growth plans start from $2,000 per month. You receive a fixed quote after sharing your store link and goals."),
 ],
 "related": ["shopify-redesign-or-optimize", "shopify-conversion-rate-optimization-checklist"],
 },
@@ -170,7 +170,7 @@ NICHES = [
 ("Pricing", PRICE),
 ],
 "faqs": [
-("How much does it cost to hire a Shopify expert?", "It depends on the work. Our Store Launch packages are one-time projects: Starter from $500, Growth from $950 and Premium from $1,500. Growth Marketing plans start from $1,000 per month. You receive a fixed quote after we see your store and goals."),
+("How much does it cost to hire a Shopify expert?", "It depends on the work. Our Store Launch packages are one-time projects: Starter from $500, Growth from $950 and Premium from $1,500. Growth Marketing plans start from $2,000 per month. You receive a fixed quote after we see your store and goals."),
 ("Should I hire a Shopify expert or an agency?", "A solo expert often suits a clear, focused job and gives you direct contact. An agency suits large projects needing many skills. Compare the same scope, timeline and support from each."),
 ("How do I know a Shopify expert is good?", "Check live stores they worked on, ask for a written scope and timeline, and be wary of guaranteed results or requests for your password."),
 ("Do you need access to my store?", "For work on an existing store we use Shopify collaborator access, which you can remove at any time. You never need to share your password."),

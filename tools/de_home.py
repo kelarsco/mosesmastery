@@ -92,7 +92,7 @@ TXT = {
 "from $500": "ab 500 $",
 "from $950": "ab 950 $",
 "from $1,500": "ab 1.500 $",
-"from $1,000": "ab 1.000 $",
+"from $2,000": "ab 2.000 $",
 "from $6,000": "ab 6.000 $",
 "from $10,500": "ab 10.500 $",
 "one time project": "einmaliges Projekt",

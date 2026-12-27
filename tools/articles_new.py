@@ -209,7 +209,7 @@ NEW = [
 <p><strong>DIY with a theme</strong> costs the least in money and the most in time. <strong>A freelancer or small studio</strong> usually offers a good balance of quality, communication and price. <strong>A larger agency</strong> suits complex projects and bigger budgets, but you pay for their overheads. If you&rsquo;re deciding between the last two, read the guide on <a href="../shopify-redesign-or-optimize/">redesigning versus optimizing</a> before you spend.</p>
 
 <h2 id="ours">4. What we charge</h2>
-<p>For transparency, our store launch packages are one-time projects starting at <strong>$500 (Starter), $950 (Growth) and $1,500 (Premium)</strong>. They are starting points, and the final fixed quote depends on products, pages and features. Monthly growth plans for marketing start at $1,000, and ad spend is paid directly to the ad platforms. Prices are in US dollars. See <a href="../../services/shopify-store-design/">Shopify store design</a> for what is included.</p>
+<p>For transparency, our store launch packages are one-time projects starting at <strong>$500 (Starter), $950 (Growth) and $1,500 (Premium)</strong>. They are starting points, and the final fixed quote depends on products, pages and features. Monthly growth plans for marketing start at $2,000, and ad spend is paid directly to the ad platforms. Prices are in US dollars. See <a href="../../services/shopify-store-design/">Shopify store design</a> for what is included.</p>
 
 <h2 id="compare">How do you compare Shopify design quotes?</h2>
 <p><strong>Short answer:</strong> Compare the written scope, what is excluded and the number of revisions, not only the total.</p>
