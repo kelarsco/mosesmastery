@@ -7,6 +7,12 @@ def _tbl(rows, head):
     b = "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in rows)
     return f"<table><thead><tr>{h}</tr></thead><tbody>{b}</tbody></table>"
 
+def _stack(rows, head):
+    """Table that turns into labelled cards on phones (see table.stack in css/blog.css)."""
+    h = "".join(f"<th>{c}</th>" for c in head)
+    b = "".join("<tr>" + "".join(f'<td data-label="{l}">{c}</td>' for l, c in zip(head, r)) + "</tr>" for r in rows)
+    return f'<table class="stack"><thead><tr>{h}</tr></thead><tbody>{b}</tbody></table>'
+
 def _proj(items):
     li = "".join(f'<li><a href="{u}" target="_blank" rel="noopener noreferrer"><strong>{n}</strong></a>: {r}</li>' for n, u, r in items)
     return f"<ul>{li}</ul>"
@@ -27,10 +33,21 @@ MONEY = {}
 MONEY["shopify-conversion-rate-optimization"] = {
 "lead": "Moses Mastery's Shopify CRO audit finds where your visitors drop off and ranks the fixes by impact: product page, cart, checkout, speed and trust. It is founder led by Moses Daniel, quoted as a fixed price (growth plans from $2,000 per month), usually scoped in a few weeks, and it works for ecommerce brands worldwide, including the USA, UK, Canada, Germany, Australia, etc. Honest expectations, with no guaranteed sales increase.",
 "sections": [
-("Who this is for, and who it is not for", """<p><strong>This is for you if</strong> your store already gets steady traffic but too few orders, you are paying for ads that bring visitors who do not buy, or you have redesigned before and the numbers did not move. It is also for stores that are about to spend more on traffic and want the leaks fixed first.</p>
-<p><strong>This is not for you if</strong> your store gets almost no visitors yet. With very little traffic there is nothing meaningful to analyse, and the better first step is getting the store, products and trust basics right (see <a href="../shopify-store-design/">Shopify store design</a>) and then finding traffic. It is also not for anyone looking for a guaranteed sales increase. Nobody can honestly promise one.</p>"""),
 ("What is a Shopify CRO audit?", """<p>A Shopify CRO audit is a review of your store that finds where shoppers leave before buying and ranks the fixes by likely impact. It looks at the places shoppers actually meet: homepage, navigation, collection and product pages, cart, checkout, mobile speed and trust signals such as reviews, policies and contact details.</p>
 <p>The <a href="../../audit.html">free store scan</a> checks what can be measured from outside in seconds. A personal audit adds what a scan cannot judge: your offer, design, checkout choices and what your own analytics say about where people leave.</p>"""),
+("Who this is for, and who it is not for", """<p><strong>This is for you if</strong> your store already gets steady traffic but too few orders, you are paying for ads that bring visitors who do not buy, or you have redesigned before and the numbers did not move. It is also for stores that are about to spend more on traffic and want the leaks fixed first.</p>
+<p><strong>This is not for you if</strong> your store gets almost no visitors yet. With very little traffic there is nothing meaningful to analyse, and the better first step is getting the store, products and trust basics right (see <a href="../shopify-store-design/">Shopify store design</a>) and then finding traffic. It is also not for anyone looking for a guaranteed sales increase. Nobody can honestly promise one.</p>"""),
+("What we check in a Shopify CRO audit", "<p>We follow the same path a shopper takes, on a phone first, and ask one main question at each step.</p>" + _stack([
+ ["Homepage", "Can a new visitor tell what you sell, who it is for and where to go next?", "A slogan instead of an offer, or a slider that hides the best sellers."],
+ ["Navigation and search", "Can shoppers find a product in a few taps, even with a typo?", "Menus built around your stock list, and searches that return nothing."],
+ ["Collection pages", "Is it easy to compare and narrow down products?", "No useful filters, or product cards that hide price and options."],
+ ["Product pages", "Does the page answer size, delivery, returns and quality before the shopper has to ask?", "The buy button sits below long copy, and delivery terms sit in the footer."],
+ ["Cart", "Is the full cost clear, and is the next step obvious?", "Pop ups over the checkout button, or shipping costs that appear late."],
+ ["Checkout", "Can someone pay quickly with the method they expect?", "Missing wallets, too many fields, or discount codes that fail on phones."],
+ ["Mobile speed", "Do the homepage, a collection and a product page each load fast on a phone?", "Oversized images and scripts left behind by unused apps."],
+ ["Trust", "Would a careful stranger feel safe ordering?", "No contact details, vague policies, or reviews that cannot be verified."],
+ ["Tracking", "Is every order recorded once, with the right value?", "Duplicate or missing purchase events, so decisions rest on wrong numbers."],
+], ["Area", "The question we ask", "A common problem"])),
 ("What you get", _tbl([
  ["Funnel analysis", "Sessions, product views, add to cart, checkout and purchase, so the biggest drop is visible."],
  ["Store audit", "Homepage, navigation, collection, product, cart and checkout, plus mobile speed and trust signals."],
@@ -44,10 +61,29 @@ MONEY["shopify-conversion-rate-optimization"] = {
 <li><strong>Findings.</strong> You receive the ranked list with the reasoning behind each item.</li>
 <li><strong>Fixes.</strong> If you want us to implement, they are quoted as a fixed price. We change one thing at a time where we can, so results can be traced.</li>
 <li><strong>Review.</strong> We report real numbers from Shopify and your analytics, including changes that did nothing.</li></ol>"""),
+("How to do a Shopify CRO audit yourself", """<p>You can run a useful first pass on your own store before paying anyone. Set aside a quiet afternoon.</p>
+<ol><li><strong>Write down your starting numbers.</strong> Conversion rate, average order value and orders for the last full month, split by phone and desktop.</li>
+<li><strong>Find the biggest drop.</strong> Shopify's <a href="https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/behaviour-reports" target="_blank" rel="noopener noreferrer">behavior reports</a> show sessions, sessions with cart additions, sessions that reached checkout and sessions that completed checkout. The step that loses the most people is where you look first.</li>
+<li><strong>Buy from yourself on a phone.</strong> Start from an ad or a search result, not from your admin. Note every moment you wait, hesitate or have to guess.</li>
+<li><strong>Read your store search terms.</strong> Searches that return no results show you what shoppers wanted and could not find.</li>
+<li><strong>Run the <a href="../../audit.html">free store scan</a>.</strong> It catches speed, mobile, trust and tracking gaps that are easy to miss by eye.</li>
+<li><strong>Rank what you found.</strong> Put broken things first, then the problems most shoppers meet, then the rest.</li></ol>
+<p>Our <a href="../../blog/shopify-store-audit-checklist/">store audit checklist</a> covers each area in more detail, and the <a href="../../blog/shopify-conversion-rate-optimization-checklist/">12 fixes guide</a> shows what to change. An outside CRO audit helps most when you have done this and still cannot see why people leave.</p>"""),
+("What a finding looks like", """<p>A finding should be specific enough to act on the same day. This is an illustration, not a client result:</p>
+<ul><li><strong>Where:</strong> product page, on phones.</li>
+<li><strong>Problem:</strong> delivery cost and time appear only at checkout.</li>
+<li><strong>Evidence:</strong> many carts are started, few reach checkout, and customers keep emailing to ask about delivery.</li>
+<li><strong>Fix:</strong> show the delivery cost and an estimated date under the buy button and again in the cart.</li>
+<li><strong>How we check it:</strong> compare the share of carts that reach checkout before and after the change.</li></ul>"""),
 ("Timeline", "<p>The timeline is written into your scope and depends on the size of the store and how soon we get access. As a guide, an audit takes less time than a rebuild, and implementation depends on how many fixes you approve. We confirm dates in writing before work starts, and we do not promise a result date for sales, because sales depend on traffic, product and price as well as the store.</p>"),
 ("What we need from you", "<ul><li>Your store link and a clear goal, such as checkout rate, average order value or paid traffic that converts.</li><li>Shopify collaborator access, and read access to your analytics if you have it.</li><li>The offers, shipping rules and returns policy you actually run, so we do not recommend something you cannot honour.</li><li>A decision maker who can approve changes.</li></ul>"),
 ("What is not included", "<ul><li>Ad spend, apps, theme licences and your Shopify plan, which you pay directly.</li><li>New photography, product copy or brand design, unless added to the scope.</li><li>Guaranteed sales, conversion rates or rankings.</li><li>Legal or tax advice for your markets.</li></ul>"),
 ("Price and what affects it", "<p>CRO work is quoted to your store, so there is no single price. Audits and fixes are scoped as fixed quotes, and ongoing conversion work is part of our monthly growth plans from $2,000 per month, with ad spend paid directly to the platforms. The number of templates, the apps involved and the amount of implementation change the quote. See <a href=\"../../pricing/\">pricing</a> for how packages work, or <a href=\"../../audit.html\">start with the free scan</a>.</p>"),
+("Free scan, CRO audit or monthly CRO: which one do you need?", _stack([
+ ["Free store scan", "You want a quick look today, or your store is new.", "A score and a ranked list, based only on your public pages. <a href=\"../../audit.html\">Run the scan</a>."],
+ ["One off CRO audit", "You have steady traffic but too few orders, and want to know why before you spend more.", "A personal review that uses your analytics, with a ranked fix list and a fixed quote."],
+ ["Monthly CRO", "You have enough traffic to test changes and want someone to keep improving the store.", "Ongoing conversion work inside a growth plan from $2,000 per month."],
+], ["Option", "Best when", "What you get"]) + "<p>Comparing quotes? Our guide to <a href=\"../../blog/shopify-cro-audit-cost/\">what a Shopify CRO audit costs</a> lists prices that other agencies publish and the questions to ask before you pay.</p>"),
 ("How we decide what to fix first", """<p>Every audit produces more ideas than a store can act on at once, so we rank them. Three questions decide the order. How many shoppers does this step affect? How much evidence is there that it is a problem, from your analytics, session behaviour or plain usability? And how hard is it to fix and to undo?</p>
 <p>A confusing mobile product page that every paid visitor sees comes before a rarely visited page. A missing delivery estimate that causes questions in your inbox comes before a colour change. Where the evidence is thin, we test one change at a time, so the result can be read. Where something is simply broken, such as a checkout error, we fix it first and do not wait for a test.</p>"""),
 ("Common mistakes we look for", """<ul><li><strong>Changing many things at once.</strong> If the theme, the offer and the checkout all change in one week, nobody can tell which change helped or hurt.</li>
@@ -56,6 +92,7 @@ MONEY["shopify-conversion-rate-optimization"] = {
 <li><strong>Hidden costs at checkout.</strong> If shipping or taxes only appear in the last step, people leave. State delivery costs and times earlier.</li>
 <li><strong>Weak trust signals.</strong> Missing returns information, no contact details or unverifiable reviews make careful shoppers hesitate.</li>
 <li><strong>Reading averages only.</strong> A healthy overall rate can hide a very weak mobile or paid traffic segment.</li></ul>"""),
+("Who does your CRO audit?", """<p>Moses Daniel, the founder of Moses Mastery, leads strategy and stays hands on in every project, so you deal directly with the Shopify CRO expert responsible for your store. Because the agency also designs and builds Shopify stores, a finding can go straight into a fix without a second supplier. Read more <a href="../../about.html">about Moses</a> and <a href="../../approach.html">how we work</a>.</p>"""),
 ("Relevant project examples", "<p>Exact roles, nothing added:</p>" + _proj([PROJ["kayali"], PROJ["aunt"]]) + CASE),
 ],
 "faqs": [
@@ -66,6 +103,8 @@ MONEY["shopify-conversion-rate-optimization"] = {
 ("Do I need a lot of traffic first?", "You need enough visitors for the patterns to mean something. With very little traffic, the better first step is the store basics and finding traffic, then optimizing."),
 ("Do you implement the fixes or just send a report?", "Either. We can implement the fixes as a fixed quote, or you can give the ranked list to your own developer."),
 ("What access do you need to my store?", "A Shopify collaborator request, and read access to your analytics if you have it. We never need your password."),
+("Can I do a CRO audit myself?", "Yes. Start with your Shopify funnel report, place a test order on your phone, read your store search terms and run a free scan. An outside audit helps when you still cannot see why people leave, or want a second opinion before spending more on traffic."),
+("How often should a store be audited?", "A full audit once or twice a year is enough for most stores, with a lighter check after a new theme, a new app or a tracking change."),
 ("How long does it take?", "It depends on store size and how fast we get access. We confirm the timeline in writing before work starts."),
 ],
 "related": ["shopify-conversion-rate-optimization-checklist", "shopify-cro-audit-cost", "shopify-store-audit-checklist"],
