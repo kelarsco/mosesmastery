@@ -234,7 +234,7 @@ def mid_cta(body, a, p):
     parts = re.split(r'(?=<h2 id=")', body)
     if len(parts) < 6: return body
     ss, sl = cta_svc(a)
-    box = f'<aside class="ar-mid"><p><strong>Short on time?</strong> We can do this for you. <a data-cta="Blog mid: Free quote" href="{p}contact.html">Get a free quote</a> or <a data-cta="Blog mid: Service page" href="{p}services/{ss}/">see our {sl.lower() if sl[:3] not in ("Goo","Met","Ets","Sho") else sl} service</a>.</p></aside>'
+    box = f'<aside class="ar-mid"><p><strong>Short on time?</strong> We can do this for you. <a data-cta="Blog mid: Free quote" href="{p}contact.html">Get a free quote</a> or <a data-cta="Blog mid: Service page" href="{p}services/{ss}/">see our {sl.lower() if sl[:3] not in ("Goo","Met","Ets","Sho","AI ") else sl} service</a>.</p></aside>'
     parts.insert(5 if 'id="ours"' in body else 3, box); return "".join(parts)  # keep clear of the "what we charge" buttons
 def cluster_block(a):
     c = CLUSTERS.get(a["slug"])
