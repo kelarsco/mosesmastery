@@ -3981,3 +3981,139 @@ body:not(.bl-page) .hd-sign:hover { color: var(--secondary); }
    the logo fell into the page and pushed everything down for a third of a second */
 .mm-out{position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 45%,#1c1209 0,#0a0a0a 62%);opacity:0;pointer-events:none;transition:opacity .35s ease}
 .mm-out .mm-logo,.mm-out .mm-logo img{display:block;width:104px;height:104px}
+
+/* =====================================================
+   Desktop layout (1000px and wider). Phones and tablets never read this block.
+   --gx is the one page margin: every section starts and ends on it.
+   ===================================================== */
+@media (min-width: 1000px) {
+  :root { --gx: max(clamp(40px, 4.6vw, 72px), calc((100vw - 1440px) / 2)); --hd-bg: #0d0d0d; }
+
+  /* header: logo and button on the page margins, menu truly centred */
+  .header { position: absolute; top: 0; left: 0; }
+  .hd-cont { display: grid; grid-template-columns: 1fr auto 1fr; gap: 1.5rem; padding: 14px var(--gx); }
+  .hd-cont .logo { max-width: 54px; }
+  .rgt-hd { justify-content: flex-end; }
+  .nav-menu_des { max-width: none; padding: 0; gap: clamp(1.1rem, 2.1vw, 2.2rem); }
+  .nav-menu_des > a, .nav-dd > a { font: 500 .98rem/1.2 "Inter", sans-serif; letter-spacing: -.005em; padding: .6rem 0; }
+  .rgt-hd .hd-cll { padding: 0; border: 0; border-radius: 99px; }
+  .rgt-hd .hd-cll a { font: 600 .95rem/1 "Inter", sans-serif; color: #111; padding: .9rem 1.4rem; white-space: nowrap; }
+  .rgt-hd .hd-cll i { display: none; }
+  .rgt-hd .hd-cll:hover { border: 0; background: #ffde4a; color: #111; }
+  /* the header stays with you down the page where the browser can do it without scripts */
+  @supports (animation-timeline: scroll()) {
+    .header { position: fixed; animation: hdSolid linear both; animation-timeline: scroll(root); animation-range: 40px 160px; }
+    @keyframes hdSolid { to { background-color: var(--hd-bg); box-shadow: 0 1px 0 rgba(128, 128, 128, .22); } }
+    html { scroll-padding-top: 96px; }
+  }
+
+  /* pages with a white top (contact, thank you): the menu was white on white */
+  body:has(> #contact), body:has(> .thk-sec) { --hd-bg: #fff; }
+  body:has(> #contact) .nav-menu_des > a:not([aria-current]), body:has(> #contact) .nav-dd > a,
+  body:has(> .thk-sec) .nav-menu_des > a:not([aria-current]), body:has(> .thk-sec) .nav-dd > a { color: #111; }
+  body:has(> #contact) .nav-menu_des > a[aria-current="page"] { color: #c24200; }
+
+  /* footer */
+  .mm-foot-in { max-width: none; padding: 5rem var(--gx) 3.5rem; grid-template-columns: 1.7fr .9fr 1.35fr .9fr 1.25fr; gap: 2.5rem clamp(1.5rem, 3vw, 3.5rem); }
+  .mm-foot-bar { max-width: none; margin: 0 var(--gx); padding: 1.4rem 0 2rem; }
+  .mm-foot-col a, .mm-foot-contact a, .mm-foot-sign { font: 400 .95rem/1.4 "Inter", sans-serif; }
+  .mm-foot-sign { font-size: .85rem; }
+  .mm-foot-soc { gap: .5rem; max-width: 260px; }
+  .mm-foot-soc a { width: 40px; height: 40px; border-radius: 10px; font-size: 1.05rem; background: #1d1d1d; }
+  .mm-foot-soc a:hover { background: #ff5b00; color: #fff; }
+
+  /* closing call to action */
+  .project-cta { margin: 0; height: auto; padding: 5rem var(--gx) 6rem; }
+  .project-cta .ser-hd { display: none; }
+  .project-content :is(h1, h2) { font: 700 clamp(3rem, 4.6vw, 4.6rem)/1.05 "Inter", sans-serif; letter-spacing: -.04em; }
+
+  /* reviews, process, free tool band */
+  .rvw { padding: 6.5rem 0 5rem; }
+  .rvw-in { max-width: none; padding: 0 var(--gx); margin-bottom: 2.6rem; }
+  .rvw-row { max-width: none; padding: 0 var(--gx); gap: 1.25rem; align-items: stretch; overflow: visible; }
+  .rvw-card { display: flex; flex-direction: column; background: #161616; }
+  .rvw-card img { margin: auto 0; }
+  .rvw-card figcaption { background: #161616; font-size: 1rem; min-height: 8.2em; }
+  .rvw-note { max-width: none; padding: 0 var(--gx); margin-top: 1.6rem; }
+  .proc { padding: 5rem var(--gx) 3rem; }
+  .proc-in { max-width: none; }
+  .proc-h { max-width: none; font-size: clamp(2.6rem, 3.9vw, 3.9rem); margin-bottom: 3.2rem; }
+  .proc-list { gap: 2.5rem; }
+  .calc-tease { padding: 3rem var(--gx) 6.5rem; }
+  .calc-tease-in { max-width: none; padding: 3.4rem 3.6rem; }
+  .calc-tease h2 { max-width: 17em; }
+
+  /* projects page */
+  .hero.ab-hm { height: auto; min-height: 0; padding: 11rem var(--gx) 5.5rem; }
+  .ab-hd { transform: none; }
+  .ab-hm .ab-hd button { padding: .55rem 1rem; margin: 0 0 1.4rem; border-radius: 99px; font: 600 .95rem/1.2 "Inter", sans-serif; }
+  .ab-hm .ab-hd :is(h1, h2) { width: auto; max-width: 13em; font: 700 clamp(3.2rem, 5.2vw, 5.4rem)/1.03 "Inter", sans-serif; letter-spacing: -.045em; text-transform: none; }
+  .pj-all { max-width: none; padding: 5.5rem var(--gx) 3rem; }
+  .pj-all-head { text-align: left; }
+  .pj-all-head .ser-tit { display: none; }
+  .pj-all-head .mm-h { margin-top: 0; }
+  .pj-all-head .mm-lead { text-align: left; margin: 1.1rem 0 0; max-width: 72ch; }
+  .pj-chips { justify-content: flex-start; margin: 2.2rem 0; }
+  .pj-grid { columns: 4 240px; }
+  body:has(> .ab-hm) > .section { padding: 5rem var(--gx); text-align: left; }
+  body:has(> .ab-hm) > .section .sec-tit { padding: 0; text-align: left; }
+  body:has(> .ab-hm) > .section .ic-dwn { display: none; }
+  body:has(> .ab-hm) > .section .sec-mini-tit { position: static; padding: 0; }
+  body:has(> .ab-hm) > .section .sec-mini-tit h2 { padding: .6rem 0 0; font: 700 clamp(2.2rem, 3.9vw, 3.9rem)/1.06 "Inter", sans-serif; letter-spacing: -.035em; text-transform: none; }
+  body:has(> .ab-hm) .pjs-sec { grid-template-columns: 1fr 1fr; gap: 4rem 2rem; margin-top: 3rem; padding: 0; align-items: start; }
+  body:has(> .ab-hm) .pjs-sec a { margin: 0; }
+  body:has(> .ab-hm) .psec-list { padding: 0; overflow: visible; }
+  body:has(> .ab-hm) .psec-list .ps-li-img { width: 100%; height: auto; aspect-ratio: 3 / 2; margin: 0 0 1.1rem; border-radius: 22px; }
+  body:has(> .ab-hm) .psec-list .ps-li-img img { width: 100%; }
+  body:has(> .ab-hm) .ps-li-tit h2 { padding: 0; font: 700 1.45rem/1.2 "Inter", sans-serif; letter-spacing: -.03em; }
+  body:has(> .ab-hm) .ps-li-dec p { padding: .4rem 0 0; font: 400 1rem/1.5 "Inter", sans-serif; text-transform: none; color: #444; }
+  body:has(> .ab-hm) .ps-li-dec p::first-letter { text-transform: uppercase; }
+  body:has(> .ab-hm) .ps-li-tags { padding: .9rem 0 0; }
+  body:has(> .ab-hm) .ps-li-tags span { font: 500 .8rem/1 "Inter", sans-serif; letter-spacing: 0; text-transform: capitalize; padding: .5rem .8rem; border-color: #d6d6d6; }
+
+  /* contact page: heading and direct contact on the left, the form on the right */
+  body > #contact { display: block; padding: 9.5rem var(--gx) 6rem; margin: 0; text-align: left; }
+  body > #contact > .container { display: grid; grid-template-columns: 5fr 7fr; gap: 0 clamp(3rem, 7vw, 7rem); max-width: none; }
+  body > #contact .sec-tit { grid-column: 1; grid-row: 1; padding: 0; text-align: left; }
+  body > #contact .sec-mini-tit { position: static; padding: 0; }
+  body > #contact .sec-mini-tit p { font: 500 1.05rem/1.4 "Inter", sans-serif; text-transform: none; color: #555; }
+  body > #contact .sec-mini-tit h1 { padding: .4rem 0 0; font: 700 clamp(3.6rem, 6vw, 6rem)/1 "Inter", sans-serif; letter-spacing: -.05em; }
+  body > #contact > .container > .cont-form { display: contents; }
+  body > #contact .form-rgt { grid-column: 1; grid-row: 2; height: auto; margin: 2.2rem 0 0; padding: 0; }
+  /* these four boxes were never sent with the form; its first step asks the same thing */
+  body > #contact .form-rgt :is(.hed-tit, .titleb) { display: none; }
+  body > #contact .com-info { padding: 0; }
+  body > #contact .com-info h6 { font: 600 1.15rem/1.4 "Inter", sans-serif; color: #111; text-decoration: underline; text-decoration-color: #cfcfcf; text-underline-offset: 5px; }
+  body > #contact .com-soc { padding: 1rem 0 0; }
+  body > #contact .form-lft { grid-column: 2; grid-row: 1 / span 3; padding: 2.6rem !important; border: 1px solid #e6e3de; border-radius: 26px; background: #faf9f7; }
+  body > #contact .cont-form.qf { margin-top: 0; padding: 0; max-width: none; }
+  body > #contact .qf-head { margin-bottom: 2rem; }
+  body > #contact .cont-reach { margin-top: 2rem; text-align: left; max-width: none; }
+  body > #contact .cont-reach a { font: 600 1em/1.5 "Inter", sans-serif; }
+  .mm-foot-col a.mm-foot-btn { font: 700 1rem/1 "Inter", sans-serif; }
+  .mm-h, .ser-big, .bl-hero h1, .ar-head h1, .calc-tease h2 { text-wrap: balance; }
+
+  .pj-cap { flex-direction: column; align-items: flex-start; gap: .5rem; }
+  body > .pn-sec { padding: 4rem var(--gx) 6rem; }
+  .pn-sec .pn-in { max-width: none; padding: 0; text-align: left; }
+  .pn-sec .pn-in > .mm-h { margin: 0; text-align: left; }
+  .pn-sec .pn-in > p { text-align: left; margin: 1.1rem 0 0; max-width: 72ch; }
+  .pn-sec .pn-grid { margin-top: 2.6rem; gap: 1.25rem; }
+  .pn-card a { font: inherit; }
+
+  /* free tools: the boxes use the full content width */
+  .calc, .calc-lead, .aud-what, .calc-tabs { max-width: none; }
+  .calc { gap: 1.25rem; }
+  .calc-tabs { max-width: 440px; margin-left: 0; }
+  .calc-in, .calc-out { padding: 2.2rem; }
+  .calc h2 { font-size: 1.5rem; }
+  .calc-lead { padding: 3.4rem 3rem; }
+  .calc-lead.aud .aud-form { max-width: 860px; margin-inline: auto; }
+  .aud-what { padding: 0; margin-top: 5rem; }
+  .aud-what h2 { font: 700 clamp(2.2rem, 3.4vw, 3.4rem)/1.08 "Inter", sans-serif; letter-spacing: -.04em; text-align: left; text-transform: none; margin-bottom: 1.8rem; }
+  .aud-wg { grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+  .aud-wg div { padding: 1.6rem; border-radius: 18px; }
+  .aud-wg b { font-size: 1.15rem; }
+  .aud-wg span { font-size: 1rem; }
+  .mm-foot-btn { white-space: nowrap; }
+}

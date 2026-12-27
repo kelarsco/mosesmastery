@@ -125,6 +125,7 @@ items.forEach(li=>{
     document.getElementById("p-img").src = li.dataset.img;
     document.getElementById("p-title").textContent = li.dataset.title;
     document.getElementById("p-desc").textContent = li.dataset.desc;
+    items.forEach(x => x.classList.toggle("active", x === li)); // the row that matches the picture stays lit
   });
 });
 
