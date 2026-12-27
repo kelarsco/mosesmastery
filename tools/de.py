@@ -4,6 +4,8 @@ Rules: no invented results, clients, offices or guarantees. Prices match the Eng
 
 NOTE_EN = '<p><em>Hinweis: Die verlinkten Leistungsseiten ohne deutsche Fassung sind auf Englisch.</em></p>'
 
+from offer import AUDIT_LINE_DE, CREDIT_DE
+
 DE_PAGES = [
 {
 "slug": "",  # /de/
@@ -122,7 +124,7 @@ DE_PAGES = [
 <li><strong>Messung</strong>: Jede Änderung wird an Ihren Zahlen geprüft, damit Sie wissen, was funktioniert hat.</li></ul>"""),
 ("Typische Probleme, die wir finden", "<p>Langsame mobile Seiten, Produktseiten, auf denen der Warenkorb-Button untergeht, unklare Angaben zu Versand und Rückgabe, schwache Produktfotos, Bewertungen weit weg vom Preis und Checkouts mit unnötigen Hürden. Die <a href=\"{p}blog/shopify-conversion-rate-optimization-checklist/\">CRO-Checkliste mit 12 Maßnahmen</a> und die <a href=\"{p}blog/shopify-store-audit-checklist/\">Checkliste für Shop-Audits</a> (beide auf Englisch) zeigen die Vorgehensweise im Detail.</p>"),
 ("Was wir von Ihnen brauchen", "<p>Den Link zu Ihrem Shop und idealerweise Lesezugriff auf die Shopify-Analysen. Wenn noch kein Tracking eingerichtet ist, ist das der erste Schritt, denn was nicht gemessen wird, lässt sich nicht verbessern.</p>"),
-("Preise", "<p>Audits und einzelne Optimierungen werden auf Ihren Shop zugeschnitten angeboten. Laufende Growth-Marketing-Pläne, die Conversion-Optimierung enthalten, beginnen bei 2.000 US-Dollar pro Monat (das Werbebudget zahlen Sie direkt an die Werbeplattformen, es ist nicht enthalten). <a href=\"{p}de/kontakt/\">Senden Sie den Link zu Ihrem Shop</a> für ein Angebot.</p>"),
+("Preise", "<p><strong>" + AUDIT_LINE_DE + "</strong> Sie erhalten vor der Zahlung ein Festpreis-Angebot. " + CREDIT_DE + "</p><p>Einzelne Optimierungen werden separat angeboten. Laufende Growth-Marketing-Pläne, die Conversion-Optimierung enthalten, beginnen bei 2.000 US-Dollar pro Monat (das Werbebudget zahlen Sie direkt an die Werbeplattformen, es ist nicht enthalten). <a href=\"{p}de/kontakt/\">Senden Sie den Link zu Ihrem Shop</a> für ein Angebot.</p>"),
 ],
 "faqs": [
 ("Was ist Conversion-Optimierung für Shopify?", "Conversion-Optimierung (CRO) bedeutet, Ihren Shop so zu verbessern, dass ein größerer Anteil der Besucher zu Kunden wird. Dazu werden Produktseiten, Navigation, Warenkorb, Checkout, Ladezeit und Vertrauen anhand Ihrer eigenen Shop-Daten verbessert."),

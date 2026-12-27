@@ -538,7 +538,7 @@ NEW = [
 "desc": "What a Shopify CRO audit costs, with published prices from agencies, what is included, when you do not need one yet, and questions to ask before you pay.",
 "mins": 8, "date": "2026-12-02",
 "body": """
-<p>Published prices for a Shopify CRO audit range from a few hundred dollars to a few thousand, and many agencies print no audit price at all. One industry guide lists $500 to $3,000 for a one off CRO audit and $3,000 to $10,000 a month for an ongoing CRO program. These are prices other agencies and guides publish, not our prices or a quote for your store. Our own <a href="../../audit.html">store scan</a> is completely free.</p>
+<p>Published prices for a Shopify CRO audit range from a few hundred dollars to a few thousand, and many agencies print no audit price at all. One industry guide lists $500 to $3,000 for a one off CRO audit and $3,000 to $10,000 a month for an ongoing CRO program. These are prices other agencies and guides publish, not our prices or a quote for your store. Our own <a href="../../audit.html">store scan</a> is completely free, and our own audit price is on the <a href="../../services/shopify-conversion-rate-optimization/">Shopify CRO audit</a> page.</p>
 
 <h2 id="prices">1. What do published prices look like?</h2>
 <p>We checked the figures below on 27 December 2026. Each one comes from the provider or guide named, and we have not verified them with the providers. Treat them as a rough guide.</p>
@@ -595,7 +595,7 @@ NEW = [
 </ul>
 
 <h2 id="free">7. What can you check for free first?</h2>
-<p>Run our <a href="../../audit.html">free Shopify store audit</a>. It scans speed, mobile, SEO basics, trust and conversion signals on your public store, and it needs no signup or email. You can also use the <a href="../../calculator.html">revenue checker</a> to see what a small conversion lift could add. Both are estimates from public data and your own numbers, not promises. If you want a fuller review after that, we quote it after looking at your store. See what our <a href="../../services/shopify-conversion-rate-optimization/">Shopify CRO audit</a> covers.</p>
+<p>Run our <a href="../../audit.html">free Shopify store audit</a>. It scans speed, mobile, SEO basics, trust and conversion signals on your public store, and it needs no signup or email. You can also use the <a href="../../calculator.html">revenue checker</a> to see what a small conversion lift could add. Both are estimates from public data and your own numbers, not promises. If you want a fuller review after that, we give you a fixed quote before you pay. See what our <a href="../../services/shopify-conversion-rate-optimization/">Shopify CRO audit</a> covers.</p>
 
 <h2 id="faq">Common questions</h2>
 <h3>How much does a Shopify CRO audit cost?</h3>
