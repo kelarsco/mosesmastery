@@ -1,7 +1,8 @@
 """Blog thumbnails: real photo covers (1200x630) with a big headline and a topic screen.
 Run through:  python3 tools/build_blog.py --covers      (needs playwright + chromium)
 Photos live in tools/cover-photos/<slug>.jpg, already cropped and graded. Sources and licence: tools/cover-photos/CREDITS.md.
-Two layouts: "photo" (1200x630 photo, headline on top) and "panel" (660x630 photo on the right, headline on a light panel).
+Colors come from the logo: black, white and the yellow to red orange gradient. Nothing else (no cream, peach, green or red).
+The headline sits on a black panel. Photos are 660x630, or 1200x630 with "dx" to move the photo right, clear of the panel.
 Rules: no result figures or growth charts on screens, headline of four lines at most, readable at 390 px."""
 import os
 
@@ -154,61 +155,60 @@ def s_ask(img):
 # ---------- per article: layout, headline, size, screen, corners of the screen in the 1200x630 cover ----------
 # corners run top left, top right, bottom right, bottom left. blend=True keeps the photo's own glare, for screens that are white in the photo.
 COVERS = {
-    "shopify-traffic-but-no-sales": dict(layout="panel", h="Traffic|_but No Sales?_|Find the|[Real Cause]", size=78),
-    "shopify-fake-abandoned-checkouts": dict(layout="panel", h="Fake Shopify|_Checkouts:_|How to Stop|[the Bots]", size=78, screen=s_flagged, blend=True,
+    "shopify-traffic-but-no-sales": dict(h="Traffic|_but No Sales?_|Find the|[Real Cause]", size=78),
+    "shopify-fake-abandoned-checkouts": dict(h="Fake Shopify|_Checkouts:_|How to Stop|[the Bots]", size=78, screen=s_flagged, blend=True,
         at=[(688.0, 140.3), (1170.3, 141.8), (1170.3, 443.7), (688.0, 443.7)]),
-    "sell-on-chatgpt-with-shopify": dict(layout="panel", h="How to Sell|_on ChatGPT_|with|[Shopify]", size=84, screen=s_ask, blend=True,
+    "sell-on-chatgpt-with-shopify": dict(h="How to Sell|_on ChatGPT_|with|[Shopify]", size=84, screen=s_ask, blend=True,
         at=[(859.0, 164.0), (1030.0, 121.0), (1110.0, 446.0), (937.0, 493.0)]),
-    "shopify-products-not-showing-on-google": dict(layout="panel", h="Products|_Not Showing_|on Google?|[Check This]", size=80, screen=s_missing, blend=True,
+    "shopify-products-not-showing-on-google": dict(h="Products|_Not Showing_|on Google?|[Check This]", size=80, screen=s_missing, blend=True,
         at=[(686.8, 39.8), (1141.6, 39.8), (1120.5, 282.1), (713.1, 282.1)]),
-    "shopify-orders-do-not-match-meta-ga4": dict(layout="panel", h="Orders Do|_Not Match_|Meta or GA4?|[Who Is Right?]", size=70, blend=True,
+    "shopify-orders-do-not-match-meta-ga4": dict(h="Orders Do|_Not Match_|Meta or GA4?|[Who Is Right?]", size=70, blend=True,
         at=[(690.7, 205.9), (1127.7, 187.9), (1145.7, 483.9), (710.7, 517.9)],
         screen=lambda img: rows("One order", "3 tools", [(BOX, "Shopify", "Order"), (TAG, "Meta", "Ad credit"), (LINES, "GA4", "Visit")], h=960)),
-    "shopify-seo-guide": dict(layout="photo", h="How to Rank|_Your Shopify_|Store on|[Google]", size=82, screen=s_seo, at=[(561.7, 251.9), (936.0, 248.2), (969.4, 470.0), (597.6, 485.1)]),
-    "shopify-abandoned-cart-emails": dict(layout="panel", h="Abandoned|_Cart Emails:_|A Simple|[3 Email] Flow", size=82, at=[(679.6, 276.9), (999.1, 225.9), (1024.6, 454.2), (705.1, 518.4)],
+    "shopify-seo-guide": dict(dx=110, h="How to Rank|_Your Shopify_|Store on|[Google]", size=82, screen=s_seo, at=[(561.7, 251.9), (936.0, 248.2), (969.4, 470.0), (597.6, 485.1)]),
+    "shopify-abandoned-cart-emails": dict(h="Abandoned|_Cart Emails:_|A Simple|[3 Email] Flow", size=82, at=[(679.6, 276.9), (999.1, 225.9), (1024.6, 454.2), (705.1, 518.4)],
         screen=lambda img: rows("Cart emails", "3 emails", [(MAIL, "Reminder", "1 hour"), (MAIL, "Answer doubts", "1 day"), (MAIL, "Final nudge", "2 to 3 days")], h=980)),
-    "ai-automation-for-shopify-stores": dict(layout="panel", h="AI Automation:|_7 Workflows_|for Your|[Shopify] Store", size=70, blend=True,
+    "ai-automation-for-shopify-stores": dict(h="AI Automation:|_7 Workflows_|for Your|[Shopify] Store", size=70, blend=True,
         at=[(691.8, 149.0), (1167.2, 150.4), (1168.6, 446.9), (691.8, 447.9)],
         screen=lambda img: rows("Workflows", "", [(CHAT, "Support triage", "On"), (BOX, "Stock alerts", "On"), (TAG, "Order tagging", "On"), (LINES, "Reports", "On")], h=872, icon=92, font=70)),
-    "ai-chatbot-shopify-support": dict(layout="panel", h="AI Chatbots:|What They|_Can and_|[Cannot Do]", size=80, screen=s_chat, blend=True,
+    "ai-chatbot-shopify-support": dict(h="AI Chatbots:|What They|_Can and_|[Cannot Do]", size=80, screen=s_chat, blend=True,
         at=[(791.9, 56.6), (1063.5, 53.9), (1074.3, 671.3), (792.2, 673.7)]),
-    "etsy-seo-titles-and-tags": dict(layout="panel", h="Etsy SEO:|_Titles and Tags_|That Match|[Buyer Searches]", size=66),
-    "google-merchant-center-suspended": dict(layout="panel", h="Google|_Merchant Center_|[Suspended?]|How to Fix It", size=64, screen=s_suspended, blend=True,
+    "etsy-seo-titles-and-tags": dict(h="Etsy SEO:|_Titles and Tags_|That Match|[Buyer Searches]", size=66),
+    "google-merchant-center-suspended": dict(h="Google|_Merchant Center_|[Suspended?]|How to Fix It", size=64, screen=s_suspended, blend=True,
         at=[(705.8, 209.8), (1116.1, 208.6), (1117.4, 465.6), (707.0, 466.4)]),
-    "meta-ads-for-shopify-stores": dict(layout="panel", h="Meta Ads|_for Shopify:_|From Setup|to [Scaling]", size=80, screen=s_ad,
+    "meta-ads-for-shopify-stores": dict(h="Meta Ads|_for Shopify:_|From Setup|to [Scaling]", size=80, screen=s_ad,
         at=[(650.2, 128.1), (1042.6, 23.2), (1110.4, 277.0), (725.0, 386.9)]),
-    "seo-geo-aeo-explained": dict(layout="panel", h="SEO, GEO|_and AEO_|Explained for|[Shopify]", size=76, blend=True,
+    "seo-geo-aeo-explained": dict(h="SEO, GEO|_and AEO_|Explained for|[Shopify]", size=76, blend=True,
         at=[(697.1, 133.2), (1181.3, 133.2), (1181.3, 435.8), (697.1, 435.8)],
         screen=lambda img: rows("Get found on", "", [(LENS, "SEO", "Search results"), (SPARK, "GEO", "AI tools"), (CHAT, "AEO", "Direct answers")], h=875, font=92)),
-    "shopify-agency-or-freelancer": dict(layout="panel", h="Shopify|_Agency_ or|[Freelancer?]|How to Choose", size=69),
-    "shopify-conversion-rate-optimization-checklist": dict(layout="photo", h="[12 Fixes] for|_Your Shopify_|Conversion Rate", size=74, screen=s_store,
+    "shopify-agency-or-freelancer": dict(h="Shopify|_Agency_ or|[Freelancer?]|How to Choose", size=69),
+    "shopify-conversion-rate-optimization-checklist": dict(h="[12 Fixes] for|_Your Shopify_|Conversion Rate", size=65, screen=s_store,
         at=[(679.6, 209.9), (963.4, 209.9), (994.7, 411.7), (707.1, 436.5)]),
-    "shopify-cro-audit-cost": dict(layout="photo", h="Shopify CRO|_Audit Cost:_|What to|[Expect]", size=82),
-    "shopify-mobile-optimization": dict(layout="panel", h="Store Not|_Converting_|on Phones?|[Fix It]", size=82, screen=s_mobile, blend=True,
+    "shopify-cro-audit-cost": dict(h="Shopify CRO|_Audit Cost:_|What to|[Expect]", size=82),
+    "shopify-mobile-optimization": dict(h="Store Not|_Converting_|on Phones?|[Fix It]", size=82, screen=s_mobile, blend=True,
         at=[(777.2, 63.5), (1016.4, 62.8), (1017.4, 583.5), (778.8, 581.8)]),
-    "shopify-product-page-seo": dict(layout="photo", h="Shopify|_Product Page_|SEO: The|[Checklist]", size=76, screen=s_product, blend=True,
+    "shopify-product-page-seo": dict(dx=40, h="Shopify|_Product Page_|SEO: The|[Checklist]", size=76, screen=s_product, blend=True,
         at=[(685.5, 83.5), (887.5, 68.0), (925.0, 476.5), (726.0, 498.0)]),
-    "shopify-redesign-or-optimize": dict(layout="photo", h="Shopify:|[Redesign]|or _Optimize?_", size=88),
-    "shopify-seo-for-clothing-stores": dict(layout="panel", h="Shopify SEO|_for Clothing_|Stores: What|to [Fix First]", size=74),
-    "shopify-speed-optimization": dict(layout="photo", h="Why Is Your|_Shopify Store_|[Slow] on|Mobile?", size=80),
-    "shopify-store-audit-checklist": dict(layout="photo", h="Shopify|_Store Audit_|[Checklist]", size=88, screen=s_audit, dark=True,
+    "shopify-redesign-or-optimize": dict(dx=40, h="Shopify:|[Redesign]|or _Optimize?_", size=80),
+    "shopify-seo-for-clothing-stores": dict(h="Shopify SEO|_for Clothing_|Stores: What|to [Fix First]", size=74),
+    "shopify-speed-optimization": dict(dx=110, h="Why Is Your|_Shopify Store_|[Slow] on|Mobile?", size=80),
+    "shopify-store-audit-checklist": dict(dx=20, h="Shopify|_Store Audit_|[Checklist]", size=88, screen=s_audit,
         at=[(707, 342), (1141, 342), (1141, 630), (707, 630)]),
-    "shopify-store-design-cost": dict(layout="panel", h="How Much|Does Shopify|_Store Design_|[Cost?]", size=78, screen=s_quote, blend=True,
+    "shopify-store-design-cost": dict(h="How Much|Does Shopify|_Store Design_|[Cost?]", size=78, screen=s_quote, blend=True,
         at=[(773.0, 82.4), (1065.0, 98.0), (1033.8, 544.8), (732.2, 518.0)]),
-    "tiktok-ads-for-shopify": dict(layout="panel", h="TikTok Ads|_for Shopify:_|Your First|[Campaign]", size=80),
+    "tiktok-ads-for-shopify": dict(h="TikTok Ads|_for Shopify:_|Your First|[Campaign]", size=80),
 }
 
 
 # ---------- brand look: black, white and the logo gradient, sampled from the logo files ----------
 # yellow top left to red orange bottom right. Text on the gradient is black, because white is unreadable on the yellow end.
 GRADIENT = "linear-gradient(135deg,#ffca00,#ffaa01 25%,#ff7300 58%,#ff3f00)"
-BRAND = {"shopify-traffic-but-no-sales", "shopify-fake-abandoned-checkouts", "sell-on-chatgpt-with-shopify", "shopify-products-not-showing-on-google", "shopify-orders-do-not-match-meta-ga4"}
 
 
 def in_brand(h):
-    """Swap the older cream, brown and flat orange for the brand colors."""
+    """Turn the flat orange, brown and cream used in the drawings into the brand colors."""
     for a, b in ((f"background:{ORANGE};color:#fff", f"background:{GRADIENT};color:#000"), (f"background:{ORANGE}", f"background:{GRADIENT}"), (ORANGE, "#ff7300"), (INK, "#000"),
-                 ("#fff1e2", "#f2f2f2"), ("#fdeceb", "#f2f2f2"), ("#b84600", "#000"), ("#b42318", "#000"), ("#d92d20", "#000"), ("#5b5047", "#4a4a4a"), ("rgba(60,30,0", "rgba(0,0,0")):
+                 ("#fff1e2", "#f2f2f2"), ("#fff1e4", "#f2f2f2"), ("#e2cfbd", "#d0d0d0"), ("#eddccc", "#dedede"), ("#fde8e6", "#f2f2f2"), ("#fdeceb", "#f2f2f2"), ("#b84600", "#000"), ("#b42318", "#000"), ("#d92d20", "#000"), ("#5b5047", "#4a4a4a"), ("rgba(60,30,0", "rgba(0,0,0")):
         h = h.replace(a, b)
     return h
 
@@ -232,30 +232,13 @@ def warp(w, h, corners):
 def page(a, root):
     c = dict(COVERS[a["slug"]], photo=a["slug"])
     img = lambda n: "file://" + os.path.join(root, "tools", "cover-photos", n + ".jpg")
-    panel, dark = c["layout"] == "panel", c.get("dark")
     screen = ""
     if "screen" in c:
         w, h, inner = c["screen"](img)
         # the clear 12px margin around the screen lets the browser smooth its slanted edges
         screen = (f'<div style="position:absolute;left:0;top:0;transform-origin:0 0;transform:{warp(w, h, c["at"])};{"mix-blend-mode:multiply" if c.get("blend") else ""}">'
                   f'<div style="position:absolute;left:-12px;top:-12px;padding:12px;will-change:transform"><div style="width:{w}px;height:{h}px;background:#fff;overflow:hidden">{inner}</div></div></div>')
-    if panel:
-        over = (f'<svg width="1200" height="630" style="position:absolute;inset:0"><path d="M0 0H742C700 120 612 190 606 330C602 440 640 540 600 630H0z" fill="#ffb27a"/>'
-                f'<path d="M0 0H716C676 120 590 190 584 330C580 440 618 540 578 630H0z" fill="{ORANGE}"/><path d="M0 0H692C652 120 568 190 562 330C558 440 596 540 556 630H0z" fill="#fff8ef"/></svg>')
-    else:
-        over = "" if dark else '<div style="position:absolute;inset:0;background:radial-gradient(ellipse 620px 400px at 230px 190px,rgba(255,255,255,.62),rgba(255,255,255,.4) 55%,rgba(255,255,255,0) 100%)"></div>'
-    if a["slug"] in BRAND:
-        return brand_page(c, img, in_brand(screen))
-    pill = INK if dark else ORANGE
-    return f"""<!doctype html><meta charset="utf-8"><style>*{{margin:0;box-sizing:border-box}}
-body{{width:1200px;height:630px;position:relative;overflow:hidden;background:#fff8ef;color:{INK};font-family:'Inter',Arial,sans-serif;letter-spacing:-.03em;--line:{"#fff" if dark else ORANGE}}}
-.row{{display:flex;align-items:center}}
-h1{{position:absolute;left:52px;top:{26 if not panel else 0}px;{"height:560px;display:flex;align-items:center;" if panel else ""}font-size:{c["size"]}px;line-height:1.18;font-weight:800;letter-spacing:-.045em;white-space:nowrap}}
-.u{{position:relative;z-index:0;display:inline-block}} .u svg{{position:absolute;left:0;bottom:-9px;width:100%;z-index:-1}}
-.pill{{display:inline-block;background:{pill};color:#fff;padding:0 .16em .05em;border-radius:.16em}}
-.url{{position:absolute;left:0;bottom:0;gap:14px;background:{pill};color:#fff;font-size:31px;font-weight:700;letter-spacing:-.02em;padding:13px 30px 15px 26px;border-radius:0 26px 0 0}}
-</style><body><img src="{img(a["slug"])}" style="position:absolute;right:0;top:0">{screen}{over}<h1><span>{headline(c["h"])}</span></h1>
-<div class="url row"><img src="file://{os.path.join(root, "asset", "logo-white.png")}" style="height:38px">mosesmastery.com</div></body>"""
+    return brand_page(c, img, in_brand(screen))
 
 
 def brand_page(c, img, screen):
@@ -267,7 +250,7 @@ h1{{position:absolute;left:52px;top:0;height:528px;display:flex;align-items:cent
 .u{{position:relative;z-index:0;display:inline-block}} .u svg{{position:absolute;left:0;bottom:-9px;width:100%;z-index:-1}}
 .pill{{display:inline-block;background:{GRADIENT};color:#000;padding:0 .16em .05em;border-radius:.16em}}
 .foot{{position:absolute;left:52px;bottom:34px;gap:24px;color:#fff;font-size:27px;font-weight:600;letter-spacing:-.02em}}
-</style><body><img src="{img(c["photo"])}" style="position:absolute;right:0;top:0">{screen}
+</style><body><div style="position:absolute;left:{c.get("dx", 0)}px;top:0;width:1200px;height:630px"><img src="{img(c["photo"])}" style="position:absolute;right:0;top:0">{screen}</div>
 <svg width="1200" height="630" style="position:absolute;inset:0"><defs><linearGradient id="g">{stops}</linearGradient><linearGradient id="b" x1="0" y1="0" x2="0" y2="1">{stops}</linearGradient></defs>
 <path d="M0 0H738C698 120 610 190 604 330C600 440 638 540 598 630H0z" fill="url(#b)"/><path d="M0 0H692C652 120 568 190 562 330C558 440 596 540 556 630H0z"/></svg>
 <h1><span>{headline(c["h"])}</span></h1>

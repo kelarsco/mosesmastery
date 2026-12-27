@@ -68,7 +68,7 @@
 .prose a:hover { color: #111; }
 .prose strong { color: #111; }
 .ar-fig { margin: 1.8rem 0 2.2rem; }
-.ar-fig img { width: 100%; height: auto; display: block; border-radius: 16px; background: #fff1e2; }
+.ar-fig img { width: 100%; height: auto; display: block; border-radius: 16px; background: rgba(0, 0, 0, .08); }
 .ar-fig figcaption { margin-top: .75rem; font-size: .93rem; line-height: 1.5; color: #5f574f; }
 .ar-cta { margin: 4rem 0 2rem; }
 .ar-author { display: flex; gap: 1.2rem; align-items: center; background: #fff; border-radius: 16px; padding: 1.4rem; margin-bottom: 4rem; }
