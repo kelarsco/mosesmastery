@@ -1,199 +1,228 @@
-"""Blog thumbnails: bright, headline-first covers (1200x630) with a topic illustration.
+"""Blog thumbnails: real photo covers (1200x630) with a big headline and a topic screen.
 Run through:  python3 tools/build_blog.py --covers      (needs playwright + chromium)
-Every cover is drawn here from the article's title, tag and highlight words. No stock photos, no client logos."""
-import os, html
+Photos live in tools/cover-photos/<slug>.jpg, already cropped and graded. Sources and licence: tools/cover-photos/CREDITS.md.
+Two layouts: "photo" (1200x630 photo, headline on top) and "panel" (660x630 photo on the right, headline on a light panel).
+Rules: no result figures or growth charts on screens, headline of four lines at most, readable at 390 px."""
+import os
 
 ORANGE = "#ff6a00"
 INK = "#17110c"
 
 
-def esc(s):
-    return html.escape(s, quote=True)
-
-
-# ---------- icons (48x48 box, drawn white inside an orange badge) ----------
-ICONS = {
-    "cart": '<path d="M5 8h6l5 22h22l4-15H13" /><circle cx="19" cy="39" r="3" fill="#fff"/><circle cx="35" cy="39" r="3" fill="#fff"/>',
-    "megaphone": '<path d="M7 19v10h8l17 10V9L15 19z"/><path d="M39 18v12"/>',
-    "shield": '<path d="M24 4l16 6v12c0 10-7 18-16 22C15 40 8 32 8 22V10z"/><path d="M24 16v12"/><path d="M24 34v.5"/>',
-    "tag": '<path d="M5 24L24 5h17v17L22 41z"/><circle cx="33" cy="13" r="2.5" fill="#fff"/>',
-    "dollar": '<circle cx="24" cy="24" r="18"/><path d="M24 11v26"/><path d="M31 18c-2-4-14-4-14 3s14 3 14 10-12 6-14 2"/>',
-    "bolt": '<path d="M27 4L10 27h12l-3 17 19-25H26z" fill="#fff"/>',
-    "sparkle": '<path d="M24 4l5 15 15 5-15 5-5 15-5-15-15-5 15-5z" fill="#fff"/>',
-    "search": '<circle cx="20" cy="20" r="12"/><path d="M29 29l13 13"/>',
-    "people": '<circle cx="17" cy="16" r="7"/><path d="M4 41c0-10 6-14 13-14s13 4 13 14"/><circle cx="35" cy="18" r="5"/><path d="M32 28c8-2 13 3 13 12"/>',
-    "mail": '<rect x="5" y="11" width="38" height="26" rx="4"/><path d="M6 14l18 14 18-14"/>',
-    "shirt": '<path d="M17 5L4 12l5 9 6-3v24h18V18l6 3 5-9-13-7c-1 4-4 6-8 6s-7-2-8-6z"/>',
-    "play": '<path d="M16 9l23 15-23 15z" fill="#fff"/>',
-    "phone": '<rect x="13" y="4" width="22" height="40" rx="5"/><path d="M21 38h6"/>',
-    "scale": '<path d="M24 6v34M12 40h24M8 14h32"/><path d="M8 14l-5 12h10zM40 14l-5 12h10z"/>',
-    "check": '<path d="M9 25l10 10L39 13"/>',
-    "star": '<path d="M24 5l5.5 12 13 1.5-9.6 9 2.6 13L24 33.5 12.5 40.5l2.6-13-9.6-9 13-1.5z" fill="#fff"/>',
-}
-
-
-def badge(icon, size=124):
-    s = size / 48
-    return (f'<g><circle cx="{size/2}" cy="{size/2}" r="{size/2}" fill="{ORANGE}"/>'
-            f'<circle cx="{size/2}" cy="{size/2}" r="{size/2-7}" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>'
-            f'<g transform="translate({size*0.22},{size*0.22}) scale({s*0.56})" fill="none" stroke="#fff" stroke-width="4" '
-            f'stroke-linecap="round" stroke-linejoin="round">{ICONS[icon]}</g></g>')
-
-
-# ---------- laptop screen contents (drawn in a 356 x 226 box) ----------
-def s_chart():
-    bars = "".join(f'<rect x="{40+i*50}" y="{170-h}" width="30" height="{h}" rx="6" fill="{c}"/>'
-                   for i, (h, c) in enumerate([(34, "#ffd9bd"), (56, "#ffc08f"), (82, "#ff9d52"), (108, "#ff8124"), (138, ORANGE)]))
-    return (f'<rect x="24" y="22" width="90" height="10" rx="5" fill="#e7e0d6"/><rect x="24" y="40" width="54" height="8" rx="4" fill="#f0ebe3"/>'
-            f'{bars}<path d="M52 150L110 120L160 96L212 64L284 30" fill="none" stroke="{INK}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'
-            f'<path d="M262 28h24v24" fill="none" stroke="{INK}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'
-            f'<line x1="24" y1="184" x2="332" y2="184" stroke="#e7e0d6" stroke-width="3"/>')
-
-
-def s_list():
-    cards = ""
-    for i in range(6):
-        x, y = 24 + (i % 3) * 104, 22 + (i // 3) * 98
-        cards += (f'<rect x="{x}" y="{y}" width="92" height="88" rx="10" fill="#faf6f0" stroke="#ece5da"/>'
-                  f'<rect x="{x+8}" y="{y+8}" width="76" height="46" rx="7" fill="{["#ffd9bd", "#ffe9a8", "#ffc08f"][i % 3]}"/>'
-                  f'<rect x="{x+8}" y="{y+62}" width="52" height="7" rx="3.5" fill="#d9d2c8"/><rect x="{x+8}" y="{y+74}" width="30" height="7" rx="3.5" fill="{ORANGE}"/>')
-    return cards
-
-
-def s_chat():
-    return (f'<rect x="24" y="22" width="190" height="44" rx="16" fill="#f0ebe3"/><rect x="40" y="38" width="120" height="8" rx="4" fill="#d9d2c8"/><rect x="40" y="52" width="70" height="8" rx="4" fill="#d9d2c8"/>'
-            f'<rect x="122" y="82" width="210" height="52" rx="16" fill="{ORANGE}"/><rect x="140" y="98" width="150" height="8" rx="4" fill="#fff"/><rect x="140" y="114" width="96" height="8" rx="4" fill="#ffe0c8"/>'
-            f'<rect x="24" y="150" width="160" height="44" rx="16" fill="#f0ebe3"/><rect x="40" y="166" width="100" height="8" rx="4" fill="#d9d2c8"/>'
-            f'<circle cx="300" cy="176" r="14" fill="{INK}"/><path d="M294 176h12M300 170v12" stroke="#fff" stroke-width="3" stroke-linecap="round"/>')
-
-
-def s_rows():
-    rows = ""
-    for i, w in enumerate([210, 170, 230, 150]):
-        y = 26 + i * 46
-        ok = i != 2
-        rows += (f'<rect x="24" y="{y}" width="308" height="36" rx="10" fill="#faf6f0" stroke="#ece5da"/>'
-                 f'<circle cx="48" cy="{y+18}" r="11" fill="{"#1f9d55" if ok else ORANGE}"/>'
-                 + (f'<path d="M42 {y+18}l5 5 8-10" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>' if ok
-                    else f'<path d="M48 {y+11}v8M48 {y+24}v.5" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>')
-                 + f'<rect x="70" y="{y+14}" width="{w-60}" height="8" rx="4" fill="#d9d2c8"/>')
-    return rows
-
-
-def s_vs():
-    return (f'<rect x="24" y="24" width="140" height="170" rx="14" fill="#faf6f0" stroke="#ece5da"/><rect x="40" y="42" width="70" height="10" rx="5" fill="#d9d2c8"/>'
-            + "".join(f'<rect x="40" y="{72+i*28}" width="{[96, 80, 100, 70][i]}" height="8" rx="4" fill="#e7e0d6"/>' for i in range(4))
-            + f'<rect x="192" y="24" width="140" height="170" rx="14" fill="#fff4ea" stroke="{ORANGE}" stroke-width="2.5"/><rect x="208" y="42" width="70" height="10" rx="5" fill="{ORANGE}"/>'
-            + "".join(f'<rect x="208" y="{72+i*28}" width="{[96, 80, 100, 70][i]}" height="8" rx="4" fill="#ffc08f"/>' for i in range(4))
-            + f'<circle cx="178" cy="109" r="22" fill="{INK}"/><text x="178" y="116" text-anchor="middle" font-size="19" font-weight="800" fill="#fff" font-family="Inter,Arial">VS</text>')
-
-
-SCREENS = {"chart": s_chart, "list": s_list, "chat": s_chat, "rows": s_rows, "vs": s_vs}
-
-
-def laptop(screen):
-    return (f'<rect x="14" y="316" width="452" height="20" rx="10" fill="#d9d2c8"/><rect x="190" y="316" width="100" height="8" rx="4" fill="#bdb4a7"/>'
-            f'<rect x="50" y="50" width="380" height="268" rx="20" fill="{INK}"/><rect x="62" y="62" width="356" height="244" rx="10" fill="#fff"/>'
-            f'<g transform="translate(62,72)">{SCREENS[screen]()}</g>')
-
-
-def phone(screen_inner):
-    return (f'<rect x="150" y="14" width="190" height="380" rx="34" fill="{INK}"/><rect x="162" y="26" width="166" height="356" rx="24" fill="#fff"/>'
-            f'<rect x="222" y="34" width="46" height="8" rx="4" fill="{INK}"/>{screen_inner}')
-
-
-def gauge():
-    return (f'<g transform="translate(162,70)"><path d="M26 130a57 57 0 0 1 114 0" fill="none" stroke="#f0ebe3" stroke-width="18" stroke-linecap="round"/>'
-            f'<path d="M26 130a57 57 0 0 1 100-38" fill="none" stroke="{ORANGE}" stroke-width="18" stroke-linecap="round"/>'
-            f'<text x="83" y="128" text-anchor="middle" font-size="44" font-weight="800" fill="{INK}" font-family="Inter,Arial">98</text>'
-            f'<rect x="20" y="170" width="126" height="10" rx="5" fill="#e7e0d6"/><rect x="36" y="190" width="94" height="10" rx="5" fill="#f0ebe3"/>'
-            f'<rect x="20" y="222" width="126" height="46" rx="14" fill="{ORANGE}"/><rect x="46" y="241" width="74" height="9" rx="4.5" fill="#fff"/></g>')
-
-
-# ---------- per article: (device screen, badge icon, [chip labels]) ----------
-MOTIFS = {
-    "shopify-conversion-rate-optimization-checklist": ("chart", "bolt", ["12 fixes", "More orders"]),
-    "shopify-seo-guide": ("chart", "search", ["Rankings", "Organic traffic"]),
-    "ai-automation-for-shopify-stores": ("chat", "sparkle", ["7 workflows", "Saves hours"]),
-    "meta-ads-for-shopify-stores": ("chart", "megaphone", ["Setup", "Creative"]),
-    "shopify-store-audit-checklist": ("rows", "check", ["Checklist", "Quick wins"]),
-    "shopify-redesign-or-optimize": ("vs", "scale", ["Redesign", "Optimize"]),
-    "google-merchant-center-suspended": ("rows", "shield", ["Causes", "Fixes"]),
-    "etsy-seo-titles-and-tags": ("list", "tag", ["Titles", "Tags"]),
-    "shopify-product-page-seo": ("list", "search", ["Checklist", "Product pages"]),
-    "shopify-store-design-cost": ("list", "dollar", ["Pricing", "Packages"]),
-    "seo-geo-aeo-explained": ("chat", "search", ["Google", "AI answers"]),
-    "shopify-speed-optimization": ("PHONE", "bolt", ["Faster pages", "Mobile first"]),
-    "ai-chatbot-shopify-support": ("chat", "sparkle", ["Can do", "Cannot do"]),
-    "shopify-agency-or-freelancer": ("vs", "people", ["Agency", "Freelancer"]),
-    "shopify-cro-audit-cost": ("rows", "dollar", ["What to expect", "Pricing"]),
-    "shopify-abandoned-cart-emails": ("chat", "mail", ["Simple flow", "Recover sales"]),
-    "shopify-seo-for-clothing-stores": ("list", "shirt", ["Fix first", "Fashion SEO"]),
-    "tiktok-ads-for-shopify": ("chart", "play", ["First campaign", "Setup"]),
-    "shopify-mobile-optimization": ("PHONE", "phone", ["Mobile", "Convert more"]),
-}
-
-
-def illustration(slug):
-    screen, icon, chips = MOTIFS.get(slug, ("chart", "star", ["Guide", "Shopify"]))
-    dev = phone(gauge()) if screen == "PHONE" else laptop(screen)
-    chip_svgs = ""
-    for (x, y), label in zip([(262, 4), (-4, 238)], chips):
-        w = 52 + len(label) * 12.5
-        chip_svgs += (f'<g transform="translate({x},{y})"><rect width="{w}" height="50" rx="25" fill="#fff" stroke="#ece5da" stroke-width="2"/>'
-                      f'<circle cx="27" cy="25" r="12" fill="{ORANGE}"/><path d="M21 25l4 4 7-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
-                      f'<text x="48" y="32" font-size="20" font-weight="700" fill="{INK}" font-family="Inter,Arial">{esc(label)}</text></g>')
-    return (f'<svg width="480" height="440" viewBox="-10 0 500 440" xmlns="http://www.w3.org/2000/svg"><ellipse cx="240" cy="372" rx="210" ry="22" fill="#000" opacity=".07"/>'
-            f'{dev}<g transform="translate(346,296)">{badge(icon)}</g>{chip_svgs}</svg>')
-
-
-def headline(a):
-    t = esc(a["ctitle"])
-    first = True
-    for w in a["chi"]:
-        e = esc(w)
-        if first and len(w) <= 14 and e in t:
-            t = t.replace(e, f'<span class="pill">{e}</span>', 1)
+# ---------- headline markup:  _underlined words_   [highlighted words]   | new line ----------
+def headline(text):
+    line = (f'<svg height="22" viewBox="0 0 300 22" preserveAspectRatio="none"><path d="M4 15C80 4 210 3 296 10" '
+            f'fill="none" stroke="var(--line)" stroke-width="8" stroke-linecap="round"/></svg>')
+    out, under = "", False
+    for ch in text:
+        if ch == "_":
+            out += f"{line}</span>" if under else '<span class="u">'
+            under = not under
         else:
-            t = t.replace(e, f'<b>{e}</b>', 1)
-        first = False
-    return t
+            out += {"[": '<span class="pill">', "]": "</span>", "|": "<br>"}.get(ch, ch)
+    return out
 
 
-def page(a, logo):
-    n = len(a["ctitle"])
-    size = 72 if n <= 38 else 64 if n <= 52 else 56 if n <= 66 else 48
-    return f"""<html><style>*{{margin:0;box-sizing:border-box}}
-body{{width:1200px;height:630px;font-family:'Inter',Arial,sans-serif;position:relative;overflow:hidden;color:{INK};
-background:linear-gradient(135deg,#fffaf3 0%,#fff1e2 55%,#ffe2c8 100%)}}
-.blob{{position:absolute;right:-120px;top:-60px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle at 40% 40%,#ffd2a8,#ffe9d6 70%,transparent 72%);opacity:.9}}
-.dots{{position:absolute;left:40px;top:34px;width:150px;height:90px;background-image:radial-gradient(#e9c9a8 2.5px,transparent 3px);background-size:22px 22px;opacity:.8}}
-.tag{{position:absolute;left:64px;top:58px;background:{INK};color:#fff;font-weight:800;font-size:19px;letter-spacing:.14em;text-transform:uppercase;padding:9px 18px;border-radius:999px}}
-.hl{{position:absolute;left:64px;top:118px;width:610px;height:390px;display:flex;align-items:center}}
-h1{{font-size:{size}px;line-height:1.08;font-weight:800;letter-spacing:-.035em}}
-h1 b{{color:{ORANGE};font-weight:800}}
-.pill{{background:{ORANGE};color:#fff;padding:0 .2em;border-radius:.2em;-webkit-box-decoration-break:clone;box-decoration-break:clone;white-space:nowrap}}
-.il{{position:absolute;left:706px;top:92px}}
-.foot{{position:absolute;left:64px;bottom:44px;display:flex;align-items:center;gap:14px}}
-.foot img{{width:46px;height:46px;border-radius:50%}}
-.foot span{{font-weight:800;font-size:23px}}
-.url{{background:{ORANGE};color:#fff;font-weight:700;font-size:19px;padding:9px 18px;border-radius:999px;margin-left:8px}}
-</style><body><div class="blob"></div><div class="dots"></div><div class="tag">{esc(a["tag"])}</div>
-<div class="hl"><h1>{headline(a)}</h1></div><div class="il">{illustration(a["slug"])}</div>
-<div class="foot"><img src="{logo}"><span>Moses Mastery</span><span class="url">mosesmastery.com</span></div></body></html>"""
+# ---------- small drawing helpers for the screens ----------
+def bar(w, h=24, c="#dcdfe2"):
+    return f'<i style="display:block;width:{w}px;height:{h}px;border-radius:99px;background:{c}"></i>'
+
+
+def tick(w=68, c=ORANGE):
+    return (f'<svg width="{w}" height="{w}" viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="{c}"/>'
+            '<path d="M13 25l8 8 15-17" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+
+
+def badge(inner, w=104):
+    return (f'<svg width="{w}" height="{w}" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="{ORANGE}"/>'
+            f'<g fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">{inner}</g></svg>')
+
+
+MAIL = '<rect x="9" y="14" width="30" height="21" rx="3"/><path d="M10 16l14 11 14-11"/>'
+CHAT = '<path d="M10 12h28v19H23l-8 7v-7h-5z"/>'
+BOX = '<path d="M24 9l14 7v16l-14 7-14-7V16zM10 16l14 7 14-7M24 23v16"/>'
+TAG = '<path d="M10 24L24 10h14v14L24 38z"/><circle cx="31" cy="17" r="1.6"/>'
+LINES = '<path d="M13 15h22M13 24h22M13 33h14"/>'
+LENS = '<circle cx="21" cy="21" r="10"/><path d="M29 29l9 9"/>'
+SPARK = '<path d="M24 9l4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/>'
+
+
+def rows(title, chip, items, w=1400, h=940, icon=104, font=76):
+    """A titled list. items: (icon, label, note)."""
+    li = "".join(
+        f'<div class="row" style="flex:1;gap:36px;background:#fff;border-radius:30px;padding:0 40px;box-shadow:0 8px 24px rgba(60,30,0,.1)">'
+        f'{badge(i, icon)}<b style="font-size:{font}px">{a}</b><span style="margin-left:auto;font-size:56px;font-weight:700;color:#b84600">{n}</span></div>'
+        for i, a, n in items)
+    chip = f'<span style="margin-left:auto;background:{INK};color:#fff;font-size:54px;font-weight:700;border-radius:99px;padding:12px 40px">{chip}</span>' if chip else ""
+    return w, h, (f'<div style="height:100%;background:#fff1e2;padding:54px 60px 60px;display:flex;flex-direction:column;gap:32px">'
+                  f'<div class="row" style="font-size:96px;font-weight:800">{title}{chip}</div>{li}</div>')
+
+
+def checks(items, size=66, gap=44, c=ORANGE):
+    return f'<div style="display:grid;gap:{gap}px">' + "".join(
+        f'<div class="row" style="gap:26px;font-size:{size}px;font-weight:700;white-space:nowrap">{tick(size + 4, c)}{t}</div>' for t in items) + "</div>"
+
+
+# ---------- screens: each returns (width, height, html) ----------
+def s_seo(img):
+    return 1440, 900, (
+        f'<div style="padding:54px 64px"><div class="row" style="height:126px;border-radius:99px;border:5px solid #d5d8db;gap:28px;padding:0 42px;font-size:60px;font-weight:600">'
+        f'<svg width="62" viewBox="0 0 48 48" fill="none" stroke="{ORANGE}" stroke-width="6" stroke-linecap="round"><circle cx="20" cy="20" r="13"/><path d="M30 30l13 13"/></svg>linen shirt</div>'
+        f'<div style="display:flex;gap:64px;margin-top:52px"><div style="width:660px"><div style="font-size:236px;font-weight:800;line-height:.9;letter-spacing:-.06em">SEO</div>'
+        f'<div class="row" style="margin-top:46px;gap:30px;padding:24px;border-radius:30px;background:#fff1e4;border:5px solid {ORANGE}"><img src="{img("_shirt")}" style="width:220px;height:220px;border-radius:18px;object-fit:cover">'
+        f'<div style="display:grid;gap:24px"><b style="font-size:62px;white-space:nowrap">Your store</b>{bar(300, 24, "#e2cfbd")}{bar(210, 24, "#eddccc")}</div></div></div>'
+        f'<div style="padding:30px 0 0 56px;border-left:5px solid #eceef0">{checks(["Keywords", "Collections", "Page speed", "Content"])}</div></div></div>')
+
+
+def s_chat(img):
+    def msg(t, mine):
+        side = f"margin-left:auto;background:{ORANGE};color:#fff;border-bottom-right-radius:8px" if mine else "background:#eef0f2;border-bottom-left-radius:8px"
+        return f'<div style="max-width:86%;width:fit-content;font-size:42px;line-height:1.18;font-weight:700;padding:22px 26px;border-radius:32px;{side}">{t}</div>'
+    return 460, 1046, (
+        f'<div style="padding:44px 26px;display:grid;gap:24px"><div class="row" style="gap:18px;font-size:42px;font-weight:800">{badge(SPARK, 72)}Store chat</div>'
+        + msg("Where is my order?", True) + msg("It is on the way. Here is your tracking link.", False) + msg("Can I change the size?", True)
+        + msg("Let me get a person to help.", False) + "</div>")
+
+
+def s_suspended(img):
+    steps = "".join(f'<div class="row" style="gap:34px;font-size:74px;font-weight:700"><span style="width:96px;height:96px;border-radius:50%;background:{INK};color:#fff;display:grid;place-items:center;font-size:56px;font-weight:800">{i}</span>{t}</div>'
+                    for i, t in enumerate(("Read the reason", "Fix the cause", "Request a review"), 1))
+    return 1400, 880, (
+        f'<div style="padding:56px 64px"><div class="row" style="gap:36px;background:#fde8e6;border:5px solid #d92d20;border-radius:32px;padding:34px 44px;font-size:86px;font-weight:800;color:#b42318">'
+        f'<svg width="110" viewBox="0 0 48 48"><path d="M24 4l21 38H3z" fill="#d92d20"/><path d="M24 18v11M24 35v.6" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>Account suspended</div>'
+        f'<div style="display:grid;gap:50px;margin:62px 0 0 10px">{steps}</div></div>')
+
+
+def s_ad(img):
+    return 1400, 880, (
+        f'<div style="padding:52px 60px;display:flex;gap:66px"><div style="width:600px;border:5px solid #e3e6e8;border-radius:34px;overflow:hidden"><div class="row" style="gap:22px;padding:24px 30px;font-size:46px;font-weight:800">'
+        f'<i style="width:70px;height:70px;border-radius:50%;background:{ORANGE}"></i>Your store<span style="margin-left:auto;font-size:36px;color:#6b7075;font-weight:600">Ad</span></div>'
+        f'<img src="{img("_tote")}" style="width:100%;height:470px;object-fit:cover;object-position:50% 60%;display:block"><div style="margin:28px 30px;background:{ORANGE};color:#fff;border-radius:20px;text-align:center;font-size:54px;font-weight:800;padding:26px">Shop now</div></div>'
+        f'<div style="padding-top:26px"><div style="font-size:104px;font-weight:800;margin-bottom:54px">Meta ads</div>{checks(["Tracking", "Creative", "Offer", "Testing"], 74, 46)}</div></div>')
+
+
+def s_store(img):
+    card = lambda n, t: (f'<div><img src="{img(n)}" style="width:600px;height:420px;object-fit:cover;object-position:50% 40%;border-radius:26px;display:block"><div style="font-size:60px;font-weight:800;margin:24px 0">{t}</div>'
+                         f'<div style="background:{ORANGE};color:#fff;border-radius:20px;text-align:center;font-size:56px;font-weight:800;padding:26px">Add to cart</div></div>')
+    return 1400, 960, (f'<div style="padding:48px 64px"><div class="row" style="font-size:76px;font-weight:800;margin-bottom:38px">Your store<span style="margin-left:auto;font-size:52px;font-weight:700;background:{INK};color:#fff;border-radius:99px;padding:12px 38px">Cart</span></div>'
+                       f'<div style="display:flex;gap:70px">{card("_shirt", "Linen shirt")}{card("_tote", "Canvas tote")}</div></div>')
+
+
+def s_mobile(img):
+    return 414, 902, (
+        f'<div style="padding:62px 22px 0"><div class="row" style="font-size:38px;font-weight:800;margin-bottom:18px">Your store</div><img src="{img("_tote")}" style="width:370px;height:380px;object-fit:cover;object-position:50% 60%;border-radius:24px;display:block">'
+        f'<div style="font-size:48px;font-weight:800;margin:22px 0 16px">Canvas tote</div>{bar(300, 18)}<div style="height:14px"></div>{bar(220, 18)}'
+        f'<div style="margin-top:34px;background:{ORANGE};color:#fff;font-size:44px;font-weight:800;text-align:center;padding:30px 0;border-radius:22px">Add to cart</div></div>')
+
+
+def s_product(img):
+    return 414, 850, (
+        f'<div style="padding:64px 24px 0"><img src="{img("_shirt")}" style="width:366px;height:320px;object-fit:cover;object-position:50% 40%;border-radius:24px;display:block">'
+        f'<div style="font-size:52px;font-weight:800;margin:20px 0 26px">Linen shirt</div>{checks(["Page title", "Description", "Alt text", "Reviews"], 44, 24)}</div>')
+
+
+def s_audit(img):
+    return 760, 504, f'<div style="height:100%;background:repeating-linear-gradient(#e9e7e8 0 43px,#c3c1c4 43px 45px);padding:66px 0 0 74px">{checks(["Speed", "Product pages", "Checkout", "Tracking"], 58, 32, INK)}</div>'
+
+
+def s_quote(img):
+    return 620, 940, f'<div style="padding:150px 0 0 70px"><div style="font-size:92px;font-weight:800;margin-bottom:56px">Your quote</div>{checks(["Pages", "Theme", "Apps", "Content"], 70, 52)}</div>'
+
+
+# ---------- per article: layout, headline, size, screen, corners of the screen in the 1200x630 cover ----------
+# corners run top left, top right, bottom right, bottom left. blend=True keeps the photo's own glare, for screens that are white in the photo.
+COVERS = {
+    "shopify-seo-guide": dict(layout="photo", h="How to Rank|_Your Shopify_|Store on|[Google]", size=82, screen=s_seo, at=[(561.7, 251.9), (936.0, 248.2), (969.4, 470.0), (597.6, 485.1)]),
+    "shopify-abandoned-cart-emails": dict(layout="panel", h="Abandoned|_Cart Emails:_|A Simple|[3 Email] Flow", size=82, at=[(679.6, 276.9), (999.1, 225.9), (1024.6, 454.2), (705.1, 518.4)],
+        screen=lambda img: rows("Cart emails", "3 emails", [(MAIL, "Reminder", "1 hour"), (MAIL, "Answer doubts", "1 day"), (MAIL, "Final nudge", "2 to 3 days")], h=980)),
+    "ai-automation-for-shopify-stores": dict(layout="panel", h="AI Automation:|_7 Workflows_|for Your|[Shopify] Store", size=70, blend=True,
+        at=[(691.8, 149.0), (1167.2, 150.4), (1168.6, 446.9), (691.8, 447.9)],
+        screen=lambda img: rows("Workflows", "", [(CHAT, "Support triage", "On"), (BOX, "Stock alerts", "On"), (TAG, "Order tagging", "On"), (LINES, "Reports", "On")], h=872, icon=92, font=70)),
+    "ai-chatbot-shopify-support": dict(layout="panel", h="AI Chatbots:|What They|_Can and_|[Cannot Do]", size=80, screen=s_chat, blend=True,
+        at=[(791.9, 56.6), (1063.5, 53.9), (1074.3, 671.3), (792.2, 673.7)]),
+    "etsy-seo-titles-and-tags": dict(layout="panel", h="Etsy SEO:|_Titles and Tags_|That Match|[Buyer Searches]", size=66),
+    "google-merchant-center-suspended": dict(layout="panel", h="Google|_Merchant Center_|[Suspended?]|How to Fix It", size=64, screen=s_suspended, blend=True,
+        at=[(705.8, 209.8), (1116.1, 208.6), (1117.4, 465.6), (707.0, 466.4)]),
+    "meta-ads-for-shopify-stores": dict(layout="panel", h="Meta Ads|_for Shopify:_|From Setup|to [Scaling]", size=80, screen=s_ad,
+        at=[(650.2, 128.1), (1042.6, 23.2), (1110.4, 277.0), (725.0, 386.9)]),
+    "seo-geo-aeo-explained": dict(layout="panel", h="SEO, GEO|_and AEO_|Explained for|[Shopify]", size=76, blend=True,
+        at=[(697.1, 133.2), (1181.3, 133.2), (1181.3, 435.8), (697.1, 435.8)],
+        screen=lambda img: rows("Get found on", "", [(LENS, "SEO", "Search results"), (SPARK, "GEO", "AI tools"), (CHAT, "AEO", "Direct answers")], h=875, font=92)),
+    "shopify-agency-or-freelancer": dict(layout="panel", h="Shopify|_Agency_ or|[Freelancer?]|How to Choose", size=69),
+    "shopify-conversion-rate-optimization-checklist": dict(layout="photo", h="[12 Fixes] for|_Your Shopify_|Conversion Rate", size=74, screen=s_store,
+        at=[(679.6, 209.9), (963.4, 209.9), (994.7, 411.7), (707.1, 436.5)]),
+    "shopify-cro-audit-cost": dict(layout="photo", h="Shopify CRO|_Audit Cost:_|What to|[Expect]", size=82),
+    "shopify-mobile-optimization": dict(layout="panel", h="Store Not|_Converting_|on Phones?|[Fix It]", size=82, screen=s_mobile, blend=True,
+        at=[(777.2, 63.5), (1016.4, 62.8), (1017.4, 583.5), (778.8, 581.8)]),
+    "shopify-product-page-seo": dict(layout="photo", h="Shopify|_Product Page_|SEO: The|[Checklist]", size=76, screen=s_product, blend=True,
+        at=[(685.5, 83.5), (887.5, 68.0), (925.0, 476.5), (726.0, 498.0)]),
+    "shopify-redesign-or-optimize": dict(layout="photo", h="Shopify:|[Redesign]|or _Optimize?_", size=88),
+    "shopify-seo-for-clothing-stores": dict(layout="panel", h="Shopify SEO|_for Clothing_|Stores: What|to [Fix First]", size=74),
+    "shopify-speed-optimization": dict(layout="photo", h="Why Is Your|_Shopify Store_|[Slow] on|Mobile?", size=80),
+    "shopify-store-audit-checklist": dict(layout="photo", h="Shopify|_Store Audit_|[Checklist]", size=88, screen=s_audit, dark=True,
+        at=[(707, 342), (1141, 342), (1141, 630), (707, 630)]),
+    "shopify-store-design-cost": dict(layout="panel", h="How Much|Does Shopify|_Store Design_|[Cost?]", size=78, screen=s_quote, blend=True,
+        at=[(773.0, 82.4), (1065.0, 98.0), (1033.8, 544.8), (732.2, 518.0)]),
+    "tiktok-ads-for-shopify": dict(layout="panel", h="TikTok Ads|_for Shopify:_|Your First|[Campaign]", size=80),
+}
+
+
+def warp(w, h, corners):
+    """CSS matrix3d that maps a w x h box onto four corners."""
+    m = []
+    for (x, y), (u, v) in zip([(0, 0), (w, 0), (w, h), (0, h)], corners):
+        m += [[x, y, 1, 0, 0, 0, -u * x, -u * y, u], [0, 0, 0, x, y, 1, -v * x, -v * y, v]]
+    for i in range(8):
+        k = max(range(i, 8), key=lambda r: abs(m[r][i]))
+        m[i], m[k] = m[k], m[i]
+        m[i] = [c / m[i][i] for c in m[i]]
+        for r in range(8):
+            if r != i:
+                m[r] = [c - m[r][i] * d for c, d in zip(m[r], m[i])]
+    a, b, c, d, e, f, g, j = (r[8] for r in m)
+    return "matrix3d(" + ",".join(f"{n:.10f}" for n in (a, d, 0, g, b, e, 0, j, 0, 0, 1, 0, c, f, 0, 1)) + ")"
+
+
+def page(a, root):
+    c = COVERS[a["slug"]]
+    img = lambda n: "file://" + os.path.join(root, "tools", "cover-photos", n + ".jpg")
+    panel, dark = c["layout"] == "panel", c.get("dark")
+    screen = ""
+    if "screen" in c:
+        w, h, inner = c["screen"](img)
+        # the clear 12px margin around the screen lets the browser smooth its slanted edges
+        screen = (f'<div style="position:absolute;left:0;top:0;transform-origin:0 0;transform:{warp(w, h, c["at"])};{"mix-blend-mode:multiply" if c.get("blend") else ""}">'
+                  f'<div style="position:absolute;left:-12px;top:-12px;padding:12px;will-change:transform"><div style="width:{w}px;height:{h}px;background:#fff;overflow:hidden">{inner}</div></div></div>')
+    if panel:
+        over = (f'<svg width="1200" height="630" style="position:absolute;inset:0"><path d="M0 0H742C700 120 612 190 606 330C602 440 640 540 600 630H0z" fill="#ffb27a"/>'
+                f'<path d="M0 0H716C676 120 590 190 584 330C580 440 618 540 578 630H0z" fill="{ORANGE}"/><path d="M0 0H692C652 120 568 190 562 330C558 440 596 540 556 630H0z" fill="#fff8ef"/></svg>')
+    else:
+        over = "" if dark else '<div style="position:absolute;inset:0;background:radial-gradient(ellipse 620px 400px at 230px 190px,rgba(255,255,255,.62),rgba(255,255,255,.4) 55%,rgba(255,255,255,0) 100%)"></div>'
+    pill = INK if dark else ORANGE
+    return f"""<!doctype html><meta charset="utf-8"><style>*{{margin:0;box-sizing:border-box}}
+body{{width:1200px;height:630px;position:relative;overflow:hidden;background:#fff8ef;color:{INK};font-family:'Inter',Arial,sans-serif;letter-spacing:-.03em;--line:{"#fff" if dark else ORANGE}}}
+.row{{display:flex;align-items:center}}
+h1{{position:absolute;left:52px;top:{26 if not panel else 0}px;{"height:560px;display:flex;align-items:center;" if panel else ""}font-size:{c["size"]}px;line-height:1.18;font-weight:800;letter-spacing:-.045em;white-space:nowrap}}
+.u{{position:relative;z-index:0;display:inline-block}} .u svg{{position:absolute;left:0;bottom:-9px;width:100%;z-index:-1}}
+.pill{{display:inline-block;background:{pill};color:#fff;padding:0 .16em .05em;border-radius:.16em}}
+.url{{position:absolute;left:0;bottom:0;gap:14px;background:{pill};color:#fff;font-size:31px;font-weight:700;letter-spacing:-.02em;padding:13px 30px 15px 26px;border-radius:0 26px 0 0}}
+</style><body><img src="{img(a["slug"])}" style="position:absolute;right:0;top:0">{screen}{over}<h1><span>{headline(c["h"])}</span></h1>
+<div class="url row"><img src="file://{os.path.join(root, "asset", "logo-white.png")}" style="height:38px">mosesmastery.com</div></body>"""
 
 
 def render(articles, root):
     from playwright.sync_api import sync_playwright
-    logo = "file://" + os.path.join(root, "asset", "logo.png")
     out = os.path.join(root, "asset", "blog")
     os.makedirs(out, exist_ok=True)
     with sync_playwright() as pw:
         b = pw.chromium.launch()
         pg = b.new_page(viewport={"width": 1200, "height": 630}, device_scale_factor=1)
         for a in articles:
-            open("/tmp/_cover.html", "w", encoding="utf8").write(page(a, logo))
+            if a["slug"] not in COVERS:
+                print("no cover set up in tools/covers.py for", a["slug"])
+                continue
+            open("/tmp/_cover.html", "w", encoding="utf8").write(page(a, root))
             pg.goto("file:///tmp/_cover.html")
             pg.wait_for_timeout(300)
-            pg.screenshot(path=os.path.join(out, a["slug"] + ".jpg"), type="jpeg", quality=90)
+            pg.screenshot(path=os.path.join(out, a["slug"] + ".jpg"), type="jpeg", quality=88)
         b.close()
