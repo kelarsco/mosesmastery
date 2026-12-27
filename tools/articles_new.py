@@ -538,7 +538,7 @@ NEW = [
 "desc": "What a Shopify CRO audit costs, with published prices from agencies, what is included, when you do not need one yet, and questions to ask before you pay.",
 "mins": 8, "date": "2026-12-02",
 "body": """
-<p>Published prices for a Shopify CRO audit range from a few hundred dollars to a few thousand, and many agencies print no audit price at all. One industry guide lists $500 to $3,000 for a one off CRO audit and $3,000 to $10,000 a month for an ongoing CRO program. These are prices agencies and guides publish, not a quote for your store, and what you get for the money varies a lot.</p>
+<p>Published prices for a Shopify CRO audit range from a few hundred dollars to a few thousand, and many agencies print no audit price at all. One industry guide lists $500 to $3,000 for a one off CRO audit and $3,000 to $10,000 a month for an ongoing CRO program. These are prices other agencies and guides publish, not our prices or a quote for your store. Our own <a href="../../audit.html">store scan</a> is completely free.</p>
 
 <h2 id="prices">1. What do published prices look like?</h2>
 <p>We checked the figures below on 27 December 2026. Each one comes from the provider or guide named, and we have not verified them with the providers. Treat them as a rough guide.</p>
