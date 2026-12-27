@@ -25,3 +25,8 @@ All photos are from Pexels, free for commercial use under https://www.pexels.com
 | shopify-store-audit-checklist | https://www.pexels.com/photo/7718700/ |
 | shopify-store-design-cost | https://www.pexels.com/photo/29765799/ |
 | tiktok-ads-for-shopify | https://www.pexels.com/photo/9413662/ |
+| sell-on-chatgpt-with-shopify | https://www.pexels.com/photo/11873898/ |
+| shopify-fake-abandoned-checkouts | https://www.pexels.com/photo/4884105/ |
+| shopify-orders-do-not-match-meta-ga4 | https://www.pexels.com/photo/7552366/ |
+| shopify-products-not-showing-on-google | https://www.pexels.com/photo/8217370/ |
+| shopify-traffic-but-no-sales | https://www.pexels.com/photo/8837808/ |

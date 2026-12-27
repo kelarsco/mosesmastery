@@ -129,9 +129,41 @@ def s_quote(img):
     return 620, 940, f'<div style="padding:150px 0 0 70px"><div style="font-size:92px;font-weight:800;margin-bottom:56px">Your quote</div>{checks(["Pages", "Theme", "Apps", "Content"], 70, 52)}</div>'
 
 
+def s_flagged(img):
+    def line(t, n):
+        x = '<svg width="92" height="92" viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="#d92d20"/><path d="M15 15l18 18M33 15L15 33" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg>'
+        return f'<div class="row" style="flex:1;gap:36px;background:#fff;border-radius:30px;padding:0 40px;font-size:74px;font-weight:800;box-shadow:0 8px 24px rgba(60,30,0,.1)">{x}{t}<span style="margin-left:auto;font-size:56px;font-weight:700;color:#b42318">{n}</span></div>'
+    return 1400, 876, (f'<div style="height:100%;background:#fdeceb;padding:50px 56px 56px;display:flex;flex-direction:column;gap:30px"><div style="font-size:92px;font-weight:800">Checkouts</div>'
+                       + line("Same address", "Bot") + line("Same product", "Bot") + line("Card declined", "Bot") + "</div>")
+
+
+def s_missing(img):
+    return 1440, 768, (
+        f'<div style="padding:52px 70px"><div class="row" style="height:136px;border-radius:99px;border:5px solid #d5d8db;gap:30px;padding:0 44px;font-size:68px;font-weight:600">'
+        f'<svg width="68" viewBox="0 0 48 48" fill="none" stroke="{ORANGE}" stroke-width="6" stroke-linecap="round"><circle cx="20" cy="20" r="13"/><path d="M30 30l13 13"/></svg>your product</div>'
+        f'<div style="font-size:104px;font-weight:800;margin:62px 0 44px;line-height:1.05">No results found</div><div style="display:grid;gap:34px">{bar(1180, 40)}{bar(900, 40)}{bar(1040, 40)}</div></div>')
+
+
+def s_ask(img):
+    return 460, 980, (
+        f'<div style="padding:92px 26px 0"><div style="margin-left:auto;width:372px;background:{ORANGE};color:#fff;border-radius:34px;border-bottom-right-radius:8px;padding:24px 26px;font-size:46px;line-height:1.14;font-weight:700">Find me a canvas tote for work</div>'
+        f'<div style="margin-top:28px;background:#eef0f2;border-radius:34px;padding:20px"><img src="{img("_tote")}" style="width:100%;height:330px;object-fit:cover;object-position:50% 60%;border-radius:22px;display:block"><div style="font-size:50px;font-weight:800;margin:18px 6px 0">Canvas tote</div>'
+        f'<div style="margin-top:18px;background:{INK};color:#fff;border-radius:20px;text-align:center;font-size:46px;font-weight:800;padding:20px">View store</div></div></div>')
+
+
 # ---------- per article: layout, headline, size, screen, corners of the screen in the 1200x630 cover ----------
 # corners run top left, top right, bottom right, bottom left. blend=True keeps the photo's own glare, for screens that are white in the photo.
 COVERS = {
+    "shopify-traffic-but-no-sales": dict(layout="panel", h="Traffic|_but No Sales?_|Find the|[Real Cause]", size=78),
+    "shopify-fake-abandoned-checkouts": dict(layout="panel", h="Fake Shopify|_Checkouts:_|How to Stop|[the Bots]", size=78, screen=s_flagged, blend=True,
+        at=[(688.0, 140.3), (1170.3, 141.8), (1170.3, 443.7), (688.0, 443.7)]),
+    "sell-on-chatgpt-with-shopify": dict(layout="panel", h="How to Sell|_on ChatGPT_|with|[Shopify]", size=84, screen=s_ask, blend=True,
+        at=[(859.0, 164.0), (1030.0, 121.0), (1110.0, 446.0), (937.0, 493.0)]),
+    "shopify-products-not-showing-on-google": dict(layout="panel", h="Products|_Not Showing_|on Google?|[Check This]", size=80, screen=s_missing, blend=True,
+        at=[(686.8, 39.8), (1141.6, 39.8), (1120.5, 282.1), (713.1, 282.1)]),
+    "shopify-orders-do-not-match-meta-ga4": dict(layout="panel", h="Orders Do|_Not Match_|Meta or GA4?|[Who Is Right?]", size=70, blend=True,
+        at=[(690.7, 205.9), (1127.7, 187.9), (1145.7, 483.9), (710.7, 517.9)],
+        screen=lambda img: rows("One order", "3 tools", [(BOX, "Shopify", "Order"), (TAG, "Meta", "Ad credit"), (LINES, "GA4", "Visit")], h=960)),
     "shopify-seo-guide": dict(layout="photo", h="How to Rank|_Your Shopify_|Store on|[Google]", size=82, screen=s_seo, at=[(561.7, 251.9), (936.0, 248.2), (969.4, 470.0), (597.6, 485.1)]),
     "shopify-abandoned-cart-emails": dict(layout="panel", h="Abandoned|_Cart Emails:_|A Simple|[3 Email] Flow", size=82, at=[(679.6, 276.9), (999.1, 225.9), (1024.6, 454.2), (705.1, 518.4)],
         screen=lambda img: rows("Cart emails", "3 emails", [(MAIL, "Reminder", "1 hour"), (MAIL, "Answer doubts", "1 day"), (MAIL, "Final nudge", "2 to 3 days")], h=980)),
@@ -167,6 +199,20 @@ COVERS = {
 }
 
 
+# ---------- brand look: black, white and the logo gradient, sampled from the logo files ----------
+# yellow top left to red orange bottom right. Text on the gradient is black, because white is unreadable on the yellow end.
+GRADIENT = "linear-gradient(135deg,#ffca00,#ffaa01 25%,#ff7300 58%,#ff3f00)"
+BRAND = {"shopify-traffic-but-no-sales", "shopify-fake-abandoned-checkouts", "sell-on-chatgpt-with-shopify", "shopify-products-not-showing-on-google", "shopify-orders-do-not-match-meta-ga4"}
+
+
+def in_brand(h):
+    """Swap the older cream, brown and flat orange for the brand colors."""
+    for a, b in ((f"background:{ORANGE};color:#fff", f"background:{GRADIENT};color:#000"), (f"background:{ORANGE}", f"background:{GRADIENT}"), (ORANGE, "#ff7300"), (INK, "#000"),
+                 ("#fff1e2", "#f2f2f2"), ("#fdeceb", "#f2f2f2"), ("#b84600", "#000"), ("#b42318", "#000"), ("#d92d20", "#000"), ("#5b5047", "#4a4a4a"), ("rgba(60,30,0", "rgba(0,0,0")):
+        h = h.replace(a, b)
+    return h
+
+
 def warp(w, h, corners):
     """CSS matrix3d that maps a w x h box onto four corners."""
     m = []
@@ -184,7 +230,7 @@ def warp(w, h, corners):
 
 
 def page(a, root):
-    c = COVERS[a["slug"]]
+    c = dict(COVERS[a["slug"]], photo=a["slug"])
     img = lambda n: "file://" + os.path.join(root, "tools", "cover-photos", n + ".jpg")
     panel, dark = c["layout"] == "panel", c.get("dark")
     screen = ""
@@ -198,6 +244,8 @@ def page(a, root):
                 f'<path d="M0 0H716C676 120 590 190 584 330C580 440 618 540 578 630H0z" fill="{ORANGE}"/><path d="M0 0H692C652 120 568 190 562 330C558 440 596 540 556 630H0z" fill="#fff8ef"/></svg>')
     else:
         over = "" if dark else '<div style="position:absolute;inset:0;background:radial-gradient(ellipse 620px 400px at 230px 190px,rgba(255,255,255,.62),rgba(255,255,255,.4) 55%,rgba(255,255,255,0) 100%)"></div>'
+    if a["slug"] in BRAND:
+        return brand_page(c, img, in_brand(screen))
     pill = INK if dark else ORANGE
     return f"""<!doctype html><meta charset="utf-8"><style>*{{margin:0;box-sizing:border-box}}
 body{{width:1200px;height:630px;position:relative;overflow:hidden;background:#fff8ef;color:{INK};font-family:'Inter',Arial,sans-serif;letter-spacing:-.03em;--line:{"#fff" if dark else ORANGE}}}
@@ -208,6 +256,22 @@ h1{{position:absolute;left:52px;top:{26 if not panel else 0}px;{"height:560px;di
 .url{{position:absolute;left:0;bottom:0;gap:14px;background:{pill};color:#fff;font-size:31px;font-weight:700;letter-spacing:-.02em;padding:13px 30px 15px 26px;border-radius:0 26px 0 0}}
 </style><body><img src="{img(a["slug"])}" style="position:absolute;right:0;top:0">{screen}{over}<h1><span>{headline(c["h"])}</span></h1>
 <div class="url row"><img src="file://{os.path.join(root, "asset", "logo-white.png")}" style="height:38px">mosesmastery.com</div></body>"""
+
+
+def brand_page(c, img, screen):
+    stops = '<stop stop-color="#ffca00"/><stop offset=".25" stop-color="#ffaa01"/><stop offset=".58" stop-color="#ff7300"/><stop offset="1" stop-color="#ff3f00"/>'
+    return f"""<!doctype html><meta charset="utf-8"><style>*{{margin:0;box-sizing:border-box}}
+body{{width:1200px;height:630px;position:relative;overflow:hidden;background:#000;color:#000;font-family:'Inter',Arial,sans-serif;letter-spacing:-.03em;--line:url(#g)}}
+.row{{display:flex;align-items:center}}
+h1{{position:absolute;left:52px;top:0;height:528px;display:flex;align-items:center;font-size:{c["size"]}px;line-height:1.18;font-weight:800;letter-spacing:-.045em;white-space:nowrap;color:#fff}}
+.u{{position:relative;z-index:0;display:inline-block}} .u svg{{position:absolute;left:0;bottom:-9px;width:100%;z-index:-1}}
+.pill{{display:inline-block;background:{GRADIENT};color:#000;padding:0 .16em .05em;border-radius:.16em}}
+.foot{{position:absolute;left:52px;bottom:34px;gap:24px;color:#fff;font-size:27px;font-weight:600;letter-spacing:-.02em}}
+</style><body><img src="{img(c["photo"])}" style="position:absolute;right:0;top:0">{screen}
+<svg width="1200" height="630" style="position:absolute;inset:0"><defs><linearGradient id="g">{stops}</linearGradient><linearGradient id="b" x1="0" y1="0" x2="0" y2="1">{stops}</linearGradient></defs>
+<path d="M0 0H738C698 120 610 190 604 330C600 440 638 540 598 630H0z" fill="url(#b)"/><path d="M0 0H692C652 120 568 190 562 330C558 440 596 540 556 630H0z"/></svg>
+<h1><span>{headline(c["h"])}</span></h1>
+<div class="foot row"><img src="{img("_brand-logo")}" style="height:64px"><i style="width:2px;height:44px;background:#fff;opacity:.35"></i>mosesmastery.com</div></body>"""
 
 
 def render(articles, root):
