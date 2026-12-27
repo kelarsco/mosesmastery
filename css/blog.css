@@ -78,7 +78,7 @@
 .bl-related { max-width: 1180px; margin: 0 auto; padding: 0 2rem 5rem; }
 .bl-related h2 { font: 800 clamp(1.6rem, 3.4vw, 2.4rem) "Inter", sans-serif; letter-spacing: -.03em; text-transform: none; margin-bottom: 1.6rem; color: #111; }
 
-@media (max-width: 980px) { .ar-wrap { grid-template-columns: 1fr; gap: 1.5rem; } .ar-toc { position: static; background: #fff; border-radius: 14px; padding: 1.1rem 1.2rem; } .bl-grid-3 { grid-template-columns: 1fr 1fr; } .bl-card:first-child { grid-template-columns: 1fr; gap: 1rem; } }
+@media (max-width: 980px) { .ar-wrap { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; } .ar-toc { position: static; background: #fff; border-radius: 14px; padding: 1.1rem 1.2rem; } .bl-grid-3 { grid-template-columns: 1fr 1fr; } .bl-card:first-child { grid-template-columns: 1fr; gap: 1rem; } }
 @media (max-width: 640px) {
   .bl-page main { padding-top: 6rem; }
   .bl-hero { padding: 2rem 1.2rem 1.5rem; } .bl-list { padding: 1rem 1.2rem 3rem; } .ar { padding: 1.2rem 1.2rem 0; }

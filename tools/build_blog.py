@@ -606,7 +606,7 @@ PRICING_FAQS = [
 ]
 _pr_faq = "".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a_)}</p></details>" for q, a_ in PRICING_FAQS)
 PRICING_BODY = """<h2 id="store">Store launch packages (one time)</h2>
-<p>Prices are starting points. Your fixed quote depends on the number of products, pages and features.</p>
+<p>Prices are starting points. Your fixed quote depends on the number of products, pages and features. To compare with the wider market, see <a href="../blog/shopify-store-design-cost/">what Shopify website design costs</a> or use the <a href="../shopify-cost-calculator.html">store cost calculator</a>.</p>
 <table><thead><tr><th>Package</th><th>From</th><th>Included</th><th>Not included</th></tr></thead><tbody>
 <tr><td><strong>Starter</strong></td><td>$500</td><td>Conversion focused store design, product and niche research, payment gateway setup, SSL certificate setup.</td><td>Premium design and UX work, multilanguage and multicurrency setup, advanced custom features.</td></tr>
 <tr><td><strong>Growth</strong></td><td>$950</td><td>Everything in Starter, plus premium store design and UX, and multilanguage and multicurrency setup.</td><td>Advanced custom features, privacy, terms and policy pages setup.</td></tr>
@@ -1007,7 +1007,7 @@ COST = """
   <h2>How this estimate works</h2>
   <p>Each range comes from published pricing guides, not from a guess. Your answers decide where in the range your project lands: a fully custom design, subscriptions or custom integrations push you toward the top, and a customized theme with a small catalogue keeps you near the bottom.</p>
   <ul>
-    <li><a href="https://www.goodfirms.co/blog/shopify-website-cost-complete-pricing-guide" rel="noopener" target="_blank">GoodFirms (June 2025)</a>: one-time project ranges by store size, for freelancers and for agencies.</li>
+    <li><a href="https://www.goodfirms.co/blog/shopify-website-cost-complete-pricing-guide" rel="noopener" target="_blank">GoodFirms (June 2025 edition, since rewritten with different size groups)</a>: one-time project ranges by store size, for freelancers and for agencies.</li>
     <li><a href="https://www.designrush.com/agency/shopify/trends/how-much-does-it-cost-to-build-a-shopify-website" rel="noopener" target="_blank">DesignRush (updated November 2025)</a>: agency-built stores at $5,000 to $30,000, and premium themes at $150 to $350.</li>
     <li><a href="https://www.shopify.com/blog/ecommerce-website-cost" rel="noopener" target="_blank">Shopify (November 2026)</a>: themes at $0 to $500, plan prices and typical monthly budgets by business stage.</li>
   </ul>
