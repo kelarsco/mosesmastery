@@ -70,6 +70,161 @@
    "service_slug": ""
   },
   {
+   "slug": "nutritiongo",
+   "name": "NutritionGo",
+   "title": "Moving a UK supplement brand from eBay to Shopify",
+   "niche": "Natural supplements",
+   "summary": "eBay to Shopify migration, sales channels, ads and email automations for NutritionGo, a UK supplement brand",
+   "headline": "From an eBay only seller to a store of its own",
+   "intro": "NutritionGo is a UK natural supplement brand founded in 2023. It came to us for help with marketing. At that point it sold only through eBay, so we recommended Shopify first and took on the move.",
+   "country": "United Kingdom",
+   "role": "Migration, theme customization, sales channels, ads and email automations",
+   "areas": [
+    "eBay to Shopify migration",
+    "Theme customization",
+    "Google Merchant Center and Google Ads",
+    "TikTok Shop and TikTok ads",
+    "Facebook and Instagram Shop",
+    "Meta and Pinterest ads",
+    "Email automations"
+   ],
+   "problem": "The brand wanted marketing, but it sold only through eBay. It had no store of its own to send shoppers to, and no home for its brand outside a marketplace.",
+   "changes": [
+    "Recommended Shopify as the home for the brand",
+    "Moved the products across from eBay with their variants, images and prices, and set up the categories",
+    "Customized the store theme around the brand",
+    "Set up Google Merchant Center, then ran Google Ads",
+    "Set up TikTok Shop and TikTok ads",
+    "Set up the Facebook and Instagram shops, then worked on Meta ads and Pinterest ads",
+    "Set up welcome and abandoned cart emails"
+   ],
+   "screenshot": "asset/case-studies/nutritiongo/product.webp",
+   "gallery": [
+    {
+     "src": "asset/case-studies/nutritiongo/health-goals.webp",
+     "w": 1200,
+     "h": 800,
+     "caption": "Shopping by health goal on the home page"
+    },
+    {
+     "src": "asset/case-studies/nutritiongo/product-phone.webp",
+     "w": 600,
+     "h": 1298,
+     "caption": "Product page on a phone"
+    }
+   ],
+   "store_today": {
+    "checked": "27 December 2026",
+    "items": [
+     {
+      "title": "11 supplements",
+      "text": "Every product comes in three pack sizes, chosen on the product page."
+     },
+     {
+      "title": "Shopping by health goal",
+      "text": "Sleep, energy, immunity, liver, gut and heart health each have their own range, next to men's and women's wellness."
+     },
+     {
+      "title": "Clear product pages",
+      "text": "The magnesium glycinate page sets out who it is for, how to take it, the ingredients and the cautions."
+     },
+     {
+      "title": "eBay buyers' reviews",
+      "text": "The reviews on that page are labelled as verified eBay purchases."
+     },
+     {
+      "title": "Guides and policies",
+      "text": "The store has its own health guides, an editorial policy and pages for delivery and refunds."
+     }
+    ]
+   },
+   "limits": "We do not show sales, orders or ad figures here. The section above describes the live store as anyone can see it, and is not a claim that we made every part of it.",
+   "duration": "Working together since September 2025",
+   "result": "",
+   "quote": "",
+   "store_url": "https://www.nutritiongo.co.uk/",
+   "service_slug": "website-migration",
+   "published": true
+  },
+  {
+   "slug": "prince-supplements",
+   "name": "Prince Supplements",
+   "title": "Shopify store setup and ads for a UK supplement brand",
+   "niche": "Supplements",
+   "summary": "Shopify store setup, product uploads and Meta and TikTok ads for Prince Supplements, a UK supplement brand",
+   "headline": "From products and a vision to a working Shopify store",
+   "intro": "Prince Supplements came to us with its products and an idea of the business it wanted. We took it from there, setting up the Shopify store and working on its Meta and TikTok ads.",
+   "country": "United Kingdom",
+   "role": "Store setup, customization and paid ads",
+   "areas": [
+    "Shopify store setup",
+    "Theme customization",
+    "Product uploads",
+    "Meta ads",
+    "TikTok ads"
+   ],
+   "problem": "The brand already had its products and a clear vision, but needed help getting the business listed and running on Shopify.",
+   "changes": [
+    "Set the store up on Dawn, a free Shopify theme, so there was no theme to buy",
+    "Customized the theme for the brand",
+    "Uploaded the products to the store",
+    "Worked on the brand's Meta ads and TikTok ads"
+   ],
+   "screenshot": "asset/case-studies/prince-supplements/home.webp",
+   "gallery": [
+    {
+     "src": "asset/case-studies/prince-supplements/product.webp",
+     "w": 1200,
+     "h": 800,
+     "caption": "Product page on desktop"
+    },
+    {
+     "src": "asset/case-studies/prince-supplements/home-phone.webp",
+     "w": 600,
+     "h": 1298,
+     "caption": "Home page on a phone"
+    },
+    {
+     "src": "asset/case-studies/prince-supplements/product-phone.webp",
+     "w": 600,
+     "h": 1298,
+     "caption": "Product page on a phone"
+    }
+   ],
+   "store_today": {
+    "checked": "27 December 2026",
+    "items": [
+     {
+      "title": "58 products",
+      "text": "Listed in the full catalogue, with filters for availability and price."
+     },
+     {
+      "title": "Shopping by goal",
+      "text": "Weight loss, general health, men's health, women's health and sports each have their own collection."
+     },
+     {
+      "title": "Size options",
+      "text": "Shoppers pick a pack size on the product page. Ashwagandha, for example, comes in eight sizes on one page."
+     },
+     {
+      "title": "Product details",
+      "text": "The ashwagandha page also sets out the ingredients, directions for use and important information."
+     },
+     {
+      "title": "Delivery answers",
+      "text": "The FAQ covers delivery time, the 1pm dispatch cut off and what to do if an order arrives damaged."
+     }
+    ]
+   },
+   "limits": "We do not show sales, ad spend or conversion figures here. The section above describes the live store as anyone can see it, and is not a claim that we made every part of it.",
+   "duration": "",
+   "result": "",
+   "quote": "",
+   "store_url": "https://princesupplements.co.uk/",
+   "service_slug": "shopify-store-design",
+   "published": false
+  },
+  {
    "slug": "australian-store-redesign",
    "name": "Australian Shopify store",
    "title": "Store redesign and social media management for an Australian Shopify store",

@@ -205,7 +205,7 @@
 .cs-shot{margin:0;border-radius:18px;overflow:hidden;border:1px solid #e6e1d8;background:#eee}
 .cs-shot img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:top}
 .cs-wrap,.cs-quote,.cs-result,.cs-cols,.cs-cta{max-width:1100px;margin:0 auto;padding:2.4rem 1.4rem 0;box-sizing:border-box}
-.cs-lead{font:700 clamp(1.5rem,4.2vw,2.3rem)/1.2 "Inter",sans-serif;margin:0 0 .8rem;max-width:820px}
+.cs-lead{text-transform:none;font:700 clamp(1.5rem,4.2vw,2.3rem)/1.2 "Inter",sans-serif;margin:0 0 .8rem;max-width:820px}
 .cs-wrap p,.cs-result p,.cs-col p,.cs-col li,.cs-cta p{font:400 1.05rem/1.7 "Inter",sans-serif;max-width:760px}
 .cs-k{font:700 .78rem/1 "Inter",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#c2410c;margin:0 0 1rem}
 .cs-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
@@ -221,6 +221,17 @@
 .cs-col ul{margin:0;padding-left:1.2rem}.cs-col li{margin:.4rem 0}
 .cs-steps{margin:0;padding-left:1.3rem;max-width:760px;font:400 1.05rem/1.7 "Inter",sans-serif}
 .cs-result{border-top:0}
+.cs-h{font:700 1.5rem/1.2 "Inter",sans-serif;margin:0 0 .6rem}
+.cs-today{margin:1.2rem 0 0;border-top:1px solid #d8d1c4}
+.cs-today div{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:.3rem 2rem;padding:1.1rem 0;border-bottom:1px solid #d8d1c4}
+.cs-today dt{font:700 1.1rem/1.4 "Inter",sans-serif}
+.cs-today dd{margin:0;font:400 1.05rem/1.6 "Inter",sans-serif;max-width:680px}
+.cs-gal:has(figure:nth-child(2):last-child){grid-template-columns:3.25fr 1fr}
+.cs-gal{display:grid;grid-template-columns:3.25fr 1fr 1fr;gap:1.2rem;align-items:start}
+.cs-gal figure{margin:0}
+.cs-gal img{display:block;width:100%;height:auto;border:1px solid #e6e1d8;border-radius:14px}
+.cs-gal figcaption{margin-top:.6rem;font:500 .92rem/1.4 "Inter",sans-serif;color:#555}
+@media(max-width:600px){.cs-cta .bl-btn{margin-top:.8rem}.cs-today div{grid-template-columns:1fr}.cs-gal{grid-template-columns:1fr 1fr}.cs-gal:has(figure:nth-child(2):last-child){grid-template-columns:1fr}.cs-gal:has(figure:nth-child(2):last-child) figure:last-child{max-width:260px}.cs-gal figure:first-child{grid-column:1/-1}}
 .cs-cta{padding-bottom:1rem}
 @media(max-width:800px){.cs-top{grid-template-columns:1fr}.cs-cols{grid-template-columns:1fr}}
 .cs-cta .bl-btn-ghost{color:#111;border:1.5px solid #111;background:transparent}
