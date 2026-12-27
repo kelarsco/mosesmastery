@@ -32,7 +32,7 @@ def fix(n):
     return n
 EXTRA = {
  "audit.html": ("Free Shopify store audit and speed scanner", "/audit.html", "Paste a store link to check speed, mobile setup, SEO basics, trust signals and conversion issues. Free, no signup."),
- "calculator.html": ("Shopify revenue checker", "/calculator.html", "Estimate what a better conversion rate could add in monthly and yearly revenue for a Shopify store."),
+ "calculator.html": ("Shopify revenue checker", "/calculator.html", "Work out your own Shopify store revenue and what a better conversion rate could add, or estimate a rough revenue range for another store."),
 }
 def extra_block(f):
     name, path, desc = EXTRA[f]
