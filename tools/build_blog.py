@@ -1,7 +1,7 @@
 import html, sys
 #!/usr/bin/env python3
 """Builds the blog (blog/index.html + blog/<slug>/index.html), refreshes the shared header/menu/footer on every page,
-and rewrites sitemap.xml.   Run from the project root:   python3 tools/build_blog.py [--covers]
+and rewrites sitemap.xml.   Run from the project root:   python3 tools/build_blog.py [--covers] [--pictures]
 --covers also renders asset/blog/<slug>.jpg (needs: pip install playwright && playwright install chromium)."""
 import os, re, sys, json, html
 sys.path.insert(0, os.path.dirname(__file__))
@@ -192,8 +192,10 @@ def decorate(body):
         body = quick + body[m.end():]
     return body
 
+import article_images
 UPDATED = {a["slug"]: "2026-12-08" for a in ARTICLES if a["date"] < "2026-12-07"}
 UPDATED.update({s: "2026-12-25" for s in ("shopify-seo-guide","shopify-conversion-rate-optimization-checklist","shopify-store-design-cost","google-merchant-center-suspended","seo-geo-aeo-explained","shopify-agency-or-freelancer")})
+UPDATED.update({s: "2026-12-27" for s in article_images.IMAGES})
 _T = {a["slug"]: a["title"] for a in ARTICLES}
 _SV = {"cro": ("shopify-conversion-rate-optimization", "Shopify conversion rate optimization"), "design": ("shopify-store-design", "Shopify store design"), "seo": ("shopify-seo", "Shopify SEO"),
        "gmc": ("google-merchant-center-optimization", "Google Merchant Center optimization"), "meta": ("meta-ads-for-shopify", "Meta ads for Shopify"), "etsy": ("etsy-seo-and-store-optimization", "Etsy SEO and store optimization"), "ai": ("ai-automation-for-shopify", "AI automation for Shopify")}
@@ -268,7 +270,7 @@ for idx, a in enumerate(ARTICLES):
       <figure class="ar-cover">{cover_img(a, p, eager=True)}</figure>
       <div class="ar-wrap">
         <aside class="ar-toc" aria-label="On this page"><p>On this page</p><ol>{toc_html}</ol></aside>
-        <div class="ar-body prose" itemprop="articleBody">{mid_cta(decorate(a["body"]), a, p)}{cluster_block(a)}</div>
+        <div class="ar-body prose" itemprop="articleBody">{mid_cta(decorate(article_images.insert(a["body"], a["slug"], p)), a, p)}{cluster_block(a)}</div>
       </div>
       <section class="ar-cta"><h2>Need help with <em>{cta_what(a)}</em>? Let us do it for you.</h2><p>You have read the guide. If you would rather have it done properly, send us your store link. We will tell you what we would change first and give you a fixed quote, with no obligation.</p>
         <p class="ar-tools">Or try the free tools first: <a href="{p}audit.html">store audit</a>, <a href="{p}calculator.html">revenue checker</a> and <a href="{p}shopify-cost-calculator.html">store cost calculator</a>.</p>
@@ -1047,3 +1049,6 @@ if "--covers" in sys.argv:
     import covers
     covers.render(ARTICLES, ROOT)
     print("covers rendered")
+if "--pictures" in sys.argv:
+    article_images.render(ROOT)
+    print("article pictures rendered")
