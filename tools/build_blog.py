@@ -880,6 +880,29 @@ W(os.path.join(ROOT, "audit.html"), page)
 # revenue-leak calculator page
 p = ""; url = SITE + "/calculator.html"
 CALC = """
+<div class="calc-tabs" role="group" aria-label="Which store do you want to check?">
+  <button type="button" id="tabMine" aria-pressed="true" aria-controls="calc">My store</button>
+  <button type="button" id="tabOther" aria-pressed="false" aria-controls="calcOther">Another store</button>
+</div>
+<div class="calc" id="calcOther" hidden>
+  <form class="calc-in" onsubmit="return false" aria-label="Numbers for the store you are checking">
+    <h2>The store you are checking</h2>
+    <label class="calc-f"><span>Estimated monthly visits</span><input id="xVis" type="number" inputmode="numeric" min="0" step="100" value="10000"></label>
+    <label class="calc-f"><span>Typical order value ($)</span><input id="xAov" type="number" inputmode="decimal" min="0" step="1" value="60"></label>
+    <p class="calc-note">Type the store's address into a free traffic checker, such as Similarweb, to get monthly visits. For order value, start with the price of its best selling products.</p>
+  </form>
+  <div class="calc-out" aria-live="polite">
+    <h2>What that store could be making</h2>
+    <p class="calc-now">Rough range: <strong id="xRange">$0</strong> a month.</p>
+    <div class="calc-rows">
+      <div class="calc-row"><span class="calc-l">Low <em>0.65% conversion, half the average</em></span><span class="calc-v" id="x1">$0</span><i class="calc-bar"><b id="xb1"></b></i></div>
+      <div class="calc-row"><span class="calc-l">Average <em>1.3% conversion</em></span><span class="calc-v" id="x2">$0</span><i class="calc-bar"><b id="xb2"></b></i></div>
+      <div class="calc-row"><span class="calc-l">Strong <em>2.8% conversion, top 20% of stores</em></span><span class="calc-v" id="x3">$0</span><i class="calc-bar"><b id="xb3"></b></i></div>
+    </div>
+    <p class="calc-note">This is a rough range, not the store's real sales. Real revenue is private. The result is only as good as the visits and order value you enter.</p>
+    <p class="calc-note calc-next">Have a store of your own? <a href="audit.html">Scan it for free</a> to see what is costing you sales.</p>
+  </div>
+</div>
 <div class="calc" id="calc">
   <form class="calc-in" id="calcForm" onsubmit="return false" aria-label="Store numbers">
     <h2>Your store today</h2>
@@ -893,11 +916,11 @@ CALC = """
     <p class="calc-now">Right now your store makes about <strong id="oNow">$0</strong> a month from this traffic.</p>
     <div class="calc-rows">
       <div class="calc-row"><span class="calc-l">Small lift <em>+15% conversion</em></span><span class="calc-v" id="o1">$0</span><i class="calc-bar"><b id="b1"></b></i></div>
-      <div class="calc-row"><span class="calc-l">Realistic <em>+30% conversion</em></span><span class="calc-v" id="o2">$0</span><i class="calc-bar"><b id="b2"></b></i></div>
-      <div class="calc-row"><span class="calc-l" id="l3">Healthy benchmark</span><span class="calc-v" id="o3">$0</span><i class="calc-bar"><b id="b3"></b></i></div>
+      <div class="calc-row"><span class="calc-l">Medium lift <em>+30% conversion</em></span><span class="calc-v" id="o2">$0</span><i class="calc-bar"><b id="b2"></b></i></div>
+      <div class="calc-row"><span class="calc-l" id="l3">Top 20% of stores</span><span class="calc-v" id="o3">$0</span><i class="calc-bar"><b id="b3"></b></i></div>
     </div>
-    <p class="calc-big">Extra revenue per year at the realistic level: <strong id="oYear">$0</strong></p>
-    <p class="calc-note">These are estimates from simple math (visitors &times; conversion rate &times; order value), not a promise. Real results depend on your traffic quality, product and offer. Many Shopify stores sit between 1% and 3% conversion.</p>
+    <p class="calc-big">Extra revenue per year at the medium lift: <strong id="oYear">$0</strong></p>
+    <p class="calc-note">These are estimates from simple math (visitors &times; conversion rate &times; order value), not a promise. Real results depend on your traffic quality, product and offer. The average Shopify store converts at about 1.3%, and the top 20% at 2.8% or more, according to figures Shopify published in December 2026.</p>
     <div class="calc-cta" id="calcCta" hidden>
       <p><strong>Want to know where that money is leaking?</strong> We will review your store and send the three biggest fixes we would make first. Free, no obligation.</p>
       <div class="calc-cta-row"><a class="mm-cta" href="#calcLead" id="calcCtaBtn"><span class="mm-cta-tx">Get my free review</span></a><a class="calc-wa" id="calcWa" href="https://wa.me/15818095630" target="_blank" rel="noopener">Or message us on WhatsApp</a></div>
@@ -922,11 +945,38 @@ CALC = """
   </form>
 </section>
 """
+SH = '<a href="https://www.shopify.com/blog/ecommerce-benchmarks" rel="noopener" target="_blank">'
+CALC_HOW = f"""
+<section class="aud-how cost-how">
+  <h2>How do you check a Shopify store's revenue?</h2>
+  <p><strong>Short answer:</strong> Multiply monthly visits by the conversion rate, then by the average order value. For your own store the three numbers are in Shopify. For any other store you have to estimate them, so the answer is a range.</p>
+  <p>Example: 10,000 visits, a 1.3% conversion rate and a $60 order value is 10,000 &times; 0.013 &times; 60 = $7,800 a month.</p>
+  <h2>How to estimate another store's revenue</h2>
+  <ol>
+    <li><strong>Get its monthly visits.</strong> Put the store address into a free traffic checker. Small stores often show no data, because there are too few visits to measure.</li>
+    <li><strong>Estimate the order value.</strong> Look at the best selling products, any bundles and the free shipping limit. Many stores set that limit a little above their usual order.</li>
+    <li><strong>Choose Another store above</strong> and enter both numbers. The checker applies a low, an average and a strong conversion rate.</li>
+    <li><strong>Compare with other signs.</strong> Look at how often new reviews appear, how many products are sold out and how many ads the store runs. They will not give you a number, but they show whether the low or the strong end is more likely.</li>
+  </ol>
+  <h2>How accurate are Shopify revenue checkers?</h2>
+  <p>None of them can see real sales, including this one. Tools that show a figure from a store address are using estimates of visits, orders or stock changes. Two tools can give very different answers for the same store. Use the result to compare stores or judge a niche, not as proof of what a store earns.</p>
+  <p>Remember that revenue is not profit. Product cost, ads, shipping, apps and refunds all come out of it.</p>
+  <h2>What is a good conversion rate for a Shopify store?</h2>
+  <p>{SH}Shopify's December 2026 benchmarks</a>, using data from Littledata, put the average Shopify store at 1.3%, and the top 20% of stores at 2.8% or more. The average order value across the stores tracked was $111. Your product, price and traffic source matter, so compare your store with its own past results first.</p>
+  <h2>How can your store earn more from the same visitors?</h2>
+  <ul>
+    <li><strong>Find the problems.</strong> Run the <a href="audit.html">free store audit</a> for speed, mobile, trust and conversion checks.</li>
+    <li><strong>Fix the basics yourself.</strong> Work through the <a href="blog/shopify-conversion-rate-optimization-checklist/">conversion rate checklist</a>, starting with your best selling product page.</li>
+    <li><strong>Get a full review.</strong> Our <a href="services/shopify-conversion-rate-optimization/">Shopify CRO audit</a> ranks the fixes by impact. {AUDIT_LINE}</li>
+  </ul>
+</section>
+"""
 CALC_FAQ = [
- ("Can this check another store's revenue from its URL?", "No. A Shopify store's real revenue is private, so no tool can read it from a web address. Tools that claim to do this give estimates from traffic data, and those can be far off. This checker works from your own numbers: visitors, conversion rate and average order value."),
- ("How is the revenue calculated?", "Monthly revenue is visitors multiplied by conversion rate multiplied by average order value. The checker then shows what a small conversion lift would add, so you can see what improving your store could be worth."),
+ ("Can this check another store's revenue from its URL?", "No, and you do not enter a web address here. A store's real revenue is private. Choose Another store, enter its estimated visits and order value, and you get a rough monthly range."),
+ ("Is the Shopify revenue checker free?", "Yes. It is free, needs no signup and shows the result straight away. The numbers you enter are not sent to us unless you ask for a review."),
+ ("How is the revenue calculated?", "Monthly revenue is visitors multiplied by conversion rate multiplied by average order value. For your own store, the checker also shows what a higher conversion rate would add."),
  ("Where do I find my conversion rate?", "In your Shopify admin, open Analytics and look at the online store conversion rate for the period you want. Use the same period for your visitors and average order value."),
- ("What is a good conversion rate?", "It depends on your product, price, traffic source and device mix, so one number does not fit every store. The useful comparison is your own rate before and after a change."),
+ ("Can I see how much a Shopify store makes in total?", "Only the owner can see that. This checker covers online store sales from website visits. Wholesale, marketplace, social shop and in person sales are not part of the estimate."),
  ("Does a higher conversion rate guarantee more revenue?", "No. The result is an estimate from the numbers you enter, not a prediction or a promise. Real results depend on traffic quality, product, price and how well changes are made."),
 ]
 CALC_FAQ_HTML = '<section class="ar-wrap sv-wrap legal-wrap" style="padding-bottom:3rem"><h2 id="faq">Revenue checker questions</h2><div class="sv-faq">' + "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in CALC_FAQ) + "</div></section>"
@@ -935,9 +985,10 @@ page = head("Shopify Revenue Checker (Free): See What Your Store Could Earn | Mo
 page += f'''<body class="bl-page">
   {header(p, "")}
   <main id="main">
-    <section class="bl-hero"><p class="bl-kicker"><span></span>Free tool</p><h1>How much is your store <em>leaving on the table?</em></h1></section>
-    <section class="ar-wrap sv-wrap legal-wrap" style="padding-bottom:0"><p class="ar-quick"><strong>Shopify revenue checker.</strong> Enter your monthly visitors, conversion rate and average order value to see what a small conversion lift could add in revenue. These are estimates from your own numbers, not a promise of results.</p></section>
+    <section class="bl-hero"><p class="bl-kicker"><span></span>Free tool</p><h1>Shopify revenue checker. <em>See what a store could be making.</em></h1></section>
+    <section class="ar-wrap sv-wrap legal-wrap" style="padding-bottom:0"><p class="ar-quick">Check your own store with your real numbers, or estimate another store from its visits and order value. Free, with no signup. Results are estimates, not a promise.</p></section>
     <section class="ar-wrap sv-wrap legal-wrap" style="padding-bottom:2rem">{CALC}</section>
+    {CALC_HOW}
     {CALC_FAQ_HTML}
   </main>
   {footer(p)}

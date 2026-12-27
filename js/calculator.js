@@ -9,9 +9,9 @@
     var V = Math.min(n(vis), 1e8), C = Math.min(n(cr), 100), A = Math.min(n(aov), 1e6);
     var now = V * C / 100 * A;
     var s1 = now * 1.15, s2 = now * 1.30;
-    var bench = 2.5, target = Math.max(C * 1.5, bench), hasGap = C < bench;
+    var bench = 2.8, /* top 20% of Shopify stores, Shopify benchmarks Dec 2026 */ target = C < bench ? bench : C * 1.5, hasGap = C < bench;
     var s3 = V * Math.min(target, 100) / 100 * A;
-    $('l3').innerHTML = hasGap ? 'Healthy benchmark <em>2.5% conversion</em>' : 'Strong store <em>+50% conversion</em>';
+    $('l3').innerHTML = hasGap ? 'Top 20% of stores <em>2.8% conversion</em>' : 'Strong store <em>+50% conversion</em>';
     var rows = [[s1, 'o1', 'b1'], [s2, 'o2', 'b2'], [s3, 'o3', 'b3']];
     var max = Math.max(s3, 1);
     $('oNow').textContent = fmt.format(now);
@@ -35,6 +35,30 @@
   }
   [vis, cr, aov].forEach(function (el) { el.addEventListener('input', onInput); });
   calc();
+
+  // Another store: rough range from estimated visits and order value
+  var xv = $('xVis'), xa = $('xAov'), mine = $('calc'), other = $('calcOther'), tm = $('tabMine'), to = $('tabOther'), usedX = false;
+  function calcX() {
+    var base = Math.min(n(xv), 1e9) * Math.min(n(xa), 1e6);
+    var r = [0.0065, 0.013, 0.028].map(function (c) { return base * c; });
+    $('xRange').textContent = fmt.format(r[0]) + ' to ' + fmt.format(r[2]);
+    r.forEach(function (v, i) {
+      $('x' + (i + 1)).textContent = fmt.format(v) + '/mo';
+      $('xb' + (i + 1)).style.width = (base ? Math.round(v / r[2] * 100) : 4) + '%';
+    });
+  }
+  function show(o) {
+    mine.hidden = o; other.hidden = !o;
+    tm.setAttribute('aria-pressed', String(!o)); to.setAttribute('aria-pressed', String(o));
+  }
+  tm.addEventListener('click', function () { show(false); });
+  to.addEventListener('click', function () { show(true); });
+  [xv, xa].forEach(function (el) { el.addEventListener('input', function () {
+    if (!usedX) { usedX = true; if (window.mmTrack) window.mmTrack('calc_use', { mode: 'other' }); }
+    calcX();
+  }); });
+  calcX();
+  if (location.hash === '#another-store') show(true);
 
   var cb = $('calcCtaBtn'), cw = $('calcWa');
   if (cb) cb.addEventListener('click', function (e) {

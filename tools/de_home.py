@@ -162,7 +162,7 @@ TXT = {
 "How much revenue is your store": "Wie viel Umsatz lässt Ihr Shop",
 "leaving on the table?": "liegen?",
 "Enter your traffic, conversion rate": "Geben Sie Traffic, Conversion-Rate und Bestellwert ein. In 30 Sekunden sehen Sie, was eine bessere Conversion-Rate wert ist. (Der Rechner ist auf Englisch.)",
-"Try the free calculator": "Kostenlosen Rechner testen",
+"Try the free revenue checker": "Kostenlosen Rechner testen",
 "contact": "Kontakt",
 "Ready to scale?": "Bereit zu wachsen?",
 "Let’s discuss your project": "Sprechen wir über Ihr Projekt",
