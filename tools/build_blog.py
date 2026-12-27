@@ -614,7 +614,7 @@ PRICING_BODY = """<h2 id="store">Store launch packages (one time)</h2>
 <h2 id="growth">Growth marketing plans (monthly)</h2>
 <p>Monthly plans are quoted to your store and goals. Ad spend is paid directly to Meta, Google and TikTok and is not included in these prices.</p>
 <table><thead><tr><th>Plan</th><th>From per month</th><th>Included</th></tr></thead><tbody>
-<tr><td><strong>Launch</strong></td><td>$2,000</td><td>Conversion rate optimization, content strategy, search engine optimization, automated email flows, and Meta, Google and TikTok ad campaigns.</td></tr>
+<tr><td><strong>Launch</strong></td><td>$1,000</td><td>Conversion rate optimization, content strategy, search engine optimization, automated email flows, and Meta, Google and TikTok ad campaigns.</td></tr>
 <tr><td><strong>Accelerate</strong></td><td>$6,000</td><td>Everything in Launch, plus advanced email marketing and a social proof and review strategy.</td></tr>
 <tr><td><strong>Elite</strong></td><td>$10,500</td><td>Everything in Accelerate, plus continuous performance optimization, multiplatform ad management and advanced retargeting funnels.</td></tr>
 </tbody></table>
@@ -656,7 +656,7 @@ _pr_ld = ld({"@context": "https://schema.org", "@graph": [
     {"@type": "WebPage", "@id": url + "#page", "url": url, "name": "Shopify Agency Pricing: Fixed Quotes | Moses Mastery", "isPartOf": {"@id": SITE + "/#website"}, "about": {"@id": SITE + "/#org"}},
     {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Pricing", "item": url}]},
     {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a_}} for q, a_ in PRICING_FAQS]}]})
-pg = head("Shopify Agency Pricing: Fixed Quotes | Moses Mastery", "Moses Mastery store packages from $500, $950 and $1,500, and monthly growth plans from $2,000. Written scope and a fixed quote before work starts. No guaranteed sales or rankings.", url, p, OG, "website", extra=_pr_ld)
+pg = head("Shopify Agency Pricing: Fixed Quotes | Moses Mastery", "Moses Mastery store packages from $500, $950 and $1,500, and monthly growth plans from $1,000. Written scope and a fixed quote before work starts. No guaranteed sales or rankings.", url, p, OG, "website", extra=_pr_ld)
 pg += f'''<body class="bl-page">
   {header(p, "price")}
   <main id="main">
@@ -665,7 +665,7 @@ pg += f'''<body class="bl-page">
         <nav class="ar-crumbs" aria-label="Breadcrumb"><a href="{p}">Home</a><span>/</span><span aria-current="page">Pricing</span></nav>
         <h1>Clear pricing. Fixed quote before work starts.</h1>
         <p class="ar-by">By <strong><a href="{p}about.html">Moses Daniel</a></strong>, founder of Moses Mastery</p>
-        <p class="bl-lead">Moses Mastery store packages are one time projects from $500 (Starter), $950 (Growth) and $1,500 (Premium). Growth marketing plans are monthly from $2,000, ad spend paid directly to platforms and not included. Every project gets a written scope and fixed quote before work starts. No guaranteed sales or rankings.</p>
+        <p class="bl-lead">Moses Mastery store packages are one time projects from $500 (Starter), $950 (Growth) and $1,500 (Premium). Growth marketing plans are monthly from $1,000, ad spend paid directly to platforms and not included. Every project gets a written scope and fixed quote before work starts. No guaranteed sales or rankings.</p>
       </header>
       <div class="ar-wrap sv-wrap"><div class="ar-body prose">{PRICING_BODY}</div></div>
     </article>

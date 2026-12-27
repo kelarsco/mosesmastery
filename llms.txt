@@ -50,7 +50,7 @@ Social: https://www.linkedin.com/in/mosesmastery/, https://www.instagram.com/mos
 
 ## Pricing (starting points, quoted per project; details at https://www.mosesmastery.com/pricing/)
 - Store Launch packages (one-time): Starter from $500, Growth from $950, Premium from $1,500
-- Growth Marketing packages (monthly, ad spend not included): Launch from $2,000, Accelerate from $6,000, Elite from $10,500
+- Growth Marketing packages (monthly, ad spend not included): Launch from $1,000, Accelerate from $6,000, Elite from $10,500
 
 ## Blog
 - [Shopify SEO: A Practical Guide](https://www.mosesmastery.com/blog/shopify-seo-guide/)

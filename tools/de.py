@@ -28,7 +28,7 @@ DE_PAGES = [
 <li><strong>Umsetzung.</strong> Design, Entwicklung oder Optimierung direkt in Shopify.</li>
 <li><strong>Messung.</strong> Wir prüfen die Ergebnisse anhand Ihrer echten Zahlen und passen an.</li></ol>
 <p>Wir versprechen keine bestimmten Umsätze oder Rankings. Ergebnisse hängen von Produkt, Angebot, Wettbewerb und Budget ab. Wir berichten, was gemessen wurde.</p>"""),
-("Preise", "<p>Die Preise sind Ausgangspunkte in US-Dollar. <strong>Store-Launch-Pakete</strong> sind Einmalprojekte: Starter ab 500 US-Dollar, Growth ab 950 US-Dollar und Premium ab 1.500 US-Dollar. <strong>Growth-Marketing-Pläne</strong> laufen monatlich und beginnen bei 2.000 US-Dollar pro Monat; das Werbebudget zahlen Sie direkt an die Werbeplattformen und es ist nicht enthalten. Nach Ihrer Anfrage erhalten Sie ein Festpreis-Angebot, das zu Umfang und Zielen Ihres Shops passt. Hinweis: Preise sind netto zu verstehen; eventuell anfallende Umsatzsteuer richtet sich nach Ihrer Situation.</p>"),
+("Preise", "<p>Die Preise sind Ausgangspunkte in US-Dollar. <strong>Store-Launch-Pakete</strong> sind Einmalprojekte: Starter ab 500 US-Dollar, Growth ab 950 US-Dollar und Premium ab 1.500 US-Dollar. <strong>Growth-Marketing-Pläne</strong> laufen monatlich und beginnen bei 1.000 US-Dollar pro Monat; das Werbebudget zahlen Sie direkt an die Werbeplattformen und es ist nicht enthalten. Nach Ihrer Anfrage erhalten Sie ein Festpreis-Angebot, das zu Umfang und Zielen Ihres Shops passt. Hinweis: Preise sind netto zu verstehen; eventuell anfallende Umsatzsteuer richtet sich nach Ihrer Situation.</p>"),
 ("Kostenloser Store-Scan", "<p>Fügen Sie Ihren Shop-Link in den <a href=\"{p}audit.html\">kostenlosen Store-Scan</a> ein (Seite auf Englisch). Sie sehen in wenigen Sekunden eine Bewertung zu Ladezeit, Mobilnutzung, SEO-Grundlagen und weiteren Bereichen, ohne Anmeldung.</p>"),
 ("In welcher Sprache läuft die Zusammenarbeit?", "<p>Projekte, Angebote und Support laufen auf Englisch. Diese deutschen Seiten gibt es, damit Sie Leistungen, Ablauf und Preise vorab in Ruhe auf Deutsch nachlesen können.</p>"),
 ],
@@ -93,7 +93,7 @@ DE_PAGES = [
 <li><strong>Umsetzung.</strong> Wir setzen die Änderungen direkt in Shopify um.</li>
 <li><strong>Messung.</strong> Wir verfolgen Klicks, Impressionen und Positionen in der Google Search Console.</li></ol>"""),
 ("Ehrlich zu Ergebnissen", "<p>SEO braucht Zeit, bei umkämpften Begriffen oft mehrere Monate. Niemand kann Platz eins bei Google oder eine Nennung in KI-Suchen garantieren. Wir versprechen saubere Arbeit, klare Prioritäten und Berichte mit echten Zahlen.</p>"),
-("Preise", "<p>Einzelne SEO-Projekte werden als Festpreis auf Ihren Shop zugeschnitten. Fortlaufende SEO-Betreuung ist Teil der <a href=\"{p}de/meta-google-werbung-shopify/\">Growth-Marketing-Pläne</a> ab 2.000 US-Dollar pro Monat.</p>"),
+("Preise", "<p>Einzelne SEO-Projekte werden als Festpreis auf Ihren Shop zugeschnitten. Fortlaufende SEO-Betreuung ist Teil der <a href=\"{p}de/meta-google-werbung-shopify/\">Growth-Marketing-Pläne</a> ab 1.000 US-Dollar pro Monat.</p>"),
 ],
 "faqs": [
 ("Was ist Shopify SEO?", "Shopify SEO bedeutet, einen Shopify-Shop so zu optimieren, dass er in Suchmaschinen besser gefunden wird: durch technische Verbesserungen, optimierte Produkt- und Kategorieseiten und hilfreiche Inhalte."),
@@ -112,7 +112,7 @@ DE_PAGES = [
 "title": "Shopify Conversion-Optimierung (CRO) und Shop-Audits",
 "stitle": "Shopify Conversion-Optimierung (CRO) & Audit | Moses Mastery",
 "h1": "Shopify Conversion-Optimierung (CRO) und Shop-Audits",
-"desc": "Shopify CRO und Shop-Audit: Wir finden, wo Besucher abspringen, und verbessern Produktseiten, Warenkorb, Checkout, Ladezeit und Vertrauen. Wachstumspläne ab 2.000 US-Dollar pro Monat.",
+"desc": "Shopify CRO und Shop-Audit: Wir finden, wo Besucher abspringen, und verbessern Produktseiten, Warenkorb, Checkout, Ladezeit und Vertrauen. Wachstumspläne ab 1.000 US-Dollar pro Monat.",
 "lead": "Wenn Ihr Shop schon Besucher hat, aber wenige Bestellungen, ist der schnellste Hebel meist nicht mehr Werbung, sondern die Stellen, an denen Kunden abspringen. Wir prüfen Ihren Kaufprozess, finden die größten Lecks und beheben sie in der Reihenfolge ihrer Wirkung.",
 "sections": [
 ("Was eine CRO-Zusammenarbeit umfasst", """<ul><li><strong>Funnel-Analyse</strong>: Sitzungen, Produktansichten, Warenkorb, Checkout und Kauf, um zu sehen, wo Besucher abspringen.</li>
@@ -122,7 +122,7 @@ DE_PAGES = [
 <li><strong>Messung</strong>: Jede Änderung wird an Ihren Zahlen geprüft, damit Sie wissen, was funktioniert hat.</li></ul>"""),
 ("Typische Probleme, die wir finden", "<p>Langsame mobile Seiten, Produktseiten, auf denen der Warenkorb-Button untergeht, unklare Angaben zu Versand und Rückgabe, schwache Produktfotos, Bewertungen weit weg vom Preis und Checkouts mit unnötigen Hürden. Die <a href=\"{p}blog/shopify-conversion-rate-optimization-checklist/\">CRO-Checkliste mit 12 Maßnahmen</a> und die <a href=\"{p}blog/shopify-store-audit-checklist/\">Checkliste für Shop-Audits</a> (beide auf Englisch) zeigen die Vorgehensweise im Detail.</p>"),
 ("Was wir von Ihnen brauchen", "<p>Den Link zu Ihrem Shop und idealerweise Lesezugriff auf die Shopify-Analysen. Wenn noch kein Tracking eingerichtet ist, ist das der erste Schritt, denn was nicht gemessen wird, lässt sich nicht verbessern.</p>"),
-("Preise", "<p>Audits und einzelne Optimierungen werden auf Ihren Shop zugeschnitten angeboten. Laufende Growth-Marketing-Pläne, die Conversion-Optimierung enthalten, beginnen bei 2.000 US-Dollar pro Monat (das Werbebudget zahlen Sie direkt an die Werbeplattformen, es ist nicht enthalten). <a href=\"{p}de/kontakt/\">Senden Sie den Link zu Ihrem Shop</a> für ein Angebot.</p>"),
+("Preise", "<p>Audits und einzelne Optimierungen werden auf Ihren Shop zugeschnitten angeboten. Laufende Growth-Marketing-Pläne, die Conversion-Optimierung enthalten, beginnen bei 1.000 US-Dollar pro Monat (das Werbebudget zahlen Sie direkt an die Werbeplattformen, es ist nicht enthalten). <a href=\"{p}de/kontakt/\">Senden Sie den Link zu Ihrem Shop</a> für ein Angebot.</p>"),
 ],
 "faqs": [
 ("Was ist Conversion-Optimierung für Shopify?", "Conversion-Optimierung (CRO) bedeutet, Ihren Shop so zu verbessern, dass ein größerer Anteil der Besucher zu Kunden wird. Dazu werden Produktseiten, Navigation, Warenkorb, Checkout, Ladezeit und Vertrauen anhand Ihrer eigenen Shop-Daten verbessert."),
@@ -139,7 +139,7 @@ DE_PAGES = [
 "title": "Meta-, Google- und TikTok-Werbung für Shopify-Shops",
 "stitle": "Shopify Marketing Agentur: Meta, Google & TikTok Ads | Moses Mastery",
 "h1": "Shopify Marketing Agentur: Meta-, Google- und TikTok-Werbung für Ihren Shop",
-"desc": "Meta- (Facebook, Instagram) und Google-Kampagnen für Shopify mit Tracking, Kreation, Retargeting und Reporting. Ab 2.000 US-Dollar pro Monat.",
+"desc": "Meta- (Facebook, Instagram) und Google-Kampagnen für Shopify mit Tracking, Kreation, Retargeting und Reporting. Ab 1.000 US-Dollar pro Monat.",
 "lead": "Werbung funktioniert, wenn Shop, Tracking und Kreation dafür bereit sind. Wir richten Meta-, Google- und TikTok-Kampagnen für Shopify-Shops ein und betreue sie, damit Ihr Budget dorthin fließt, wo wirklich verkauft wird.",
 "sections": [
 ("Das ist enthalten", """<ul><li><strong>Erst das Tracking</strong>: Meta-Pixel und Conversions API, Google-Tags und Kauf-Tracking, geprüft, bevor Geld ausgegeben wird.</li>
@@ -148,7 +148,7 @@ DE_PAGES = [
 <li><strong>Retargeting-Funnels</strong>: Besucher erreichen, die Produkte angesehen oder in den Warenkorb gelegt haben.</li>
 <li><strong>Reporting</strong>: klare Monatszahlen zu Ausgaben, Umsatz, Kosten pro Kauf und nächsten Schritten.</li></ul>"""),
 ("Bevor Sie Geld für Werbung ausgeben", "<p>Werbung schickt Besucher in Ihren Shop, deshalb verbrennt eine schwache Produktseite oder ein langsamer Shop Geld. Wir prüfen daher meist zuerst die Conversion-Grundlagen. Der <a href=\"{p}blog/meta-ads-for-shopify-stores/\">Leitfaden zu Einrichtung, Kreation und Skalierung von Meta-Werbung</a> (auf Englisch) zeigt, wie wir vorgehen.</p>"),
-("Preise und Werbebudget", "<p>Growth-Marketing-Pläne beginnen bei 2.000 US-Dollar pro Monat: Launch ab 2.000 US-Dollar, Accelerate ab 6.000 US-Dollar und Elite ab 10.500 US-Dollar. Das Werbebudget zahlen Sie direkt an Meta und Google, es ist in diesen Preisen nicht enthalten. Die Pläne werden über die <a href=\"{p}de/kontakt/\">Kontaktseite</a> auf Ihren Shop und Ihre Ziele zugeschnitten angeboten.</p>"),
+("Preise und Werbebudget", "<p>Growth-Marketing-Pläne beginnen bei 1.000 US-Dollar pro Monat: Launch ab 1.000 US-Dollar, Accelerate ab 6.000 US-Dollar und Elite ab 10.500 US-Dollar. Das Werbebudget zahlen Sie direkt an Meta und Google, es ist in diesen Preisen nicht enthalten. Die Pläne werden über die <a href=\"{p}de/kontakt/\">Kontaktseite</a> auf Ihren Shop und Ihre Ziele zugeschnitten angeboten.</p>"),
 ],
 "faqs": [
 ("Wie viel sollte ich für Meta-Werbung bei einem Shopify-Shop ausgeben?", "Das hängt von Ihren Margen und Zielen ab. Viele Shops starten mit einem moderaten Testbudget, lernen, welche Kreation und welche Zielgruppen funktionieren, und skalieren dann. Ein Angebot nach Prüfung Ihres Shops nennt einen realistischen Rahmen."),
@@ -207,7 +207,7 @@ DE_PAGES = [
 <li><strong>Maßnahmenliste.</strong> Sie erhalten eine klare Liste, was nicht stimmt und was sich ändert.</li>
 <li><strong>Umsetzung.</strong> Wir setzen die Korrekturen in Shopify und im Merchant Center um.</li>
 <li><strong>Beobachtung.</strong> Wir verfolgen das Konto nach den Änderungen auf neue Warnungen.</li></ol>"""),
-("Preise", "<p>Arbeiten am Merchant Center werden auf Ihren Shop zugeschnitten angeboten, denn ein Konto mit wenigen Produkten unterscheidet sich stark von einem großen Katalog. Laufende Betreuung für Google Shopping und Werbung ist Teil der <a href=\"{p}de/meta-google-werbung-shopify/\">Growth-Marketing-Pläne</a> ab 2.000 US-Dollar pro Monat (das Werbebudget zahlen Sie direkt an Google, es ist nicht enthalten).</p>"),
+("Preise", "<p>Arbeiten am Merchant Center werden auf Ihren Shop zugeschnitten angeboten, denn ein Konto mit wenigen Produkten unterscheidet sich stark von einem großen Katalog. Laufende Betreuung für Google Shopping und Werbung ist Teil der <a href=\"{p}de/meta-google-werbung-shopify/\">Growth-Marketing-Pläne</a> ab 1.000 US-Dollar pro Monat (das Werbebudget zahlen Sie direkt an Google, es ist nicht enthalten).</p>"),
 ],
 "faqs": [
 ("Was ist das Google Merchant Center?", "Im Google Merchant Center laden Sie Ihre Produktdaten hoch, damit Ihre Produkte in kostenlosen Google-Einträgen und Shopping-Anzeigen erscheinen können. Bei Shopify-Shops wird es meist über den Kanal „Google & YouTube“ verbunden."),
