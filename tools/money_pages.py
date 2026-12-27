@@ -29,7 +29,7 @@ PROJ = {
  "fody": ("Fody Foods", "https://www.fodyfoods.com/", "Store design and development."),
  "brars": ("Brar&rsquo;s Indian Foods", "https://www.brars.com/", "Store design and development for an Indian food brand covering restaurants, sweets and premium catering."),
 }
-CASE = '<p>We also published an anonymous <a href="../../case-studies/australian-store-redesign/">case study of an Australian Shopify store redesign</a>, with the problem and the changes we made. It does not include sales figures, because we do not publish numbers we cannot show. More stores are on the <a href="../../projects.html">projects page</a>.</p>'
+CASE = '<p>We also published a <a href="../../case-studies/australian-store-redesign/">case study of the SJK Country Clothing Co redesign</a>, an Australian Shopify store, with the problem and the changes we made. It does not include sales figures, because we do not publish numbers we cannot show. More stores are on the <a href="../../projects.html">projects page</a>.</p>'
 NEEDS_NOTE = "<p>We reply to every quote request with a written scope, so you know exactly what is and is not included before you pay anything.</p>"
 
 MONEY = {}

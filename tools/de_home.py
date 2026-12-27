@@ -53,7 +53,7 @@ TXT = {
 "Shopify redesign and ads for a UK supplement brand": "Shopify-Redesign und Werbung für eine britische Supplement-Marke",
 "A full store redesign, 16 new": "Komplettes Redesign des Shops, 16 neue Produkte und Arbeit an Meta- und TikTok-Werbung.",
 "Australian Shopify store": "Australischer Shopify-Shop",
-"Redesign and social media for a store that": "Redesign und Social Media für einen Shop, der unfertig wirkte",
+"A new look and social media for an Australian western wear": "Neuer Look und Social Media für einen australischen Westernmode-Shop",
 "A premium theme, more products": "Ein Premium-Theme, mehr Produkte, Conversion-Optimierung und Social-Media-Betreuung.",
 "United Kingdom": "Großbritannien",
 "Selected Work": "Ausgewählte Projekte",

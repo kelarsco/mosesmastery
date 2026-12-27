@@ -165,6 +165,12 @@
       "name": "Prince Supplements",
       "url": "https://princesupplements.co.uk/",
       "category": "wellness"
+    },
+    {
+      "slug": "sjk-country",
+      "name": "SJK Country Clothing Co",
+      "url": "https://www.sjkcountrycc.com.au/",
+      "category": "apparel"
     }
   ]
 }
