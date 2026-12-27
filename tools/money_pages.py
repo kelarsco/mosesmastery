@@ -215,3 +215,56 @@ MONEY["shopify-store-design"] = {
 ],
 "related": ["shopify-store-design-cost", "shopify-redesign-or-optimize", "shopify-store-audit-checklist"],
 }
+
+# ---------------------------------------------------------------- SEO
+MONEY["shopify-seo"] = {
+"lead": "Moses Mastery is a Shopify SEO agency that fixes what stops Google from reading your store, then improves the collection and product pages shoppers search for. It is founder led by Moses Daniel, quoted as a fixed price or included in monthly growth plans from $2,000, and open to ecommerce brands worldwide, including the USA, UK, Canada, Germany, Australia, etc. SEO takes months, and nobody can guarantee rankings.",
+"sections": [
+("Who this is for, and who it is not for", """<p><strong>This is for you if</strong> your products sell but Google sends you few visitors, your collection pages are only a grid of products, you moved to Shopify and lost search traffic, or you depend on ads and want a second source of customers.</p>
+<p><strong>This is not for you if</strong> you need sales this month. SEO is too slow for that, and <a href="../meta-ads-for-shopify/">paid ads</a> are the better tool. It is also a poor first step if visitors already arrive but do not buy. Start with a <a href="../shopify-conversion-rate-optimization/">CRO audit</a> instead, because more traffic to a weak page only gives you more people leaving. And it is not for anyone who wants a promised position on Google.</p>"""),
+("What does a Shopify SEO service do?", """<p>A Shopify SEO service helps the right pages of your store appear when people search for what you sell. That means three jobs: making sure Google can reach and understand your pages, matching each important page to a real search, and publishing useful content that supports those pages.</p>
+<p>Shopify already covers some basics. Its <a href="https://help.shopify.com/en/manual/promoting-marketing/seo/seo-overview" target="_blank" rel="noopener noreferrer">help pages</a> say that canonical tags, the sitemap and the robots file are generated automatically, and that SSL is on by default. You should not pay anyone to "set up" those. You pay for the part Shopify cannot do: deciding what each page should rank for, and making it good enough to deserve it.</p>"""),
+("What you get", _tbl([
+ ["Technical review", "Indexing, canonical tags, duplicate URLs, redirects, broken links and mobile speed checked, then fixed in order of importance."],
+ ["Keyword map", "The phrases your shoppers use, each matched to one page, so your own pages do not compete with each other."],
+ ["Collection pages", "Titles, headings, buying advice and internal links for the categories that matter most to you."],
+ ["Product pages", "Clear titles, original descriptions, image alt text and answers to the questions buyers ask."],
+ ["Structured data check", "Product and breadcrumb markup tested, so price and availability are read correctly."],
+ ["Content plan", "Guides that answer real shopper questions and lead readers to the right collection."],
+ ["Search Console reporting", "Real clicks, impressions and queries, including pages that did not improve."],
+], ["Deliverable", "What it means"])),
+("How it works", """<ol><li><strong>Free scan and brief.</strong> You send your store link, your best products and the countries you sell to.</li>
+<li><strong>Access.</strong> You invite us as a Shopify collaborator and add us to Search Console. We never ask for your password.</li>
+<li><strong>Audit.</strong> We check how Google sees your store today, and save your current numbers so later changes can be compared.</li>
+<li><strong>Plan.</strong> You get a ranked list: technical fixes first, then collections, products and content.</li>
+<li><strong>Implementation.</strong> We make the approved changes in your store and add redirects whenever a URL changes.</li>
+<li><strong>Review.</strong> We read the Search Console data with you and decide what to improve next.</li></ol>"""),
+("How long does Shopify SEO take?", "<p>The work and the results run on different clocks. We confirm the dates for our own work in your written scope. Results usually need several months, because Google has to visit the changed pages again and compare them with everyone else's. A new store in a crowded category waits longer than an established one with a few clear problems. We do not promise a date or a position.</p>"),
+("What we need from you", "<ul><li>Shopify collaborator access, and access to Google Search Console. If you do not have Search Console yet, we help you set it up.</li><li>Your priority products and collections, with the ones that earn you the best margin.</li><li>Real product facts such as materials, sizes, ingredients and care, so descriptions are accurate.</li><li>Details of any past SEO work, domain change or migration.</li><li>One person who can approve page changes.</li></ul>"),
+("What is not included", "<ul class=\"no-list\"><li>Guaranteed rankings, traffic or sales.</li><li>Bought links or link packages. They can put your store at risk.</li><li>Paid SEO apps, theme licences and your Shopify plan, which you pay directly.</li><li>New photography or a full redesign, unless added to the scope.</li><li>Ad spend, which is a separate budget paid to the platforms.</li></ul>"),
+("Price and what affects it", "<p>One time SEO work is quoted to your store as a fixed price. Ongoing SEO is part of our monthly growth plans, which start from $2,000 per month and also cover conversion work, content strategy, email flows and ad campaigns, with ad spend paid directly to the platforms. The number of collections and products, the languages and countries you sell in, the state of the store and the amount of new content change the quote. See <a href=\"../../pricing/\">pricing</a>, or <a href=\"../../audit.html\">start with the free scan</a>, which includes basic SEO checks.</p>"),
+("Which pages we work on first", """<p>Few stores need every page optimized at once. We usually start with collections, because broad searches such as &ldquo;linen shirts for men&rdquo; suit a page with a choice of products. Next come the product pages that already get impressions in Search Console but few clicks, since Google is showing them and shoppers are passing by. Guides come last, once there is a good page for them to lead to.</p>
+<p>You can see the detail behind this in our <a href="../../blog/shopify-seo-guide/">Shopify SEO guide</a> and <a href="../../blog/shopify-product-page-seo/">product page SEO checklist</a>. Selling fashion? Read <a href="../../blog/shopify-seo-for-clothing-stores/">SEO for clothing stores</a>.</p>"""),
+("Does SEO help you appear in AI answers?", """<p>It is the right place to start. Google's own <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener noreferrer">guide to its AI search features</a> says normal SEO practice still applies, and that no special files or markup are needed to appear in Google Search. It also says Merchant Center feeds can help products show up in AI responses.</p>
+<p>So we do not sell a secret AI trick. We make your pages clear, factual and easy to quote, and keep product data accurate. Nobody controls whether Google or ChatGPT mentions your store. Our article on <a href="../../blog/seo-geo-aeo-explained/">SEO, GEO and AEO</a> explains the terms, and our <a href="../google-merchant-center-optimization/">Merchant Center service</a> covers the feed.</p>"""),
+("Common mistakes we fix", """<ul><li><strong>Empty collection pages.</strong> A grid with no words gives shoppers and Google little to go on.</li>
+<li><strong>Supplier descriptions.</strong> If fifty stores use the same text, yours has no reason to be the one shown.</li>
+<li><strong>Two pages chasing one search.</strong> Near identical collections split attention. One strong page is usually better.</li>
+<li><strong>Changing URLs without redirects.</strong> This often happens in a redesign or <a href="../website-migration/">migration</a>, and old links then lead nowhere.</li>
+<li><strong>Deleting sold out products.</strong> A page with visitors or links should stay up or redirect to the closest match.</li>
+<li><strong>Publishing blog posts nobody searches for.</strong> Ten thin articles do less than one that answers a buyer's question.</li></ul>"""),
+("How to choose a Shopify SEO agency", """<p>Google's advice on <a href="https://developers.google.com/search/docs/fundamentals/do-i-need-seo" target="_blank" rel="noopener noreferrer">hiring an SEO</a> is direct: no one can guarantee a number one ranking, and you should walk away from anyone who does. Before you hire us or anyone else, ask what they will change, how they will measure it, whether they buy links and who owns the accounts. With us, your store, Search Console and content stay yours.</p>"""),
+("Relevant project examples", "<p>We have not published an SEO case study yet, and we will not invent one. Here is some of our Shopify store work, with exact roles:</p>" + _proj([PROJ["aunt"], PROJ["fody"], PROJ["craft"]]) + '<p>See the full <a href="../../projects.html">projects page</a>.</p>'),
+],
+"faqs": [
+("Is Shopify good for SEO?", "Yes, with some work. Shopify creates the sitemap, canonical tags and robots file for you. Thin collection pages, copied descriptions, slow apps and unclear titles still need attention."),
+("How much do Shopify SEO services cost?", "One time SEO work is quoted to your store as a fixed price. Ongoing SEO is part of our growth plans from $2,000 per month, with ad spend separate. Store size, languages and the amount of content change the quote."),
+("How long does Shopify SEO take?", "Expect several months before meaningful organic growth. Technical fixes can help sooner, but results depend on competition and content quality, so we do not promise a date."),
+("Do you guarantee first page rankings?", "No. Google itself says no one can guarantee a number one ranking. We do the work that improves your chances and report real Search Console data."),
+("Do I need an SEO app?", "Often not. Shopify lets you edit titles, descriptions, URLs and image alt text without one. We only suggest an app when it does a job your store needs, because extra apps can slow pages."),
+("What is Google Merchant Center and do I need it?", "Merchant Center is where you upload your product data so products can appear in Google Shopping and free listings. Most stores that sell physical products benefit from it. We offer it as its own service."),
+("Will I lose rankings if I redesign or move to Shopify?", "You can, if URLs change without redirects or useful content is removed. We list your important pages before the change and redirect old URLs. Some movement is still normal for a while."),
+("What access do you need?", "A Shopify collaborator request and access to Google Search Console. We never need your password."),
+],
+"related": ["shopify-product-page-seo", "shopify-seo-guide", "shopify-store-audit-checklist"],
+}
