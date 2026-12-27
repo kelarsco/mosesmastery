@@ -67,6 +67,9 @@
 .prose a { color: #d94a00; text-decoration: underline; text-underline-offset: 3px; }
 .prose a:hover { color: #111; }
 .prose strong { color: #111; }
+.ar-fig { margin: 1.8rem 0 2.2rem; }
+.ar-fig img { width: 100%; height: auto; display: block; border-radius: 16px; background: #fff1e2; }
+.ar-fig figcaption { margin-top: .75rem; font-size: .93rem; line-height: 1.5; color: #5f574f; }
 .ar-cta { margin: 4rem 0 2rem; }
 .ar-author { display: flex; gap: 1.2rem; align-items: center; background: #fff; border-radius: 16px; padding: 1.4rem; margin-bottom: 4rem; }
 .ar-author img { width: 72px; height: 72px; border-radius: 50%; background: #0c0806; flex: none; }
