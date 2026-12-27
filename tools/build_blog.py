@@ -703,6 +703,11 @@ def _cs_page(c):
     if c.get("changes"): cols += '<div class="cs-col"><h2>What we did</h2><ul>' + "".join(f"<li>{_esc(x)}</li>" for x in c["changes"]) + "</ul></div>"
     if cols: s += f'<section class="cs-cols">{cols}</section>'
     if c.get("approach"): s += '<section class="cs-wrap"><p class="cs-k">Our approach</p><ol class="cs-steps">' + "".join(f"<li>{_esc(x)}</li>" for x in c["approach"]) + "</ol></section>"
+    if c.get("store_today"):
+        t = c["store_today"]
+        s += f'<section class="cs-wrap"><h2 class="cs-h">The store today</h2><p>What the live store showed when we checked it on {_esc(t["checked"])}.</p><dl class="cs-today">' + "".join(f'<div><dt>{_esc(x["title"])}</dt><dd>{_esc(x["text"])}</dd></div>' for x in t["items"]) + "</dl></section>"
+    if c.get("gallery"): s += '<section class="cs-wrap cs-gal">' + "".join(f'<figure><img src="{p}{_esc(x["src"])}" alt="{_esc(c["name"])}: {_esc(x["caption"])}" width="{x["w"]}" height="{x["h"]}" loading="lazy" decoding="async"><figcaption>{_esc(x["caption"])}</figcaption></figure>' for x in c["gallery"]) + "</section>"
+    if c.get("limits"): s += f'<section class="cs-wrap"><h2 class="cs-h">What this page does not show</h2><p>{_esc(c["limits"])}</p></section>'
     if c.get("result"): s += f'<section class="cs-result"><h2>Result</h2><p>{_esc(c["result"])}</p></section>'
     svc = f' See our <a href="{p}services/{c["service_slug"]}/">service</a>.' if c.get("service_slug") else ""
     s += f'<section class="cs-cta"><h2>Want similar work?</h2><p>Send us your store link and we will tell you what we would change first, with a fixed quote.{svc}</p><a class="bl-btn" href="{p}contact.html">Get a free quote <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a> <a class="bl-btn bl-btn-ghost" href="{p}projects.html">See more projects</a></section>'

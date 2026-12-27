@@ -70,6 +70,84 @@
    "service_slug": ""
   },
   {
+   "slug": "prince-supplements",
+   "name": "Prince Supplements",
+   "title": "Shopify store setup and ads for a UK supplement brand",
+   "niche": "Supplements",
+   "summary": "Shopify store setup, product uploads and Meta and TikTok ads for Prince Supplements, a UK supplement brand",
+   "headline": "From products and a vision to a working Shopify store",
+   "intro": "Prince Supplements came to us with its products and an idea of the business it wanted. We took it from there, setting up the Shopify store and working on its Meta and TikTok ads.",
+   "country": "United Kingdom",
+   "role": "Store setup, customization and paid ads",
+   "areas": [
+    "Shopify store setup",
+    "Theme customization",
+    "Product uploads",
+    "Meta ads",
+    "TikTok ads"
+   ],
+   "problem": "The brand already had its products and a clear vision, but needed help getting the business listed and running on Shopify.",
+   "changes": [
+    "Set the store up on Dawn, a free Shopify theme, so there was no theme to buy",
+    "Customized the theme for the brand",
+    "Uploaded the products to the store",
+    "Worked on the brand's Meta ads and TikTok ads"
+   ],
+   "screenshot": "asset/case-studies/prince-supplements/home.webp",
+   "gallery": [
+    {
+     "src": "asset/case-studies/prince-supplements/product.webp",
+     "w": 1200,
+     "h": 800,
+     "caption": "Product page on desktop"
+    },
+    {
+     "src": "asset/case-studies/prince-supplements/home-phone.webp",
+     "w": 600,
+     "h": 1298,
+     "caption": "Home page on a phone"
+    },
+    {
+     "src": "asset/case-studies/prince-supplements/product-phone.webp",
+     "w": 600,
+     "h": 1298,
+     "caption": "Product page on a phone"
+    }
+   ],
+   "store_today": {
+    "checked": "27 December 2026",
+    "items": [
+     {
+      "title": "58 products",
+      "text": "Listed in the full catalogue, with filters for availability and price."
+     },
+     {
+      "title": "Shopping by goal",
+      "text": "Weight loss, general health, men's health, women's health and sports each have their own collection."
+     },
+     {
+      "title": "Size options",
+      "text": "Shoppers pick a pack size on the product page. Ashwagandha, for example, comes in eight sizes on one page."
+     },
+     {
+      "title": "Product details",
+      "text": "The ashwagandha page also sets out the ingredients, directions for use and important information."
+     },
+     {
+      "title": "Delivery answers",
+      "text": "The FAQ covers delivery time, the 1pm dispatch cut off and what to do if an order arrives damaged."
+     }
+    ]
+   },
+   "limits": "We do not show sales, ad spend or conversion figures here. The section above describes the live store as anyone can see it, and is not a claim that we made every part of it.",
+   "duration": "",
+   "result": "",
+   "quote": "",
+   "store_url": "https://princesupplements.co.uk/",
+   "service_slug": "shopify-store-design",
+   "published": true
+  },
+  {
    "slug": "australian-store-redesign",
    "name": "Australian Shopify store",
    "title": "Store redesign and social media management for an Australian Shopify store",
