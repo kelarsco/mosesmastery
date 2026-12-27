@@ -36,3 +36,5 @@ All photos are from Pexels, free for commercial use under https://www.pexels.com
 | unboxing | https://www.pexels.com/photo/6958425/ |
 | wallet-flat | https://www.pexels.com/photo/8062357/ |
 | wallet | https://www.pexels.com/photo/15763948/ |
+
+Some photos had blue, green, pink or purple backgrounds shifted to yellow and orange to match the logo colors (Dec 2026).
