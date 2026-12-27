@@ -2,11 +2,10 @@
 IMAGES places each picture at the end of a section (by h2 id). build_blog.py calls insert() for every article.
 Redraw the files in asset/blog/in/ with:  python3 tools/build_blog.py --pictures      (needs playwright + chromium)
 Rules: every picture explains a point made in the text, text stays readable at 390 px, no invented results or figures.
-Photos live in tools/article-photos/. Sources: tools/article-photos/CREDITS.md."""
+The drawings are in tools/article_drawings.py. Photos live in tools/article-photos/. Sources: tools/article-photos/CREDITS.md."""
 import html, os, re
-from covers import INK, ORANGE, bar, tick, warp
-
-CREAM = "#fff1e2"
+from article_drawings import DRAW, STYLE
+from covers import INK
 
 # slug: [(h2 id, file name, width, height, alt text, caption)]
 IMAGES = {
@@ -24,6 +23,240 @@ IMAGES = {
          "Two example search results compared: a vague title that says Home and Products, and a clear title that says Washable Dog Beds for Large Dogs",
          "The clear version tells the shopper what the page sells before they click."),
     ],
+    "shopify-conversion-rate-optimization-checklist": [
+        ("measure", "shopify-conversion-funnel-steps", 1200, 900,
+         "Five steps in a Shopify store from visits to product views, add to cart, checkout and order, each step narrower than the last",
+         "Compare each step with the one before it. The biggest drop is where to work first."),
+        ("product-pages", "shopify-product-page-layout-mobile", 1200, 900,
+         "Phone showing a canvas tote product page with the photo, name and price, color options and add to cart button numbered",
+         "Everything a shopper needs to decide, close to the thumb."),
+        ("photos", "product-photo-types-for-shopify", 1200, 1120,
+         "Four product photos of a canvas tote bag: the whole bag, a close view of the handle, the bag carried by a person and a man holding it",
+         "Four photos that answer different questions about the same kind of product."),
+        ("policies", "shopify-cart-delivery-and-returns", 1200, 970,
+         "Example cart with a canvas tote, delivery cost, arrival time, return period and total shown before the checkout button",
+         "An example cart. The delivery cost, arrival time and return period are clear before checkout."),
+    ],
+    "ai-automation-for-shopify-stores": [
+        ("first", "what-to-automate-in-a-shopify-store", 1200, 740,
+         "Two lists: automate tasks that are frequent, repeatable, low risk and easy to check, and keep a person for special refunds, legal wording, upset customers and final approval",
+         "A quick way to sort your task list before you set anything up."),
+        ("support", "ai-customer-support-handover", 1200, 900,
+         "Support person with a headset beside three steps: a customer asks, AI answers from the store policy pages, and a person takes over when it is not sure",
+         "The AI takes the simple questions. A person takes the rest."),
+        ("inventory", "shopify-low-stock-alert-workflow", 1200, 800,
+         "Warehouse shelves with three steps: stock runs low, you get an alert, the product joins the reorder list",
+         "One simple stock workflow, from low stock to reorder list."),
+        ("orders", "shopify-automatic-order-tags", 1200, 900,
+         "Boxed orders on a shelf with example tags: first order, preorder, high value and check address",
+         "Tags tell your team how to handle each order before they open it."),
+    ],
+    "meta-ads-for-shopify-stores": [
+        ("tracking", "meta-pixel-events-to-test", 1200, 950,
+         "Person holding a phone and a card beside four events to test: product view, add to cart, checkout started and purchase",
+         "Go through your own store as a shopper and check that each event is recorded once."),
+        ("structure", "meta-ads-campaign-structure", 1200, 850,
+         "Ad budget split into two campaigns: prospecting for new shoppers and retargeting for store visitors, carts and past customers",
+         "Two campaigns with clear jobs are easier to read than ten small ones."),
+        ("creative", "meta-ad-creative-angles", 1200, 1110,
+         "Four ad ideas shown as photos: the problem, the demo, the unboxing and the product in real life",
+         "Four different angles to test. Each one gives a shopper a different reason to stop."),
+        ("landing", "ad-matches-landing-page", 1200, 810,
+         "An ad for a canvas tote next to the product page it opens, with the same photo, name and price",
+         "The same photo, name and price on both sides, so the shopper knows they are in the right place."),
+    ],
+    "shopify-store-audit-checklist": [
+        ("speed", "shopify-pages-to-speed-test", 1200, 790,
+         "Simple sketches of a homepage, a collection page and a product page, the three pages to test for speed on mobile",
+         "Each page type loads differently, so one test is not enough."),
+        ("cart-checkout", "shopify-test-order-checklist", 1200, 800,
+         "Person holding a phone and a card beside a test order checklist: shipping cost, discount code, payment options and confirmation email",
+         "Go all the way to the confirmation email, just like a customer would."),
+        ("trust", "shopify-trust-signals", 1200, 660,
+         "Four things shoppers look for: contact details, an about page, clear policies and real reviews",
+         "If any of these takes more than a few seconds to find, move it."),
+        ("prioritize", "shopify-audit-priority-matrix", 1200, 880,
+         "Grid that ranks fixes by impact and effort, with fixing a broken checkout step marked to do first",
+         "Place every fix from your audit in one of these four boxes."),
+    ],
+    "shopify-redesign-or-optimize": [
+        ("difference", "shopify-optimize-versus-redesign", 1200, 970,
+         "Page sketches: optimizing changes one part of the same layout, while a redesign replaces the whole layout",
+         "Optimizing improves the page you have. A redesign replaces it."),
+        ("risks", "shopify-url-redirect-example", 1200, 780,
+         "Example of an old product address redirected to a new address",
+         "An example redirect. Every address that changes needs one."),
+        ("process", "shopify-redesign-process", 1200, 1080,
+         "Small team at a table with seven redesign steps: audit, set goals, plan pages, design, build, test on phones, launch and watch",
+         "Design is step four, not step one."),
+        ("decide", "shopify-redesign-decision", 1200, 660,
+         "Decision guide: optimize first if the audit finds a few clear problems, plan a redesign if the problems are deep in the theme or structure",
+         "Let the audit choose the path, not taste."),
+    ],
+    "google-merchant-center-suspended": [
+        ("causes", "merchant-center-price-mismatch", 1200, 1230,
+         "Example wallet priced at 40 dollars in the Google feed and 45 dollars on the store page, then the same price in both places",
+         "An example mismatch. Google compares your feed with the page a shopper sees."),
+        ("fix", "merchant-center-website-requirements", 1200, 880,
+         "Checklist of what a store website should show: contact details, return policy, shipping information and the same price everywhere",
+         "Check these on your website before you touch the feed."),
+        ("review", "merchant-center-review-steps", 1200, 790,
+         "Four steps in order: read the exact reason, fix your website, fix the product feed, request one review",
+         "The order matters. Ask for the review last."),
+        ("prevent", "merchant-center-weekly-check", 1200, 1040,
+         "Clipboard with a weekly Merchant Center check: diagnostics, sale prices, stock status, policy pages and checkout",
+         "A short weekly routine that catches problems early."),
+    ],
+    "etsy-seo-titles-and-tags": [
+        ("research", "etsy-search-suggestions-example", 1200, 1100,
+         "Brown leather wallet under an example search box with suggestions such as leather wallet for men and leather wallet personalized",
+         "An illustration of search suggestions. Type your own product into Etsy to see the real ones."),
+        ("titles", "etsy-title-example", 1200, 1010,
+         "Example Etsy title in three parts: Personalized Leather Wallet for Men, Engraved Gift for Him, Minimalist Card Holder",
+         "The example title above, split into the three phrases it covers."),
+        ("tags", "etsy-13-tags-example", 1200, 1200,
+         "Thirteen example Etsy tags for a leather wallet, grouped by what it is, style, occasion and who it is for",
+         "Example tags for one wallet. Each one is 20 characters or shorter."),
+        ("photos", "etsy-first-photo-example", 1200, 830,
+         "Two example listing photos: a dark, blurred leather item and a bright, clear brown leather wallet",
+         "At thumbnail size, light and a simple background do most of the work."),
+    ],
+    "shopify-product-page-seo": [
+        ("title", "product-page-title-and-description", 1200, 940,
+         "Example search listing for a leather card holder with four tips for the page title and meta description",
+         "An example listing. The first words already say what the product is."),
+        ("images", "product-image-file-name-and-alt-text", 1200, 1000,
+         "Hand holding a brown leather card holder, with a poor file name and empty alt text compared with a descriptive file name and alt text",
+         "The same photo, named and described so search engines and screen readers can understand it."),
+        ("variants", "shopify-canonical-url-example", 1200, 830,
+         "Two collection addresses for the same card holder, both pointing to one main product address",
+         "An example of one product with several addresses. The canonical tag names the main one."),
+        ("stock", "out-of-stock-product-page-decision", 1200, 660,
+         "Decision guide: keep the page if the product is coming back, redirect it to the closest match if it is gone for good",
+         "Either way, do not leave shoppers on a dead page."),
+    ],
+    "shopify-store-design-cost": [
+        ("parts", "shopify-store-one-time-and-ongoing-costs", 1200, 690,
+         "Two lists of Shopify store costs: one time costs such as design and theme, and ongoing costs such as the Shopify plan and apps",
+         "Keep the two lists apart when you compare quotes."),
+        ("who", "diy-freelancer-or-agency-cost-and-time", 1200, 1030,
+         "Three options compared by money and time: do it yourself, a freelancer or studio, and an agency",
+         "A rough guide to the trade between money and your own time, not exact prices."),
+        ("compare", "shopify-design-quote-checklist", 1200, 1040,
+         "Clipboard with a quote checklist: pages and products, revisions, copy, mobile and speed, and help after launch",
+         "Ask every provider the same questions, then compare the answers."),
+    ],
+    "seo-geo-aeo-explained": [
+        ("aeo", "answer-first-page-layout", 1200, 900,
+         "Example page about washing a canvas tote with the question as the heading, a short answer first and details after",
+         "An example layout. The answer comes right after the question."),
+        ("difference", "seo-geo-aeo-where-you-appear", 1200, 1030,
+         "Three examples of being found: a store in search results for SEO, a store named in an AI answer for GEO and a direct answer to a question for AEO",
+         "Illustrations of where each one shows up, not real results."),
+        ("first", "seo-first-steps-for-shopify", 1200, 830,
+         "Five steps from bottom to top: fix the basics, clear product pages, answer real questions, same details everywhere, collect real reviews",
+         "Start at the bottom. Each step supports the one above it."),
+    ],
+    "shopify-speed-optimization": [
+        ("images", "resize-shopify-product-images", 1200, 900,
+         "Large canvas tote photo uploaded at 4000 pixels wide next to a phone that shows it at 400 pixels wide",
+         "An example of a photo far larger than the space it fills."),
+        ("apps", "remove-unused-shopify-apps", 1200, 860,
+         "Example app list before and after a clean up, with popup, countdown and old review apps removed",
+         "An example clean up. Keep the apps that earn their place."),
+        ("theme", "heavy-and-simple-shopify-homepage", 1200, 820,
+         "Heavy homepage with sliders, video and popups compared with a simple homepage that has one photo and one button",
+         "One strong image and one clear button beat a page full of moving parts."),
+        ("scripts", "shopify-page-loading-order", 1200, 890,
+         "Loading order for a store page: main photo and headline, price and buy button, photos further down, then chat and popups",
+         "Shoppers should never wait for a popup before they see the product."),
+    ],
+    "ai-chatbot-shopify-support": [
+        ("cannot", "chatbot-or-person-for-support", 1200, 860,
+         "Two lists: a chatbot answers delivery, returns and product questions, and a person handles refunds, upset customers, lost orders and safety questions",
+         "Share the work this way and customers get speed and care."),
+        ("setup", "shopify-ai-chatbot-handover-example", 1200, 900,
+         "Phone showing an example store chat where an AI assistant answers a delivery question and passes a damaged parcel to a person",
+         "An example conversation with the three habits of a safe setup."),
+        ("worth", "is-a-shopify-chatbot-worth-it", 1200, 660,
+         "Decision guide: a chatbot can help with the same questions every day, and a clear FAQ page suits a few messages a week",
+         "Count your messages first, then decide."),
+    ],
+    "shopify-agency-or-freelancer": [
+        ("difference", "freelancer-studio-or-agency", 1200, 1060,
+         "Three options with photos: a freelancer for clear jobs, a small studio for design and some marketing, and an agency for large projects",
+         "Three kinds of help for three kinds of project."),
+        ("ask", "questions-before-hiring-a-shopify-expert", 1200, 1040,
+         "Clipboard with five questions to ask before hiring: who does the work, live stores, what is included, when to pay and who owns the files",
+         "Get the answers in writing before you pay anything."),
+        ("warning", "shopify-collaborator-access", 1200, 740,
+         "Sharing your main password compared with inviting a collaborator who only gets the permissions they need",
+         "A good provider will ask for collaborator access, not your password."),
+    ],
+    "shopify-cro-audit-cost": [
+        ("drivers", "shopify-cro-audit-price-factors", 1200, 960,
+         "Four things that change the price of a CRO audit: store size, depth, your data and what comes after",
+         "Tell every provider the same four things and their quotes become easier to compare."),
+        ("included", "shopify-cro-audit-report-example", 1200, 1000,
+         "Example audit report with a problem and a fix for the checkout, product page and homepage, in order of priority",
+         "An example of a useful report: a page, a problem, a fix and an order."),
+        ("not-yet", "do-you-need-a-cro-audit", 1200, 660,
+         "Decision guide: fix obvious problems first with little traffic, or get an audit and test changes when you have enough traffic",
+         "Your traffic decides what is worth paying for."),
+    ],
+    "shopify-abandoned-cart-emails": [
+        ("flow", "abandoned-cart-three-email-flow", 1200, 910,
+         "Timeline of three abandoned cart emails: a reminder after one hour, answers after one day and a last nudge after two to three days",
+         "The full flow. Each email has one job."),
+        ("writing", "abandoned-cart-email-layout", 1200, 900,
+         "Phone showing an example cart email with a clear subject, product photo and price, one button and a reply line",
+         "An example email that fits on one phone screen."),
+        ("mistakes", "abandoned-cart-honest-subject-lines", 1200, 1020,
+         "Email subject lines compared: fake pressure such as last chance, and plain lines such as you left something in your cart",
+         "Honest subject lines protect the trust you need for the next order."),
+    ],
+    "shopify-seo-for-clothing-stores": [
+        ("collections", "clothing-collection-name-example", 1200, 790,
+         "Two example collection names: The Drift Edit is hard to find in search, Plain Cotton Tees says what is on the page",
+         "Example names. Keep the creative name for the intro text."),
+        ("products", "clothing-product-photos-and-alt-text", 1200, 1210,
+         "Four clothing photos with example alt text: black tee on a hanger, close up of the collar, man wearing a black tee and folded tees in several colors",
+         "Four useful photos with example alt text under each one."),
+        ("variants", "clothing-color-variants-one-product", 1200, 990,
+         "Four separate pages for four tee colors compared with one oversized tee page that has color and size options",
+         "One page collects all the attention that four pages would split."),
+        ("links", "clothing-store-internal-links", 1200, 960,
+         "Links between a cotton tees collection, a black oversized tee product page and a guide to tee fit",
+         "Each page links to the other two, so shoppers and Google can move between them."),
+    ],
+    "tiktok-ads-for-shopify": [
+        ("setup", "tiktok-pixel-setup-steps", 1200, 880,
+         "Phone filming a person, with five steps: connect TikTok to Shopify, turn on the Pixel, place a test order, see each event once, then start spending",
+         "Spending comes last. The first four steps protect your budget."),
+        ("objective", "tiktok-ad-group-budget", 1200, 780,
+         "A budget spread over five ad groups compared with the same budget in two ad groups",
+         "The same budget, split two ways. Fewer groups learn faster."),
+        ("creative", "tiktok-video-hooks", 1200, 840,
+         "Three example video ideas for a tote bag: what it fits, how it is carried to work and a close look at the fabric",
+         "Three different openings for the same product, not one video cut three ways."),
+        ("page", "tiktok-video-to-product-page", 1200, 900,
+         "A video of a man holding a canvas tote next to the product page for a canvas tote with price, delivery and add to cart button",
+         "Send the click to the product from the video, not to the homepage."),
+    ],
+    "shopify-mobile-optimization": [
+        ("product-page", "mobile-product-page-first-screen", 1200, 900,
+         "Phone showing a leather card holder with the photo, name, price, returns note and add to cart button on the first screen",
+         "An example first screen. Nothing important is hidden below it."),
+        ("navigation", "mobile-tap-target-size", 1200, 870,
+         "Small crowded menu links compared with large menu buttons that are easy to tap",
+         "Bigger buttons with space between them stop wrong taps."),
+        ("checkout", "short-mobile-checkout-path", 1200, 900,
+         "Shopper holding a phone and a card beside a short path: product page, cart with the full total, checkout in one tap",
+         "Three screens from product to payment, with no detours."),
+        ("test", "test-your-store-on-a-real-phone", 1200, 1040,
+         "Clipboard with a phone test: open the store from an ad, find a product, choose an option, add it to the cart and start checkout",
+         "Write down every moment that feels slow or awkward."),
+    ],
 }
 
 
@@ -39,64 +272,10 @@ def insert(body, slug, p):
     return body
 
 
-# ---------- drawings ----------
-LENS = (f'<svg width="52" height="52" viewBox="0 0 48 48" fill="none" stroke="{ORANGE}" stroke-width="6" stroke-linecap="round" style="flex:none">'
-        '<circle cx="20" cy="20" r="13"/><path d="M30 30l13 13"/></svg>')
-num = lambda n, s=76: f'<span style="flex:none;width:{s}px;height:{s}px;border-radius:50%;background:{ORANGE};color:#fff;display:grid;place-items:center;font-size:{s * .58:.0f}px;font-weight:800">{n}</span>'
-
-
-def d_intent(img):
-    def col(x, query, kind, page):
-        return (f'<div style="position:absolute;left:{x}px;top:48px;width:530px;text-align:center"><div class="row" style="background:#fff;border-radius:34px;gap:22px;padding:26px 30px;font-size:46px;font-weight:700;line-height:1.12;text-align:left;box-shadow:0 14px 34px rgba(60,30,50,.16)">{LENS}<span>{query}</span></div>'
-                f'<svg width="40" height="58" viewBox="0 0 40 58" style="display:block;margin:10px auto 8px" fill="none" stroke="{INK}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4v46M5 36l15 15 15-15"/></svg>'
-                f'<div style="background:{kind};color:#fff;border-radius:30px;padding:22px 20px 26px;font-size:50px;font-weight:800;line-height:1.1">{page}</div></div>')
-    return (f'<img src="{img("dog-bed-scene")}" style="position:absolute;inset:0">'
-            + col(48, "waterproof dog bed large", ORANGE, "Shop page") + col(622, "how to wash a dog bed", INK, "Blog guide"))
-
-
-def d_structure(img):
-    box = lambda x, y, w, t, bg="#fff", c=INK, s=50: f'<div style="position:absolute;left:{x}px;top:{y}px;width:{w}px;height:112px;border-radius:28px;background:{bg};color:{c};display:grid;place-items:center;font-size:{s}px;font-weight:800;box-shadow:0 10px 26px rgba(60,30,0,.12)">{t}</div>'
-    prod = lambda x, f, t: (f'<div style="position:absolute;left:{x}px;top:560px;width:330px;background:#fff;border-radius:30px;padding:16px 16px 24px;box-shadow:0 10px 26px rgba(60,30,0,.12)"><img src="{img(f)}" style="width:298px;height:258px;object-fit:cover;border-radius:20px;display:block">'
-                            f'<div style="font-size:44px;font-weight:800;text-align:center;margin-top:18px;white-space:nowrap">{t}</div></div>')
-    return (f'<div style="position:absolute;inset:0;background:{CREAM}"></div><svg width="1200" height="1000" style="position:absolute;inset:0" fill="none" stroke="#d9a679" stroke-width="6">'
-            f'<path d="M600 160V226M185 290V226H1030V290M457 226V290M738 226V290"/><path d="M185 400V480M225 560V480M185 480H975V560M600 480V560"/></svg>'
-            f'<svg width="1200" height="1000" style="position:absolute;inset:0" fill="none" stroke="{ORANGE}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M1030 402C1030 470 430 480 300 420" stroke-dasharray="4 16"/><path d="M328 408L298 419L314 447"/></svg>'
-            + box(420, 48, 360, "Homepage", INK, "#fff", 56)
-            + box(48, 290, 274, "Dog beds", ORANGE, "#fff") + box(346, 290, 222, "Leads") + box(592, 290, 292, "Dog bowls") + box(908, 290, 244, "Guides")
-            + prod(60, "dog-bed-washable", "Washable") + prod(435, "dog-bed-raised", "Raised") + prod(810, "dog-bed-large", "Large"))
-
-
-def d_product(img):
-    ui = (f'<div style="width:414px;height:882px;background:#fff;padding:52px 22px 0"><div style="position:relative"><img src="{img("dog-bed-washable")}" style="width:370px;height:322px;object-fit:cover;border-radius:24px;display:block"><div style="position:absolute;left:12px;top:12px">{num(1, 70)}</div></div>'
-          f'<div class="row" style="gap:16px;margin-top:26px;font-size:41px;font-weight:800;line-height:1.05">{num(2, 70)}<span>Washable Dog Bed, Large</span></div>'
-          f'<div class="row" style="gap:16px;margin-top:30px">{num(3, 70)}<div style="display:grid;gap:15px">{bar(260, 17)}{bar(272, 17)}{bar(190, 17)}</div></div>'
-          f'<div style="margin-top:30px;border:4px solid #e3e6e8;border-radius:22px;padding:18px" class="row">{num(4, 70)}<span style="font-size:35px;font-weight:700;margin-left:16px">Can I wash it?</span></div></div>')
-    leg = "".join(f'<div class="row" style="gap:26px;font-size:50px;font-weight:800;line-height:1.08">{num(n, 84)}<span>{t}</span></div>'
-                  for n, t in enumerate(("Clear photo<br>with alt text", "Title with<br>the keyword", "Your own<br>description", "Answers to<br>questions"), 1))
-    return (f'<img src="{img("phone-in-hand")}" style="position:absolute;inset:0"><div style="position:absolute;left:0;top:0;transform-origin:0 0;mix-blend-mode:multiply;transform:{warp(414, 882, [(673, 39), (1046, 39), (1050, 844), (677, 844)])}">{ui}</div>'
-            f'<div style="position:absolute;left:56px;top:0;height:900px;display:grid;align-content:center;gap:62px">{leg}</div>')
-
-
-def d_title(img):
-    def card(y, tag, good, title, desc):
-        c = "#1a7f45" if good else "#b42318"
-        mark = tick(62, c) if good else f'<svg width="62" height="62" viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="{c}"/><path d="M15 15l18 18M33 15L15 33" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg>'
-        return (f'<div style="position:absolute;left:52px;top:{y}px;width:1096px"><div class="row" style="gap:18px;font-size:50px;font-weight:800;color:{c};margin-bottom:20px">{mark}{tag}</div>'
-                f'<div style="background:#fff;border-radius:34px;padding:34px 42px 38px;box-shadow:0 12px 30px rgba(60,30,0,.12)"><div class="row" style="gap:18px;font-size:38px;color:#5b5f63;font-weight:600"><i style="width:52px;height:52px;border-radius:50%;background:{ORANGE}"></i>Your store</div>'
-                f'<div style="font-size:60px;line-height:1.12;font-weight:700;color:#1a3fb0;margin:16px 0 14px">{title}</div><div style="font-size:42px;line-height:1.3;color:#3c4043;letter-spacing:-.02em">{desc}</div></div></div>')
-    return (f'<div style="position:absolute;inset:0;background:{CREAM}"></div>'
-            + card(44, "Too vague", False, "Home | Products", "Welcome to our online store.")
-            + card(452, "Clear", True, "Washable Dog Beds for Large Dogs", "Machine washable beds in three sizes, with a size guide to help you choose."))
-
-
-DRAW = {"shopify-keyword-intent-example": d_intent, "shopify-store-structure-for-seo": d_structure,
-        "shopify-product-page-seo-elements": d_product, "shopify-title-tag-example": d_title}
-
-
 def page(name, w, h, root):
     img = lambda n: "file://" + os.path.join(root, "tools", "article-photos", n + ".jpg")
     return (f'<!doctype html><meta charset="utf-8"><style>*{{margin:0;box-sizing:border-box}}body{{width:{w}px;height:{h}px;position:relative;overflow:hidden;color:{INK};font-family:Inter,Arial,sans-serif;letter-spacing:-.03em}}'
-            f'.row{{display:flex;align-items:center}}</style><body>{DRAW[name](img)}</body>')
+            f'{STYLE}</style><body>{DRAW[name](img)}</body>')
 
 
 def render(root):
