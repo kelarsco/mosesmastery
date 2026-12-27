@@ -56,6 +56,11 @@ Social: https://www.linkedin.com/in/mosesmastery/, https://www.instagram.com/mos
 - Growth Marketing packages (monthly, ad spend not included): Launch from $2,000, Accelerate from $6,000, Elite from $10,500
 
 ## Blog
+- [Shopify store getting traffic but no sales: find the cause](https://www.mosesmastery.com/blog/shopify-traffic-but-no-sales/)
+- [Fake abandoned checkouts on Shopify: stop the bots](https://www.mosesmastery.com/blog/shopify-fake-abandoned-checkouts/)
+- [How to sell on ChatGPT with Shopify](https://www.mosesmastery.com/blog/sell-on-chatgpt-with-shopify/)
+- [Shopify products not showing on Google: what to check](https://www.mosesmastery.com/blog/shopify-products-not-showing-on-google/)
+- [Shopify orders do not match Meta or GA4: which number is right](https://www.mosesmastery.com/blog/shopify-orders-do-not-match-meta-ga4/)
 - [Shopify SEO: A Practical Guide](https://www.mosesmastery.com/blog/shopify-seo-guide/)
 - [Shopify Conversion Rate Optimization: 12 Fixes](https://www.mosesmastery.com/blog/shopify-conversion-rate-optimization-checklist/)
 - [Meta Ads for Shopify Stores](https://www.mosesmastery.com/blog/meta-ads-for-shopify-stores/)

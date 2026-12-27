@@ -5,7 +5,9 @@ Rules: every picture explains a point made in the text, text stays readable at 3
 The drawings are in tools/article_drawings.py. Photos live in tools/article-photos/. Sources: tools/article-photos/CREDITS.md."""
 import html, os, re
 from article_drawings import DRAW, STYLE
+from article_drawings_questions import DRAW as _MORE
 from covers import INK
+DRAW.update(_MORE)
 
 # slug: [(h2 id, file name, width, height, alt text, caption)]
 IMAGES = {
@@ -256,6 +258,61 @@ IMAGES = {
         ("test", "test-your-store-on-a-real-phone", 1200, 1040,
          "Clipboard with a phone test: open the store from an ad, find a product, choose an option, add it to the cart and start checkout",
          "Write down every moment that feels slow or awkward."),
+    ],
+    "shopify-traffic-but-no-sales": [
+        ("enough", "chance-of-no-sales-by-visits", 1200, 850,
+         "Bars showing the chance that an average store has no orders yet: about 49 percent at 50 visits, 24 percent at 100, 6 percent at 200 and 1.5 percent at 300",
+         "Calculated from a 1.4% conversion rate. The more real visits you have, the less likely it is just bad luck."),
+        ("step", "shopify-where-shoppers-leave", 1200, 940,
+         "Three places shoppers leave and what to check: product page, cart and checkout",
+         "Start at the first step where almost everyone disappears."),
+        ("stop", "product-page-answers-before-checkout", 1200, 900,
+         "Phone showing a canvas tote with price, delivery cost, arrival time and return period above the add to cart button",
+         "An example product page that answers the cost, delivery and returns questions before the cart."),
+    ],
+    "shopify-fake-abandoned-checkouts": [
+        ("signs", "bot-checkout-or-real-customer", 1200, 860,
+         "Two lists. Bot: many in minutes, the same cheap item, repeated addresses. Real shopper: spread through the day, mixed products, one address",
+         "Look for the pattern, not at a single checkout."),
+        ("today", "bot-attack-first-steps", 1200, 1040,
+         "Clipboard with five steps for the day of an attack: pause cart emails, capture payments by hand, find the target product, hold risky orders and contact Shopify",
+         "Work from top to bottom. The first two take a few minutes."),
+        ("block", "replace-the-product-bots-target", 1200, 800,
+         "The old product link used by bots is archived and stops working, while a fresh copy of the product stays on sale for shoppers",
+         "Bots that reuse one cart link are left with a link that no longer works."),
+    ],
+    "sell-on-chatgpt-with-shopify": [
+        ("eligible", "chatgpt-shopify-requirements", 1200, 930,
+         "Checklist: you sell to US customers, your policies are filled in, the store has no password, and products have a title, image, price and category",
+         "The main requirements. Shopify shows the exact reason if a store is not eligible."),
+        ("data", "product-description-for-ai-assistants", 1200, 990,
+         "Two example descriptions of a backpack compared: The Voyager, made for dreamers, and Voyager 28L Carry On Backpack that fits a 16 inch laptop",
+         "An example product. The second version can answer a shopper's question."),
+        ("web", "how-chatgpt-finds-shopify-products", 1200, 850,
+         "Three sources that can lead to a ChatGPT answer: Shopify Catalog, your website pages and customer reviews",
+         "Your product data gets you in. Your pages and reviews add the detail."),
+    ],
+    "shopify-products-not-showing-on-google": [
+        ("which", "why-product-is-not-on-google", 1200, 980,
+         "Four possible problems with their fix: blocked, not visited yet, read but left out, and on Google but ranking low",
+         "Four different problems. Only one of them applies to a page at a time."),
+        ("discovered", "internal-links-to-a-shopify-product", 1200, 860,
+         "The homepage, a small collection and a blog guide all link to one wallet product page",
+         "Three links from pages Google already visits help it find the product."),
+        ("crawled", "thin-product-page-versus-useful-page", 1200, 1010,
+         "Two example product pages compared: one with a photo and a copied line of text, and one with size, material, care and customer questions",
+         "The same wallet on two example pages. Only one gives Google a reason to keep it."),
+    ],
+    "shopify-orders-do-not-match-meta-ga4": [
+        ("count", "one-order-three-reports", 1200, 960,
+         "A shopper sees an ad on Monday and buys through search on Wednesday. Shopify records one order, Meta credits the ad and GA4 credits Google search",
+         "One shopper and one order. Each tool tells a different part of the story."),
+        ("high", "duplicate-purchase-events", 1200, 850,
+         "An old theme pixel and an app both send the same purchase, so Meta counts two. One official connection sends one",
+         "Two pixels for one order is the usual reason Meta looks too good."),
+        ("test", "test-order-purchase-event-results", 1200, 800,
+         "What a test order tells you: no purchase event means it is broken, two means a duplicate, and one means it is working",
+         "One real order answers the question faster than a month of reports."),
     ],
 }
 

@@ -129,9 +129,41 @@ def s_quote(img):
     return 620, 940, f'<div style="padding:150px 0 0 70px"><div style="font-size:92px;font-weight:800;margin-bottom:56px">Your quote</div>{checks(["Pages", "Theme", "Apps", "Content"], 70, 52)}</div>'
 
 
+def s_flagged(img):
+    def line(t, n):
+        x = '<svg width="92" height="92" viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="#d92d20"/><path d="M15 15l18 18M33 15L15 33" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg>'
+        return f'<div class="row" style="flex:1;gap:36px;background:#fff;border-radius:30px;padding:0 40px;font-size:74px;font-weight:800;box-shadow:0 8px 24px rgba(60,30,0,.1)">{x}{t}<span style="margin-left:auto;font-size:56px;font-weight:700;color:#b42318">{n}</span></div>'
+    return 1400, 876, (f'<div style="height:100%;background:#fdeceb;padding:50px 56px 56px;display:flex;flex-direction:column;gap:30px"><div style="font-size:92px;font-weight:800">Checkouts</div>'
+                       + line("Same address", "Bot") + line("Same product", "Bot") + line("Card declined", "Bot") + "</div>")
+
+
+def s_missing(img):
+    return 1440, 768, (
+        f'<div style="padding:52px 70px"><div class="row" style="height:136px;border-radius:99px;border:5px solid #d5d8db;gap:30px;padding:0 44px;font-size:68px;font-weight:600">'
+        f'<svg width="68" viewBox="0 0 48 48" fill="none" stroke="{ORANGE}" stroke-width="6" stroke-linecap="round"><circle cx="20" cy="20" r="13"/><path d="M30 30l13 13"/></svg>your product</div>'
+        f'<div style="font-size:104px;font-weight:800;margin:62px 0 44px;line-height:1.05">No results found</div><div style="display:grid;gap:34px">{bar(1180, 40)}{bar(900, 40)}{bar(1040, 40)}</div></div>')
+
+
+def s_ask(img):
+    return 460, 980, (
+        f'<div style="padding:92px 26px 0"><div style="margin-left:auto;width:372px;background:{ORANGE};color:#fff;border-radius:34px;border-bottom-right-radius:8px;padding:24px 26px;font-size:46px;line-height:1.14;font-weight:700">Find me a canvas tote for work</div>'
+        f'<div style="margin-top:28px;background:#eef0f2;border-radius:34px;padding:20px"><img src="{img("_tote")}" style="width:100%;height:330px;object-fit:cover;object-position:50% 60%;border-radius:22px;display:block"><div style="font-size:50px;font-weight:800;margin:18px 6px 0">Canvas tote</div>'
+        f'<div style="margin-top:18px;background:{INK};color:#fff;border-radius:20px;text-align:center;font-size:46px;font-weight:800;padding:20px">View store</div></div></div>')
+
+
 # ---------- per article: layout, headline, size, screen, corners of the screen in the 1200x630 cover ----------
 # corners run top left, top right, bottom right, bottom left. blend=True keeps the photo's own glare, for screens that are white in the photo.
 COVERS = {
+    "shopify-traffic-but-no-sales": dict(layout="panel", h="Traffic|_but No Sales?_|Find the|[Real Cause]", size=78),
+    "shopify-fake-abandoned-checkouts": dict(layout="panel", h="Fake Shopify|_Checkouts:_|How to Stop|[the Bots]", size=78, screen=s_flagged, blend=True,
+        at=[(688.0, 140.3), (1170.3, 141.8), (1170.3, 443.7), (688.0, 443.7)]),
+    "sell-on-chatgpt-with-shopify": dict(layout="panel", h="How to Sell|_on ChatGPT_|with|[Shopify]", size=84, screen=s_ask, blend=True,
+        at=[(859.0, 164.0), (1030.0, 121.0), (1110.0, 446.0), (937.0, 493.0)]),
+    "shopify-products-not-showing-on-google": dict(layout="panel", h="Products|_Not Showing_|on Google?|[Check This]", size=80, screen=s_missing, blend=True,
+        at=[(686.8, 39.8), (1141.6, 39.8), (1120.5, 282.1), (713.1, 282.1)]),
+    "shopify-orders-do-not-match-meta-ga4": dict(layout="panel", h="Orders Do|_Not Match_|Meta or GA4?|[Who Is Right?]", size=70, blend=True,
+        at=[(690.7, 205.9), (1127.7, 187.9), (1145.7, 483.9), (710.7, 517.9)],
+        screen=lambda img: rows("One order", "3 tools", [(BOX, "Shopify", "Order"), (TAG, "Meta", "Ad credit"), (LINES, "GA4", "Visit")], h=960)),
     "shopify-seo-guide": dict(layout="photo", h="How to Rank|_Your Shopify_|Store on|[Google]", size=82, screen=s_seo, at=[(561.7, 251.9), (936.0, 248.2), (969.4, 470.0), (597.6, 485.1)]),
     "shopify-abandoned-cart-emails": dict(layout="panel", h="Abandoned|_Cart Emails:_|A Simple|[3 Email] Flow", size=82, at=[(679.6, 276.9), (999.1, 225.9), (1024.6, 454.2), (705.1, 518.4)],
         screen=lambda img: rows("Cart emails", "3 emails", [(MAIL, "Reminder", "1 hour"), (MAIL, "Answer doubts", "1 day"), (MAIL, "Final nudge", "2 to 3 days")], h=980)),

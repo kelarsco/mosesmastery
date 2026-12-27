@@ -361,3 +361,5 @@ ARTICLES = [
 
 from articles_new import NEW as _NEW
 ARTICLES += _NEW
+from articles_questions import QUESTIONS as _Q
+ARTICLES[:0] = _Q  # newest first on the blog page

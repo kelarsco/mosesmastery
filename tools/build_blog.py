@@ -153,6 +153,11 @@ W(os.path.join(ROOT, "blog", "index.html"), page)
 
 # --- articles
 STITLES = {
+    "shopify-traffic-but-no-sales": "Shopify Traffic but No Sales? Find the Real Cause",
+    "shopify-fake-abandoned-checkouts": "Fake Abandoned Checkouts on Shopify: Stop the Bots",
+    "sell-on-chatgpt-with-shopify": "How to Sell on ChatGPT with Shopify",
+    "shopify-products-not-showing-on-google": "Shopify Products Not Showing on Google? How to Fix",
+    "shopify-orders-do-not-match-meta-ga4": "Shopify Orders Not Matching Meta or GA4? Why",
     "shopify-conversion-rate-optimization-checklist": "Shopify CRO Checklist: 12 Fixes to Lift Conversions",
     "shopify-seo-guide": "Shopify SEO Guide: Rank Your Store on Google",
     "ai-automation-for-shopify-stores": "AI Automation for Shopify: 7 Workflows to Set Up",
@@ -198,29 +203,34 @@ def decorate(body):
 import article_images
 UPDATED = {a["slug"]: "2026-12-08" for a in ARTICLES if a["date"] < "2026-12-07"}
 UPDATED.update({s: "2026-12-25" for s in ("shopify-seo-guide","shopify-conversion-rate-optimization-checklist","shopify-store-design-cost","google-merchant-center-suspended","seo-geo-aeo-explained","shopify-agency-or-freelancer")})
-UPDATED.update({s: "2026-12-27" for s in article_images.IMAGES})
+UPDATED.update({a["slug"]: "2026-12-27" for a in ARTICLES if a["slug"] in article_images.IMAGES and a["date"] < "2026-12-27"})
 _T = {a["slug"]: a["title"] for a in ARTICLES}
 _SV = {"cro": ("shopify-conversion-rate-optimization", "Shopify conversion rate optimization"), "design": ("shopify-store-design", "Shopify store design"), "seo": ("shopify-seo", "Shopify SEO"),
        "gmc": ("google-merchant-center-optimization", "Google Merchant Center optimization"), "meta": ("meta-ads-for-shopify", "Meta ads for Shopify"), "etsy": ("etsy-seo-and-store-optimization", "Etsy SEO and store optimization"), "ai": ("ai-automation-for-shopify", "AI automation for Shopify")}
 _TOOL = {"audit": ("audit.html", "Run the free store audit"), "calc": ("calculator.html", "Try the free revenue checker"), "cost": ("shopify-cost-calculator.html", "Estimate your cost with the free Shopify store cost calculator")}
 CLUSTERS = {
- "shopify-conversion-rate-optimization-checklist": ("cro", ["shopify-store-audit-checklist", "shopify-cro-audit-cost"], "audit"),
+ "shopify-traffic-but-no-sales": ("cro", ["shopify-conversion-rate-optimization-checklist", "shopify-mobile-optimization"], "audit"),
+ "shopify-fake-abandoned-checkouts": ("ai", ["shopify-abandoned-cart-emails", "ai-automation-for-shopify-stores"], None),
+ "sell-on-chatgpt-with-shopify": ("seo", ["seo-geo-aeo-explained", "shopify-product-page-seo"], "audit"),
+ "shopify-products-not-showing-on-google": ("seo", ["shopify-product-page-seo", "shopify-seo-guide"], "audit"),
+ "shopify-orders-do-not-match-meta-ga4": ("meta", ["meta-ads-for-shopify-stores", "tiktok-ads-for-shopify"], "calc"),
+ "shopify-conversion-rate-optimization-checklist": ("cro", ["shopify-store-audit-checklist", "shopify-cro-audit-cost", "shopify-traffic-but-no-sales"], "audit"),
  "shopify-store-audit-checklist": ("cro", ["shopify-conversion-rate-optimization-checklist", "shopify-cro-audit-cost"], "audit"),
  "shopify-cro-audit-cost": ("cro", ["shopify-store-audit-checklist", "shopify-agency-or-freelancer"], "audit"),
  "shopify-redesign-or-optimize": ("design", ["shopify-store-design-cost", "shopify-conversion-rate-optimization-checklist"], "calc"),
  "shopify-store-design-cost": ("design", ["shopify-redesign-or-optimize", "shopify-agency-or-freelancer"], "cost"),
  "shopify-agency-or-freelancer": ("design", ["shopify-store-design-cost", "shopify-cro-audit-cost"], "cost"),
- "shopify-abandoned-cart-emails": ("cro", ["shopify-conversion-rate-optimization-checklist", "shopify-speed-optimization"], "calc"),
- "shopify-mobile-optimization": ("cro", ["shopify-speed-optimization", "shopify-conversion-rate-optimization-checklist"], "audit"),
- "tiktok-ads-for-shopify": ("meta", ["meta-ads-for-shopify-stores", "shopify-speed-optimization"], "audit"),
+ "shopify-abandoned-cart-emails": ("cro", ["shopify-conversion-rate-optimization-checklist", "shopify-speed-optimization", "shopify-fake-abandoned-checkouts"], "calc"),
+ "shopify-mobile-optimization": ("cro", ["shopify-speed-optimization", "shopify-conversion-rate-optimization-checklist", "shopify-traffic-but-no-sales"], "audit"),
+ "tiktok-ads-for-shopify": ("meta", ["meta-ads-for-shopify-stores", "shopify-speed-optimization", "shopify-orders-do-not-match-meta-ga4"], "audit"),
  "shopify-seo-for-clothing-stores": ("seo", ["shopify-product-page-seo", "shopify-speed-optimization"], "audit"),
- "shopify-seo-guide": ("seo", ["shopify-product-page-seo", "seo-geo-aeo-explained"], "audit"),
- "shopify-product-page-seo": ("seo", ["shopify-seo-guide", "shopify-speed-optimization"], "audit"),
- "seo-geo-aeo-explained": ("seo", ["shopify-seo-guide", "shopify-product-page-seo"], "audit"),
+ "shopify-seo-guide": ("seo", ["shopify-product-page-seo", "seo-geo-aeo-explained", "shopify-products-not-showing-on-google"], "audit"),
+ "shopify-product-page-seo": ("seo", ["shopify-seo-guide", "shopify-speed-optimization", "shopify-products-not-showing-on-google"], "audit"),
+ "seo-geo-aeo-explained": ("seo", ["shopify-seo-guide", "shopify-product-page-seo", "sell-on-chatgpt-with-shopify"], "audit"),
  "shopify-speed-optimization": ("cro", ["shopify-seo-guide", "shopify-conversion-rate-optimization-checklist"], "audit"),
  "etsy-seo-titles-and-tags": ("etsy", ["shopify-seo-guide", "shopify-product-page-seo"], None),
  "google-merchant-center-suspended": ("gmc", ["shopify-seo-guide", "meta-ads-for-shopify-stores"], "audit"),
- "meta-ads-for-shopify-stores": ("meta", ["google-merchant-center-suspended", "shopify-conversion-rate-optimization-checklist"], "calc"),
+ "meta-ads-for-shopify-stores": ("meta", ["google-merchant-center-suspended", "shopify-conversion-rate-optimization-checklist", "shopify-orders-do-not-match-meta-ga4"], "calc"),
  "ai-automation-for-shopify-stores": ("ai", ["ai-chatbot-shopify-support", "shopify-abandoned-cart-emails"], None),
  "ai-chatbot-shopify-support": ("ai", ["ai-automation-for-shopify-stores", "shopify-agency-or-freelancer"], None),
 }
