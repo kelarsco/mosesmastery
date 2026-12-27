@@ -70,6 +70,78 @@
    "service_slug": ""
   },
   {
+   "slug": "nutritiongo",
+   "name": "NutritionGo",
+   "title": "Moving a UK supplement brand from eBay to Shopify",
+   "niche": "Natural supplements",
+   "summary": "eBay to Shopify migration, theme customization, marketing and email automations for NutritionGo, a UK supplement brand",
+   "headline": "From an eBay only seller to a store of its own",
+   "intro": "NutritionGo is a UK natural supplement brand founded in 2023. It came to us for help with marketing. At that point it sold only through eBay, so we recommended Shopify first and took on the move.",
+   "country": "United Kingdom",
+   "role": "Migration, theme customization, marketing and email automations",
+   "areas": [
+    "eBay to Shopify migration",
+    "Theme customization",
+    "Marketing",
+    "Email automations"
+   ],
+   "problem": "The brand wanted marketing, but it sold only through eBay. It had no store of its own to send shoppers to, and no home for its brand outside a marketplace.",
+   "changes": [
+    "Recommended Shopify as the home for the brand",
+    "Migrated the business from eBay to Shopify",
+    "Customized the store theme around the brand",
+    "Handled the marketing",
+    "Set up email automations"
+   ],
+   "screenshot": "asset/case-studies/nutritiongo/product.webp",
+   "gallery": [
+    {
+     "src": "asset/case-studies/nutritiongo/health-goals.webp",
+     "w": 1200,
+     "h": 800,
+     "caption": "Shopping by health goal on the home page"
+    },
+    {
+     "src": "asset/case-studies/nutritiongo/product-phone.webp",
+     "w": 600,
+     "h": 1298,
+     "caption": "Product page on a phone"
+    }
+   ],
+   "store_today": {
+    "checked": "27 December 2026",
+    "items": [
+     {
+      "title": "11 supplements",
+      "text": "Every product comes in three pack sizes, chosen on the product page."
+     },
+     {
+      "title": "Shopping by health goal",
+      "text": "Sleep, energy, immunity, liver, gut and heart health each have their own range, next to men's and women's wellness."
+     },
+     {
+      "title": "Clear product pages",
+      "text": "The magnesium glycinate page sets out who it is for, how to take it, the ingredients and the cautions."
+     },
+     {
+      "title": "eBay buyers' reviews",
+      "text": "The reviews on that page are labelled as verified eBay purchases."
+     },
+     {
+      "title": "Guides and policies",
+      "text": "The store has its own health guides, an editorial policy and pages for delivery and refunds."
+     }
+    ]
+   },
+   "limits": "We do not show sales, orders or ad figures here. The section above describes the live store as anyone can see it, and is not a claim that we made every part of it.",
+   "duration": "",
+   "result": "",
+   "quote": "",
+   "store_url": "https://www.nutritiongo.co.uk/",
+   "service_slug": "website-migration",
+   "published": true
+  },
+  {
    "slug": "prince-supplements",
    "name": "Prince Supplements",
    "title": "Shopify store setup and ads for a UK supplement brand",
@@ -145,7 +217,7 @@
    "quote": "",
    "store_url": "https://princesupplements.co.uk/",
    "service_slug": "shopify-store-design",
-   "published": true
+   "published": false
   },
   {
    "slug": "australian-store-redesign",

@@ -685,7 +685,7 @@ def _esc(t): return html.escape(str(t))
 def _cs_page(c):
     p = "../../"; url = f"{SITE}/case-studies/{c['slug']}/"
     shot = c.get("screenshot") or (f"asset/brands/{c['slug']}.webp" if os.path.exists(os.path.join(ROOT, "asset", "brands", c["slug"] + ".webp")) else "")
-    facts = [("Website", f'<a href="{_esc(c["store_url"])}" rel="noopener nofollow" target="_blank">{_esc(re.sub(r"^https?://(www\\.)?", "", c["store_url"]).rstrip("/"))}</a>' if c.get("store_url") else ""),
+    facts = [("Website", f'<a href="{_esc(c["store_url"])}" rel="noopener nofollow" target="_blank">{_esc(re.sub(r"^https?://(www[.])?", "", c["store_url"]).rstrip("/"))}</a>' if c.get("store_url") else ""),
              ("Platform", _esc(c.get("platform", "Shopify"))), ("Industry", _esc(c.get("niche", ""))), ("Country", _esc(c.get("country", ""))),
              ("Our role", _esc(c.get("role", ""))), ("Timeline", _esc(c.get("duration", "")))]
     fl = "".join(f'<div class="cs-f"><dt>{k}</dt><dd>{v}</dd></div>' for k, v in facts if v)
