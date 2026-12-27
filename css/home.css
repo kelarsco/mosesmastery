@@ -73,6 +73,7 @@
 /* ---------- buttons: a calm glow, and one shine when they come into view ---------- */
 .home .mm-cta, .home .mm-foot-btn, .home .btn-row .btn { animation: none; }
 .home .mm-cta::before, .home .mm-foot-btn::before, .home .btn-row .btn::before { animation: none; left: 0; transform: translateX(-160%) skewX(-22deg); }
+.home .btn-row .btn::after { flex: none; }
 .home .shine::before { animation: hmShine 1s var(--in-out) .35s 1 both !important; }
 @keyframes hmShine { from { transform: translateX(-160%) skewX(-22deg); } to { transform: translateX(320%) skewX(-22deg); } }
 .home .mm-wa.is-on { animation: none; }
