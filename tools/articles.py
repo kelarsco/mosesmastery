@@ -61,6 +61,7 @@ ARTICLES = [
 <p><strong>Short answer:</strong> Change one thing at a time and give it enough time and traffic to read the result.</p>
 
 <p>Run A/B tests only when you have enough traffic to reach a reliable result. With smaller stores, make one change, give it a few weeks, and compare against the previous period while accounting for seasonality and ad spend changes. Keep a simple log of what you changed, when, and what happened.</p>
+<p>Not sure which change should come first? A <a href="../../services/shopify-conversion-rate-optimization/">Shopify CRO audit</a> ranks the fixes for your own store.</p>
 
 <h2 id="faq">Common questions</h2>
 <h3>What is a good Shopify conversion rate?</h3>
@@ -291,7 +292,7 @@ ARTICLES = [
 
 <h2 id="prioritize">11. Prioritize the fixes</h2>
 <p>List what you found and rank each item by likely impact and effort. Do the high-impact, low-effort items first, such as fixing a broken checkout step or compressing hero images, then plan larger projects like a product page redesign.</p>
-<p>If you&rsquo;d like a second pair of eyes, <a href="../../contact.html">send us your store link</a> and we&rsquo;ll review it.</p>
+<p>If you&rsquo;d like a second pair of eyes, see what our <a href="../../services/shopify-conversion-rate-optimization/">Shopify CRO audit</a> covers, or <a href="../../contact.html">send us your store link</a>.</p>
 
 <h2 id="faq">Common questions</h2>
 <h3>How often should I audit my store?</h3>

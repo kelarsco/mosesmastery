@@ -536,22 +536,23 @@ NEW = [
 "title": "Shopify CRO Audit Cost: What to Expect in 2026",
 "cover": "CRO", "hi": ["CRO", "Audit", "Cost"], "tag": "Pricing",
 "desc": "What a Shopify CRO audit costs, with published prices from agencies, what is included, when you do not need one yet, and questions to ask before you pay.",
-"mins": 7, "date": "2026-12-02",
+"mins": 8, "date": "2026-12-02",
 "body": """
-<p>Published prices for a Shopify CRO audit range from a few hundred dollars to a few thousand, and many agencies print no audit price at all. One industry guide lists $500 to $2,000 for a CRO audit in its own price table, while a CRO program costs far more per month. These are prices agencies and guides publish, not a quote for your store, and what you get for the money varies a lot.</p>
+<p>Published prices for a Shopify CRO audit range from a few hundred dollars to a few thousand, and many agencies print no audit price at all. One industry guide lists $500 to $3,000 for a one off CRO audit and $3,000 to $10,000 a month for an ongoing CRO program. These are prices other agencies and guides publish, not our prices or a quote for your store. Our own <a href="../../audit.html">store scan</a> is completely free, and our own audit price is on the <a href="../../services/shopify-conversion-rate-optimization/">Shopify CRO audit</a> page.</p>
 
 <h2 id="prices">1. What do published prices look like?</h2>
-<p>We read the figures below on 2 December 2026. Each one comes from the provider or guide named, and we have not verified them with the providers. Treat them as a rough guide.</p>
+<p>We checked the figures below on 27 December 2026. Each one comes from the provider or guide named, and we have not verified them with the providers. Treat them as a rough guide.</p>
 <table>
 <thead><tr><th>What</th><th>Published price</th><th>Source</th></tr></thead>
 <tbody>
 <tr><td>CRO audit (one off)</td><td>$500 to $3,000</td><td><a href="https://cleancommit.io/blog/shopify-experts-costs/" rel="noopener">Clean Commit, Shopify expert costs guide</a></td></tr>
 <tr><td>CRO audit at one agency</td><td>$3,500, about three to four weeks</td><td>Agency pricing, as reported by <a href="https://ainfluencer.com/shopify-cro-agencies/" rel="noopener">ainfluencer</a></td></tr>
+<tr><td>Fixed CRO packages at the same agency</td><td>$12,000 for a three month sprint, $30,000 for a six month program</td><td>As reported by <a href="https://ainfluencer.com/shopify-cro-agencies/" rel="noopener">ainfluencer</a></td></tr>
 <tr><td>CRO program (monthly)</td><td>$3,000 to $10,000 a month</td><td><a href="https://cleancommit.io/blog/shopify-experts-costs/" rel="noopener">Clean Commit</a></td></tr>
 <tr><td>CRO retainers at named agencies</td><td>From about $2,700 up to $15,000 a month</td><td><a href="https://ainfluencer.com/shopify-cro-agencies/" rel="noopener">ainfluencer</a>, from each agency's own pricing</td></tr>
 </tbody>
 </table>
-<p>The pattern is clear: audits are cheaper than ongoing programs, and many agencies do not print an audit price at all. Guides also disagree with each other, so always ask for a written quote.</p>
+<p>The pattern is clear: audits are cheaper than ongoing programs, and many agencies do not print an audit price at all. Always ask for a written quote.</p>
 
 <h2 id="drivers">2. What makes the price go up or down?</h2>
 <ul>
@@ -561,7 +562,17 @@ NEW = [
 <li><strong>What comes after.</strong> A written report is one price. Having someone make the fixes is another.</li>
 </ul>
 
-<h2 id="included">3. What should a good audit include?</h2>
+<h2 id="other-audits">3. What do other store audits cost?</h2>
+<p>"Audit" can mean very different jobs, so check which one a quote covers.</p>
+<ul>
+<li><strong>SEO audit.</strong> Looks at how search engines find and read your store. The same <a href="https://cleancommit.io/blog/shopify-experts-costs/" rel="noopener">Clean Commit guide</a> lists $500 to $2,000.</li>
+<li><strong>Product data audit.</strong> Checks titles, variants, identifiers, prices and images across your catalogue. The number of products is what usually drives the price.</li>
+<li><strong>Operations audit.</strong> Looks at stock, fulfilment, apps and the manual work behind each order. The number of systems and people involved drives the price.</li>
+<li><strong>Retention audit.</strong> Reviews email, SMS and repeat purchases. The number of flows and the size of your list drive the price.</li>
+</ul>
+<p>We did not find a reliable standard price for the last three, so we will not guess one. To set a budget, ask two or three providers for a fixed quote on the same written scope. The same applies on other platforms such as WooCommerce, and if you want SEO and conversion reviewed together, ask for one scope with both parts priced separately.</p>
+
+<h2 id="included">4. What should a good audit include?</h2>
 <ol>
 <li><strong>A written report</strong> that points to specific pages and problems, not general advice.</li>
 <li><strong>Priorities.</strong> What to fix first, and why, ranked by likely impact and effort.</li>
@@ -571,10 +582,10 @@ NEW = [
 <li><strong>A walkthrough.</strong> A call or recording where you can ask questions.</li>
 </ol>
 
-<h2 id="not-yet">4. Do you need to pay for one yet?</h2>
-<p>Not always. Testing changes needs traffic. Based on Shopify's A/B testing guide as summarized by <a href="https://ainfluencer.com/shopify-cro-agencies/" rel="noopener">ainfluencer</a>, a test needs roughly 1,000 visitors per variation over about two weeks. If your store gets far less than that, fixing obvious problems on product pages, speed and trust usually comes before formal testing. A free scan can show you those problems first.</p>
+<h2 id="not-yet">5. Do you need to pay for one yet?</h2>
+<p>Not always. Testing changes needs traffic. <a href="https://www.shopify.com/blog/ab-testing" rel="noopener">Shopify's A/B testing guide</a> says each variation should have at least 1,000 visitors and suggests running a test for two weeks. If your store gets far less than that, fixing obvious problems on product pages, speed and trust usually comes before formal testing. A free scan can show you those problems first.</p>
 
-<h2 id="questions">5. What should you ask before paying?</h2>
+<h2 id="questions">6. What should you ask before paying?</h2>
 <ul>
 <li>What exactly will I receive, and in what format?</li>
 <li>Who does the audit, and can I see an example report?</li>
@@ -583,8 +594,8 @@ NEW = [
 <li>What happens if the report is not useful? Ask for the refund and revision terms in writing.</li>
 </ul>
 
-<h2 id="free">6. What can you check for free first?</h2>
-<p>Run our <a href="../../audit.html">free Shopify CRO audit tool</a>. It scans speed, mobile, SEO basics, trust and conversion signals on your public store, and it needs no signup or email. You can also use the <a href="../../calculator.html">revenue checker</a> to see what a small conversion lift could add. Both are estimates from public data and your own numbers, not promises. If you want a fuller review after that, we quote it after looking at your store. See our <a href="../../services/shopify-conversion-rate-optimization/">Shopify CRO service</a>.</p>
+<h2 id="free">7. What can you check for free first?</h2>
+<p>Run our <a href="../../audit.html">free Shopify store audit</a>. It scans speed, mobile, SEO basics, trust and conversion signals on your public store, and it needs no signup or email. You can also use the <a href="../../calculator.html">revenue checker</a> to see what a small conversion lift could add. Both are estimates from public data and your own numbers, not promises. If you want a fuller review after that, we give you a fixed quote before you pay. See what our <a href="../../services/shopify-conversion-rate-optimization/">Shopify CRO audit</a> covers.</p>
 
 <h2 id="faq">Common questions</h2>
 <h3>How much does a Shopify CRO audit cost?</h3>

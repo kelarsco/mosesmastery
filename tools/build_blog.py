@@ -11,6 +11,7 @@ from de_home import translate as de_translate
 from articles import ARTICLES
 from services import SERVICES, MIGRATIONS
 from niches import NICHES
+from offer import AUDIT_LINE, CREDIT
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = "https://www.mosesmastery.com"
@@ -600,7 +601,7 @@ PRICING_FAQS = [
  ("Do you offer payment plans?", "Payment terms are written into your scope before work starts. If you need a larger project split into stages, mention it when you request your quote and we will confirm in writing what is possible."),
  ("What is not included in the price?", "Your Shopify plan, domain, paid apps or a paid theme licence, product photography, and ad spend are paid by you directly to the provider. Anything outside the written scope is quoted separately before we do it."),
  ("How fast can we start?", "Once you accept the written scope and the first payment is made, we confirm a start date in writing. The date depends on our current workload and on how ready your products, images and copy are."),
- ("What if I only need an audit?", "Start with the free store scan, which needs no signup. If you want a written, human review of your store, a paid deep audit is available, and its price is stated in your written quote before you pay."),
+ ("What if I only need an audit?", "Start with the free store scan, which needs no signup. If you want a personal review of your store: " + AUDIT_LINE + " You get a fixed quote before you pay. " + CREDIT),
  ("Do you guarantee sales or rankings?", "No. Nobody can honestly promise sales or search rankings. We agree the work in writing, do it properly and report real numbers."),
 ]
 _pr_faq = "".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a_)}</p></details>" for q, a_ in PRICING_FAQS)
@@ -632,7 +633,9 @@ PRICING_BODY = """<h2 id="store">Store launch packages (one time)</h2>
 <li><strong>Collaborator access.</strong> You give us access through a Shopify collaborator request, so your login stays yours.</li>
 <li><strong>Never share passwords.</strong> We never need your passwords. If anyone asks you to send one in our name, do not.</li></ol>
 <h2 id="audit">Audits</h2>
-<p>The <a href="../audit.html">free store scan</a> checks speed, mobile setup, SEO basics and trust signals with no signup. If you want a written review by a person, a paid deep audit is available. Its price is stated in your written quote before you pay anything.</p>
+<p>The <a href="../audit.html">free store scan</a> checks speed, mobile setup, SEO basics and trust signals with no signup. If you want a person to review your store, choose the <a href="../services/shopify-conversion-rate-optimization/">Shopify CRO audit</a>.</p>
+<p><strong>""" + AUDIT_LINE + """</strong> You get a fixed quote before you pay, and any fixes are quoted separately.</p>
+<p>""" + CREDIT + """</p>
 <h2 id="faq">Pricing questions</h2>
 <div class="sv-faq">""" + _pr_faq + """</div>
 <h2 id="next">Next step</h2>
@@ -839,7 +842,7 @@ AUDIT = """
   <div><b>Conversion Signals</b><span>Buttons, search, offers, shipping messages and email signup.</span></div>
   <div><b>Product Page SEO</b><span>Product schema, price data, images and headings.</span></div>
 </div></section>
-<section class="aud-how">
+<section class="aud-how cost-how">
   <h2>How it works</h2>
   <ol>
     <li><strong>You paste the link.</strong> Only the public store address. No name, no email.</li>
@@ -847,6 +850,16 @@ AUDIT = """
     <li><strong>Want help with the fixes?</strong> Book a free call or message us on WhatsApp. The scan measures what can be checked from outside; a personal review adds design, offer and checkout.</li>
   </ol>
   <p class="aud-talk">Prefer to talk it through? <a href="https://calendly.com/onwenmoses/30min" rel="noopener" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/onwenmoses/30min?hide_gdpr_banner=1&primary_color=f7cb1a'});return false;">Book a free strategy call</a> instead.</p>
+  <h2>What a free audit cannot see</h2>
+  <p>A scan reads code. It cannot place an order, judge your photos and offer, or look inside your analytics to see where shoppers leave. That is the job of a personal <a href="services/shopify-conversion-rate-optimization/">Shopify CRO audit</a>, where we review the store ourselves and rank the fixes.</p>
+  <h2>After your scan</h2>
+  <ol>
+    <li><strong>Fix anything marked as a problem</strong> on speed, contact details and policies first. These affect every visitor.</li>
+    <li><strong>Check the rest by hand</strong> with our <a href="blog/shopify-store-audit-checklist/">Shopify store audit checklist</a>.</li>
+    <li><strong>Thinking of paying for a review?</strong> Read <a href="blog/shopify-cro-audit-cost/">what a CRO audit costs</a> before you ask for quotes.</li>
+  </ol>
+  <h2>Common questions</h2>
+  <details><summary>Does it work for stores that are not on Shopify?</summary><p>Yes, for the general checks such as speed, mobile setup, SEO basics, contact details and policies. It is built around how Shopify stores are set up, so some checks may miss things on other platforms.</p></details>
   <details><summary>Is it really free?</summary><p>Yes. The scan is free and there is no obligation. If you want help with the fixes, we will send a fixed quote, and you can say no.</p></details>
   <details><summary>Will you need access to my store?</summary><p>No. The scan only reads your public store. Never share passwords with anyone.</p></details>
   <details><summary>Do you guarantee results?</summary><p>No one can honestly promise a sales increase. The scan and review point out real problems and what to fix first; results depend on your product, traffic and market.</p></details>
@@ -856,8 +869,8 @@ page = head("Free Shopify Store Audit & Speed Scanner | Moses Mastery", "Free Sh
 page += f'''<body class="bl-page">
   {header(p, "")}
   <main id="main">
-    <section class="bl-hero"><p class="bl-kicker"><span></span>Free offer</p><h1>Scan your store and see what is <em>costing you sales.</em></h1></section>
-    <section class="ar-wrap sv-wrap legal-wrap" style="padding-bottom:0"><p class="ar-quick"><strong>Free Shopify CRO audit tool.</strong> This automated ecommerce conversion audit checks your Shopify store for speed, mobile, SEO, trust and conversion problems, and ranks what to fix first. It reads only your public pages, so a personal review still adds design, offer and checkout. No signup, no email.</p></section>
+    <section class="bl-hero"><p class="bl-kicker"><span></span>Free offer</p><h1>Free Shopify store audit. <em>See what is costing you sales.</em></h1></section>
+    <section class="ar-wrap sv-wrap legal-wrap" style="padding-bottom:0"><p class="ar-quick"><strong>A free webshop audit in seconds.</strong> Paste your link and this tool checks your homepage and one product page for speed, mobile, SEO, trust and conversion problems, then ranks what to fix first. It is built for Shopify, and the general checks also work on other online stores. No signup, no email.</p></section>
     <section class="ar-wrap sv-wrap legal-wrap" style="padding-bottom:4rem">{AUDIT}</section>
   </main>
   {footer(p)}
