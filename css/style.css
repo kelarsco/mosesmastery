@@ -4117,3 +4117,60 @@ body:not(.bl-page) .hd-sign:hover { color: var(--secondary); }
   .aud-wg span { font-size: 1rem; }
   .mm-foot-btn { white-space: nowrap; }
 }
+
+/* =====================================================
+   Case study cards: home page, projects page and /case-studies/ (markup from tools/cases.py)
+   ===================================================== */
+.csx { padding: 3.6rem 1.2rem 4rem; background: #fff; color: #0d0d0d; --card: #f5f4f1; }
+.csx-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1rem 2rem; margin-bottom: 1.8rem; text-align: left; }
+.csx-head .mm-h { margin: 0; text-align: left; }
+.csx .csx-lead { margin: .7rem 0 0; font: 400 1.05rem/1.55 "Inter", sans-serif; color: #555; }
+.csx-all { display: inline-flex; align-items: center; min-height: 44px; font: 600 1rem/1.3 "Inter", sans-serif; color: #0d0d0d; text-decoration: underline; text-decoration-color: #ff7300; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.csx-all:hover { color: #a83800; }
+.csx-grid { display: grid; gap: 1rem; }
+.csx-card { display: flex; flex-direction: column; overflow: hidden; border-radius: 20px; background: var(--card); color: #0d0d0d; text-align: left; }
+.csx-card:hover { color: #0d0d0d; }
+.csx-card:focus-visible { outline: 3px solid #ff7300; outline-offset: 3px; }
+.csx-pic { display: block; overflow: hidden; aspect-ratio: 3 / 2; background: #e9e6e0; }
+.csx-pic img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform .6s cubic-bezier(.23, 1, .32, 1); }
+.csx-body { display: flex; flex: 1 0 auto; flex-direction: column; padding: 1.4rem 1.3rem 1.5rem; }
+.csx-meta { display: flex; flex-wrap: wrap; gap: .2rem 1rem; font: 500 .92rem/1.4 "Inter", sans-serif; color: #5c5c5c; }
+.csx-meta span:first-child { color: #a83800; font-weight: 600; }
+.csx-body :is(h2, h3) { margin: .5rem 0 .6rem; padding: 0; font: 700 1.45rem/1.18 "Inter", sans-serif; letter-spacing: -.03em; text-transform: none; text-wrap: balance; }
+.csx-tx { font: 400 1rem/1.55 "Inter", sans-serif; color: #444; max-width: 56ch; }
+.csx-go { margin-top: auto; padding-top: 1.1rem; font: 600 1rem/1.3 "Inter", sans-serif; }
+.csx-go i { display: inline-block; font-style: normal; color: #c2410c; transition: transform .25s cubic-bezier(.23, 1, .32, 1); }
+.csx-plain { background: #0d0d0d; color: #fff; }
+.csx-plain:hover { color: #fff; }
+.csx-plain .csx-meta span:first-child { color: #f7cb1a; }
+.csx-plain .csx-tx { color: #c9c9c9; }
+.csx-plain .csx-go i { color: #f7cb1a; }
+.bl-page .csx { padding-top: 0; background: none; --card: #fbf9f6; }
+@media (hover: hover) and (pointer: fine) {
+  .csx-card:hover .csx-pic img { transform: scale(1.025); }
+  .csx-card:hover .csx-go i { transform: translateX(5px); }
+}
+@media (min-width: 700px) {
+  .csx-grid { grid-template-columns: 1fr 1fr; }
+  .csx-card:first-child { grid-column: 1 / -1; }
+}
+@media (min-width: 1000px) {
+  .csx { padding: 5.5rem var(--gx) 6.5rem; }
+  .csx-head { margin-bottom: 2.8rem; }
+  .csx-grid { grid-template-columns: 7fr 5fr; gap: 1.25rem; }
+  .csx-card:first-child { grid-column: 1; grid-row: 1 / span 2; }
+  .csx-card:first-child .csx-pic { flex: 1 1 auto; aspect-ratio: auto; min-height: 420px; position: relative; }
+  .csx-card:first-child .csx-pic img { position: absolute; inset: 0; object-position: left top; }
+  .csx-card:first-child .csx-body { flex: none; padding: 2rem 2.2rem 2.2rem; }
+  .csx-card:first-child :is(h2, h3) { font-size: clamp(1.9rem, 2.5vw, 2.5rem); }
+  .csx-card:not(:first-child) .csx-pic { aspect-ratio: 16 / 9; }
+  .csx-body { padding: 1.6rem 1.8rem 1.8rem; }
+  .bl-page .csx { padding-bottom: 2rem; }
+}
+@media (prefers-reduced-motion: reduce) { .csx-pic img, .csx-go i { transition: none; } }
+
+/* eight menu links: tighter gaps so they fit beside the logo and button on small laptops and tablets */
+@media (min-width: 801px) and (max-width: 1250px) {
+  .nav-menu_des { width: auto; max-width: none; padding: 0; gap: clamp(.6rem, 1.35vw, 1.3rem); }
+}
+@media (min-width: 801px) and (max-width: 999px) { .nav-menu_des a { font-size: .8rem; letter-spacing: -.01em; } }

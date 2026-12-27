@@ -11,6 +11,7 @@ from de_home import translate as de_translate
 from articles import ARTICLES
 from services import SERVICES, MIGRATIONS
 from niches import NICHES
+import cases
 from offer import AUDIT_LINE, CREDIT
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -43,6 +44,7 @@ for fn, active in PAGES.items():
     if fn in _de_twin and 'rel="alternate" hreflang="de"' not in t:
         _m = re.search(r'<link rel="canonical" href="([^"]+)">', t)
         t = t.replace(_m.group(0), _m.group(0) + "\n" + hreflang(_m.group(1), SITE + _de_twin[fn]).rstrip("\n"), 1)
+    t = cases.refresh(t)
     if fn != "account.html" and "js/track.js" not in t:
         t = t.replace('<script src="js/index.js"></script>', '<script src="js/config.js"></script>\n<script src="js/track.js"></script>\n<script src="js/index.js"></script>')
     open(p, "w", encoding="utf8", newline="").write(t)
@@ -710,13 +712,13 @@ def _cs_page(c):
     if c.get("limits"): s += f'<section class="cs-wrap"><h2 class="cs-h">What this page does not show</h2><p>{_esc(c["limits"])}</p></section>'
     if c.get("result"): s += f'<section class="cs-result"><h2>Result</h2><p>{_esc(c["result"])}</p></section>'
     svc = f' See our <a href="{p}services/{c["service_slug"]}/">service</a>.' if c.get("service_slug") else ""
-    s += f'<section class="cs-cta"><h2>Want similar work?</h2><p>Send us your store link and we will tell you what we would change first, with a fixed quote.{svc}</p><a class="bl-btn" href="{p}contact.html">Get a free quote <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a> <a class="bl-btn bl-btn-ghost" href="{p}projects.html">See more projects</a></section>'
+    s += f'<section class="cs-cta"><h2>Want similar work?</h2><p>Send us your store link and we will tell you what we would change first, with a fixed quote.{svc}</p><a class="bl-btn" href="{p}contact.html">Get a free quote <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a> <a class="bl-btn bl-btn-ghost" href="{p}case-studies/">See all case studies</a></section>'
     ld_ = ld({"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": url + "#page", "url": url, "name": f"{c['name']} Shopify case study", "isPartOf": {"@id": SITE + "/#website"}, "about": {"@id": SITE + "/#org"}},
-        {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Projects", "item": SITE + "/projects.html"}, {"@type": "ListItem", "position": 3, "name": c["name"], "item": url}]}]})
+        {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Case studies", "item": SITE + "/case-studies/"}, {"@type": "ListItem", "position": 3, "name": c["name"], "item": url}]}]})
     ttl = c.get("title") or f"{c['name']}: Shopify case study"
     pg = head(f"{ttl} | Moses Mastery", f"{c['summary']}. What Moses Mastery changed and why.", url, p, OG, "website", extra=ld_)
     pg += f'''<body class="bl-page">
-  {header(p, "projects")}
+  {header(p, "cases")}
   <main id="main" class="cs-page">
     <section class="bl-hero"><p class="bl-kicker"><span></span>Case study</p><h1>{_esc(ttl)}</h1></section>
     {s}
@@ -728,6 +730,25 @@ def _cs_page(c):
 for c in _cs:
     if not c.get("published"): continue
     _cs_page(c); CASE_URLS.append((f"/case-studies/{c['slug']}/", "0.7", "2026-12-22"))
+
+# case studies list page
+p = "../"; url = SITE + "/case-studies/"
+CASE_DESC = "Shopify case studies from Moses Mastery: an eBay to Shopify move, a supplement store redesign and an Australian store redesign, with where each store started and what we did."
+pg = head("Shopify Case Studies: Store Moves and Redesigns | Moses Mastery", CASE_DESC, url, p, OG, "website", extra=ld({"@context": "https://schema.org", "@graph": [
+    {"@type": "CollectionPage", "@id": url + "#page", "url": url, "name": "Shopify case studies", "description": CASE_DESC, "isPartOf": {"@id": SITE + "/#website"}, "about": {"@id": SITE + "/#org"},
+     "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{url}{c['slug']}/", "name": c.get("title") or c["name"]} for i, c in enumerate(cases.CASES)]}},
+    {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Case studies", "item": url}]}]}))
+pg += f'''<body class="bl-page">
+  {header(p, "cases")}
+  <main id="main" class="cs-page">
+    <section class="bl-hero"><h1>Shopify case studies</h1><p class="bl-lead">Where each store started and the work we did on it. We leave out sales figures, because we only publish numbers a client has agreed to share.</p></section>
+    <section class="csx csx-list">{cases.cards(p, "h2")}</section>
+    <section class="cs-cta"><h2>Want similar work?</h2><p>Send us your store link and we will tell you what we would change first, with a fixed quote.</p><a class="bl-btn" href="{p}contact.html">Get a free quote <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a> <a class="bl-btn bl-btn-ghost" href="{p}projects.html">See our projects</a></section>
+  </main>
+  {footer(p)}
+''' + TAIL % (p, p, p, p)
+W(os.path.join(ROOT, "case-studies", "index.html"), pg)
+CASE_URLS.insert(0, ("/case-studies/", "0.8", "2026-12-27"))
 
 # legal pages (terms, refund, cookies) -- plain-language, kept consistent with privacy.html
 LEGAL_UPDATED = "8 November 2026"
