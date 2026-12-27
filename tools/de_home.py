@@ -184,6 +184,7 @@ TXT = {
 "Get Free Quote": "Kostenloses Angebot anfordern",
 }
 ATTR = {
+"Prince Supplements, Supplements & Wellness case study": "Prince Supplements, Fallstudie (Englisch)",
 "Now building: Shopify stores": "Aktuell im Bau: Shopify-Shops, Conversion-Systeme, Werbekampagnen und KI-Workflows",
 "Shopify stores|conversion systems": "Shopify-Shops|Conversion-Systeme|Werbekampagnen|KI-Workflows",
 "store design": "Store-Design", "Conversion Rate": "Conversion-Rate", "Social Media Ads": "Social-Media-Werbung",

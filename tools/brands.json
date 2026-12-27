@@ -153,6 +153,18 @@
       "name": "Undo Gummies",
       "url": "https://www.undogummies.com/",
       "category": "wellness"
+    },
+    {
+      "slug": "nutritiongo",
+      "name": "NutritionGo",
+      "url": "https://www.nutritiongo.co.uk/",
+      "category": "wellness"
+    },
+    {
+      "slug": "prince-supplements",
+      "name": "Prince Supplements",
+      "url": "https://princesupplements.co.uk/",
+      "category": "wellness"
     }
   ]
 }
