@@ -24,7 +24,7 @@ ARTICLES = [
 <h2 id="speed">Why does mobile speed matter for conversion?</h2>
 <p><strong>Short answer:</strong> Most store traffic arrives on phones, and slow pages lose visitors before they see a single product.</p>
 
-<p>Most store traffic arrives on phones, and slow pages lose visitors before they see a single product. Compress hero images, serve modern formats, lazy-load anything below the fold, and remove apps that load scripts you no longer use. Google&rsquo;s Core Web Vitals (LCP, INP and CLS) give you three concrete numbers to improve, and PageSpeed Insights shows the exact elements dragging them down.</p>
+<p>Most store traffic arrives on phones, and slow pages lose visitors before they see a single product. Compress hero images, serve modern formats, lazy-load anything below the fold, and remove apps that load scripts you no longer use. Google&rsquo;s Core Web Vitals (LCP, INP and CLS) give you three concrete numbers to improve, and PageSpeed Insights shows the exact elements dragging them down. If phone visitors convert far below desktop, work through the <a href="../shopify-mobile-optimization/">Shopify mobile optimization checklist</a>.</p>
 
 <h2 id="hero">3. Make the first screen answer three questions</h2>
 <p>A new visitor should understand within seconds what you sell, who it is for and why they should trust you. Replace vague slogans with a clear headline, one strong product or collection image and a single obvious button. If the first screen needs a paragraph to explain itself, rewrite it.</p>
@@ -112,7 +112,7 @@ ARTICLES = [
 <h2 id="speed">How fast does a Shopify store need to be for SEO?</h2>
 <p><strong>Short answer:</strong> Fast enough to load without delay on a phone, because Google treats page experience, including Core Web Vitals, as part of how it evaluates pages.</p>
 
-<p>Page experience, including Core Web Vitals, is part of how Google evaluates pages. Compress images, limit the number of apps, avoid heavy sliders and autoplay video above the fold, and test on a real phone. A faster store helps both rankings and conversion.</p>
+<p>Page experience, including Core Web Vitals, is part of how Google evaluates pages. Compress images, limit the number of apps, avoid heavy sliders and autoplay video above the fold, and test on a real phone. A faster store helps both rankings and conversion. Our <a href="../shopify-speed-optimization/">Shopify speed optimization guide</a> shows what to fix first.</p>
 
 <h2 id="content">7. Publish content that answers real questions</h2>
 <p>A blog gives you pages that can rank for searches a product page can&rsquo;t. Write guides, comparisons and how-to articles that help your customers decide, and link from them to the relevant collections and products. Quality beats volume: one useful, well-structured article is worth more than several thin ones.</p>
@@ -255,7 +255,7 @@ ARTICLES = [
 <h2 id="speed">2. Speed and technical health</h2>
 <ul>
 <li>Test the homepage, a collection and a product page in PageSpeed Insights on mobile.</li>
-<li>Look for oversized images, unused apps and scripts, and layout shifts.</li>
+<li>Look for oversized images, unused apps and scripts, and layout shifts. See <a href="../shopify-speed-optimization/">how to speed up a Shopify store</a>.</li>
 <li>Check for broken links, missing images and 404 errors.</li>
 <li>Confirm the store works well on common phones and browsers.</li>
 </ul>
