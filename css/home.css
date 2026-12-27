@@ -81,7 +81,8 @@
 
 /* ---------- store names strip ---------- */
 .names { padding: 2.8rem 0 5.6rem; background: #fff; overflow: hidden; }
-.names h2 { font: 600 1rem/1.3 "Inter", sans-serif; letter-spacing: .02em; text-transform: none; color: #666; text-align: center; padding: 0 1.4rem; margin-bottom: 1.9rem; }
+.names h2 { font: 800 clamp(1.9rem, 6.4vw, 3rem)/1.12 "Inter", sans-serif; letter-spacing: -.035em; text-transform: none; color: #0d0d0d; text-align: center; padding: 0 1.4rem; margin: 0 auto 2.2rem; max-width: 18ch; text-wrap: balance; }
+.names h2 em { font-style: normal; color: #e85d00; }
 .names-view { overflow: hidden; -webkit-mask: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); mask: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); }
 .names-in { display: flex; width: max-content; animation: hmDrift 48s linear infinite; }
 .names-row { display: flex; list-style: none; flex: none; }
