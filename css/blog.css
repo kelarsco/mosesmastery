@@ -243,3 +243,114 @@
 .calc-next a{color:#f7cb1a;text-decoration:underline}
 .aud-how>p+p{margin-top:.8rem}
 @media(max-width:699px){.calc-tabs{padding:0 1.2rem}}
+
+/* =====================================================
+   Desktop inner pages (1000px and wider). --gx comes from style.css.
+   ===================================================== */
+@media (min-width: 1000px) {
+  .bl-page { --hd-bg: #f1ece6; }
+  @supports (animation-timeline: scroll()) { .bl-page .header { position: fixed; } }
+  .bl-page main { padding-top: 6.5rem; }
+
+  /* page heads */
+  .bl-hero { max-width: none; padding: 3.4rem var(--gx) 3.2rem; }
+  .bl-hero h1 { font-size: clamp(3.4rem, 5.6vw, 5.8rem); line-height: 1.01; max-width: 15em; margin: 1rem 0 1.2rem; }
+  .bl-lead { font-size: 1.18rem; max-width: 60ch; }
+  .bl-list { max-width: none; padding: 1rem var(--gx) 5rem; }
+  .bl-grid, .bl-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3.2rem 2rem; }
+  .bl-card:first-child { grid-template-columns: 1.25fr 1fr; gap: 3.5rem; margin-bottom: 1rem; }
+  .bl-card:first-child h2 { font-size: clamp(2rem, 2.9vw, 2.9rem); }
+  .bl-card .bl-more { font: 600 1rem/1.3 "Inter", sans-serif; }
+
+  /* service lists have no pictures, so they become even cards */
+  .bl-grid:not(:has(.bl-card-img)) { gap: 1.25rem; }
+  .bl-grid:not(:has(.bl-card-img)) .bl-card { grid-column: auto; display: flex; margin: 0; padding: 2rem; background: #fbf9f6; border: 1px solid #e2dad0; border-radius: 20px; transition: border-color .2s ease, background .2s ease; }
+  .bl-grid:not(:has(.bl-card-img)) .bl-card:hover { background: #fff; border-color: #ff5b00; }
+  .bl-grid:not(:has(.bl-card-img)) .bl-card-body { padding: 0; display: flex; flex-direction: column; height: 100%; }
+  .bl-grid:not(:has(.bl-card-img)) .bl-card :is(h2, h3) { font-size: 1.45rem; line-height: 1.2; }
+  .bl-grid:not(:has(.bl-card-img)) .bl-more { margin-top: auto; padding-top: 1.4rem; }
+  .bl-list > h2 { max-width: none !important; margin: 0 0 1.8rem !important; padding: 0 !important; font: 700 clamp(2.2rem, 3.4vw, 3.4rem)/1.08 "Inter", sans-serif !important; letter-spacing: -.04em; text-transform: none; }
+
+  /* dark call to action boxes run the full content width */
+  .bl-cta { max-width: none; margin: 0 var(--gx) 6rem; padding: 4.6rem 2rem; }
+  .ar-cta { max-width: none; margin: 5rem 0 5rem; padding: 4.6rem 2rem; }
+  .bl-related { max-width: none; padding: 0 var(--gx) 6rem; }
+
+  /* service, pricing and article pages */
+  .ar { max-width: none; padding: 2.6rem var(--gx) 0; }
+  .ar-crumbs, .ar-crumbs a { font: 400 .92rem/1.4 "Inter", sans-serif; }
+  .ar-by a, .prose a, .aud-how a { font: inherit; }
+  .ar-head { max-width: none; }
+  .ar-head h1 { font-size: clamp(2.8rem, 4.4vw, 4.5rem); line-height: 1.04; }
+
+  /* no cover picture: title on the left, summary on the right */
+  .ar:not(:has(> .ar-cover)) > .ar-head { display: grid; grid-template-columns: 7fr 5fr; column-gap: clamp(3rem, 6vw, 6rem); align-items: start; padding-bottom: 4rem; }
+  .ar:not(:has(> .ar-cover)) > .ar-head > * { grid-column: 1; }
+  .ar:not(:has(> .ar-cover)) > .ar-head > .ar-crumbs { grid-column: 1 / -1; }
+  .ar:not(:has(> .ar-cover)) > .ar-head h1 { margin-bottom: 0; }
+  .ar:not(:has(> .ar-cover)) > .ar-head > .ar-by { margin-top: 1.2rem; }
+  .ar:not(:has(> .ar-cover)) > .ar-head > .bl-lead { grid-column: 2; grid-row: 2; margin: .5rem 0 0; max-width: none; }
+
+  /* articles: title beside the cover, then contents beside the text */
+  .ar:has(> .ar-cover) { display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(2.5rem, 4.5vw, 4.5rem); }
+  .ar:has(> .ar-cover) > * { grid-column: 1 / -1; min-width: 0; }
+  .ar:has(> .ar-cover) > .ar-head { grid-column: 1; align-self: center; }
+  .ar:has(> .ar-cover) > .ar-cover { grid-column: 2; align-self: center; margin: 0; }
+  .ar:has(> .ar-cover) > .ar-head h1 { font-size: clamp(2.6rem, 3.6vw, 3.8rem); }
+  .ar:has(> .ar-cover) > .ar-wrap { margin-top: 4.5rem; }
+  .ar-wrap { grid-template-columns: 290px minmax(0, 780px); column-gap: clamp(3rem, 8vw, 8.5rem); }
+  .ar-toc { top: 110px; max-height: calc(100vh - 140px); overflow-y: auto; scrollbar-width: thin; }
+  .ar-toc a { font: 400 .95rem/1.4 "Inter", sans-serif; }
+  .ar-wrap:not(.sv-wrap) .prose { max-width: none; font-size: 1.12rem; }
+
+  /* long text pages: section titles in the left column, their text in the right */
+  .ar-wrap.sv-wrap { column-gap: 0; }
+  .legal-wrap { padding-left: var(--gx); padding-right: var(--gx); }
+  .sv-wrap > .prose:not(:has(> figure)), .aud-how, .legal-wrap:has(> #faq) {
+    display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); column-gap: clamp(3rem, 6vw, 6rem); align-items: start;
+    max-width: none; margin: 0; padding-left: 0; padding-right: 0; }
+  .aud-how { padding: 1.5rem var(--gx) 0; }
+  .sv-wrap .aud-how { padding: 1.5rem 0 0; }
+  .legal-wrap:has(> #faq) { padding-left: var(--gx); padding-right: var(--gx); }
+  .sv-wrap > .prose:not(:has(> figure)) > *, .aud-how > *, .legal-wrap:has(> #faq) > * { grid-column: 2; min-width: 0; }
+  .sv-wrap > .prose:not(:has(> figure)) > :is(p, ul, ol), .aud-how > :is(p, ul, ol) { max-width: 74ch; }
+  .sv-wrap > .prose:not(:has(> figure)) > h2, .aud-how > h2, .legal-wrap > #faq {
+    grid-column: 1; display: block; font: 700 clamp(1.7rem, 2.2vw, 2.15rem)/1.16 "Inter", sans-serif; letter-spacing: -.035em; text-transform: none;
+    margin: 0 0 -4rem !important; padding: 3.2rem 1rem 0 0; scroll-margin-top: 60px; }
+  /* the first block after each title starts level with it */
+  .sv-wrap > .prose:not(:has(> figure)) > h2 + *, .aud-how > h2 + *, .legal-wrap > #faq + * { margin-top: 0; padding-top: 3.35rem; }
+  .sv-wrap > .prose:not(:has(> figure)) > h2::before, .aud-how > h2::before, .legal-wrap > #faq::before { content: ""; position: absolute; width: 100cqw; height: 1px; margin-top: -3.2rem; background: rgba(0, 0, 0, .14); }
+  .sv-wrap > .prose, .aud-how, .legal-wrap:has(> #faq) { container-type: inline-size; }
+  .sv-wrap > .prose:not(:has(> figure)) > :has(+ h2), .aud-how > :has(+ h2) { margin-bottom: 3.2rem; }
+  .sv-wrap > .prose:not(:has(> figure)) { padding-bottom: 3rem; }
+  .sv-wrap .prose table { font-size: 1rem; }
+  .ar-body #more + ul { columns: 2; column-gap: 2.5rem; display: block; }
+  .ar-body #more + ul > li { break-inside: avoid; }
+  .sv-faq { max-width: none; }
+  .legal-wrap > .sv-faq { margin: 0; padding-left: 0; padding-right: 0; }
+  .sv-faq summary, .aud-how summary { font-size: 1.08rem; padding: 1rem 0; }
+  .aud-how details { border-top: 0; border-bottom: 1px solid rgba(0, 0, 0, .14); padding: .2rem 0; }
+  .aud-how details p { margin: 0 0 1rem; }
+  .legal-wrap > p.ar-quick { max-width: 80ch; margin: 0; padding: 0 0 2rem; font-size: 1.08rem; line-height: 1.65; }
+
+  /* about: text on the left, portrait stays in view on the right */
+  .sv-wrap > .prose:has(> figure) { container-type: normal; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: clamp(3rem, 7vw, 7rem); max-width: none; margin: 0; padding: 0 0 2rem; font-size: 1.12rem; }
+  .sv-wrap > .prose:has(> figure) > * { grid-column: 1; }
+  .sv-wrap > .prose:has(> figure) > figure { grid-column: 2; grid-row: 1 / span 40; align-self: start; position: sticky; top: 110px; margin: 0 !important; }
+  .sv-wrap > .prose:has(> figure) > figure img { max-height: calc(100vh - 190px); object-fit: cover; object-position: 50% 15%; }
+
+  /* case studies */
+  .cs-top, .cs-wrap, .cs-quote, .cs-result, .cs-cols, .cs-cta { max-width: none; padding-left: var(--gx); padding-right: var(--gx); }
+  .cs-top:not(:has(.cs-shot)) { display: block; }
+  .cs-top:not(:has(.cs-shot)) .cs-facts { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 2rem; padding: 1.8rem 2.2rem; }
+  .cs-top:not(:has(.cs-shot)) .cs-f { border: 0; padding: 0; }
+  .cs-lead { font-size: clamp(2rem, 3vw, 3rem); letter-spacing: -.035em; text-transform: none; max-width: 24em; }
+  .cs-cols { gap: 1.25rem; }
+  .cs-col { padding: 2.2rem; }
+  .cs-cta .bl-btn { margin: 1rem .5rem 0 0; }
+  .calc-tabs { max-width: 440px; margin-left: 0; }
+  .sv-wrap .aud-how > h2 + details, .aud-how > h2 + details { padding-top: 2.45rem; }
+  .bl-lead, .ar-head .bl-lead { text-wrap: pretty; }
+  .bl-grid-3 .bl-card:first-child { gap: 0; margin: 0; }
+  .bl-grid-3 .bl-card:first-child .bl-card-body { padding-top: 1rem; }
+}
