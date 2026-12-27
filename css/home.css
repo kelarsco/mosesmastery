@@ -90,9 +90,6 @@
 @media (hover: hover) and (pointer: fine) { .names-view:hover .names-in { animation-play-state: paused; } }
 
 /* ---------- services ---------- */
-@media (min-width: 1360px) { .home .ser-big { margin-left: calc((100% - 1360px) / 2); } }
-.home .serv-sec { padding-inline: 0; }
-.home .serv-sec .ser-hd { padding: 10px 10px 0; }
 .sv-wrap { max-width: 1360px; margin: 0 auto; padding: 1.4rem 20px 1rem; }
 .sv-list { list-style: none; border-top: 1px solid #2c2c2c; }
 .sv { border-bottom: 1px solid #2c2c2c; }
