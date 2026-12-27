@@ -302,7 +302,7 @@
 
 
   /* ---------- headline word reveal + self-drawing process line ---------- */
-  var heads = document.querySelectorAll('.ser-big, .mm-h, .calc-tease h2, .proc-h');
+  var heads = document.querySelectorAll('.ser-big, .mm-h, .calc-tease h2, .proc-h, [data-wr]');
   if (!reduce && 'IntersectionObserver' in window && heads.length) {
     var wi = 0;
     var split = function (node) {
