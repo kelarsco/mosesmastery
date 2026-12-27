@@ -71,7 +71,9 @@
   },
   {
    "slug": "nutritiongo",
-   "card": {"text": "The brand sold only on eBay. We moved it to a store of its own, then set up its sales channels, ads and automated emails."},
+   "card": {
+    "text": "The brand sold only on eBay. We moved it to a store of its own, then set up its sales channels, ads and automated emails."
+   },
    "name": "NutritionGo",
    "title": "Moving a UK supplement brand from eBay to Shopify",
    "niche": "Natural supplements",
@@ -149,7 +151,9 @@
   },
   {
    "slug": "prince-supplements",
-   "card": {"text": "A full store redesign, 16 new products uploaded, and work on Meta and TikTok ads."},
+   "card": {
+    "text": "A full store redesign, 16 new products uploaded, and work on Meta and TikTok ads."
+   },
    "name": "Prince Supplements",
    "title": "Shopify redesign and ads for a UK supplement brand",
    "niche": "Supplements",
@@ -218,15 +222,18 @@
   },
   {
    "slug": "australian-store-redesign",
-   "card": {"title": "Redesign and social media for a store that looked unpolished", "text": "A premium theme, more products, conversion work and social media management."},
-   "name": "Australian Shopify store",
+   "card": {
+    "title": "A new look and social media for an Australian western wear store",
+    "text": "A premium theme, more products, conversion work and social media management."
+   },
+   "name": "SJK Country Clothing Co",
    "title": "Store redesign and social media management for an Australian Shopify store",
-   "niche": "",
+   "niche": "Western wear, saddlery and gifts",
    "summary": "Store redesign, conversion rate optimization and social media management for an Australian Shopify store",
    "country": "Australia",
    "role": "Store design, conversion rate optimization and social media management",
    "areas": [],
-   "problem": "The store looked unpolished and was not getting sales.",
+   "problem": "The store needed a more polished look and a clearer path from browsing to buying.",
    "changes": [
     "Changed the store's appearance and overall look",
     "Moved the store to a premium theme",
@@ -237,9 +244,48 @@
    "duration": "",
    "result": "",
    "quote": "",
-   "store_url": "",
+   "store_url": "https://www.sjkcountrycc.com.au/",
    "service_slug": "shopify-store-design",
-   "published": true
+   "published": true,
+   "screenshot": "asset/case-studies/sjk-country/shop-by-range.webp",
+   "headline": "A more polished home for western wear and saddlery",
+   "intro": "SJK Country Clothing Co is an Australian online store for western wear, saddlery, handbags and gifts. We redesigned the store, worked on conversion and managed its social media.",
+   "gallery": [
+    {
+     "src": "asset/case-studies/sjk-country/bridles.webp",
+     "w": 1200,
+     "h": 800,
+     "caption": "The bridles range, with filters"
+    },
+    {
+     "src": "asset/case-studies/sjk-country/home-phone.webp",
+     "w": 600,
+     "h": 1298,
+     "caption": "Shopping by range on a phone"
+    }
+   ],
+   "store_today": {
+    "checked": "27 December 2026",
+    "items": [
+     {
+      "title": "Shop by range",
+      "text": "The home page opens into picture tiles for ladies wear, saddlery, handbags, gifts and pets."
+     },
+     {
+      "title": "More than 1,700 products",
+      "text": "The range runs from jeans and boots to bridles, saddle pads and dog collars."
+     },
+     {
+      "title": "Motion theme",
+      "text": "The store runs on Motion, a premium Shopify theme."
+     },
+     {
+      "title": "Clear delivery cost",
+      "text": "Flat rate shipping of $9.99 across Australia is shown at the top of the page."
+     }
+    ]
+   },
+   "limits": "We do not show sales, orders or conversion figures here. The section above describes the live store as anyone can see it, and is not a claim that we made every part of it."
   },
   {
    "slug": "notoxskinlab",
