@@ -199,6 +199,20 @@ COVERS = {
 }
 
 
+# ---------- brand look: black, white and the logo gradient, sampled from the logo files ----------
+# yellow top left to red orange bottom right. Text on the gradient is black, because white is unreadable on the yellow end.
+GRADIENT = "linear-gradient(135deg,#ffca00,#ffaa01 25%,#ff7300 58%,#ff3f00)"
+BRAND = {"shopify-traffic-but-no-sales", "shopify-fake-abandoned-checkouts", "sell-on-chatgpt-with-shopify", "shopify-products-not-showing-on-google", "shopify-orders-do-not-match-meta-ga4"}
+
+
+def in_brand(h):
+    """Swap the older cream, brown and flat orange for the brand colors."""
+    for a, b in ((f"background:{ORANGE};color:#fff", f"background:{GRADIENT};color:#000"), (f"background:{ORANGE}", f"background:{GRADIENT}"), (ORANGE, "#ff7300"), (INK, "#000"),
+                 ("#fff1e2", "#f2f2f2"), ("#fdeceb", "#f2f2f2"), ("#b84600", "#000"), ("#b42318", "#000"), ("#d92d20", "#000"), ("#5b5047", "#4a4a4a"), ("rgba(60,30,0", "rgba(0,0,0")):
+        h = h.replace(a, b)
+    return h
+
+
 def warp(w, h, corners):
     """CSS matrix3d that maps a w x h box onto four corners."""
     m = []
@@ -216,7 +230,7 @@ def warp(w, h, corners):
 
 
 def page(a, root):
-    c = COVERS[a["slug"]]
+    c = dict(COVERS[a["slug"]], photo=a["slug"])
     img = lambda n: "file://" + os.path.join(root, "tools", "cover-photos", n + ".jpg")
     panel, dark = c["layout"] == "panel", c.get("dark")
     screen = ""
@@ -230,6 +244,8 @@ def page(a, root):
                 f'<path d="M0 0H716C676 120 590 190 584 330C580 440 618 540 578 630H0z" fill="{ORANGE}"/><path d="M0 0H692C652 120 568 190 562 330C558 440 596 540 556 630H0z" fill="#fff8ef"/></svg>')
     else:
         over = "" if dark else '<div style="position:absolute;inset:0;background:radial-gradient(ellipse 620px 400px at 230px 190px,rgba(255,255,255,.62),rgba(255,255,255,.4) 55%,rgba(255,255,255,0) 100%)"></div>'
+    if a["slug"] in BRAND:
+        return brand_page(c, img, in_brand(screen))
     pill = INK if dark else ORANGE
     return f"""<!doctype html><meta charset="utf-8"><style>*{{margin:0;box-sizing:border-box}}
 body{{width:1200px;height:630px;position:relative;overflow:hidden;background:#fff8ef;color:{INK};font-family:'Inter',Arial,sans-serif;letter-spacing:-.03em;--line:{"#fff" if dark else ORANGE}}}
@@ -240,6 +256,22 @@ h1{{position:absolute;left:52px;top:{26 if not panel else 0}px;{"height:560px;di
 .url{{position:absolute;left:0;bottom:0;gap:14px;background:{pill};color:#fff;font-size:31px;font-weight:700;letter-spacing:-.02em;padding:13px 30px 15px 26px;border-radius:0 26px 0 0}}
 </style><body><img src="{img(a["slug"])}" style="position:absolute;right:0;top:0">{screen}{over}<h1><span>{headline(c["h"])}</span></h1>
 <div class="url row"><img src="file://{os.path.join(root, "asset", "logo-white.png")}" style="height:38px">mosesmastery.com</div></body>"""
+
+
+def brand_page(c, img, screen):
+    stops = '<stop stop-color="#ffca00"/><stop offset=".25" stop-color="#ffaa01"/><stop offset=".58" stop-color="#ff7300"/><stop offset="1" stop-color="#ff3f00"/>'
+    return f"""<!doctype html><meta charset="utf-8"><style>*{{margin:0;box-sizing:border-box}}
+body{{width:1200px;height:630px;position:relative;overflow:hidden;background:#000;color:#000;font-family:'Inter',Arial,sans-serif;letter-spacing:-.03em;--line:url(#g)}}
+.row{{display:flex;align-items:center}}
+h1{{position:absolute;left:52px;top:0;height:528px;display:flex;align-items:center;font-size:{c["size"]}px;line-height:1.18;font-weight:800;letter-spacing:-.045em;white-space:nowrap;color:#fff}}
+.u{{position:relative;z-index:0;display:inline-block}} .u svg{{position:absolute;left:0;bottom:-9px;width:100%;z-index:-1}}
+.pill{{display:inline-block;background:{GRADIENT};color:#000;padding:0 .16em .05em;border-radius:.16em}}
+.foot{{position:absolute;left:52px;bottom:34px;gap:24px;color:#fff;font-size:27px;font-weight:600;letter-spacing:-.02em}}
+</style><body><img src="{img(c["photo"])}" style="position:absolute;right:0;top:0">{screen}
+<svg width="1200" height="630" style="position:absolute;inset:0"><defs><linearGradient id="g">{stops}</linearGradient><linearGradient id="b" x1="0" y1="0" x2="0" y2="1">{stops}</linearGradient></defs>
+<path d="M0 0H738C698 120 610 190 604 330C600 440 638 540 598 630H0z" fill="url(#b)"/><path d="M0 0H692C652 120 568 190 562 330C558 440 596 540 556 630H0z"/></svg>
+<h1><span>{headline(c["h"])}</span></h1>
+<div class="foot row"><img src="{img("_brand-logo")}" style="height:64px"><i style="width:2px;height:44px;background:#fff;opacity:.35"></i>mosesmastery.com</div></body>"""
 
 
 def render(articles, root):

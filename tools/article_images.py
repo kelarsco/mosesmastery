@@ -6,7 +6,7 @@ The drawings are in tools/article_drawings.py. Photos live in tools/article-phot
 import html, os, re
 from article_drawings import DRAW, STYLE
 from article_drawings_questions import DRAW as _MORE
-from covers import INK
+from covers import INK, in_brand
 DRAW.update(_MORE)
 
 # slug: [(h2 id, file name, width, height, alt text, caption)]
@@ -331,6 +331,9 @@ def insert(body, slug, p):
 
 def page(name, w, h, root):
     img = lambda n: "file://" + os.path.join(root, "tools", "article-photos", n + ".jpg")
+    if name in _MORE:  # brand look
+        return in_brand(f'<!doctype html><meta charset="utf-8"><style>*{{margin:0;box-sizing:border-box}}body{{width:{w}px;height:{h}px;position:relative;overflow:hidden;color:#000;font-family:Inter,Arial,sans-serif;letter-spacing:-.03em}}'
+                        f'{STYLE}.card{{color:#000}}</style><body>{DRAW[name](img)}</body>')
     return (f'<!doctype html><meta charset="utf-8"><style>*{{margin:0;box-sizing:border-box}}body{{width:{w}px;height:{h}px;position:relative;overflow:hidden;color:{INK};font-family:Inter,Arial,sans-serif;letter-spacing:-.03em}}'
             f'{STYLE}</style><body>{DRAW[name](img)}</body>')
 

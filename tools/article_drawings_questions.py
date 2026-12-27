@@ -1,6 +1,18 @@
 """Drawings for the articles in articles_questions.py. Same rules and helpers as article_drawings.py."""
-from article_drawings import (CREAM, G1, G2, GREEN, INK, ORANGE, RED, arrow, bar, cream, cross, on_clipboard, on_phone, panel, photo, pill, points,
-                              side, step, tick, verdict)
+from article_drawings import G1, G2, INK, ORANGE, arrow, bar, cross, on_clipboard, on_phone, panel, photo, pill, points, side, step, tick
+
+# Brand look: black background, white cards, the logo gradient for the good or important part and grey for the bad part.
+# covers.in_brand() turns ORANGE backgrounds into the logo gradient with black text.
+GREY, MID = "#333", "#8a8a8a"
+fill = lambda good: f"background:{ORANGE};color:#fff" if good else f"background:{GREY};color:#ffffff"
+
+
+def cream(inner, style=""):
+    return f'<div class="in" style="background:#000;color:#fff;{style}">{inner}</div>'
+
+
+def verdict(good, text):
+    return f'<div class="row" style="gap:18px;font-size:50px;font-weight:800;color:#fff">{tick(60, ORANGE) if good else cross(60, MID)}{text}</div>'
 
 NOTE = "font-size:44px;font-weight:600;line-height:1.16;color:#5b5047"
 
@@ -9,8 +21,8 @@ NOTE = "font-size:44px;font-weight:600;line-height:1.16;color:#5b5047"
 def d_chance(img):
     row = lambda n, w, t, c: (f'<div class="row" style="gap:28px"><div style="width:250px;font-size:50px;font-weight:800;white-space:nowrap">{n} visits</div><div class="row" style="flex:1;gap:22px">'
                               f'<div style="width:{w}px;height:104px;border-radius:22px;background:{c}"></div><b style="font-size:58px">{t}</b></div></div>')
-    return cream('<div class="t">Chance of zero orders<br>in an average store</div><div style="display:grid;gap:34px">' + row(50, 600, "49%", "#ffb27a") + row(100, 294, "24%", "#ff9a4d")
-                 + row(200, 74, "6%", ORANGE) + row(300, 20, "1.5%", RED) + "</div>", "justify-content:center;gap:56px")
+    return cream('<div class="t">Chance of zero orders<br>in an average store</div><div style="display:grid;gap:34px">' + row(50, 600, "49%", "#ffca00") + row(100, 294, "24%", "#ffaa01")
+                 + row(200, 74, "6%", "#ff7300") + row(300, 20, "1.5%", "#ff3f00") + "</div>", "justify-content:center;gap:56px")
 
 
 def d_leave(img):
@@ -30,8 +42,8 @@ def d_answers(img):
 # ---------- fake checkouts ----------
 def d_bot_or_not(img):
     return cream('<div class="t">Which one is it?</div>' + side(
-        panel("Bot", points(["Many in minutes", "Same cheap item", "Same address, new names", "Cards declined"], "cross"), RED),
-        panel("Real shopper", points(["Spread over the day", "Mixed products", "One name, one address", "Pays or leaves"], c=GREEN), GREEN)), "justify-content:center")
+        panel("Bot", points(["Many in minutes", "Same cheap item", "Same address, new names", "Cards declined"], "tick", c=MID), GREY),
+        panel("Real shopper", points(["Spread over the day", "Mixed products", "One name, one address", "Pays or leaves"]))), "justify-content:center")
 
 
 def d_attack_day(img):
@@ -39,15 +51,15 @@ def d_attack_day(img):
 
 
 def d_swap(img):
-    c = lambda ok, head, note, col: (f'<div class="card" style="flex:1;border-top:16px solid {col}">{photo(img, "tote-front", 290, "50% 60%", style="" if ok else "filter:grayscale(1);opacity:.45")}<div style="padding:26px 32px 34px">'
-                                     f'<div class="row" style="gap:18px;font-size:52px;font-weight:800;color:{col}">{tick(60, GREEN) if ok else cross(60)}{head}</div><div style="{NOTE};margin-top:14px">{note}</div></div></div>')
-    return cream('<div class="t">Take away the link they use</div>' + f'<div class="row" style="gap:26px;align-items:stretch">{c(False, "Old product", "Archived. The link the bots saved stops working.", RED)}<div class="row">{arrow("right", ORANGE, 80)}</div>'
-                 f'{c(True, "Fresh copy", "Published. Real shoppers can still buy it.", GREEN)}</div>', "justify-content:center;gap:44px")
+    c = lambda ok, head, note, col: (f'<div class="card" style="flex:1;">{photo(img, "tote-front", 290, "50% 60%", style="" if ok else "filter:grayscale(1);opacity:.45")}<div style="padding:26px 32px 34px">'
+                                     f'<div class="row" style="gap:18px;font-size:52px;font-weight:800;">{tick(60, ORANGE) if ok else cross(60, MID)}{head}</div><div style="{NOTE};margin-top:14px">{note}</div></div></div>')
+    return cream('<div class="t">Take away the link they use</div>' + f'<div class="row" style="gap:26px;align-items:stretch">{c(False, "Old product", "Archived. The link the bots saved stops working.", GREY)}<div class="row">{arrow("right", ORANGE, 80)}</div>'
+                 f'{c(True, "Fresh copy", "Published. Real shoppers can still buy it.", ORANGE)}</div>', "justify-content:center;gap:44px")
 
 
 # ---------- ChatGPT ----------
 def d_gpt_ready(img):
-    r = lambda t, n: (f'<div class="row" style="gap:24px;padding:24px 0;border-top:4px solid #eee8e1"><span style="flex:none;display:flex">{tick(64, GREEN)}</span><div style="font-size:50px;font-weight:800;line-height:1.1">{t}'
+    r = lambda t, n: (f'<div class="row" style="gap:24px;padding:24px 0;border-top:4px solid #eee8e1"><span style="flex:none;display:flex">{tick(64, ORANGE)}</span><div style="font-size:50px;font-weight:800;line-height:1.1">{t}'
                       f'<span style="display:block;{NOTE};margin-top:4px">{n}</span></div></div>')
     return cream(f'<div class="card" style="padding:38px 44px 22px"><div class="t" style="margin-bottom:26px">Is your store ready?</div>{r("You sell to US customers", "You can be based anywhere")}{r("Policies are filled in", "Terms, privacy and returns")}'
                  f'{r("No store password", "The store is open to everyone")}{r("Products are complete", "Title, image, price and category")}</div>', "justify-content:center")
@@ -62,7 +74,7 @@ def d_gpt_data(img):
 
 def d_gpt_sources(img):
     c = lambda t, n: f'<div class="card" style="flex:1;padding:30px 22px 34px;text-align:center"><div style="font-size:50px;font-weight:800;line-height:1.08">{t}</div><div style="{NOTE};margin-top:14px">{n}</div></div>'
-    return cream(pill("A shopper asks ChatGPT", ORANGE, s=58, style="align-self:center;padding:28px 60px 32px") + f'<div style="display:flex;justify-content:space-around">{arrow("up")}{arrow("up")}{arrow("up")}</div>'
+    return cream(pill("A shopper asks ChatGPT", ORANGE, s=58, style="align-self:center;padding:28px 60px 32px") + f'<div style="display:flex;justify-content:space-around">{arrow("up", ORANGE)}{arrow("up", ORANGE)}{arrow("up", ORANGE)}</div>'
                  + f'<div style="display:flex;gap:26px">{c("Shopify Catalog", "Price, stock, options")}{c("Your website", "Guides and answers")}{c("Reviews", "What buyers say")}</div>'
                  + '<div class="t" style="text-align:center;font-size:54px;margin-top:20px">Keep the facts the same in all three</div>', "justify-content:center;gap:30px")
 
@@ -80,31 +92,31 @@ def d_links_in(img):
 
 
 def d_thin(img):
-    c = lambda body, col: f'<div class="card" style="flex:1;height:790px;border-top:14px solid {col}">{photo(img, "wallet", 280)}<div style="padding:28px 32px">{body}</div></div>'
+    c = lambda body, col: f'<div class="card" style="flex:1;height:790px">{photo(img, "wallet", 280)}<div style="padding:28px 32px">{body}</div></div>'
     thin = f'<div style="font-size:48px;font-weight:800">Wallet</div><div style="{NOTE};margin:16px 0 30px">High quality product. Best gift.</div><div style="display:grid;gap:18px;opacity:.6">{bar(380, 26, G1)}{bar(240, 26, G2)}</div>'
-    good = f'<div style="font-size:48px;font-weight:800;margin-bottom:24px">Slim leather wallet</div>{points(["Size and weight", "Type of leather", "Holds six cards", "How to clean it", "Real questions"], s=44, gap=18, c=GREEN)}'
-    return cream(f'<div style="display:flex;gap:34px"><div style="flex:1">{verdict(False, "Left out")}</div><div style="flex:1">{verdict(True, "Worth keeping")}</div></div><div style="display:flex;gap:34px">{c(thin, RED)}{c(good, GREEN)}</div>', "justify-content:center;gap:26px")
+    good = f'<div style="font-size:48px;font-weight:800;margin-bottom:24px">Slim leather wallet</div>{points(["Size and weight", "Type of leather", "Holds six cards", "How to clean it", "Real questions"], s=44, gap=18)}'
+    return cream(f'<div style="display:flex;gap:34px"><div style="flex:1">{verdict(False, "Left out")}</div><div style="flex:1">{verdict(True, "Worth keeping")}</div></div><div style="display:flex;gap:34px">{c(thin, GREY)}{c(good, ORANGE)}</div>', "justify-content:center;gap:26px")
 
 
 # ---------- numbers do not match ----------
 def d_three_reports(img):
-    day = lambda d, t: f'<div class="card" style="flex:1;padding:26px 32px 30px"><div style="font-size:44px;font-weight:800;color:#b84600">{d}</div><div style="font-size:50px;font-weight:800;line-height:1.1;margin-top:6px">{t}</div></div>'
-    r = lambda t, n, c: f'<div class="row" style="background:{c};color:#fff;border-radius:28px;padding:30px 38px 34px;font-size:50px;font-weight:800"><span style="width:290px">{t}</span><span style="font-weight:600">{n}</span></div>'
+    day = lambda d, t: f'<div class="card" style="flex:1;padding:26px 32px 30px"><div style="font-size:44px;font-weight:800;color:#4a4a4a">{d}</div><div style="font-size:50px;font-weight:800;line-height:1.1;margin-top:6px">{t}</div></div>'
+    r = lambda t, n, c: f'<div class="row" style="{fill(c)};border-radius:28px;padding:30px 38px 34px;font-size:50px;font-weight:800"><span style="width:290px">{t}</span><span style="font-weight:600">{n}</span></div>'
     return cream(f'<div class="t">One shopper, one order</div><div class="row" style="gap:22px;align-items:stretch">{day("Monday", "Sees your ad")}<div class="row">{arrow("right", ORANGE, 70)}</div>{day("Wednesday", "Searches and buys")}</div>'
-                 f'<div style="font-size:54px;font-weight:800;margin-top:14px">What each tool says</div><div style="display:grid;gap:20px">{r("Shopify", "One order", GREEN)}{r("Meta", "My ad did it", INK)}{r("GA4", "It came from Google", ORANGE)}</div>', "justify-content:center")
+                 f'<div style="font-size:54px;font-weight:800;margin-top:14px">What each tool says</div><div style="display:grid;gap:20px">{r("Shopify", "One order", True)}{r("Meta", "My ad did it", False)}{r("GA4", "It came from Google", False)}</div>', "justify-content:center")
 
 
 def d_duplicate(img):
     s = lambda t: f'<div class="card" style="padding:26px 28px 30px;font-size:46px;font-weight:800;line-height:1.1;text-align:center">{t}</div>'
-    col = lambda ok, head, src, n, c: (f'<div style="flex:1;display:flex;flex-direction:column;gap:22px;align-items:center"><div style="align-self:flex-start">{verdict(ok, head)}</div><div style="height:270px;width:100%;display:grid;gap:22px;align-content:center">{src}</div>{arrow("down", INK, 66)}'
-                                       f'<div style="width:100%;background:{c};color:#fff;border-radius:28px;padding:30px 20px 34px;text-align:center;font-size:54px;font-weight:800;line-height:1.1">{n}</div></div>')
-    return cream('<div class="t">One order arrives</div>' + f'<div style="display:flex;gap:40px">{col(False, "Two senders", s("Old theme pixel") + s("Tracking app"), "Meta counts 2", RED)}{col(True, "One sender", s("Official Meta connection"), "Meta counts 1", GREEN)}</div>', "justify-content:center;gap:40px")
+    col = lambda ok, head, src, n, c: (f'<div style="flex:1;display:flex;flex-direction:column;gap:22px;align-items:center"><div style="align-self:flex-start">{verdict(ok, head)}</div><div style="height:270px;width:100%;display:grid;gap:22px;align-content:center">{src}</div>{arrow("down", "#fff", 66)}'
+                                       f'<div style="width:100%;{fill(c)};border-radius:28px;padding:30px 20px 34px;text-align:center;font-size:54px;font-weight:800;line-height:1.1">{n}</div></div>')
+    return cream('<div class="t">One order arrives</div>' + f'<div style="display:flex;gap:40px">{col(False, "Two senders", s("Old theme pixel") + s("Tracking app"), "Meta counts 2", False)}{col(True, "One sender", s("Official Meta connection"), "Meta counts 1", True)}</div>', "justify-content:center;gap:40px")
 
 
 def d_test_result(img):
-    c = lambda n, t, d, col: (f'<div class="card" style="flex:1;text-align:center;display:flex;flex-direction:column"><div style="background:{col};color:#fff;font-size:130px;font-weight:800;line-height:1;padding:30px 0 38px">{n}</div>'
+    c = lambda n, t, d, col: (f'<div class="card" style="flex:1;text-align:center;display:flex;flex-direction:column"><div style="{fill(col)};font-size:130px;font-weight:800;line-height:1;padding:30px 0 38px">{n}</div>'
                               f'<div style="padding:28px 18px 34px"><div style="font-size:50px;font-weight:800">{t}</div><div style="{NOTE};margin-top:12px">{d}</div></div></div>')
-    return cream('<div class="t">Place one order. How many purchase events do you see?</div>' + f'<div style="display:flex;gap:26px">{c("0", "Broken", "The event is not sent", INK)}{c("1", "Working", "Check the value too", GREEN)}{c("2", "Duplicate", "Remove one sender", RED)}</div>', "justify-content:center;gap:48px")
+    return cream('<div class="t">Place one order. How many purchase events do you see?</div>' + f'<div style="display:flex;gap:26px">{c("0", "Broken", "The event is not sent", False)}{c("1", "Working", "Check the value too", True)}{c("2", "Duplicate", "Remove one sender", False)}</div>', "justify-content:center;gap:48px")
 
 
 DRAW = {
