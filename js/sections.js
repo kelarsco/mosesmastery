@@ -113,7 +113,7 @@
         var f = chip.getAttribute('data-filter'), shown = 0;
         chips.forEach(function (c) { c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
         tiles.forEach(function (t) { var on = f === 'all' || t.getAttribute('data-cat') === f; t.hidden = !on; if (on) shown++; });
-        if (status) status.textContent = shown + ' brand' + (shown === 1 ? '' : 's') + ' shown';
+        if (status) status.textContent = document.documentElement.lang === 'de' ? shown + (shown === 1 ? ' Marke' : ' Marken') + ' angezeigt' : shown + ' brand' + (shown === 1 ? '' : 's') + ' shown';
         build();
       });
     });
@@ -248,7 +248,7 @@
     track.addEventListener('keydown', function (e) {
       if (e.key === 'ArrowRight') { step(1); e.preventDefault(); } else if (e.key === 'ArrowLeft') { step(-1); e.preventDefault(); }
     });
-    track.setAttribute('tabindex', '0'); track.setAttribute('aria-label', 'Analytics recordings, use arrow keys to move');
+    track.setAttribute('tabindex', '0'); track.setAttribute('aria-label', document.documentElement.lang === 'de' ? 'Aufnahmen der Store-Analysen, mit den Pfeiltasten navigieren' : 'Analytics recordings, use arrow keys to move');
 
     if ('IntersectionObserver' in window) {
       new IntersectionObserver(function (en) { inView = en[0].isIntersecting; }, { threshold: 0.05 }).observe(track);

@@ -420,7 +420,7 @@ def build_de_page(src, out, de_path, en_url, title, desc, active, en_rel, faqs=N
     head_ = re.sub(r"<title>.*?</title>", lambda m: f"<title>{esc(title)}</title>", head_, flags=re.S)
     for pat in (r'(<meta name="description" content=")[^"]*"', r'(<meta property="og:description" content=")[^"]*"', r'(<meta name="twitter:description" content=")[^"]*"'): head_ = setm(head_, pat, esc(desc, True))
     for pat in (r'(<meta property="og:title" content=")[^"]*"', r'(<meta name="twitter:title" content=")[^"]*"'): head_ = setm(head_, pat, esc(title, True))
-    head_ = head_.replace('content="en_US"', 'content="de_DE"')
+    head_ = head_.replace('content="en_US"', 'content="de_DE"').replace("Moses Mastery: Shopify design, CRO, ads and AI automation", "Moses Mastery: Shopify Design, CRO, Werbung und KI-Automatisierung")
     head_ = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url}">', head_)
     head_ = re.sub(r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url}">', head_)
     head_ = re.sub(r'\s*<link rel="alternate" hreflang="[^"]*" href="[^"]*">', "", head_)
