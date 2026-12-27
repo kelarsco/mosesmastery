@@ -80,12 +80,12 @@
 .home .mm-cta:active, .home .btn-row .btn:active, .home .pk-cta:active { transform: scale(.97); transition-duration: .14s; }
 
 /* ---------- store names strip ---------- */
-.names { padding: 2.6rem 0 5.6rem; background: #fff; overflow: hidden; }
-.names h2 { font: 600 .82rem/1.3 "Inter", sans-serif; letter-spacing: .02em; text-transform: none; color: #666; text-align: center; padding: 0 1.4rem; margin-bottom: 1.5rem; }
+.names { padding: 2.8rem 0 5.6rem; background: #fff; overflow: hidden; }
+.names h2 { font: 600 1rem/1.3 "Inter", sans-serif; letter-spacing: .02em; text-transform: none; color: #666; text-align: center; padding: 0 1.4rem; margin-bottom: 1.9rem; }
 .names-view { overflow: hidden; -webkit-mask: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); mask: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); }
 .names-in { display: flex; width: max-content; animation: hmDrift 48s linear infinite; }
 .names-row { display: flex; list-style: none; flex: none; }
-.names-row li { padding: 0 clamp(1.3rem, 2.6vw, 2.6rem); font: 700 clamp(1.25rem, 2.2vw, 1.9rem)/1.3 "Inter", sans-serif; letter-spacing: -.03em; color: #1c1c1c; white-space: nowrap; }
+.names-row li { padding: 0 clamp(1.6rem, 3vw, 3rem); font: 800 clamp(1.9rem, 3.6vw, 2.9rem)/1.25 "Inter", sans-serif; letter-spacing: -.02em; color: #1c1c1c; white-space: nowrap; }
 @keyframes hmDrift { to { transform: translateX(-50%); } }
 @media (hover: hover) and (pointer: fine) { .names-view:hover .names-in { animation-play-state: paused; } }
 
@@ -245,3 +245,18 @@
   .sv-panel, .sv.is-on .sv-panel, .sv-body, .sv-name, .sv-stage img { transition-duration: .01s; transition-delay: 0s; }
   .sv-body, .sv-stage img { transform: none; }
 }
+
+/* store names styled like wordmarks: own type, colour and shape per name (not the real logos) */
+.names-row li:nth-child(1){font:italic 700 clamp(2rem,3.8vw,3.1rem)/1.2 Georgia,"Times New Roman",serif;color:#b8742f;letter-spacing:.01em}
+.names-row li:nth-child(2){font-weight:900;text-transform:uppercase;letter-spacing:.05em;color:#7a4a1e;text-shadow:2px 2px 0 #f0c98f}
+.names-row li:nth-child(3){font:italic 700 clamp(2rem,3.8vw,3.1rem)/1.2 Georgia,"Times New Roman",serif;color:#c2410c}
+.names-row li:nth-child(4){font-weight:800;text-transform:lowercase;letter-spacing:-.04em;color:#2f8f4e}
+.names-row li:nth-child(5){font-weight:300;text-transform:uppercase;letter-spacing:.3em;color:#111}
+.names-row li:nth-child(6){font-weight:800;font-style:italic;text-transform:uppercase;letter-spacing:-.03em;color:#2563eb}
+.names-row li:nth-child(7){font-weight:900;text-transform:uppercase;color:#e11d48}
+.names-row li:nth-child(7) span,.names-row li:nth-child(12) span{display:inline-block}
+.names-row li:nth-child(8){font:700 clamp(1.8rem,3.4vw,2.8rem)/1.2 Georgia,"Times New Roman",serif;font-variant:small-caps;letter-spacing:.04em;color:#3f6b3a}
+.names-row li:nth-child(9){font:italic 400 clamp(2rem,3.8vw,3.1rem)/1.2 Georgia,"Times New Roman",serif;color:#be185d}
+.names-row li:nth-child(10){font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:#b45309}
+.names-row li:nth-child(11){font-weight:900;font-style:italic;background:linear-gradient(90deg,#ff7a00,#ec008c);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+.names-row li:nth-child(12){font-weight:800;text-transform:lowercase;color:#16a34a}
