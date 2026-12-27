@@ -1,0 +1,27 @@
+# Cover photo sources
+
+All photos are from Pexels, free for commercial use under https://www.pexels.com/license/. They are cropped and color graded, and the screens are drawn by tools/covers.py.
+
+| File | Pexels photo |
+| --- | --- |
+| _shirt (on screens) | https://www.pexels.com/photo/22441295/ |
+| _tote (on screens) | https://www.pexels.com/photo/8148587/ |
+| ai-automation-for-shopify-stores | https://www.pexels.com/photo/4884107/ |
+| ai-chatbot-shopify-support | https://www.pexels.com/photo/9164565/ |
+| etsy-seo-titles-and-tags | https://www.pexels.com/photo/34416864/ |
+| google-merchant-center-suspended | https://www.pexels.com/photo/8534087/ |
+| meta-ads-for-shopify-stores | https://www.pexels.com/photo/16783673/ |
+| seo-geo-aeo-explained | https://www.pexels.com/photo/8532753/ |
+| shopify-abandoned-cart-emails | https://www.pexels.com/photo/6214155/ |
+| shopify-agency-or-freelancer | https://www.pexels.com/photo/8117438/ |
+| shopify-conversion-rate-optimization-checklist | https://www.pexels.com/photo/7621355/ |
+| shopify-cro-audit-cost | https://www.pexels.com/photo/7054801/ |
+| shopify-mobile-optimization | https://www.pexels.com/photo/8217463/ |
+| shopify-product-page-seo | https://www.pexels.com/photo/6373175/ |
+| shopify-redesign-or-optimize | https://www.pexels.com/photo/8546649/ |
+| shopify-seo-for-clothing-stores | https://www.pexels.com/photo/8386643/ |
+| shopify-seo-guide | https://www.pexels.com/photo/10975691/ |
+| shopify-speed-optimization | https://www.pexels.com/photo/4114778/ |
+| shopify-store-audit-checklist | https://www.pexels.com/photo/7718700/ |
+| shopify-store-design-cost | https://www.pexels.com/photo/29765799/ |
+| tiktok-ads-for-shopify | https://www.pexels.com/photo/9413662/ |
