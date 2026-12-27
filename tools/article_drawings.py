@@ -517,7 +517,7 @@ def d_variants(img):
 def d_links(img):
     box = lambda x, y, w, h, im, pos, t, n: f'<div class="card" style="position:absolute;left:{x}px;top:{y}px;width:{w}px">{photo(img, im, h, pos)}<div style="padding:18px 24px 26px;text-align:center"><div style="font-size:50px;font-weight:800">{t}</div><div style="font-size:42px;font-weight:600;color:#5b5047">{n}</div></div></div>'
     return (f'<div style="position:absolute;inset:0;background:{CREAM}"></div><svg width="1200" height="960" style="position:absolute;inset:0" fill="none" stroke="{ORANGE}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">'
-            '<path d="M356 400L270 520M262 486l6 36 36-6M844 400L930 520M938 486l-6 36-36-6M540 730H660M568 702l-30 28 30 28M632 702l30 28-30 28"/></svg>'
+            '<path d="M356 400L270 520M262 486l6 36 36-6M322 414l34-14 6 36M844 400L930 520M938 486l-6 36-36-6M878 414l-34-14-6 36M540 730H660M568 702l-30 28 30 28M632 702l30 28-30 28"/></svg>'
             + box(350, 44, 500, 220, "tees-folded", "50% 60%", "Collection", "Cotton tees") + box(48, 534, 480, 230, "tee-model", "50% 24%", "Product", "Black oversized tee") + box(672, 534, 480, 230, "tee-collar", "50% 80%", "Guide", "How a tee should fit"))
 
 
