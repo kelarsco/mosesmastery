@@ -1,5 +1,5 @@
 """Builds /de/index.html from the English index.html: same design and sections, German text.
-TXT maps English text (prefix match, whitespace-normalised) to German. ATTR does the same for attribute values.
+TXT maps English text (exact match first, then the longest matching prefix, whitespace-normalised) to German. ATTR does the same for attribute values.
 Anything left in English is listed by the build so it can be translated. Names, domains and numbers stay as they are."""
 import re, html
 
@@ -8,7 +8,7 @@ TXT = {
 "We design, build and grow": "Wir gestalten, bauen und optimieren Shopify-Shops.",
 "Now building": "Aktuell im Bau",
 "Shopify stores": "Shopify-Shops",
-"Moses Mastery is a Shopify agency": "Moses Mastery ist eine Shopify-Agentur unter der Leitung von Moses Daniel, unserem CEO und Shopify-Experten. Wir bauen und überarbeiten Shopify-Shops, verbessern Produktseiten und Checkout und betreuen Meta-, Google- und TikTok-Werbung sowie SEO für E-Commerce-Marken in den USA, Großbritannien, Kanada, Australien und Europa.",
+"Moses Mastery is a Shopify agency": "Moses Mastery ist eine Shopify-Agentur unter der Leitung von Moses Daniel, unserem CEO und Shopify-Experten. Wir bauen und überarbeiten Shopify-Shops, verbessern Produktseiten und Checkout und betreuen Meta-, Google- und TikTok-Werbung sowie SEO für E-Commerce-Marken weltweit, darunter die USA, Großbritannien, Kanada, Deutschland, Australien usw.",
 "Ecommerce website": "E-Commerce-Website",
 "conversion rate (CRO)": "Conversion-Optimierung (CRO)",
 "Brand Identity Design": "Markenidentität",
@@ -89,7 +89,7 @@ TXT = {
 "Screen recordings and snapshots": "Bildschirmaufnahmen und Ausschnitte aus Shopify- und Triple-Whale-Dashboards von Shops, an denen wir gearbeitet haben.",
 "About me": "Über uns",
 "Who’s Behind Moses Mastery": "Wer hinter Moses Mastery steht",
-"Moses Mastery was founded": "Moses Mastery wurde im März 2024 von Moses Daniel gegründet. Wir gestalten und bauen Shopify-Shops und arbeiten remote mit E-Commerce-Marken weltweit, darunter die USA, Großbritannien, Kanada, Deutschland, Australien usw.",
+"Moses Mastery was founded": "Moses Mastery wurde im März 2024 von Moses Daniel gegründet. Wir gestalten und bauen Shopify-Shops und arbeiten mit E-Commerce-Marken weltweit, darunter die USA, Großbritannien, Kanada, Deutschland, Australien usw.",
 "In eCommerce, strategy": "Im E-Commerce müssen Strategie, Conversion, UX und Marke wie ein System zusammenarbeiten. Wir übernehmen Shop-Design, Conversion-Arbeit, Werbung und SEO.",
 "Our CEO stays": "Unser CEO bleibt in jedem Projekt selbst beteiligt, von der Strategie über das Design bis zum Marketing.",
 "Founder & CEO": "Gründer & CEO",
@@ -143,7 +143,7 @@ TXT = {
 "FAQ": "FAQ",
 "Questions, answered": "Fragen und Antworten",
 "What does Moses Mastery do?": "Was macht Moses Mastery?",
-"Moses Mastery designs, builds": "Moses Mastery gestaltet, baut und optimiert Shopify-Shops. Zu den Leistungen gehören Store-Design und Entwicklung, Theme-Anpassung und Relaunches, Conversion-Optimierung, Meta-, Google- und TikTok-Werbung, E-Commerce-SEO und Google Merchant Center, Markendesign und KI-Automatisierung.",
+"Moses Mastery designs, builds": "Moses Mastery gestaltet, baut und optimiert Shopify-Shops. Zu den Leistungen gehören Store-Design und Entwicklung, Theme-Anpassung und Relaunches, Conversion-Optimierung, Meta-, Google- und TikTok-Werbung, Einrichtung und Betreuung von TikTok Shop, E-Commerce-SEO, Etsy SEO, Google Merchant Center, Markendesign und KI-Automatisierung.",
 "Do you only work with Shopify?": "Arbeiten Sie nur mit Shopify?",
 "Shopify is the focus.": "Der Schwerpunkt liegt auf Shopify. Design, Entwicklung und Optimierung sind auf Shopify-Shops ausgerichtet, und die Werbe-, SEO- und KI-Leistungen unterstützen diese.",
 "What AI services do you offer?": "Welche KI-Leistungen bieten Sie an?",
@@ -155,7 +155,7 @@ TXT = {
 "How does pricing work?": "Wie funktionieren die Preise?",
 "Store Launch packages are one time": "Store-Launch-Pakete sind Einmalprojekte, Growth-Marketing-Pakete laufen monatlich. Alle Preise sind Ausgangspunkte: Senden Sie Shop-Link und Ziele über die Kontaktseite, dann erhalten Sie ein Festpreis-Angebot für den Umfang. Das Werbebudget zahlen Sie direkt an die Werbeplattformen; es ist nicht enthalten.",
 "How do I get started?": "Wie fange ich an?",
-"Book a strategy call": "Buchen Sie ein Strategiegespräch oder fragen Sie über die Kontaktseite ein Angebot an. Nennen Sie Shop-Link, Ziele und Fristen, damit die erste Antwort konkret ausfallen kann.",
+"Book a strategy call, or use": "Buchen Sie ein Strategiegespräch oder fragen Sie über die Kontaktseite ein Angebot an. Nennen Sie Shop-Link, Ziele und Fristen, damit die erste Antwort konkret ausfallen kann.",
 "Client feedback": "Kundenfeedback",
 "What clients say": "Das sagen Kunden",
 "Messages and store reports shared": "Nachrichten und Shop-Berichte, die Kunden geteilt haben, mit verborgenen Namen. (Die Nachrichten sind im Original auf Englisch.)",
@@ -258,15 +258,51 @@ TXT.update({
 "Read the blog": "Blog lesen",
 })
 
-CAT = {"Apparel":"Mode","Jewelry":"Schmuck","Wellness":"Wellness","Skincare":"Hautpflege","Food &amp; Drink":"Food &amp; Getränke","Pet":"Haustiere"}
+TXT.update({
+"Explore every service": "Alle Leistungen im Überblick",
+"Shopify store design agency": "Shopify Agentur für Webdesign",
+"Shopify CRO audit and optimization": "Shopify CRO-Audit und Conversion-Optimierung",
+"Shopify SEO services": "Shopify SEO",
+"Website migration to Shopify": "Umzug zu Shopify (Englisch)",
+"Meta, Google and TikTok ads for Shopify": "Meta-, Google- und TikTok-Werbung für Shopify",
+"TikTok Shop setup and management": "TikTok Shop: Einrichtung und Betreuung (Englisch)",
+"Google Merchant Center optimization": "Google Merchant Center optimieren",
+"Etsy SEO and shop optimization": "Etsy SEO und Shop-Optimierung",
+"AI automation for Shopify stores": "KI-Automatisierung für Shopify-Shops",
+"Hire a Shopify expert": "Shopify-Experten beauftragen (Englisch)",
+"Brands we've worked with": "Marken, mit denen wir gearbeitet haben",
+"Beauty": "Beauty",
+"About us": "Über uns",
+"See full pricing details": "Alle Preise im Detail ansehen (auf Englisch)",
+"Reviews": "Bewertungen",
+"AI-assisted product copy": "KI-gestützte Produkttexte, SEO-Inhalte und Werbemittel – schnell erstellt, von Menschen geprüft und auf Ihren Markenton abgestimmt.",
+# contact and thank you pages
+"Contact": "Kontakt",
+"Free store audit or fixed quote": "Kostenloser Store-Audit oder Festpreis-Angebot",
+"TikTok Shop setup": "TikTok Shop einrichten",
+"Tell us about your store": "Erzählen Sie uns von Ihrem Shop",
+"$500 to $2k": "500 – 2.000 $",
+"Where should we send our reply?": "Wohin sollen wir unsere Antwort senden?",
+"Anything else we should know?": "Gibt es noch etwas, das wir wissen sollten? (optional)",
+"How did you hear about us?": "Wie haben Sie von uns erfahren? (optional)",
+"Book a free strategy call on": "Buchen Sie ein kostenloses Strategiegespräch über",
+", message us on": ", schreiben Sie uns auf",
+", or email": " oder per E-Mail an",
+". Send your store link and goals.": ". Senden Sie uns Ihren Shop-Link und Ihre Ziele. Wir antworten innerhalb eines Werktags mit den nächsten Schritten oder einem Festpreis-Angebot. Keine garantierten Umsätze oder Rankings.",
+"1. We review your store": "1. Wir prüfen Ihren Shop",
+"We look at the link and goals": "Wir sehen uns den Link und die Ziele an, die Sie geschickt haben.",
+"2. We reply by email": "2. Wir antworten per E-Mail",
+})
+ATTR.update({
+"All services": "Alle Leistungen",
+})
 
 def _norm(s): return " ".join(html.unescape(s).split())
 def _look(m, s):
     n = _norm(s)
     if n in m: return m[n]
-    for k, v in m.items():
-        if n.startswith(k): return v
-    return None
+    k = max((k for k in m if n.startswith(k)), key=len, default=None)
+    return m[k] if k else None
 
 def translate(t):
     """t = HTML of the English page body. Returns (html, untranslated list)."""
@@ -278,10 +314,12 @@ def translate(t):
             def ra(m):
                 v = _look(ATTR, m.group(2))
                 if v is None:
-                    mm = re.match(r"(.+?), (Apparel|Jewelry|Wellness|Skincare|Food &amp; Drink|Food & Drink|Pet) store \(opens in a new tab\)$", m.group(2))
-                    if mm: return f'{m.group(1)}"{mm.group(1)}, {CAT.get(mm.group(2).replace("& Drink","&amp; Drink").replace("&amp;amp;","&amp;"), mm.group(2))}-Shop (öffnet in neuem Tab)"'
+                    mm = re.match(r"(.+?), ([^,]+) store \(opens in a new tab\)$", m.group(2))
+                    if mm: return f'{m.group(1)}"{mm.group(1)}, Shop für {html.escape(TXT.get(_norm(mm.group(2)), _norm(mm.group(2))))} (öffnet in neuem Tab)"'
                     mm = re.match(r"(.+) Shopify store homepage$", m.group(2))
                     if mm: return f'{m.group(1)}"{mm.group(1)} Shopify-Shop, Startseite"'
+                    mm = re.match(r"(.+) Shopify store$", m.group(2))
+                    if mm: return f'{m.group(1)}"{mm.group(1)} Shopify-Shop"'
                     mm = re.match(r"Shopify analytics screen recording (\d+) of (\d+)$", m.group(2))
                     if mm: return f'{m.group(1)}"Shopify-Analysen, Bildschirmaufnahme {mm.group(1)} von {mm.group(2)}"'
                     mm = re.match(r"(.+) Shopify store shown on a phone$", m.group(2))

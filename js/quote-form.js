@@ -24,7 +24,7 @@
     if (!link || !lab) return;
     var need = !!f.querySelector('input[data-needs-link]:checked');
     link.required = need;
-    lab.textContent = need ? 'Store link (required for an audit or quote)' : 'Store link (optional)';
+    lab.textContent = DE ? (need ? 'Shop-Link (für Audit oder Angebot erforderlich)' : 'Shop-Link (optional)') : (need ? 'Store link (required for an audit or quote)' : 'Store link (optional)');
   }
   f.addEventListener('change', syncLink);
   function ok(n) {
