@@ -9,7 +9,7 @@ QUESTIONS = [
 "title": "Shopify Store Getting Traffic but No Sales? Find the Real Cause First",
 "cover": "SALES", "hi": ["No", "Sales?"], "tag": "CRO",
 "desc": "Getting traffic but no sales on Shopify? Check if the visitors are real, if you have enough of them, and which step they leave at. Then fix that one step.",
-"mins": 8, "date": "2026-12-28",
+"mins": 8, "date": "2026-12-27",
 "body": """
 <p>If your Shopify store gets traffic but no sales, one of four things is wrong: the visitors are not real people, there are too few of them to judge, they are the wrong people, or something in the store stops them. Check in that order. Changing your theme before you know which one it is usually wastes the month.</p>
 
@@ -100,7 +100,7 @@ QUESTIONS = [
 "title": "Fake Abandoned Checkouts on Shopify: What the Bots Want and How to Stop Them",
 "cover": "BOTS", "hi": ["Fake", "Checkouts"], "tag": "Security",
 "desc": "Hundreds of fake abandoned checkouts on Shopify? Learn what card testing bots are doing, what to do today, how to clean up and what does not work.",
-"mins": 8, "date": "2026-12-28",
+"mins": 8, "date": "2026-12-27",
 "body": """
 <p>Hundreds of fake abandoned checkouts on Shopify usually mean bots are using your store, often to test stolen card numbers. Your store has probably not been hacked. Today, pause your abandoned checkout messages, switch to manual payment capture, find the product or link the bots use, and send Shopify Support examples while the attack is still running.</p>
 
@@ -189,7 +189,7 @@ QUESTIONS = [
 "title": "How to Sell on ChatGPT with Shopify: Get Your Products Ready to Be Found",
 "cover": "ChatGPT", "hi": ["Sell", "ChatGPT"], "tag": "AI",
 "desc": "How to sell on ChatGPT with Shopify: who is eligible, what it costs, how to check your settings, and how to write product data an AI assistant can use.",
-"mins": 7, "date": "2026-12-28",
+"mins": 7, "date": "2026-12-27",
 "body": """
 <p>To sell on ChatGPT with Shopify, your store must sell to customers in the United States, your products must qualify for Shopify Catalog, and your store policies must be filled in. Eligible stores are included by default and there is no extra ChatGPT fee. Check your status in your Shopify admin under Sales channels, then Agentic. After that, the work is clear and complete product data.</p>
 
@@ -276,7 +276,7 @@ QUESTIONS = [
 "title": "Shopify Products Not Showing on Google? Check These Things in Order",
 "cover": "GOOGLE", "hi": ["Not", "Google?"], "tag": "SEO",
 "desc": "Shopify products not showing on Google? Find out if the page is blocked, not crawled, crawled but not indexed, or just ranking low, and fix the right one.",
-"mins": 8, "date": "2026-12-28",
+"mins": 8, "date": "2026-12-27",
 "body": """
 <p>If your Shopify products are not showing on Google, first find out which problem you have. The page may be blocked, not found yet, read but left out, or already on Google and ranking too low to notice. Search for site:yourstore.com/products/your-product to start. Then use the URL Inspection tool in Google Search Console, which tells you the exact reason.</p>
 
@@ -355,7 +355,7 @@ QUESTIONS = [
 "title": "Shopify Orders Do Not Match Meta or GA4: Which Number Is Right?",
 "cover": "DATA", "hi": ["Which", "Right?"], "tag": "Ads",
 "desc": "Shopify orders not matching Meta or Google Analytics? See which number to trust, how big a gap is normal, and how to find a broken or double purchase event.",
-"mins": 7, "date": "2026-12-28",
+"mins": 7, "date": "2026-12-27",
 "body": """
 <p>When Shopify orders do not match Meta or Google Analytics (GA4), trust Shopify for how many orders you received and how much you earned. Meta and GA4 do not count orders. They count the purchases they can see and give credit to a channel. A small steady gap is normal. A sudden change, or a gap in one direction that keeps growing, usually means tracking is broken.</p>
 
