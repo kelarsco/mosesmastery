@@ -4174,3 +4174,6 @@ body:not(.bl-page) .hd-sign:hover { color: var(--secondary); }
   .nav-menu_des { width: auto; max-width: none; padding: 0; gap: clamp(.6rem, 1.35vw, 1.3rem); }
 }
 @media (min-width: 801px) and (max-width: 999px) { .nav-menu_des a { font-size: .8rem; letter-spacing: -.01em; } }
+
+/* phones: the category label sits under the store name so long ones are not cut off */
+@media (max-width: 640px) { .bg-cap { flex-direction: column; align-items: flex-start; gap: .4rem; } }
