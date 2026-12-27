@@ -233,7 +233,7 @@ def mid_cta(body, a, p):
     if len(parts) < 6: return body
     ss, sl = cta_svc(a)
     box = f'<aside class="ar-mid"><p><strong>Short on time?</strong> We can do this for you. <a data-cta="Blog mid: Free quote" href="{p}contact.html">Get a free quote</a> or <a data-cta="Blog mid: Service page" href="{p}services/{ss}/">see our {sl.lower() if sl[:3] not in ("Goo","Met","Ets","Sho") else sl} service</a>.</p></aside>'
-    parts.insert(3, box); return "".join(parts)
+    parts.insert(5 if 'id="ours"' in body else 3, box); return "".join(parts)  # keep clear of the "what we charge" buttons
 def cluster_block(a):
     c = CLUSTERS.get(a["slug"])
     if not c: return ""
@@ -1007,8 +1007,8 @@ COST = """
   <h2>How this estimate works</h2>
   <p>Each range comes from published pricing guides, not from a guess. Your answers decide where in the range your project lands: a fully custom design, subscriptions or custom integrations push you toward the top, and a customized theme with a small catalogue keeps you near the bottom.</p>
   <ul>
-    <li><a href="https://www.goodfirms.co/blog/shopify-website-cost-complete-pricing-guide" rel="noopener" target="_blank">GoodFirms (June 2025 edition, since rewritten with different size groups)</a>: one-time project ranges by store size, for freelancers and for agencies.</li>
-    <li><a href="https://www.designrush.com/agency/shopify/trends/how-much-does-it-cost-to-build-a-shopify-website" rel="noopener" target="_blank">DesignRush (updated November 2025)</a>: agency-built stores at $5,000 to $30,000, and premium themes at $150 to $350.</li>
+    <li><strong>GoodFirms (June 2025 edition, since rewritten with different size groups)</strong>: one-time project ranges by store size, for freelancers and for agencies.</li>
+    <li><strong>DesignRush (updated November 2025)</strong>: agency-built stores at $5,000 to $30,000, and premium themes at $150 to $350.</li>
     <li><a href="https://www.shopify.com/blog/ecommerce-website-cost" rel="noopener" target="_blank">Shopify (November 2026)</a>: themes at $0 to $500, plan prices and typical monthly budgets by business stage.</li>
   </ul>
   <p>Large and complex projects can run above these ranges. For a deeper look at what drives the price, read <a href="blog/shopify-store-design-cost/">How much does Shopify store design cost?</a></p>

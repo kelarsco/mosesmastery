@@ -1,4 +1,6 @@
 """Articles from SEO-CONTENT-CALENDAR.md (weeks 1-4). No invented statistics, prices or client results."""
+from offer import AUDIT_LINE, CREDIT
+
 NEW = [
 {
 "slug": "google-merchant-center-suspended",
@@ -179,18 +181,28 @@ NEW = [
 "desc": "What drives the cost of a Shopify store: platform and theme costs, freelancer vs agency, store size, custom features and ongoing costs, plus how to compare quotes.",
 "mins": 9, "date": "2026-11-16",
 "body": """
-<p>Shopify website design usually costs $500 to $5,000 when an existing theme is customized, and about $5,000 to $20,000 or more for a custom design from an established agency, according to published 2026 pricing guides. Our own store packages start at $500, $950 and $1,500. On top of that you pay Shopify from $29 a month on yearly billing, plus any apps. For a range based on your own project, try the free <a href="../../shopify-cost-calculator.html">Shopify store cost calculator</a>.</p>
+<p>Shopify website design usually costs $500 to $5,000 when an existing theme is customized, and about $5,000 to $20,000 or more for a custom design from an established agency, according to published 2026 pricing guides. <a href="#ours">Our own store packages</a> start at $500, $950 and $1,500. On top of that you pay Shopify from $29 a month on yearly billing, plus any apps. For a range based on your own project, try the free <a href="../../shopify-cost-calculator.html">Shopify store cost calculator</a>.</p>
 
 <h2 id="prices">Shopify website design prices compared</h2>
 <p>We checked these figures on 27 December 2026. They are prices that agencies and guides publish, in US dollars, not quotes for your store.</p>
-<table class="stack"><thead><tr><th>Type of work</th><th>Published price</th><th>Source</th></tr></thead><tbody>
-<tr><td data-label="Type of work">Basic store setup</td><td data-label="Published price">$500 to $2,000</td><td data-label="Source"><a href="https://cleancommit.io/blog/shopify-experts-costs/" rel="noopener">Clean Commit</a></td></tr>
-<tr><td data-label="Type of work">Small theme fix or one new section</td><td data-label="Published price">$300 to $1,000</td><td data-label="Source"><a href="https://www.goodfirms.co/blog/shopify-website-cost-complete-pricing-guide" rel="noopener">GoodFirms</a>, <a href="https://cleancommit.io/blog/shopify-experts-costs/" rel="noopener">Clean Commit</a></td></tr>
-<tr><td data-label="Type of work">Customizing an existing theme</td><td data-label="Published price">$500 to $5,000</td><td data-label="Source"><a href="https://www.goodfirms.co/blog/shopify-website-cost-complete-pricing-guide" rel="noopener">GoodFirms</a></td></tr>
-<tr><td data-label="Type of work">Custom Shopify theme</td><td data-label="Published price">$2,500 to $15,000, or $5,000 to $25,000</td><td data-label="Source"><a href="https://www.goodfirms.co/blog/shopify-website-cost-complete-pricing-guide" rel="noopener">GoodFirms</a>, <a href="https://www.designrush.com/agency/shopify/trends/how-much-does-it-cost-to-build-a-shopify-website" rel="noopener">DesignRush</a></td></tr>
-<tr><td data-label="Type of work">Custom store design by an established agency</td><td data-label="Published price">$5,000 to $20,000</td><td data-label="Source"><a href="https://www.outerboxdesign.com/articles/web-design/shopify-website-design-pricing/" rel="noopener">OuterBox</a></td></tr>
+<table class="stack"><thead><tr><th>Type of work</th><th>Published price</th></tr></thead><tbody>
+<tr><td data-label="Type of work">Basic store setup</td><td data-label="Published price">$500 to $2,000</td></tr>
+<tr><td data-label="Type of work">Small theme fix or one new section</td><td data-label="Published price">$300 to $1,000</td></tr>
+<tr><td data-label="Type of work">Customizing an existing theme</td><td data-label="Published price">$500 to $5,000</td></tr>
+<tr><td data-label="Type of work">Custom Shopify theme</td><td data-label="Published price">$2,500 to $15,000, or $5,000 to $25,000</td></tr>
+<tr><td data-label="Type of work">Custom store design by an established agency</td><td data-label="Published price">$5,000 to $20,000</td></tr>
 </tbody></table>
 <p>The guides do not agree on one number, because "design" can mean a new banner or a full build. Decide which row you need before you ask for quotes.</p>
+
+<h2 id="ours">What does Moses Mastery charge?</h2>
+<p><strong>Short answer:</strong> Our store packages are one time projects from $500, at the lower end of the published prices above. You get a fixed written quote before any work starts.</p>
+<table class="stack"><thead><tr><th>Package</th><th>Starts at</th><th>What you get</th></tr></thead><tbody>
+<tr><td data-label="Package"><strong>Starter</strong></td><td data-label="Starts at">$500</td><td data-label="What you get">Conversion focused store design, product and niche research, payment gateway and SSL setup</td></tr>
+<tr><td data-label="Package"><strong>Growth</strong></td><td data-label="Starts at">$950</td><td data-label="What you get">Everything in Starter, plus premium store design and UX, multilanguage and multicurrency setup</td></tr>
+<tr><td data-label="Package"><strong>Premium</strong></td><td data-label="Starts at">$1,500</td><td data-label="What you get">Everything in Growth, plus advanced custom features and privacy, terms and policy pages</td></tr>
+</tbody></table>
+<p>The final price depends on your products, pages and features. You work directly with the founder, Moses Daniel. See <a href="../../services/shopify-store-design/">Shopify store design</a> for what is included.</p>
+<p class="ar-act"><a class="bl-btn" data-cta="Design cost: quote" href="../../contact.html">Get a fixed quote</a> <a class="bl-btn bl-btn-ghost" data-cta="Design cost: calculator" href="../../shopify-cost-calculator.html">Estimate my store cost</a></p>
 
 <h2 id="theme-cost">How much does a custom Shopify theme cost?</h2>
 <p><strong>Short answer:</strong> Published prices for a custom theme run from about $2,500 to $25,000. Customizing a ready made theme usually costs $500 to $5,000.</p>
@@ -198,7 +210,7 @@ NEW = [
 
 <h2 id="hourly">What does a Shopify web designer charge?</h2>
 <p><strong>Short answer:</strong> One 2026 guide puts Shopify freelancers at about $30 to $150 an hour, and senior engineers at US or UK agencies at $150 to $250 or more.</p>
-<p>Those rates come from <a href="https://cleancommit.io/blog/shopify-experts-costs/" rel="noopener">Clean Commit</a>. An hourly rate alone tells you little, because a slower designer at a low rate can cost more in the end. For a defined job such as a new store, ask for a fixed price with a written scope.</p>
+<p>An hourly rate alone tells you little, because a slower designer at a low rate can cost more in the end. For a defined job such as a new store, ask for a fixed price with a written scope.</p>
 
 <h2 id="redesign">How much does a Shopify redesign cost?</h2>
 <p><strong>Short answer:</strong> It is priced by how much changes. A new look on your current theme costs about the same as theme customization, and a full rebuild costs about the same as a new custom store.</p>
@@ -232,9 +244,6 @@ NEW = [
 
 <p><strong>DIY with a theme</strong> costs the least in money and the most in time. <strong>A freelancer or small studio</strong> usually offers a good balance of quality, communication and price. <strong>A larger agency</strong> suits complex projects and bigger budgets, but you pay for their overheads. If you&rsquo;re deciding between the last two, read <a href="../shopify-agency-or-freelancer/">Shopify agency or freelancer</a> before you spend.</p>
 
-<h2 id="ours">What we charge</h2>
-<p>For transparency, our store launch packages are one-time projects starting at <strong>$500 (Starter), $950 (Growth) and $1,500 (Premium)</strong>. That is at the lower end of the published prices above. The final fixed quote depends on products, pages and features. Monthly growth plans for marketing start at $2,000, and ad spend is paid directly to the ad platforms. Prices are in US dollars. See <a href="../../services/shopify-store-design/">Shopify store design</a> for what is included.</p>
-
 <h2 id="compare">How do you compare Shopify design quotes?</h2>
 <p><strong>Short answer:</strong> Compare the written scope, what is excluded and the number of revisions, not only the total.</p>
 
@@ -266,6 +275,7 @@ NEW = [
 <p>Because the scope differs: number of products, custom features, content, migration and support after launch. Always compare like with like.</p>
 <h3>Is ad spend included in your packages?</h3>
 <p>No. Ad spend is paid directly to Meta or Google. Our packages cover design and management only.</p>
+<p class="ar-src">Sources checked 27 December 2026: published pricing guides from Clean Commit, GoodFirms, DesignRush, OuterBox and Shopify.</p>
 """
 },
 {
@@ -564,23 +574,25 @@ NEW = [
 "desc": "What a Shopify CRO audit costs, with published prices from agencies, what is included, when you do not need one yet, and questions to ask before you pay.",
 "mins": 8, "date": "2026-12-02",
 "body": """
-<p>Published prices for a Shopify CRO audit range from a few hundred dollars to a few thousand, and many agencies print no audit price at all. One industry guide lists $500 to $3,000 for a one off CRO audit and $3,000 to $10,000 a month for an ongoing CRO program. These are prices other agencies and guides publish, not our prices or a quote for your store. Our own <a href="../../audit.html">store scan</a> is completely free, and our own audit price is on the <a href="../../services/shopify-conversion-rate-optimization/">Shopify CRO audit</a> page.</p>
+<p>Published prices for a Shopify CRO audit range from a few hundred dollars to a few thousand, and many agencies print no audit price at all. One industry guide lists $500 to $3,000 for a one off CRO audit and $3,000 to $10,000 a month for an ongoing CRO program. These are prices other agencies and guides publish, not our prices or a quote for your store. Our own <a href="../../audit.html">store scan</a> is completely free, and <a href="#ours">our own audit price</a> is below.</p>
 
 <h2 id="prices">1. What do published prices look like?</h2>
-<p>We checked the figures below on 27 December 2026. Each one comes from the provider or guide named, and we have not verified them with the providers. Treat them as a rough guide.</p>
-<table>
-<thead><tr><th>What</th><th>Published price</th><th>Source</th></tr></thead>
-<tbody>
-<tr><td>CRO audit (one off)</td><td>$500 to $3,000</td><td><a href="https://cleancommit.io/blog/shopify-experts-costs/" rel="noopener">Clean Commit, Shopify expert costs guide</a></td></tr>
-<tr><td>CRO audit at one agency</td><td>$3,500, about three to four weeks</td><td>Agency pricing, as reported by <a href="https://ainfluencer.com/shopify-cro-agencies/" rel="noopener">ainfluencer</a></td></tr>
-<tr><td>Fixed CRO packages at the same agency</td><td>$12,000 for a three month sprint, $30,000 for a six month program</td><td>As reported by <a href="https://ainfluencer.com/shopify-cro-agencies/" rel="noopener">ainfluencer</a></td></tr>
-<tr><td>CRO program (monthly)</td><td>$3,000 to $10,000 a month</td><td><a href="https://cleancommit.io/blog/shopify-experts-costs/" rel="noopener">Clean Commit</a></td></tr>
-<tr><td>CRO retainers at named agencies</td><td>From about $2,700 up to $15,000 a month</td><td><a href="https://ainfluencer.com/shopify-cro-agencies/" rel="noopener">ainfluencer</a>, from each agency's own pricing</td></tr>
-</tbody>
-</table>
+<p>We checked these figures on 27 December 2026. They are prices that agencies and guides publish, and we have not verified them with the providers. Treat them as a rough guide.</p>
+<table class="stack"><thead><tr><th>What</th><th>Published price</th></tr></thead><tbody>
+<tr><td data-label="What">CRO audit (one off)</td><td data-label="Published price">$500 to $3,000</td></tr>
+<tr><td data-label="What">CRO audit at one agency</td><td data-label="Published price">$3,500, about three to four weeks</td></tr>
+<tr><td data-label="What">Fixed CRO packages at the same agency</td><td data-label="Published price">$12,000 for a three month sprint, $30,000 for a six month program</td></tr>
+<tr><td data-label="What">CRO program (monthly)</td><td data-label="Published price">$3,000 to $10,000 a month</td></tr>
+<tr><td data-label="What">CRO retainers at several agencies</td><td data-label="Published price">From about $2,700 up to $15,000 a month</td></tr>
+</tbody></table>
 <p>The pattern is clear: audits are cheaper than ongoing programs, and many agencies do not print an audit price at all. Always ask for a written quote.</p>
 
-<h2 id="drivers">2. What makes the price go up or down?</h2>
+<h2 id="ours">2. What does Moses Mastery charge for a CRO audit?</h2>
+<p><strong>Short answer:</strong> """ + AUDIT_LINE + """</p>
+<p>You deal directly with the founder, Moses Daniel, and get a list of fixes ranked by impact. You get a fixed quote before you pay. """ + CREDIT + """ See what the <a href="../../services/shopify-conversion-rate-optimization/">Shopify CRO audit</a> covers, or start with the free scan, which needs no signup.</p>
+<p class="ar-act"><a class="bl-btn" data-cta="Audit cost: quote" href="../../contact.html">Get an audit quote</a> <a class="bl-btn bl-btn-ghost" data-cta="Audit cost: free scan" href="../../audit.html">Run the free scan</a></p>
+
+<h2 id="drivers">3. What makes the price go up or down?</h2>
 <ul>
 <li><strong>Size of the store.</strong> More products, templates and apps mean more to review.</li>
 <li><strong>Depth.</strong> A quick review of the main pages costs less than a full audit with analytics, funnel and checkout analysis.</li>
@@ -588,17 +600,17 @@ NEW = [
 <li><strong>What comes after.</strong> A written report is one price. Having someone make the fixes is another.</li>
 </ul>
 
-<h2 id="other-audits">3. What do other store audits cost?</h2>
+<h2 id="other-audits">4. What do other store audits cost?</h2>
 <p>"Audit" can mean very different jobs, so check which one a quote covers.</p>
 <ul>
-<li><strong>SEO audit.</strong> Looks at how search engines find and read your store. The same <a href="https://cleancommit.io/blog/shopify-experts-costs/" rel="noopener">Clean Commit guide</a> lists $500 to $2,000.</li>
+<li><strong>SEO audit.</strong> Looks at how search engines find and read your store. One published guide lists $500 to $2,000.</li>
 <li><strong>Product data audit.</strong> Checks titles, variants, identifiers, prices and images across your catalogue. The number of products is what usually drives the price.</li>
 <li><strong>Operations audit.</strong> Looks at stock, fulfilment, apps and the manual work behind each order. The number of systems and people involved drives the price.</li>
 <li><strong>Retention audit.</strong> Reviews email, SMS and repeat purchases. The number of flows and the size of your list drive the price.</li>
 </ul>
 <p>We did not find a reliable standard price for the last three, so we will not guess one. To set a budget, ask two or three providers for a fixed quote on the same written scope. The same applies on other platforms such as WooCommerce, and if you want SEO and conversion reviewed together, ask for one scope with both parts priced separately.</p>
 
-<h2 id="included">4. What should a good audit include?</h2>
+<h2 id="included">5. What should a good audit include?</h2>
 <ol>
 <li><strong>A written report</strong> that points to specific pages and problems, not general advice.</li>
 <li><strong>Priorities.</strong> What to fix first, and why, ranked by likely impact and effort.</li>
@@ -608,10 +620,10 @@ NEW = [
 <li><strong>A walkthrough.</strong> A call or recording where you can ask questions.</li>
 </ol>
 
-<h2 id="not-yet">5. Do you need to pay for one yet?</h2>
+<h2 id="not-yet">6. Do you need to pay for one yet?</h2>
 <p>Not always. Testing changes needs traffic. <a href="https://www.shopify.com/blog/ab-testing" rel="noopener">Shopify's A/B testing guide</a> says each variation should have at least 1,000 visitors and suggests running a test for two weeks. If your store gets far less than that, fixing obvious problems on product pages, speed and trust usually comes before formal testing. A free scan can show you those problems first.</p>
 
-<h2 id="questions">6. What should you ask before paying?</h2>
+<h2 id="questions">7. What should you ask before paying?</h2>
 <ul>
 <li>What exactly will I receive, and in what format?</li>
 <li>Who does the audit, and can I see an example report?</li>
@@ -620,7 +632,7 @@ NEW = [
 <li>What happens if the report is not useful? Ask for the refund and revision terms in writing.</li>
 </ul>
 
-<h2 id="free">7. What can you check for free first?</h2>
+<h2 id="free">8. What can you check for free first?</h2>
 <p>Run our <a href="../../audit.html">free Shopify store audit</a>. It scans speed, mobile, SEO basics, trust and conversion signals on your public store, and it needs no signup or email. You can also use the <a href="../../calculator.html">revenue checker</a> to see what a small conversion lift could add. Both are estimates from public data and your own numbers, not promises. If you want a fuller review after that, we give you a fixed quote before you pay. See what our <a href="../../services/shopify-conversion-rate-optimization/">Shopify CRO audit</a> covers.</p>
 
 <h2 id="faq">Common questions</h2>
@@ -634,6 +646,7 @@ NEW = [
 <p>It depends on depth. One agency states three to four weeks for its audit. A free scan takes seconds but only checks what is visible from outside.</p>
 <h3>Should I buy an audit or a monthly CRO program?</h3>
 <p>If you are unsure, start with the audit. A monthly program makes more sense once you have enough traffic to test changes.</p>
+<p class="ar-src">Sources checked 27 December 2026: Clean Commit, ainfluencer (which reports the agency prices) and Shopify.</p>
 """
 },
 {
