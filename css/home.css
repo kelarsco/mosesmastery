@@ -174,12 +174,6 @@
 .home .founder-text .quote img { width: 44px; height: auto; padding: 0; display: block; }
 .home .founder-text p { font-size: 1.05rem; }
 @media (max-width: 720px) { .home .founder-section { padding: 0 20px; } .home .founder-img { max-width: none; } }
-@media (prefers-reduced-motion: no-preference) {
-  .home .founder-img.hm { clip-path: inset(0 0 100% 0 round 22px); }
-  .home .founder-img.hm img { transform: scale(1.08); }
-  .home .founder-img.hm.hm-in { clip-path: inset(-14px); transition: clip-path 1.1s var(--in-out); }
-  .home .founder-img.hm.hm-in img { transform: none; transition: transform 1.5s var(--out); }
-}
 
 /* ---------- pricing ---------- */
 .home #price { padding: 5rem 0 4rem; }

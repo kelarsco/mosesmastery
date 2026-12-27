@@ -58,11 +58,4 @@
   };
   once('.home .package', 'hm-in', 'hm', 0.15);
   once('.home .mm-cta, .home .mm-foot-btn, .home .btn-row .btn.primary', 'shine', '', 0.9);
-  /* the photo starts clipped away, so watch the row that holds it */
-  var fi = document.querySelector('.home .founder-img');
-  if (fi) {
-    fi.classList.add('hm');
-    var fo = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { fi.classList.add('hm-in'); fo.disconnect(); } }, { rootMargin: '0px 0px -25% 0px' });
-    fo.observe(window.innerWidth > 720 ? fi.parentNode : fi);
-  }
 })();
