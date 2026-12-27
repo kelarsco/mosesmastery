@@ -33,7 +33,7 @@ ARTICLES = [
 <p>Group products the way shoppers think, not the way your inventory is organized. Keep the main menu short, make the search bar easy to find on mobile, and make sure search handles typos and common synonyms. Shoppers who use search are often high-intent, so a poor search experience loses ready buyers.</p>
 
 <h2 id="product-pages">5. Rebuild product pages around buying decisions</h2>
-<p>The product page is where most of the money is made or lost. Put the price, variant picker and add-to-cart button where a thumb can reach them without scrolling past long copy. Show the product in use, not only on a white background. Lead the description with benefits, then specifications, then care or sizing details. Answer the questions customers ask most (size, shipping time, returns) on the page itself.</p>
+<p>The product page is where most of the money is made or lost. Put the price, variant picker and add-to-cart button where a thumb can reach them without scrolling past long copy. Show the product in use, not only on a white background. Lead the description with benefits, then specifications, then care or sizing details. Answer the questions customers ask most (size, shipping time, returns) on the page itself. To help the same page get found on Google, follow the <a href="../shopify-product-page-seo/">product page SEO checklist</a>.</p>
 
 <h2 id="photos">6. Invest in photos and short video</h2>
 <p>Shoppers can&rsquo;t touch the product, so images do the work. Use consistent lighting, multiple angles, a scale reference and at least one lifestyle shot. Short product videos of fabric movement, size comparison or the item being used often answer objections faster than text.</p>
@@ -104,7 +104,7 @@ ARTICLES = [
 <h2 id="products">How do you optimize a Shopify product page for SEO?</h2>
 <p><strong>Short answer:</strong> Write an original description, put the main keyword in the title and opening lines, and use clear images with descriptive alt text.</p>
 
-<p>Write original product descriptions instead of copying the manufacturer&rsquo;s text, which other stores use too. Put the main keyword naturally in the title, description and image alt text. Use descriptive file names for images. Add the details shoppers want (materials, sizing, compatibility) and an FAQ for common questions. Keep URLs short and readable.</p>
+<p>Write original product descriptions instead of copying the manufacturer&rsquo;s text, which other stores use too. Put the main keyword naturally in the title, description and image alt text. Use descriptive file names for images. Add the details shoppers want (materials, sizing, compatibility) and an FAQ for common questions. Keep URLs short and readable. The <a href="../shopify-product-page-seo/">Shopify product page SEO checklist</a> goes through each part in order.</p>
 
 <h2 id="meta">5. Write titles and descriptions for humans</h2>
 <p>Your title tag should include the main keyword and read clearly in a results list. Meta descriptions don&rsquo;t directly affect rankings, but a clear description that matches the page can improve how many people click. Avoid repeating the same title across many pages, and review the pages Search Console shows with many impressions but few clicks.</p>

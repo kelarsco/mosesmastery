@@ -33,7 +33,7 @@ NEW = [
 <h2 id="fix">How do you fix a Merchant Center suspension?</h2>
 <p><strong>Short answer:</strong> Update the website first, because that is what Google crawls, then correct the feed so the two match.</p>
 
-<p>Update the website first, because that is what Google crawls. Add or clarify contact details, policies and shipping information. Make sure every product page shows the same price and availability as your feed. Then fix the feed: titles, descriptions, images and identifiers. If you use Shopify&rsquo;s Google &amp; YouTube channel, confirm the products are syncing and review any warnings listed there.</p>
+<p>Update the website first, because that is what Google crawls. Add or clarify contact details, policies and shipping information. Make sure every product page, and its <a href="../shopify-product-page-seo/">structured data</a>, shows the same price and availability as your feed. Then fix the feed: titles, descriptions, images and identifiers. If you use Shopify&rsquo;s Google &amp; YouTube channel, confirm the products are syncing and review any warnings listed there.</p>
 
 <h2 id="review">How do you request a Merchant Center review?</h2>
 <p><strong>Short answer:</strong> Fix the issues first, then request the review once in Merchant Center and describe briefly what you changed.</p>
@@ -124,52 +124,96 @@ NEW = [
 "title": "Shopify Product Page SEO: A Practical Checklist",
 "cover": "SEO", "hi": ["Product", "Page", "SEO"], "tag": "SEO",
 "desc": "A Shopify product page SEO checklist: titles, meta descriptions, URLs, images, descriptions, structured data, variants, reviews and out-of-stock pages.",
-"mins": 7, "date": "2026-11-16",
+"mins": 9, "date": "2026-11-16",
 "body": """
-<p>Good Shopify product page SEO means each product page clearly states what the product is, is unique, loads fast and gives Google structured information about price and availability. Work through this checklist for your top products first, because those pages usually earn the most.</p>
+<p>Shopify product page SEO means making each product page clear, unique and fast, and giving Google correct price and stock details. Start with one search phrase per product, then fix the title, product name, description and images. Do your best selling products first. You can do most of it in the Shopify admin, without code.</p>
 
-<h2 id="title">1. Page title and meta description</h2>
-<p>Shopify&rsquo;s &ldquo;Search engine listing&rdquo; section on each product lets you edit the page title and meta description. Lead the title with what the product is, add a distinguishing detail, and keep it short enough to avoid being cut off in results (around 60 characters is a sensible target). Write the meta description as a short pitch: what it is, who it is for and one reason to click. Google may rewrite it, but a good one often helps.</p>
+<h2 id="checklist">Shopify product page SEO checklist</h2>
+<table class="stack"><thead><tr><th>What to check</th><th>What good looks like</th><th>Where to change it</th></tr></thead><tbody>
+<tr><td data-label="What to check"><strong>Search phrase</strong></td><td data-label="What good looks like">One main phrase a buyer would type</td><td data-label="Where to change it">Decide before you edit</td></tr>
+<tr><td data-label="What to check"><strong>Page title</strong></td><td data-label="What good looks like">Says what the product is, about 60 characters</td><td data-label="Where to change it">Product, Search engine listing, Edit</td></tr>
+<tr><td data-label="What to check"><strong>Meta description</strong></td><td data-label="What good looks like">What it is, who it is for, one reason to click, about 160 characters</td><td data-label="Where to change it">Product, Search engine listing, Edit</td></tr>
+<tr><td data-label="What to check"><strong>Product name</strong></td><td data-label="What good looks like">Plain and specific. It becomes the main heading</td><td data-label="Where to change it">Product, Title</td></tr>
+<tr><td data-label="What to check"><strong>Description</strong></td><td data-label="What good looks like">Your own words, with size, material, use and care</td><td data-label="Where to change it">Product, Description</td></tr>
+<tr><td data-label="What to check"><strong>Images</strong></td><td data-label="What good looks like">Compressed, clear file name, alt text that describes the picture</td><td data-label="Where to change it">Product, Media</td></tr>
+<tr><td data-label="What to check"><strong>Product data</strong></td><td data-label="What good looks like">Price and stock match the page, with no errors</td><td data-label="Where to change it">Google Rich Results Test</td></tr>
+<tr><td data-label="What to check"><strong>Links</strong></td><td data-label="What good looks like">Linked from its collection, related products and guides</td><td data-label="Where to change it">Collections, blog posts, menus</td></tr>
+</tbody></table>
 
-<h2 id="h1">2. Product name (H1) and URL</h2>
-<p>The product title becomes the main heading. Make it descriptive and natural. Keep the URL handle short and readable (for example &ldquo;leather-card-holder&rdquo;). If you change a handle on a live product, Shopify can create a redirect; keep that option on.</p>
+<h2 id="keyword">1. Choose one search phrase for each product</h2>
+<p><strong>Short answer:</strong> Pick the phrase a buyer would use for this exact product, not a broad word such as "wallet".</p>
+<p>Type the product into Google and look at the suggestions and the pages that rank. If the results are mostly collections, that phrase belongs to your collection page. If they are single products, it fits your product page. A phrase such as "slim leather card holder" is usually easier to win and closer to a sale than "leather wallet". Do not give two products the same main phrase, or they compete with each other.</p>
 
-<h2 id="description">3. A unique description</h2>
-<p>Don&rsquo;t paste the manufacturer&rsquo;s text, since other stores use it too. Describe the product in your own words: what it is made of, sizes, uses, care and who it suits. Use short paragraphs and a few bullets so it is easy to scan. Include the phrases buyers search for where they fit, without repeating them mechanically.</p>
+<h2 id="title">2. Page title and meta description</h2>
+<p><strong>Short answer:</strong> Put the product first, add one useful detail, and keep the title near 60 characters.</p>
+<p>In the product, find Search engine listing and choose Edit. Shopify accepts up to 70 characters for a title and <a href="https://help.shopify.com/en/manual/promoting-marketing/seo/adding-keywords" rel="noopener">suggests staying near 60</a>, so it is not cut short in results. For the description it suggests about 160. <a href="https://developers.google.com/search/docs/appearance/snippet" rel="noopener">Google sets no limit</a> on descriptions but shortens them to fit the screen, and says that using the same one on every page does not help.</p>
+<p>A simple pattern for the title is <strong>product, key detail, brand</strong>. For example: "Slim Leather Card Holder, Holds 6 Cards | Your Brand". Google may show different text, but a clear title gives it a better starting point.</p>
 
-<h2 id="images">4. Images and alt text</h2>
-<p>Use sharp, correctly sized images in a modern format, and add alt text that describes what is in the picture. Name files sensibly before uploading. Oversized images are a common cause of slow mobile pages, which hurts both rankings and sales (see the <a href="../shopify-conversion-rate-optimization-checklist/">conversion checklist</a>).</p>
+<h2 id="h1">3. Product name (H1) and URL</h2>
+<p><strong>Short answer:</strong> Name the product so a stranger knows what it is, and keep the address short.</p>
+<p>Shopify turns the product title into the main heading of the page. "The Oslo" tells nobody anything. "Oslo Slim Leather Card Holder" keeps your name and says what it is. Keep the address short too, for example "slim-leather-card-holder". If you change the address of a live product, keep the option to create a redirect switched on, so old links still work.</p>
 
-<h2 id="schema">5. Structured data</h2>
-<p>Most Shopify themes output product structured data (name, image, price, availability) automatically. Don&rsquo;t assume it&rsquo;s correct: test a product URL with Google&rsquo;s Rich Results Test and fix any errors, and make sure apps aren&rsquo;t adding a second, conflicting version. Accurate price and availability data also helps with Google Merchant Center.</p>
+<h2 id="description">4. How do you write a product description for SEO?</h2>
+<p><strong>Short answer:</strong> Write it yourself and answer what a buyer needs to know before paying.</p>
+<p>Do not paste the text your supplier sends, because other stores use it too. There is no perfect length. Use this order and stop when the questions are answered:</p>
+<ol>
+<li><strong>One or two sentences</strong> on what it is and who it suits.</li>
+<li><strong>Key facts as bullets:</strong> size, material, colors, what is in the box.</li>
+<li><strong>How it is used</strong> or how it fits.</li>
+<li><strong>Care, delivery and returns</strong> in plain words.</li>
+<li><strong>Two to four real questions</strong> customers ask you about this product, with short answers.</li>
+</ol>
+<p>Here is the difference, using a made up product:</p>
+<p><strong>Weak:</strong> "High quality premium wallet. Best gift for everyone."</p>
+<p><strong>Better:</strong> "A slim card holder in full grain leather that fits a front pocket. It holds six cards and a few folded notes, and measures 10 by 7 cm."</p>
+<p>Use your search phrase once where it reads naturally. Repeating it does not help.</p>
 
-<h2 id="variants">6. Variants and duplicate URLs</h2>
-<p>Shopify products often appear under several URLs, such as through collections. Themes normally set a canonical tag pointing to the main product URL, which is what you want. Check that yours does, and avoid creating separate near-identical products for every colour unless there is a real reason.</p>
+<h2 id="images">5. Images and alt text</h2>
+<p><strong>Short answer:</strong> Compress the photo, name the file clearly, and describe what the picture shows.</p>
+<p>Name the file before you upload it. To add alt text, open the product, click the image and choose Edit alt text. Write what a person would see, such as "brown leather card holder with six card slots", not a list of keywords. Very large photos also slow the page on phones. See <a href="../shopify-speed-optimization/">Shopify speed optimization</a> for how to check that.</p>
 
-<h2 id="reviews">7. Reviews and trust</h2>
-<p>Genuine reviews help shoppers and give the page fresh, relevant text. Show shipping, returns and payment information near the buy button so buyers don&rsquo;t leave to look for it. Only show reviews from real customers.</p>
+<h2 id="schema">6. Product structured data</h2>
+<p><strong>Short answer:</strong> This is code that tells Google the price, stock and rating. Most themes add it, so your job is to test it.</p>
+<p>Paste a product address into Google&rsquo;s Rich Results Test. For <a href="https://developers.google.com/search/docs/appearance/structured-data/merchant-listing" rel="noopener">product listings in search</a>, Google requires a name, an image and an offer with a price and currency. It also recommends stock status, brand, a product code such as a GTIN, reviews, shipping and returns.</p>
+<p>Two problems are common: a review or SEO app adds a second, conflicting copy, or the price in the code does not match the page. Fix both, because the same mismatch can cause trouble in <a href="../google-merchant-center-suspended/">Google Merchant Center</a>.</p>
 
-<h2 id="links">8. Internal links</h2>
-<p>Link to the product from its collection, related products and relevant blog posts, and link out from the product to a size guide or care page where helpful. Use descriptive link text.</p>
+<h2 id="variants">7. Variants and duplicate URLs</h2>
+<p><strong>Short answer:</strong> Keep sizes and colors as variants of one product, and check that the canonical tag points to the main address.</p>
+<p>The same product can open at several addresses, for example through a collection. A canonical tag tells Google which one is the main one, and Shopify <a href="https://www.shopify.com/enterprise/blog/ecommerce-technical-seo" rel="noopener">adds these tags automatically</a>. Themes and apps can still change them. To check, open the product through a collection, view the page source and search for "canonical". The address should be the plain one, with /products/ and no /collections/ in it.</p>
+<p>Make a separate product for a color only when people search for that color and you can give it its own photos and description.</p>
 
-<h2 id="stock">9. Out-of-stock and discontinued products</h2>
-<p>Don&rsquo;t simply delete a page that has traffic or backlinks. If the product is coming back, keep the page and say so. If it is gone for good, redirect it to the closest replacement or its collection.</p>
+<h2 id="reviews">8. Reviews and trust details</h2>
+<p><strong>Short answer:</strong> Show real reviews, and put delivery and returns near the buy button.</p>
+<p>Reviews add the words customers really use, and they answer doubts. Only show reviews from real customers. Clear delivery times and returns also stop buyers leaving to look for them. The <a href="../shopify-conversion-rate-optimization-checklist/">conversion checklist</a> covers the rest of the page.</p>
 
-<h2 id="measure">10. Measure what happens</h2>
-<p>In Google Search Console, check which product pages get impressions and clicks, and what queries they appear for. Improve the pages with many impressions but few clicks first.</p>
+<h2 id="links">9. Internal links</h2>
+<p><strong>Short answer:</strong> A product that nothing links to is hard for Google and shoppers to find.</p>
+<p>Put each product in at least one collection that is in your menu. Link to it from related products and from guides that mention it. Use words that describe the product, not "click here".</p>
 
-<h2 id="help">When to get help</h2>
-<p>Product page SEO is a good place to start, and bigger gains usually come from the technical basics, collections and content too. Our <a href="../../services/shopify-seo/">Shopify SEO service</a> covers all of it, and the <a href="../shopify-seo-guide/">Shopify SEO guide</a> shows the full picture. <a href="../../contact.html">Send us your store link</a> and we will tell you where we would start.</p>
+<h2 id="stock">10. Out of stock and discontinued products</h2>
+<p><strong>Short answer:</strong> Keep the page if the product is coming back. Redirect it if it is gone for good.</p>
+<p>If it is coming back, say when, and offer an email alert or a similar product. If it is gone, redirect the old address to the closest replacement, or to its collection. In the Shopify admin, search for URL redirects to add one.</p>
+
+<h2 id="measure">11. Which product pages should you fix first?</h2>
+<p><strong>Short answer:</strong> Start with pages Google already shows but few people click.</p>
+<p>In Google Search Console, open the search results report, choose Pages and filter for /products/. Pages with many impressions and few clicks usually need a better title. Pages at positions 8 to 20 usually need a better description, photos and more links. Change a few pages, write down the date, and check again after several weeks. Search results take time to move, and nobody can promise a position.</p>
+
+<h2 id="help">Want us to check your product pages?</h2>
+<p>The <a href="../../audit.html">free store audit</a> checks speed, mobile and SEO basics without signup. If you would rather have it done for you, our <a href="../../services/shopify-seo/">Shopify SEO service</a> covers products, collections and the technical side. The <a href="../shopify-seo-guide/">Shopify SEO guide</a> shows how product pages fit into the rest.</p>
 
 <h2 id="faq">Common questions</h2>
-<h3>How long should a Shopify page title be?</h3>
-<p>Around 60 characters is a sensible target so it isn&rsquo;t cut off in results. Put the most important words first.</p>
+<h3>Is Shopify good for product SEO?</h3>
+<p>Yes. It lets you edit titles, descriptions, addresses and alt text, and it adds canonical tags and a sitemap for you. The parts it cannot do are the search phrase, the original description and the photos.</p>
+<h3>How long should a Shopify product title be?</h3>
+<p>For the page title in search results, stay near 60 characters. The product name on the page can be shorter. Put the most important words first in both.</p>
 <h3>Do I need to write unique product descriptions?</h3>
-<p>Yes. Copying manufacturer text means your page says the same as every other seller, which gives Google little reason to rank yours.</p>
-<h3>Does Shopify add product schema automatically?</h3>
-<p>Most themes do, but check with Google&rsquo;s Rich Results Test, because apps and theme edits can break or duplicate it.</p>
-<h3>What should I do with discontinued products?</h3>
-<p>Redirect them to a close alternative or the collection page, rather than leaving a dead page or deleting one that has traffic.</p>
+<p>Yes. If your text is the same as every other seller, Google has little reason to choose your page. Start with your best sellers if you have many products.</p>
+<h3>Can I use AI to write product descriptions?</h3>
+<p>You can use it for a first draft. Check every fact, add details only you know, and remove empty phrases. Wrong sizes or materials lead to returns.</p>
+<h3>Do I need an SEO app for product pages?</h3>
+<p>Not for the basics in this checklist. An app can help you edit many products at once, but check that it does not add a second copy of your product structured data.</p>
+<h3>How long does product page SEO take to work?</h3>
+<p>Often several weeks to a few months. It depends on how often Google visits your store, how strong the competition is and what you changed.</p>
 """
 },
 {
