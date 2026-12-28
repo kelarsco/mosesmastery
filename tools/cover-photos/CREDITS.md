@@ -35,5 +35,6 @@ All photos are from Pexels, free for commercial use under https://www.pexels.com
 | shopify-emails-going-to-spam | https://www.pexels.com/photo/27505478/ |
 | shopify-shipping-not-available-at-checkout | https://www.pexels.com/photo/9164560/ |
 | shopify-store-no-reviews-build-trust | https://www.pexels.com/photo/7289733/ |
+| best-shopify-agencies-for-small-stores | https://www.pexels.com/photo/8062306/ |
 
 Some photos had blue, green, pink or purple backgrounds shifted to yellow and orange to match the logo colors (Dec 2026).

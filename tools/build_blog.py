@@ -707,13 +707,16 @@ W(os.path.join(ROOT, "pricing", "index.html"), pg)
 # best Shopify agencies for small stores (copy in tools/listicle.py)
 if listicle.READY:
     url = f"{SITE}/{listicle.SLUG}/"
+    _l_img = f"{SITE}/asset/blog/{listicle.SLUG}.jpg"
+    _l_cover = {"slug": listicle.SLUG, "title": listicle.H1}
+    _l_toc = "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', listicle.BODY))
     _l_ld = ld({"@context": "https://schema.org", "@graph": [
-        {"@type": "Article", "@id": url + "#article", "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "headline": listicle.H1, "description": listicle.DESC, "image": OG,
+        {"@type": "Article", "@id": url + "#article", "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "headline": listicle.H1, "description": listicle.DESC, "image": _l_img,
          "datePublished": listicle.PUBLISHED, "dateModified": listicle.UPDATED, "author": {"@type": "Person", "name": "Moses Daniel", "url": SITE + "/about.html"},
          "publisher": {"@id": SITE + "/#org"}, "isPartOf": {"@id": SITE + "/#website"}},
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": SITE + "/blog/"}, {"@type": "ListItem", "position": 3, "name": listicle.H1, "item": url}]},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a_}} for q, a_ in listicle.FAQS]}]})
-    pg = head(listicle.TITLE, listicle.DESC, url, p, OG, "article", extra=_l_ld)
+    pg = head(listicle.TITLE, listicle.DESC, url, p, _l_img, "article", extra=_l_ld)
     pg += f'''<body class="bl-page">
   {header(p, "blog")}
   <main id="main">
@@ -723,7 +726,12 @@ if listicle.READY:
         <h1>{esc(listicle.H1)}</h1>
         <p class="ar-by">By <strong><a href="{p}about.html">Moses Daniel</a></strong>, founder of Moses Mastery &middot; Updated {long_date(listicle.UPDATED)}</p>
       </header>
-      <div class="ar-wrap sv-wrap"><div class="ar-body prose">{_stack(listicle.BODY)}</div></div>
+      <figure class="ar-cover">{cover_img(_l_cover, p, eager=True)}</figure>
+      <div class="ar-wrap">
+        <aside class="ar-toc" aria-label="On this page"><p>On this page</p><ol>{_l_toc}</ol></aside>
+        <div class="ar-body prose">{_stack(listicle.BODY)}</div>
+      </div>
+      <section class="ar-author"><img src="{p}asset/founder-600.webp" alt="Moses Daniel, founder of Moses Mastery" width="88" height="88" loading="lazy"><div><p class="ar-author-n">Moses Daniel</p><p>Founder of Moses Mastery. This guide includes our own agency, as disclosed at the top.</p><p class="ar-author-l"><a href="{p}about.html">About us</a> <a href="https://www.linkedin.com/in/mosesmastery/" rel="me noopener" target="_blank">LinkedIn</a></p></div></section>
     </article>
   </main>
   {footer(p)}
@@ -1197,7 +1205,7 @@ print("built:", len(ARTICLES), "articles; header/footer refreshed on", ", ".join
 # ---------- 4. optional: cover images ----------
 if "--covers" in sys.argv:
     import covers
-    covers.render(ARTICLES, ROOT)
+    covers.render(ARTICLES + ([{"slug": listicle.SLUG}] if listicle.READY else []), ROOT)
     print("covers rendered")
 if "--pictures" in sys.argv:
     article_images.render(ROOT)
