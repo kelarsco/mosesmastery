@@ -91,6 +91,15 @@ PLATFORMS = [
         ("Design", "Square Online pages are rebuilt on a Shopify theme, since the design cannot be exported.")],
   urls=[("/product/product-name/ID", "/products/product-name"), ("/shop/category-name/ID", "/collections/category-name"), ("/about", "/pages/about"), ("/s/order", "Shopify cart and checkout (no redirect needed)")],
   faq=("Can I keep using Square in my physical shop?", "Often yes, but it depends on your setup. We review whether you keep Square for in person sales or move to Shopify POS, and plan the stock sync around that choice.")),
+ dict(k="ebay", n="eBay", mkt=True,
+  why="Sellers usually move from eBay to Shopify when they want a store of their own: their own brand and customer relationships, their own prices and policies, and no marketplace fees or rules deciding how the shop looks.",
+  care=[("Listings from a report", "eBay lets sellers download listings as a spreadsheet from Seller Hub. We clean titles, rebuild descriptions, map variations to Shopify variants and re-upload images in the quality Shopify needs."),
+        ("Buyers stay on eBay", "eBay does not hand over your buyers' contact details for marketing, so a Shopify store starts with an empty customer list. We set up the email and pop-up capture to start building your own list from day one."),
+        ("Feedback does not move", "Your eBay feedback score and reviews stay on eBay. The new store starts fresh, so we plan how to collect reviews from your first Shopify customers."),
+        ("Selling on both", "Many sellers keep eBay open while the new store grows. We can set up a marketplace connector so stock stays in step across both, or move fully. We agree this with you before building."),
+        ("eBay rules about links", "eBay restricts pointing buyers away from eBay inside listings and messages. We plan how you promote the new store, such as packaging inserts, email and social, so you stay within eBay's rules.")],
+  urls=[("ebay.com/itm/ITEM-ID", "Stays on eBay. It cannot be redirected, because eBay owns that address"), ("Your eBay Store address", "Stays on eBay. Point new traffic to your own domain instead"), ("Your own domain (if you have one)", "Connected to Shopify, so there is nothing old to redirect"), ("Product titles and descriptions", "Rewritten on Shopify so the new pages can be found in Google")],
+  faq=("Can I keep selling on eBay while I open a Shopify store?", "Often yes. It depends on eBay's rules for your account and category. We review your setup with you, then either connect both so stock stays in sync or plan a full move.")),
  dict(k="shopify", n="Shopify", hosted=True, s2s=True,
   why="Owners move from one Shopify store to another for several reasons: a new brand or company, merging two stores, moving to another region or currency setup, upgrading to Shopify Plus, or taking over a store from another agency.",
   care=[("Products and collections", "Products, variants, images, collections and metafields are exported and imported with their handles kept the same, so product addresses stay identical."),
@@ -124,11 +133,11 @@ def link_list(rel="../"):
     return f'<ul class="mig-list">{li}</ul>'
 
 def _platform_page(pl):
-    n = pl["n"]; s2s = pl.get("s2s")
+    n = pl["n"]; s2s = pl.get("s2s"); A = "an" if n[0] in "AEIOU" or n == "eBay" else "a"
     what = ["Products, variants, images and prices", "Collections or categories", "Customers (as records; passwords cannot be moved)", "Past orders, where your platform can export them", "Blog posts and pages, with titles and descriptions", "A full list of redirects from old addresses to new ones"]
     secs = [
      (f"Why stores move from {n} to Shopify" if not s2s else "Why stores move from one Shopify store to another", f'<p>{pl["why"]}</p><p>A migration is a good time to fix what was holding the store back. We plan it so your products, content and search visibility move with you, and we tell you early what cannot move.</p>'),
-     (f"What we move in a {n} to Shopify migration", "<ul>" + "".join(f"<li>{w}</li>" for w in what) + "</ul>"),
+     (f"What we move in {A} {n} to Shopify migration", "<ul>" + "".join(f"<li>{w}</li>" for w in what) + "</ul>"),
      (f"What needs extra care on {n}" if not s2s else "What needs extra care when moving between Shopify stores", "<ul>" + "".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in pl["care"]) + "</ul>"),
      ("Old addresses and redirects", f'<p>Shopify uses fixed address patterns such as /products/, /collections/, /pages/ and /blogs/. Your old addresses are mapped to them with permanent (301) redirects, so old links and search results still land on the right page. Typical patterns for {n} look like this, and we confirm the real ones by crawling your live store:</p>' + _t(pl["urls"], f"{n} address (typical)") + '<p>Rankings can still move for a few weeks after any migration, so we check search data after launch. We do not promise any ranking.</p>'),
      ("How the migration runs", "<ol>" + "".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in BASE_STEPS) + "</ol>"),
@@ -136,10 +145,17 @@ def _platform_page(pl):
      ("What a migration cannot do", "<ul><li>Customer passwords cannot be moved to Shopify. Customers set a new password after launch.</li><li>Your old design is not copied. The new store is built on a Shopify theme.</li><li>Nobody can guarantee rankings or sales after a move.</li></ul>"),
      ("Other migrations to Shopify", link_list()),
     ]
+    if pl.get("mkt"):
+        what = ["Product listings, variations, images and prices", "Collections built from your eBay categories", "A fresh customer list setup (eBay does not share buyer contact details)", "Policies, shipping and returns set up on Shopify", "Product titles and descriptions rewritten for Google search", "Store pages such as About, contact and policies"]
+        secs[1] = (f"What we move in {A} {n} to Shopify migration", "<ul>" + "".join(f"<li>{w}</li>" for w in what) + "</ul>")
+        secs[6] = ("What a migration cannot do", "<ul><li>eBay feedback, reviews and buyer contact details cannot be moved.</li><li>eBay listing addresses cannot be redirected to your new store.</li><li>Nobody can guarantee rankings or sales after a move.</li></ul>")
+    if pl.get("mkt"):
+        secs[3] = ("Your old eBay addresses", f'<p>Your eBay listings live on eBay, so they cannot be redirected to Shopify. What we can do is make the new store findable on its own: clear product titles, descriptions and page titles, a sitemap sent to Google, and your brand pages set up from day one.</p>' + _t(pl["urls"], "eBay address (typical)") + '<p>A new store has no search history, so traffic builds over time. We do not promise any ranking or sales.</p>')
     faqs = [
-     (f"How long does a {n} to Shopify migration take?" if not s2s else "How long does a Shopify to Shopify migration take?", "It depends on catalog size, how much of the design is rebuilt and which apps you use. We confirm the timeline in your written quote after reviewing your store."),
+     (f"How long does {A} {n} to Shopify migration take?" if not s2s else "How long does a Shopify to Shopify migration take?", "It depends on catalog size, how much of the design is rebuilt and which apps you use. We confirm the timeline in your written quote after reviewing your store."),
+     ((f"Will I lose my Google rankings when I leave {n}?" if not s2s else "Will I lose my Google rankings when I change Shopify stores?") if not pl.get("mkt") else "Will my eBay listings rank on my new store?", "Rankings do not carry over from eBay, because eBay listings are not on your own domain. The new store starts fresh and we set up the titles, descriptions and technical basics so it can be found. We do not guarantee rankings.") if pl.get("mkt") else
      (f"Will I lose my Google rankings when I leave {n}?" if not s2s else "Will I lose my Google rankings when I change Shopify stores?", "Rankings can move for a few weeks after any migration. We reduce the risk by keeping page titles, descriptions and content, and by redirecting every important old address. We do not guarantee rankings."),
-     ("Can customers and past orders be moved?", "Customers and past orders can usually be imported as records. Customer passwords cannot be moved, so customers set a new password the first time they sign in."),
+     (("Can customers and past orders be moved?", "Customers and past orders can usually be imported as records. Customer passwords cannot be moved, so customers set a new password the first time they sign in.") if not pl.get("mkt") else ("Can I bring my eBay buyers and feedback with me?", "No. eBay keeps buyer contact details and feedback on eBay. Your Shopify store starts with its own customer list, and we set up email capture and review collection so you can build both from your first sale.")),
      pl["faq"],
      ("How much does it cost?", "You receive a fixed quote after we review your store. The price depends on catalog size, design work, languages and apps. See the pricing page for how quotes work."),
     ]
@@ -149,7 +165,7 @@ def _platform_page(pl):
      "stitle": f"{title(pl)} Services | Moses Mastery",
      "h1": h1,
      "desc": (f"Move your store from {n} to Shopify with products, customers, content and redirects handled. Fixed quote before work starts. Moses Mastery." if not s2s else "Move products, customers, content and your theme from one Shopify store to another, with redirects and a fixed quote. Moses Mastery."),
-     "lead": (f"Moving from {n} to Shopify should not mean losing products, customers or search traffic. We move your catalog and content, rebuild the design on Shopify, redirect your old addresses and test checkout before the domain switches." if not s2s else "Moving to a new Shopify store should not mean starting from zero. We move your catalog, content and theme, set up redirects and test checkout before the domain switches."),
+     "lead": ("Moving from eBay to Shopify gives you a store of your own. We move your product listings, rebuild the brand on a Shopify theme, set up payments, shipping and policies, and test checkout before you launch." if pl.get("mkt") else f"Moving from {n} to Shopify should not mean losing products, customers or search traffic. We move your catalog and content, rebuild the design on Shopify, redirect your old addresses and test checkout before the domain switches." if not s2s else "Moving to a new Shopify store should not mean starting from zero. We move your catalog, content and theme, set up redirects and test checkout before the domain switches."),
      "sections": secs, "faqs": faqs,
      "related": ["shopify-agency-or-freelancer", "shopify-store-design-cost"],
     }
@@ -169,7 +185,7 @@ def build_all():
       ("Price and timeline", '<p>Each migration is quoted after we review your store. The price depends on the number of products, how much of the design is rebuilt, languages and apps. You get a fixed written quote before work starts. See <a href="../../pricing/">how our pricing works</a>.</p>'),
      ],
      "faqs": [
-      ("Which platforms do you migrate to Shopify?", "Wix, Squarespace, Webflow, WooCommerce, WordPress, Magento, PrestaShop, Shopware, OpenCart, BigCommerce, Square and other Shopify stores. If your platform is not listed, send us the link and we will tell you what is possible."),
+      ("Which platforms do you migrate to Shopify?", "Wix, Squarespace, Webflow, WooCommerce, WordPress, Magento, PrestaShop, Shopware, OpenCart, BigCommerce, Square, eBay and other Shopify stores. If your platform is not listed, send us the link and we will tell you what is possible."),
       ("Will my store go offline during migration?", "No. The new store is built and tested while the old one keeps selling. Only the final domain switch needs a short planned window."),
       ("Will I lose my SEO?", "Rankings can move for a few weeks after any migration. We keep titles, descriptions and content, redirect every important old address and check search data after launch. No one can guarantee rankings."),
       ("Can customers log in with their old passwords?", "No. Shopify cannot import passwords. Customers are invited to set a new one."),
