@@ -401,3 +401,8 @@
 @keyframes hsBar { from { transform: scaleX(0); } to { transform: none; } }
 @keyframes hsZoom { from { transform: scale(1.07); } to { transform: none; } }
 @media (max-width: 769px) { .hs-nav { margin-top: .35rem; } .home .hero-content { padding-bottom: .5rem; } }
+
+.home #price.price-strip{display:flex;align-items:center;justify-content:space-between;gap:1rem 2rem;flex-wrap:wrap;max-width:1360px;margin:3rem auto;padding:1.4rem 40px;border-top:1px solid rgba(0,0,0,.12);border-bottom:1px solid rgba(0,0,0,.12)}
+.home #price.price-strip .ps-txt{margin:0;font-size:1.05rem;line-height:1.5}
+.home #price.price-strip .ps-link{font-weight:600;text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
+@media(max-width:640px){.home #price.price-strip{padding:1.2rem 16px;margin:2rem 0}}
