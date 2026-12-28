@@ -269,7 +269,7 @@
   sb.auth.getSession().then(function (r) {
     var s = r.data && r.data.session; if (!s) return gate('Please sign in to open the dashboard.', [['Sign in', 'account.html']]);
     sb.from('admins').select('email').limit(1).then(function (a) {
-      if (a.error || !a.data || !a.data.length) return gate('This account (' + s.user.email + ') does not have admin access.', [['Switch account', 'account.html'], ['Back to site', 'index.html']]);
+      if (a.error || !a.data || !a.data.length) return gate('This account (' + s.user.email + ') does not have admin access.', [['Switch account', 'account.html'], ['Back to site', './']]);
       start(s.user.email);
     });
   });

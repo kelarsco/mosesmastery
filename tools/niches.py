@@ -5,7 +5,7 @@ def _stores(items):
     li = "".join(f'<li><a href="{u}" target="_blank" rel="noopener noreferrer"><strong>{n}</strong></a> ({d})</li>' for n, u, d in items)
     return f'<p>Stores from our portfolio in this space (open any to see the live site):</p><ul>{li}</ul><p>See more on the <a href="../../projects.html">projects page</a>.</p>'
 
-PRICE = "<p>Store Launch packages are one-time projects: Starter from $500, Growth from $950 and Premium from $1,500. Growth Marketing plans (ads, CRO and ongoing optimization) start from $2,000 per month, and ad spend is paid directly to Meta, Google and TikTok. After you send your store link and goals, you receive a fixed quote. See the <a href=\"../../index.html#price\">package details</a>.</p>"
+PRICE = "<p>Store Launch packages are one-time projects: Starter from $500, Growth from $950 and Premium from $1,500. Growth Marketing plans (ads, CRO and ongoing optimization) start from $2,000 per month, and ad spend is paid directly to Meta, Google and TikTok. After you send your store link and goals, you receive a fixed quote. See the <a href=\"../../#price\">package details</a>.</p>"
 
 NICHES = [
 {
