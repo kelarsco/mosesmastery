@@ -152,9 +152,29 @@ def s_ask(img):
         f'<div style="margin-top:18px;background:{INK};color:#fff;border-radius:20px;text-align:center;font-size:46px;font-weight:800;padding:20px">View store</div></div></div>')
 
 
+def s_spam(img):
+    line = lambda t, n: f'<div class="row" style="flex:1;gap:36px;background:#fff;border-radius:30px;padding:0 40px;box-shadow:0 8px 24px rgba(60,30,0,.1)">{badge(MAIL, 110)}<b style="font-size:76px">{t}</b><span style="margin-left:auto;font-size:56px;font-weight:700;color:#b84600">{n}</span></div>'
+    return 1400, 900, (f'<div style="height:100%;background:#fff1e2;padding:54px 60px 60px;display:flex;flex-direction:column;gap:32px"><div class="row" style="font-size:100px;font-weight:800">Spam<span style="margin-left:auto;background:{INK};color:#fff;font-size:60px;border-radius:99px;padding:10px 44px">3</span></div>'
+                       + line("Order confirmed", "Today") + line("Your parcel", "Today") + line("Your cart", "Friday") + "</div>")
+
+
+def s_no_shipping(img):
+    row = lambda a, b: f'<div class="row" style="justify-content:space-between;font-size:38px;font-weight:700;padding:20px 0;border-top:3px solid #e3e6e8"><span>{a}</span><b>{b}</b></div>'
+    return 414, 910, (f'<div style="padding:70px 26px 0"><div style="font-size:56px;font-weight:800;margin-bottom:26px">Checkout</div>{row("Canvas tote", "$47")}{row("Ship to", "Canada")}'
+                      f'<div style="margin-top:18px;border:5px solid {INK};border-radius:26px;padding:28px 24px"><svg width="76" viewBox="0 0 48 48" style="display:block;margin-bottom:16px"><path d="M24 4l21 38H3z" fill="#d92d20"/><path d="M24 18v11M24 35v.6" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>'
+                      '<div style="font-size:50px;font-weight:800;line-height:1.06">Shipping not available</div></div><div style="margin-top:30px;background:#dcdfe2;color:#777;border-radius:22px;text-align:center;font-size:44px;font-weight:800;padding:28px 0">Pay now</div></div>')
+
+
 # ---------- per article: layout, headline, size, screen, corners of the screen in the 1200x630 cover ----------
 # corners run top left, top right, bottom right, bottom left. blend=True keeps the photo's own glare, for screens that are white in the photo.
 COVERS = {
+    "shopify-payouts-on-hold": dict(h="Shopify|_Payouts_|[On Hold?]|Do This First", size=78),
+    "shopify-chargeback-item-not-received": dict(h="Customer Says|_Not Received?_|Answer the|[Chargeback]", size=70),
+    "shopify-emails-going-to-spam": dict(h="Shopify|_Emails Going_|to [Spam?]|Fix the Sender", size=72, screen=s_spam, blend=True,
+        at=[(762.5, 104.5), (1105.5, 134.0), (1020.5, 432.5), (676.0, 357.5)]),
+    "shopify-shipping-not-available-at-checkout": dict(h="Shipping|_Not Available_|at Checkout?|[Fix It]", size=76, screen=s_no_shipping, blend=True,
+        at=[(775.5, 34.0), (1023.0, 32.0), (1031.5, 589.5), (775.5, 590.5)]),
+    "shopify-store-no-reviews-build-trust": dict(h="New Store,|_No Reviews?_|How to Earn|[Trust]", size=78),
     "shopify-traffic-but-no-sales": dict(h="Traffic|_but No Sales?_|Find the|[Real Cause]", size=78),
     "shopify-fake-abandoned-checkouts": dict(h="Fake Shopify|_Checkouts:_|How to Stop|[the Bots]", size=78, screen=s_flagged, blend=True,
         at=[(688.0, 140.3), (1170.3, 141.8), (1170.3, 443.7), (688.0, 443.7)]),

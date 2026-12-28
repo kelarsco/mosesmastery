@@ -6,11 +6,68 @@ The drawings are in tools/article_drawings.py. Photos live in tools/article-phot
 import html, os, re
 from article_drawings import DRAW, STYLE
 from article_drawings_questions import DRAW as DRAW_QUESTIONS
+from article_drawings_questions_2 import DRAW as DRAW_QUESTIONS_2
 from covers import in_brand
 DRAW.update(DRAW_QUESTIONS)
+DRAW.update(DRAW_QUESTIONS_2)
 
 # slug: [(h2 id, file name, width, height, alt text, caption)]
 IMAGES = {
+    "shopify-payouts-on-hold": [
+        ("really", "shopify-payout-delay-or-hold", 1200, 980,
+         "Four payout situations: just paid out needs 1 to 3 bank days, new bank account pauses 4 days, failed payout needs correct details, held or in review means Shopify needs something",
+         "The first three are normal delays. Only the last one is a real hold."),
+        ("first", "shopify-payout-hold-first-day", 1200, 1040,
+         "Clipboard list for the first 24 hours of a payout hold: log in as the owner, search the owner's email, check that it is real, send one full reply, ship every open order",
+         "What to do on the first day, in order."),
+        ("cash", "cash-runway-during-payout-hold", 1200, 800,
+         "Two bars showing how long 4,000 dollars lasts: 15 days with ads running and 25 days with ads paused",
+         "The example above. Pausing ads adds about ten days."),
+    ],
+    "shopify-chargeback-item-not-received": [
+        ("evidence", "chargeback-evidence-order", 1200, 960,
+         "Four kinds of chargeback evidence in order: delivery confirmation, address match, dates and customer messages",
+         "Put the proof of delivery at the top, because the reviewer may only read the first page closely."),
+        ("write", "item-not-received-dispute-timeline", 1200, 940,
+         "Example dispute timeline: ordered 28 November, shipped 29 November, delivered 4 December to the same address, dispute opened 11 December",
+         "The dates from the example answer. Delivery comes before the dispute."),
+        ("fight", "fight-or-accept-a-chargeback", 1200, 740,
+         "A choice: with proof of delivery to the right address, fight the chargeback. Without it, accept it or refund early",
+         "A quick way to decide."),
+    ],
+    "shopify-emails-going-to-spam": [
+        ("sender", "shopify-sender-email-comparison", 1200, 900,
+         "Two example order emails: one from a shopifyemail.com address that customers do not know, one from hello at the store's own domain",
+         "The same email, from two different senders."),
+        ("test", "gmail-spf-dkim-dmarc-pass", 1200, 960,
+         "Example of the Gmail Show original check with SPF, DKIM and DMARC all marked PASS",
+         "A drawing of what to look for in Gmail. All three should pass."),
+        ("habits", "gmail-spam-complaint-limits", 1200, 860,
+         "Out of 1,000 emails that reach Gmail, 1 spam complaint is 0.1 percent and 3 complaints is 0.3 percent, which is too many",
+         "Google's limits, shown for 1,000 emails."),
+    ],
+    "shopify-shipping-not-available-at-checkout": [
+        ("gap", "shopify-shipping-rate-gap", 1200, 1000,
+         "Example carts against two shipping rates: 40 dollars pays 6 dollars shipping, 47 dollars gets no rate, 55 dollars ships free, and 55 dollars with 10 percent off gets no rate",
+         "Two of these four carts cannot check out, and nothing in the settings looks wrong."),
+        ("profile", "shopify-mixed-shipping-profiles", 1200, 900,
+         "A cart with small parcels that have a rate and heavy items with no rate, ending in Shipping not available",
+         "Each product may ship alone, and still fail together."),
+        ("stop", "shopify-checkout-test-carts", 1200, 1040,
+         "Clipboard list of five test carts: one small order, one large order, two product types, with a discount code, to another country",
+         "Run these five after every shipping change."),
+    ],
+    "shopify-store-no-reviews-build-trust": [
+        ("show", "new-store-product-page-trust", 1200, 900,
+         "Phone showing an example product page for a new store with its own photo, delivery cost and time, the maker's name and a contact email",
+         "An example product page with no reviews that still answers the main doubts."),
+        ("avoid", "fake-or-real-looking-store", 1200, 800,
+         "Two lists: a store looks fake with a restarting timer, supplier photos, ten badges and a Gmail contact, and real with clear delivery, own photos, a name and its own domain",
+         "Small details decide which side a stranger puts you on."),
+        ("five", "orders-needed-for-five-reviews", 1200, 860,
+         "Orders needed for five reviews: 50 if one buyer in ten replies, 20 if one buyer in four replies",
+         "Example reply rates, not averages. Writing personally can save you a lot of waiting."),
+    ],
     "shopify-seo-guide": [
         ("keywords", "shopify-keyword-intent-example", 1200, 900,
          "Two example searches matched to page types: waterproof dog bed large goes to a collection or product page, how to wash a dog bed goes to a blog article",
