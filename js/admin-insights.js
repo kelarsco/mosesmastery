@@ -116,7 +116,7 @@
       d.appendChild(ol); jr._body.appendChild(d);
     });
   }
-  function nameOf(t) { var N = { page_view: 'Page view', scroll_50: 'Scrolled 50%', scroll_90: 'Scrolled 90%', book_call: 'Booked a call click', whatsapp_click: 'WhatsApp click', email_click: 'Email click', phone_click: 'Phone click', store_click: 'Store opened', form_start: 'Started the form', form_submit: 'Sent the form', rage_click: 'Rage click', js_error: 'Site error', contact_click: 'Contact click', cta_click: 'Article call to action click', sign_in_click: 'Sign in click' }; return N[t] || t; }
+  function nameOf(t) { var N = { page_view: 'Page view', scroll_50: 'Scrolled 50%', scroll_90: 'Scrolled 90%', book_call: 'Booked a call click', whatsapp_click: 'WhatsApp click', email_click: 'Email click', phone_click: 'Phone click', store_click: 'Store opened', form_start: 'Started the form', form_error: 'Form problem', form_submit: 'Sent the form', rage_click: 'Rage click', js_error: 'Site error', contact_click: 'Contact click', cta_click: 'Article call to action click', sign_in_click: 'Sign in click' }; return N[t] || t; }
 
   /* ---------- INSIGHTS ---------- */
   function renderInsights() {
