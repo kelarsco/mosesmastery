@@ -19,8 +19,8 @@
   /* ---------- opening: two slides. The yellow line fills for 7 seconds, and when it is full the slide changes ---------- */
   var hs = document.querySelector('.hero'), nav = hs && hs.querySelector('.hs-nav');
   if (nav) {
-    var bgs = hs.querySelectorAll('.bg-image'), txs = hs.querySelectorAll('.hs-txt'), dots = nav.querySelectorAll('.hs-dot'), pause = nav.querySelector('.hs-pause');
-    var at = 0, seen = true, stopped = false, over = false;
+    var bgs = hs.querySelectorAll('.bg-image'), txs = hs.querySelectorAll('.hs-txt'), dots = nav.querySelectorAll('.hs-dot');
+    var at = 0, seen = true, over = false;
     var show = function (n) {
       if (n === at) return;
       at = n;
@@ -28,7 +28,7 @@
       each(txs, function (t, i) { t.inert = i !== n; });
       each(dots, function (d, i) { if (i === n) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current'); });
     };
-    var hold = function () { hs.classList.toggle('hs-hold', stopped || over || !seen); };
+    var hold = function () { hs.classList.toggle('hs-hold', over || !seen); };
     var start = function () {
       var two = bgs[1], im = new Image();
       im.onload = function () { two.classList.add('ready'); nav.hidden = false; if (!reduce) hs.classList.add('hs-go'); };
@@ -38,11 +38,6 @@
     each(dots, function (d, i) {
       d.addEventListener('click', function () { show(i); });
       d.addEventListener('animationend', function () { show((i + 1) % dots.length); });
-    });
-    var word = document.documentElement.lang === 'de' ? ['Pause', 'Abspielen'] : ['Pause slides', 'Play slides'];
-    pause.setAttribute('aria-label', word[0]);
-    pause.addEventListener('click', function () {
-      stopped = !stopped; pause.setAttribute('aria-pressed', stopped); pause.setAttribute('aria-label', word[stopped ? 1 : 0]); hold();
     });
     hs.addEventListener('focusin', function (e) { over = e.target.matches(':focus-visible'); hold(); });
     hs.addEventListener('focusout', function () { over = false; hold(); });
