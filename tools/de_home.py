@@ -306,6 +306,25 @@ ATTR.update({
 "All services": "Alle Leistungen",
 })
 
+TXT.update({
+"We design and build Shopify stores that show": "Wir gestalten und bauen Shopify-Shops, die Ihre Produkte gut zeigen und den Kauf leicht machen, von der ersten Seite bis zum Checkout.",
+"We find where shoppers drop out": "Wir finden heraus, wo Kunden Ihren Shop verlassen, und verbessern genau diese Seiten, damit mehr Ihrer bisherigen Besucher auch kaufen.",
+"We plan, create and manage campaigns": "Wir planen, erstellen und betreuen Kampagnen, die Ihre Produkte den passenden Kunden zeigen, mit Tracking, das zeigt, was jede einzelne bringt.",
+"SEO for Shopify & Etsy": "SEO für Shopify & Etsy",
+"We fix what stops Google": "Wir beheben, was Google am Lesen Ihres Shops hindert, und verbessern dann die Kategorien, Produkte und Angebote, nach denen Kunden suchen.",
+"We shape the look, voice and message": "Wir entwickeln Aussehen, Ton und Botschaft, damit Ihre Marke leicht erkannt wird und Vertrauen schafft, in Ihrem Shop und überall, wo Sie verkaufen.",
+"Talk to us about your brand": "Sprechen wir über Ihre Marke",
+"We automate order, support and reporting": "Wir automatisieren Bestellungen, Support und Reporting, richten Chat-Assistenten für Ihren Shop ein und erstellen KI-Inhalte, die ein Mensch prüft.",
+})
+ATTR.update({
+"Skincare bottles styled on a white arch": "Hautpflegeflaschen auf einem weißen Bogen vor einer sonnigen gelben Wand",
+"Hand holding three paper shopping bags": "Hand mit drei Papiertragetaschen vor einer orangefarbenen Wand",
+"Shopper in headphones": "Kundin mit Kopfhörern am Smartphone vor einer orangefarbenen Wand",
+"Magnifying glass standing": "Lupe auf einer gelben Fläche",
+"Plain matte black product box": "Schlichte mattschwarze Produktbox im Studiolicht",
+"Flowing orange and yellow": "Fließende abstrakte Form in Orange und Gelb",
+})
+
 def _norm(s): return " ".join(html.unescape(s).split())
 def _look(m, s):
     n = _norm(s)
