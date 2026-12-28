@@ -30,5 +30,10 @@ All photos are from Pexels, free for commercial use under https://www.pexels.com
 | shopify-orders-do-not-match-meta-ga4 | https://www.pexels.com/photo/7552366/ |
 | shopify-products-not-showing-on-google | https://www.pexels.com/photo/8217370/ |
 | shopify-traffic-but-no-sales | https://www.pexels.com/photo/8837808/ |
+| shopify-payouts-on-hold | https://www.pexels.com/photo/7793989/ |
+| shopify-chargeback-item-not-received | https://www.pexels.com/photo/13456097/ |
+| shopify-emails-going-to-spam | https://www.pexels.com/photo/27505478/ |
+| shopify-shipping-not-available-at-checkout | https://www.pexels.com/photo/9164560/ |
+| shopify-store-no-reviews-build-trust | https://www.pexels.com/photo/7289733/ |
 
 Some photos had blue, green, pink or purple backgrounds shifted to yellow and orange to match the logo colors (Dec 2026).

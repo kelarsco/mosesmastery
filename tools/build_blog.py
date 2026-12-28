@@ -153,6 +153,11 @@ W(os.path.join(ROOT, "blog", "index.html"), page)
 
 # --- articles
 STITLES = {
+    "shopify-payouts-on-hold": "Shopify Payouts on Hold? What to Do First",
+    "shopify-chargeback-item-not-received": "Item Not Received Chargeback on Shopify: What to Do",
+    "shopify-emails-going-to-spam": "Shopify Emails Going to Spam? How to Fix It",
+    "shopify-shipping-not-available-at-checkout": "Shipping Not Available at Shopify Checkout? Fix It",
+    "shopify-store-no-reviews-build-trust": "New Shopify Store With No Reviews? Earn Trust",
     "shopify-traffic-but-no-sales": "Shopify Traffic but No Sales? Find the Real Cause",
     "shopify-fake-abandoned-checkouts": "Fake Abandoned Checkouts on Shopify: Stop the Bots",
     "sell-on-chatgpt-with-shopify": "How to Sell on ChatGPT with Shopify",
@@ -209,18 +214,23 @@ _SV = {"cro": ("shopify-conversion-rate-optimization", "Shopify conversion rate 
        "gmc": ("google-merchant-center-optimization", "Google Merchant Center optimization"), "meta": ("meta-ads-for-shopify", "Meta ads for Shopify"), "etsy": ("etsy-seo-and-store-optimization", "Etsy SEO and store optimization"), "ai": ("ai-automation-for-shopify", "AI automation for Shopify")}
 _TOOL = {"audit": ("audit.html", "Run the free store audit"), "calc": ("calculator.html", "Try the free revenue checker"), "cost": ("shopify-cost-calculator.html", "Estimate your cost with the free Shopify store cost calculator")}
 CLUSTERS = {
- "shopify-traffic-but-no-sales": ("cro", ["shopify-conversion-rate-optimization-checklist", "shopify-mobile-optimization"], "audit"),
- "shopify-fake-abandoned-checkouts": ("ai", ["shopify-abandoned-cart-emails", "ai-automation-for-shopify-stores"], None),
+ "shopify-payouts-on-hold": ("cro", ["shopify-chargeback-item-not-received", "shopify-fake-abandoned-checkouts"], "audit"),
+ "shopify-chargeback-item-not-received": ("ai", ["shopify-payouts-on-hold", "shopify-emails-going-to-spam"], None),
+ "shopify-emails-going-to-spam": ("ai", ["shopify-abandoned-cart-emails", "shopify-fake-abandoned-checkouts"], None),
+ "shopify-shipping-not-available-at-checkout": ("design", ["shopify-traffic-but-no-sales", "shopify-store-audit-checklist"], "audit"),
+ "shopify-store-no-reviews-build-trust": ("design", ["shopify-traffic-but-no-sales", "shopify-emails-going-to-spam"], "audit"),
+ "shopify-traffic-but-no-sales": ("cro", ["shopify-conversion-rate-optimization-checklist", "shopify-mobile-optimization", "shopify-store-no-reviews-build-trust", "shopify-shipping-not-available-at-checkout"], "audit"),
+ "shopify-fake-abandoned-checkouts": ("ai", ["shopify-abandoned-cart-emails", "ai-automation-for-shopify-stores", "shopify-payouts-on-hold"], None),
  "sell-on-chatgpt-with-shopify": ("seo", ["seo-geo-aeo-explained", "shopify-product-page-seo"], "audit"),
  "shopify-products-not-showing-on-google": ("seo", ["shopify-product-page-seo", "shopify-seo-guide"], "audit"),
  "shopify-orders-do-not-match-meta-ga4": ("meta", ["meta-ads-for-shopify-stores", "tiktok-ads-for-shopify"], "calc"),
  "shopify-conversion-rate-optimization-checklist": ("cro", ["shopify-store-audit-checklist", "shopify-cro-audit-cost", "shopify-traffic-but-no-sales"], "audit"),
- "shopify-store-audit-checklist": ("cro", ["shopify-conversion-rate-optimization-checklist", "shopify-cro-audit-cost"], "audit"),
+ "shopify-store-audit-checklist": ("cro", ["shopify-conversion-rate-optimization-checklist", "shopify-cro-audit-cost", "shopify-shipping-not-available-at-checkout"], "audit"),
  "shopify-cro-audit-cost": ("cro", ["shopify-store-audit-checklist", "shopify-agency-or-freelancer"], "audit"),
  "shopify-redesign-or-optimize": ("design", ["shopify-store-design-cost", "shopify-conversion-rate-optimization-checklist"], "calc"),
  "shopify-store-design-cost": ("design", ["shopify-redesign-or-optimize", "shopify-agency-or-freelancer"], "cost"),
  "shopify-agency-or-freelancer": ("design", ["shopify-store-design-cost", "shopify-cro-audit-cost"], "cost"),
- "shopify-abandoned-cart-emails": ("cro", ["shopify-conversion-rate-optimization-checklist", "shopify-speed-optimization", "shopify-fake-abandoned-checkouts"], "calc"),
+ "shopify-abandoned-cart-emails": ("cro", ["shopify-conversion-rate-optimization-checklist", "shopify-speed-optimization", "shopify-fake-abandoned-checkouts", "shopify-emails-going-to-spam"], "calc"),
  "shopify-mobile-optimization": ("cro", ["shopify-speed-optimization", "shopify-conversion-rate-optimization-checklist", "shopify-traffic-but-no-sales"], "audit"),
  "tiktok-ads-for-shopify": ("meta", ["meta-ads-for-shopify-stores", "shopify-speed-optimization", "shopify-orders-do-not-match-meta-ga4"], "audit"),
  "shopify-seo-for-clothing-stores": ("seo", ["shopify-product-page-seo", "shopify-speed-optimization"], "audit"),
@@ -242,7 +252,7 @@ def cta_what(a):
     c = CLUSTERS.get(a["slug"]); return CTA_WHAT[c[0] if c else "design"]
 def mid_cta(body, a, p):
     parts = re.split(r'(?=<h2 id=")', body)
-    if len(parts) < 6: return body
+    if len(parts) < 6 or a.get("nomid"): return body  # nomid: the topic is not a job we can do for them
     ss, sl = cta_svc(a)
     box = f'<aside class="ar-mid"><p><strong>Short on time?</strong> We can do this for you. <a data-cta="Blog mid: Free quote" href="{p}contact.html">Get a free quote</a> or <a data-cta="Blog mid: Service page" href="{p}services/{ss}/">see our {sl.lower() if sl[:3] not in ("Goo","Met","Ets","Sho","AI ") else sl} service</a>.</p></aside>'
     parts.insert(5 if 'id="ours"' in body else 3, box); return "".join(parts)  # keep clear of the "what we charge" buttons

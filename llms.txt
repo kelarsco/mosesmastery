@@ -57,6 +57,11 @@ Social: https://www.linkedin.com/in/mosesmastery/, https://www.instagram.com/mos
 - Growth Marketing packages (monthly, ad spend not included): Launch from $2,000, Accelerate from $6,000, Elite from $10,500
 
 ## Blog
+- [Shopify payouts on hold: what to do first](https://www.mosesmastery.com/blog/shopify-payouts-on-hold/)
+- [Item not received chargeback on Shopify: how to answer it](https://www.mosesmastery.com/blog/shopify-chargeback-item-not-received/)
+- [Shopify emails going to spam: fix the sender first](https://www.mosesmastery.com/blog/shopify-emails-going-to-spam/)
+- [Shipping not available at Shopify checkout: find the cause](https://www.mosesmastery.com/blog/shopify-shipping-not-available-at-checkout/)
+- [New Shopify store with no reviews: how to earn trust](https://www.mosesmastery.com/blog/shopify-store-no-reviews-build-trust/)
 - [Shopify store getting traffic but no sales: find the cause](https://www.mosesmastery.com/blog/shopify-traffic-but-no-sales/)
 - [Fake abandoned checkouts on Shopify: stop the bots](https://www.mosesmastery.com/blog/shopify-fake-abandoned-checkouts/)
 - [How to sell on ChatGPT with Shopify](https://www.mosesmastery.com/blog/sell-on-chatgpt-with-shopify/)
