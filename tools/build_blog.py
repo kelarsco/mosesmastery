@@ -632,14 +632,14 @@ PRICING_BODY = """<h2 id="store">Store launch packages (one time)</h2>
 <p>Prices are starting points. Your fixed quote depends on the number of products, pages and features. To compare with the wider market, see <a href="../blog/shopify-store-design-cost/">what Shopify website design costs</a> or use the <a href="../shopify-cost-calculator.html">store cost calculator</a>.</p>
 <table><thead><tr><th>Package</th><th>From</th><th>Included</th><th>Not included</th></tr></thead><tbody>
 <tr><td><strong>Starter</strong></td><td>$500</td><td>Conversion focused store design, product and niche research, payment gateway setup, SSL certificate setup.</td><td>Premium design and UX work, multilanguage and multicurrency setup, advanced custom features.</td></tr>
-<tr><td><strong>Growth</strong></td><td>$950</td><td>Everything in Starter, plus premium store design and UX, and multilanguage and multicurrency setup.</td><td>Advanced custom features, privacy, terms and policy pages setup.</td></tr>
+<tr><td><strong>Growth</strong><span class="rec-badge">Recommended</span></td><td>$950</td><td>Everything in Starter, plus premium store design and UX, and multilanguage and multicurrency setup.</td><td>Advanced custom features, privacy, terms and policy pages setup.</td></tr>
 <tr><td><strong>Premium</strong></td><td>$1,500</td><td>Everything in Growth, plus advanced custom features and privacy, terms and policy pages setup.</td><td>Ongoing marketing, ad spend, and anything outside the written scope.</td></tr>
 </tbody></table>
 <h2 id="growth">Growth marketing plans (monthly)</h2>
 <p>Monthly plans are quoted to your store and goals. Ad spend is paid directly to Meta, Google and TikTok and is not included in these prices.</p>
 <table><thead><tr><th>Plan</th><th>From per month</th><th>Included</th></tr></thead><tbody>
 <tr><td><strong>Launch</strong></td><td>$2,000</td><td>Conversion rate optimization, content strategy, search engine optimization, automated email flows, and Meta, Google and TikTok ad campaigns.</td></tr>
-<tr><td><strong>Accelerate</strong></td><td>$6,000</td><td>Everything in Launch, plus advanced email marketing and a social proof and review strategy.</td></tr>
+<tr><td><strong>Accelerate</strong><span class="rec-badge">Recommended</span></td><td>$6,000</td><td>Everything in Launch, plus advanced email marketing and a social proof and review strategy.</td></tr>
 <tr><td><strong>Elite</strong></td><td>$10,500</td><td>Everything in Accelerate, plus continuous performance optimization, multiplatform ad management and advanced retargeting funnels.</td></tr>
 </tbody></table>
 <h2 id="quote">What affects your quote</h2>
@@ -672,8 +672,9 @@ def _stack(h):
         rows = re.findall(r"<tr>(.*?)</tr>", body, re.S)
         out = ""
         for r in rows:
+            rec = "rec-badge" in r
             cells = re.findall(r"<td>(.*?)</td>", r, re.S)
-            out += "<tr>" + "".join(f'<td data-label="{heads[i]}">{c}</td>' for i, c in enumerate(cells)) + "</tr>"
+            out += ('<tr class="rec">' if rec else "<tr>") + "".join(f'<td data-label="{heads[i]}">{c}</td>' for i, c in enumerate(cells)) + "</tr>"
         return '<table class="stack"><thead><tr>' + "".join(f"<th>{x}</th>" for x in heads) + "</tr></thead><tbody>" + out + "</tbody></table>"
     return re.sub(r"<table>.*?</table>", one, h, flags=re.S)
 PRICING_BODY = _stack(PRICING_BODY)
