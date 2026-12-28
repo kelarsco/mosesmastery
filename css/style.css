@@ -3694,6 +3694,11 @@ body:not(.bl-page) .hd-sign:hover { color: var(--secondary); }
 .contact .qf-nav,.contact .qf-chips{justify-content:flex-start}
 .contact .form-lft:has(.qf){height:auto!important;padding:0 0 1rem!important}
 @media(min-width:770px){.contact .cont-form.qf{margin-top:3.5rem}}
+.qf-pane legend:focus{outline:none}
+.qf-f .cont-status{margin:.5rem 0 0}
+@media(max-width:999px){#contact .form-rgt{display:none}} /* the same contact links sit under the form */
+@media(max-width:769px){#contact .sec-tit+.cont-form{margin-top:130px}
+body:has(.qf :is(input:not([type=checkbox],[type=radio]),textarea):focus) .mm-wa{opacity:0;pointer-events:none}} /* never cover a field while typing */
 /* thank-you page: never clip content, stack actions cleanly */
 .thk-sec,.thk-sec[class]{height:auto!important;min-height:100vh;overflow:visible}
 .thk-actions{flex-direction:column;gap:1.1rem}
