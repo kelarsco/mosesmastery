@@ -3057,7 +3057,7 @@ thank you
   }
 }
 
-@media (min-width: 340px) and (max-width: 800px) {
+@media (min-width: 280px) and (max-width: 800px) {
   /*----------------------------
   header
   ------------------------------ */
@@ -3076,7 +3076,7 @@ thank you
     width: 70px;
   }
   
-  @media (min-width: 340px) and (max-width: 769px) {
+  @media (min-width: 280px) and (max-width: 769px) {
     .hd-cont {
   
   padding: 10px;

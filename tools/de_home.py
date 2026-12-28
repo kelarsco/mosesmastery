@@ -16,6 +16,10 @@ TXT = {
 "AI automation": "KI-Automatisierung",
 "Get Your Free Audit": "Kostenlosen Audit anfordern",
 "See our work": "Unsere Projekte",
+"Make your store easy to buy from.": "Einkaufen in Ihrem Shop, ganz einfach.",
+"Shoppers leave when a page is slow": "Kunden springen ab, wenn eine Seite langsam, verwirrend oder wenig vertrauenswürdig ist. Wir verbessern Ihre Produktseiten, den Warenkorb und den Checkout, damit der Kauf auf jedem Handy leicht fällt.",
+"Improve My Store": "Meinen Shop verbessern",
+"Talk to us": "Sprechen wir",
 "Stores featured in our portfolio": "Shops aus unserem Portfolio",
 
 "Our Services": "Unsere Leistungen",
