@@ -79,16 +79,29 @@
 .home .mm-wa.is-on { animation: none; }
 .home .mm-cta:active, .home .btn-row .btn:active, .home .pk-cta:active { transform: scale(.97); transition-duration: .14s; }
 
-/* ---------- store names strip ---------- */
-.names { padding: 2.8rem 0 5.6rem; background: #fff; overflow: hidden; }
-.names h2 { font: 800 clamp(1.9rem, 6.4vw, 3rem)/1.12 "Inter", sans-serif; letter-spacing: -.035em; text-transform: none; color: #0d0d0d; text-align: center; padding: 0 1.4rem; margin: 0 auto 2.2rem; max-width: 18ch; text-wrap: balance; }
-.names h2 em { font-style: normal; color: #e85d00; }
-.names-view { overflow: hidden; -webkit-mask: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); mask: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); }
-.names-in { display: flex; width: max-content; animation: hmDrift 48s linear infinite; }
-.names-row { display: flex; list-style: none; flex: none; }
-.names-row li { padding: 0 clamp(1.6rem, 3vw, 3rem); font: 800 clamp(1.9rem, 3.6vw, 2.9rem)/1.25 "Inter", sans-serif; letter-spacing: -.02em; color: #1c1c1c; white-space: nowrap; }
-@keyframes hmDrift { to { transform: translateX(-50%); } }
-@media (hover: hover) and (pointer: fine) { .names-view:hover .names-in { animation-play-state: paused; } }
+/* ---------- store names: five at a time, each one blurs out and the next blurs in ----------
+   General Sans comes from Fontshare (linked in the head), Quicksand is in asset/fonts. */
+@font-face { font-family: "Quicksand"; font-weight: 300 700; font-display: swap; src: url(../asset/fonts/quicksand-latin-wght-normal.woff2) format("woff2"); }
+.names { --fg: #f2f0e8; --line: rgba(242, 240, 232, .12); --rail: 12px; --ease: cubic-bezier(.16, 1, .3, 1); position: relative; z-index: 3; padding: clamp(40px, 5vw, 72px) 0 clamp(64px, 8vw, 120px); background: #0a0b09; color: var(--fg); border-block: 1px solid var(--line); }
+/* a small cross where the line meets each side margin, top and bottom */
+.names::before, .names::after { content: ""; position: absolute; left: calc(var(--rail) - 5px); right: calc(var(--rail) - 5px); height: 11px; opacity: .5; pointer-events: none;
+  background: linear-gradient(var(--fg), var(--fg)) 0 50% / 11px 1px no-repeat, linear-gradient(var(--fg), var(--fg)) 5px 0 / 1px 11px no-repeat, linear-gradient(var(--fg), var(--fg)) 100% 50% / 11px 1px no-repeat, linear-gradient(var(--fg), var(--fg)) calc(100% - 5px) 0 / 1px 11px no-repeat; }
+.names::before { top: -6px; }
+.names::after { bottom: -6px; }
+.names-head { display: grid; justify-items: center; gap: 14px; margin: 0 28px clamp(20px, 3vw, 36px); text-align: center; }
+.names h2 { margin: 0; padding: 0; font: 500 1.25rem/1.4 "Quicksand", "Inter", sans-serif; letter-spacing: -.01em; word-spacing: normal; text-transform: none; color: #9b9d95; }
+.names-count { display: inline-flex; align-items: center; gap: 8px; height: 32px; padding: 0 14px; border-radius: 999px; background: rgba(242, 240, 232, .08); font: 600 .875rem/1 "Quicksand", "Inter", sans-serif; letter-spacing: -.01em; }
+.names-count i { width: 6px; height: 6px; border-radius: 50%; background: #ffcd00; box-shadow: 0 0 0 1px rgba(242, 240, 232, .25); }
+.names-slots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding: 0 28px; }
+.names-slot { display: grid; place-items: center; height: clamp(72px, 7vw, 96px); padding: 0 8px; border-radius: 999px; overflow: hidden; transition: background .4s var(--ease); }
+.nm { display: block; text-align: center; font: 600 clamp(1.05rem, 1.9vw, 1.7rem)/1 "General Sans", "Inter", "Helvetica Neue", Arial, sans-serif; letter-spacing: -.035em; transition: opacity .45s var(--ease), filter .45s var(--ease), transform .45s var(--ease); }
+.nm.alt { font-weight: 500; color: rgba(242, 240, 232, .7); }
+.nm.out { opacity: 0; filter: blur(8px); transform: translateY(12px); }
+.nm.in { transition: none; opacity: 0; filter: blur(8px); transform: translateY(-12px); }
+@media (hover: hover) and (pointer: fine) { .names-slot:hover { background: rgba(242, 240, 232, .06); } }
+@media (min-width: 900px) { .names { --rail: 24px; } .names-slots { grid-template-columns: repeat(5, minmax(0, 1fr)); padding: 0 48px; } .nm { white-space: nowrap; } }
+@media (max-width: 899px) { .names-slot:nth-child(n + 4) { display: none; } .names-slot { padding: 0; } }
+@media (prefers-reduced-motion: reduce) { .nm { transition: none; } }
 
 /* ---------- services ---------- */
 .sv-wrap { max-width: 1360px; margin: 0 auto; padding: 1.4rem 20px 1rem; }
@@ -236,25 +249,10 @@
 @media (max-width: 850px) { .home .project-cta { padding: 1.4rem 5vw 4.5rem; } .home .project-cta .ser-hd { margin-bottom: 2rem; } }
 
 @media (prefers-reduced-motion: reduce) {
-  .names-in, .home .shine::before { animation: none !important; }
+  .home .shine::before { animation: none !important; }
   .sv-panel, .sv.is-on .sv-panel, .sv-body, .sv-name, .sv-stage img { transition-duration: .01s; transition-delay: 0s; }
   .sv-body, .sv-stage img { transform: none; }
 }
-
-/* store names styled like wordmarks: own type, colour and shape per name (not the real logos) */
-.names-row li:nth-child(1){font:italic 700 clamp(2rem,3.8vw,3.1rem)/1.2 Georgia,"Times New Roman",serif;color:#b8742f;letter-spacing:.01em}
-.names-row li:nth-child(2){font-weight:900;text-transform:uppercase;letter-spacing:.05em;color:#7a4a1e;text-shadow:2px 2px 0 #f0c98f}
-.names-row li:nth-child(3){font:italic 700 clamp(2rem,3.8vw,3.1rem)/1.2 Georgia,"Times New Roman",serif;color:#c2410c}
-.names-row li:nth-child(4){font-weight:800;text-transform:lowercase;letter-spacing:-.04em;color:#2f8f4e}
-.names-row li:nth-child(5){font-weight:300;text-transform:uppercase;letter-spacing:.3em;color:#111}
-.names-row li:nth-child(6){font-weight:800;font-style:italic;text-transform:uppercase;letter-spacing:-.03em;color:#2563eb}
-.names-row li:nth-child(7){font-weight:900;text-transform:uppercase;color:#e11d48}
-.names-row li:nth-child(7) span,.names-row li:nth-child(12) span{display:inline-block}
-.names-row li:nth-child(8){font:700 clamp(1.8rem,3.4vw,2.8rem)/1.2 Georgia,"Times New Roman",serif;font-variant:small-caps;letter-spacing:.04em;color:#3f6b3a}
-.names-row li:nth-child(9){font:italic 400 clamp(2rem,3.8vw,3.1rem)/1.2 Georgia,"Times New Roman",serif;color:#be185d}
-.names-row li:nth-child(10){font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:#b45309}
-.names-row li:nth-child(11){font-weight:900;font-style:italic;background:linear-gradient(90deg,#ff7a00,#ec008c);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
-.names-row li:nth-child(12){font-weight:800;text-transform:lowercase;color:#16a34a}
 
 /* =====================================================
    Desktop home page (1000px and wider). --gx comes from style.css.
@@ -269,9 +267,6 @@
   .home .glass-text { font-size: min(clamp(3.6rem, 6.3vw, 7.4rem), 14.5vh); font-weight: 600; max-width: 9.6em; margin-bottom: 1.8rem; }
   .home .hero .desc { font-size: 1.1rem; line-height: 1.6; max-width: 58ch; }
   .home .hero .right li { font-size: 1rem; line-height: 1.5; margin-bottom: .35rem; }
-
-  .names { padding: 3rem 0 3.4rem; }
-  .names h2 { margin-bottom: 1.6rem; }
 
   /* shared section heading: label above, title below, both on the left margin */
   .home .section .sec-tit, .home .analytics-sec .sec-tit { padding: 0; text-align: left; }

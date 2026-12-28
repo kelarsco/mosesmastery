@@ -259,6 +259,7 @@ TXT.update({
 })
 
 TXT.update({
+"27 stores": "27 Shops",
 "Explore every service": "Alle Leistungen im Überblick",
 "Shopify store design agency": "Shopify Agentur für Webdesign",
 "Shopify CRO audit and optimization": "Shopify CRO-Audit und Conversion-Optimierung",

@@ -48,6 +48,33 @@
 
   /* ---------- things that play once when they arrive ---------- */
   if (!('IntersectionObserver' in window) || reduce) return;
+
+  /* ---------- store names: the row changes one name after the other, only while it is on screen ---------- */
+  var slots = document.querySelector('.names-slots');
+  if (slots) {
+    var pool = slots.getAttribute('data-names').split('|'), marks = slots.querySelectorAll('.nm'), seen = false, timer = 0;
+    var perRow = function () { return window.matchMedia('(min-width: 900px)').matches ? 5 : 3; };
+    var at = perRow();
+    var swap = function (el, k) {
+      el.classList.add('out');
+      setTimeout(function () {
+        el.textContent = pool[k]; el.className = 'nm in' + (k % 2 ? '' : ' alt');
+        void el.offsetWidth;                       // start the new name above, then let it settle
+        el.classList.remove('in');
+      }, 450);
+    };
+    var turn = function () {
+      if (!seen || document.hidden) return;
+      var n = perRow();
+      for (var i = 0; i < n; i++) (function (i, k) { setTimeout(function () { swap(marks[i], k); }, i * 140); })(i, (at + i) % pool.length);
+      at = (at + n) % pool.length;
+    };
+    new IntersectionObserver(function (en) {
+      seen = en[en.length - 1].isIntersecting;
+      clearInterval(timer); if (seen) timer = setInterval(turn, 3200);
+    }, { threshold: 0.2 }).observe(slots);
+  }
+
   each(document.querySelectorAll('.package-list'), function (l) { each(l.children, function (p, k) { p.style.setProperty('--k', window.innerWidth > 860 ? k : 0); }); });
   var once = function (sel, cls, ready, threshold) {
     var els = document.querySelectorAll(sel);
