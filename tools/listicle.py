@@ -3,6 +3,8 @@ Moses's own copy, with agency facts rechecked on CHECKED. To take the page off t
 Rules: the disclosure stays above the table, other agencies are named in plain text and never linked, no guarantees and
 no revenue caps. Change CHECKED only after rechecking every agency. Its line in llms.txt is edited by hand.
 Recheck in January 2027: Shopify's partner tiers change to Silver, Gold, Platinum and Diamond on 1 January."""
+from offer import CREDIT
+
 SLUG = "best-shopify-agencies-for-small-stores"
 PUBLISHED = UPDATED = "2026-12-28"
 CHECKED = "28 December 2026"
@@ -100,6 +102,16 @@ BODY = f"""<p class="ar-mid"><strong>Disclosure:</strong> Moses Mastery is inclu
 <h2 id="comparison-table">Comparison table</h2>
 {TABLE}
 <p>Pricing changes. Confirm current pricing, scope, timeline and who does the work directly with each agency before you sign.</p>
+<h2 id="why-moses-mastery">Why choose Moses Mastery for a small store</h2>
+<p>Larger agencies here have more reviews than we do. These are the reasons a small store may still be better off with us:</p>
+<ul><li><strong>The lowest published starting price in this list.</strong> Our builds are $500, $950 and $1,500. The next published build price here starts from $5,000. See {a("pricing/", "Shopify agency pricing")}.</li>
+<li><strong>You work with the founder.</strong> I lead the strategy and stay hands on in every project.</li>
+<li><strong>You know the price first.</strong> You get a written scope and a fixed quote before work starts.</li>
+<li><strong>One agency for the whole store.</strong> Design, CRO, Shopify SEO, Google Merchant Center, ads and TikTok Shop, so you do not have to manage several suppliers.</li>
+<li><strong>You do not need big traffic for a build or redesign.</strong> Some CRO programmes here ask for 30,000+ sessions or 1,000+ orders a month. If your store is not there yet, we start with the store basics, not with tests.</li>
+<li><strong>Low risk first steps.</strong> The {a(SCAN, "store scan")} is free. A deep {a(CRO, "Shopify CRO audit")} is $250, fixed price. {CREDIT}</li>
+<li><strong>Real work you can look at.</strong> Read our {a("case-studies/", "case studies")} for NutritionGo, Prince Supplements and SJK Country Clothing Co, with the work we did for each.</li></ul>
+<p class="ar-act"><a class="bl-btn" data-cta="Agency list: Free scan" href="../audit.html">Scan my store free</a> <a class="bl-btn" data-cta="Agency list: Free quote" href="../contact.html">Get a free quote</a></p>
 <h2 id="agencies">The agencies, fairly</h2>
 <h3>1. Moses Mastery. Best founder led option for smaller stores that need a fixed quote</h3>
 <p>Disclosure again: this is us.</p>
