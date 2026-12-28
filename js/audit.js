@@ -291,7 +291,9 @@
         })
         .catch(function () { emB.disabled = false; emS.className = 'aud-mail-st err'; emS.textContent = 'That did not send. Please try again, or email mosesdanielmanagement@gmail.com.'; });
     });
-    cta.appendChild(em); box.appendChild(cta);
+    // Shown only when js/config.js has reportEmail: true. Keep it off until the server really emails the PDF.
+    if (C.reportEmail) cta.appendChild(em);
+    box.appendChild(cta);
     box.appendChild(el('p', 'aud-fine', 'Page speed comes from Google PageSpeed Insights (mobile, lab test). The other checks read your public store pages directly. Scores shift a little between runs. This is an automated check of what can be measured from outside your store, not a guarantee of sales.'));
   }
 
