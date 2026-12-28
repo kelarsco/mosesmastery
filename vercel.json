@@ -3,137 +3,147 @@
     {
       "source": "/services.html",
       "destination": "/services/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/about",
       "destination": "/about.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/about/",
       "destination": "/about.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/contact",
       "destination": "/contact.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/contact/",
       "destination": "/contact.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/projects",
       "destination": "/projects.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/projects/",
       "destination": "/projects.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/audit",
       "destination": "/audit.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/audit/",
       "destination": "/audit.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/approach",
       "destination": "/approach.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/approach/",
       "destination": "/approach.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/privacy",
       "destination": "/privacy.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/privacy/",
       "destination": "/privacy.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/terms",
       "destination": "/terms.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/terms/",
       "destination": "/terms.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/refund-policy",
       "destination": "/refund-policy.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/refund-policy/",
       "destination": "/refund-policy.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/cookie-policy",
       "destination": "/cookie-policy.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/cookie-policy/",
       "destination": "/cookie-policy.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/calculator",
       "destination": "/calculator.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/calculator/",
       "destination": "/calculator.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/shopify-cost-calculator",
       "destination": "/shopify-cost-calculator.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/shopify-cost-calculator/",
       "destination": "/shopify-cost-calculator.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/cookiepolicy",
       "destination": "/cookie-policy.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/cookiepolicy/",
       "destination": "/cookie-policy.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/services.html/",
       "destination": "/services/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/:dir(services|blog|pricing|de|case-studies)",
+      "destination": "/:dir/",
+      "statusCode": 301
+    },
+    {
+      "source": "/:dir(services|blog|de|case-studies)/:page([a-z0-9-]+)",
+      "destination": "/:dir/:page/",
+      "statusCode": 301
     },
     {
       "source": "/index.html",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/:path*/index.html",

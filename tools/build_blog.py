@@ -285,7 +285,7 @@ for idx, a in enumerate(ARTICLES):
   <main id="main">
     <article class="ar" itemscope itemtype="https://schema.org/BlogPosting">
       <header class="ar-head">
-        <nav class="ar-crumbs" aria-label="Breadcrumb"><a href="{p}index.html">Home</a><span>/</span><a href="../">Blog</a><span>/</span><span aria-current="page">{esc(a["tag"])}</span></nav>
+        <nav class="ar-crumbs" aria-label="Breadcrumb"><a href="{p}">Home</a><span>/</span><a href="../">Blog</a><span>/</span><span aria-current="page">{esc(a["tag"])}</span></nav>
         <p class="bl-meta"><span class="bl-tag">{a["tag"]}</span><time datetime="{a["date"]}" itemprop="datePublished">{long_date(a["date"])}</time>{("<span>Updated <time datetime=" + chr(34) + UPDATED[a["slug"]] + chr(34) + " itemprop=" + chr(34) + "dateModified" + chr(34) + ">" + long_date(UPDATED[a["slug"]]) + "</time></span>") if a["slug"] in UPDATED else ""}<span>{a["mins"]} min read</span></p>
         <h1 itemprop="headline">{esc(a["title"])}</h1>
         <p class="ar-by">By <strong><a href="{p}about.html">Moses Daniel</a></strong>, founder of Moses Mastery</p>
@@ -329,7 +329,7 @@ for sv in SERVICES + NICHES + MIGRATIONS:
   <main id="main">
     <article class="ar">
       <header class="ar-head">
-        <nav class="ar-crumbs" aria-label="Breadcrumb"><a href="{p}index.html">Home</a><span>/</span><a href="../">Services</a><span>/</span><span aria-current="page">{esc(sv["title"])}</span></nav>
+        <nav class="ar-crumbs" aria-label="Breadcrumb"><a href="{p}">Home</a><span>/</span><a href="../">Services</a><span>/</span><span aria-current="page">{esc(sv["title"])}</span></nav>
         <h1>{esc(sv["h1"])}</h1>
         <p class="ar-by">By <strong><a href="{p}about.html">Moses Daniel</a></strong>, founder of Moses Mastery</p>
         <p class="bl-lead">{esc(sv["lead"])}</p>
@@ -355,7 +355,7 @@ for d in DE_PAGES:
     p = "../" if not d["slug"] else "../../"
     p = "../" if not d["slug"] else "../../"
     url = de_url(d); en_url = SITE + "/" + d["en_twin"]
-    en_rel = d["en_twin"] if d["en_twin"] else "index.html"
+    en_rel = d["en_twin"]
     active = "leist"
     crumbs = [{"@type": "ListItem", "position": 1, "name": "Start", "item": SITE + "/de/"}] + ([{"@type": "ListItem", "position": 2, "name": d["nav"], "item": url}] if d["slug"] else [])
     graph = [ORG, PERSON,
@@ -418,6 +418,7 @@ def build_de_page(src, out, de_path, en_url, title, desc, active, en_rel, faqs=N
         if v.startswith(("http", "/", "#", "mailto:", "tel:", "data:", "javascript:")) or not v: return m.group(0)
         return f'{m.group(1)}"{P}{v}"'
     t = re.sub(r'((?:src|href|data-src|data-src-m|poster|data-img)=)"([^"]*)"', up, t)
+    t = t.replace("url(asset/", f"url({P}asset/")  # inline style pictures, such as the logo splash
     def up_set(m):
         parts = []
         for item in m.group(2).split(","):
@@ -457,7 +458,7 @@ def build_de_page(src, out, de_path, en_url, title, desc, active, en_rel, faqs=N
     W(os.path.join(ROOT, *out), head_ + "</head>" + body_)
     return miss
 
-_miss = build_de_page("index.html", ("de", "index.html"), "/de/", SITE + "/", [d for d in DE_PAGES if not d["slug"]][0]["stitle"], [d for d in DE_PAGES if not d["slug"]][0]["desc"], "home", "index.html")
+_miss = build_de_page("index.html", ("de", "index.html"), "/de/", SITE + "/", [d for d in DE_PAGES if not d["slug"]][0]["stitle"], [d for d in DE_PAGES if not d["slug"]][0]["desc"], "home", "")
 _miss += build_de_page("contact.html", ("de", "kontakt", "index.html"), "/de/kontakt/", SITE + "/contact.html", "Kontakt: Angebot für Ihren Shopify-Shop anfragen | Moses Mastery", "Erzählen Sie Moses Mastery von Ihrem Shopify-Shop oder E-Commerce-Projekt. Buchen Sie ein Strategiegespräch oder fragen Sie ein Festpreis-Angebot an. Projekte und Support laufen auf Englisch.", "contact", "contact.html", mark_form=True)
 _miss += build_de_page("thankyou.html", ("de", "danke", "index.html"), "/de/danke/", SITE + "/thankyou.html", "Danke | Moses Mastery", "Danke für Ihre Nachricht an Moses Mastery.", "contact", "thankyou.html", noindex=True, mark_form=True)
 _miss = [m for m in _miss if m]
@@ -1132,23 +1133,32 @@ W(os.path.join(ROOT, "shopify-cost-calculator.html"), page)
 
 # ---------- 3. sitemap ----------
 urls = CASE_URLS + [("/", "1.0", "2026-10-28"), ("/services/", "0.9", "2026-10-28"), ("/projects.html", "0.8", "2026-10-27"), ("/contact.html", "0.7", "2026-10-27"), ("/about.html", "0.7", "2026-11-18"), ("/approach.html", "0.8", "2026-12-20"), ("/privacy.html", "0.2", "2026-10-28"), ("/terms.html", "0.2", "2026-11-08"), ("/refund-policy.html", "0.2", "2026-11-08"), ("/cookie-policy.html", "0.2", "2026-11-08"), ("/calculator.html", "0.7", "2026-10-29"), ("/audit.html", "0.8", "2026-12-08"), ("/pricing/", "0.9", "2026-12-24"), ("/shopify-cost-calculator.html", "0.8", "2026-12-08"), ("/blog/", "0.9", "2026-10-28")] + [(f'/services/{sv["slug"]}/', "0.9", "2026-10-28") for sv in SERVICES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-11-08") for sv in NICHES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-12-25") for sv in MIGRATIONS] + [(f'/blog/{a["slug"]}/', "0.8", UPDATED.get(a["slug"], a["date"])) for a in ARTICLES] + [("/de/" + (d["slug"] + "/" if d["slug"] else ""), "0.8", "2026-11-13") for d in DE_PAGES] + [("/de/leistungen/", "0.8", "2026-11-14"), ("/de/kontakt/", "0.7", "2026-11-14")]
-# lastmod from real file history: last git commit date of the page, or today if it has uncommitted changes
+# lastmod: the last commit that changed what a reader sees on the page (its text, title or description), or today if
+# that is being changed now. Menu, footer, style and link-only edits do not count, so shared changes never bump every page.
 import subprocess, datetime
 subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'entity_pass.py')], cwd=ROOT)  # keep entity schema in every build
 subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'splash_pass.py')], cwd=ROOT)  # brand logo splash on every page
 def _git(*a):
     try: return subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True, timeout=30).stdout
     except Exception: return ""
-_dirty = {l[3:].strip().strip('"') for l in _git("status", "--porcelain").splitlines()}
 _ignore = [l.strip() for l in open(os.path.join(ROOT, 'tools', 'lastmod-ignore.txt')) if l.strip() and not l.startswith('#')]
+def _visible(page):
+    main = re.search(r"<main.*?</main>", page, re.S)
+    body = main.group(0) if main else re.sub(r"<(head|header|nav|footer)\b.*?</\1>", "", page, flags=re.S)
+    body = re.sub(r"<(script|style)\b.*?</\1>|<!--.*?-->", "", body, flags=re.S)
+    meta = re.findall(r'<title>.*?</title>|<meta name="description"[^>]*>', page, re.S)
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", body)).strip(), meta
 def _lastmod(u, fallback):
     if u.startswith("/blog/") and u != "/blog/": return fallback   # articles keep their own content date
     p = "index.html" if u == "/" else (u[1:] + "index.html" if u.endswith("/") else u[1:])
     if not os.path.exists(os.path.join(ROOT, p)): return fallback
-    if p in _dirty: return datetime.date.today().isoformat()
-    for l in _git("log", "--format=%h %cs", "--", p).splitlines():
-        h, d = l.split()
-        if not any(h.startswith(x) for x in _ignore): return d
+    commits = [l.split() for l in _git("log", "--format=%h %cs", "--", p).splitlines()]
+    now = _visible(open(os.path.join(ROOT, p), encoding="utf-8").read())
+    if not commits or now != _visible(_git("show", f"HEAD:{p}")): return datetime.date.today().isoformat()
+    for i, (h, d) in enumerate(commits):
+        older = _visible(_git("show", f"{commits[i + 1][0]}:{p}")) if i + 1 < len(commits) else None
+        if now != older and not any(h.startswith(x) for x in _ignore): return d
+        now = older
     return fallback
 urls = [(u, pr, _lastmod(u, d)) for u, pr, d in urls]
 W(os.path.join(ROOT, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, pr, d in urls) + "</urlset>\n")
