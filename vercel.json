@@ -131,6 +131,576 @@
       "statusCode": 301
     },
     {
+      "source": "/ai-automation-for-shopify-stores",
+      "destination": "/blog/ai-automation-for-shopify-stores/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ai-automation-for-shopify-stores/",
+      "destination": "/blog/ai-automation-for-shopify-stores/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ai-chatbot-shopify-support",
+      "destination": "/blog/ai-chatbot-shopify-support/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ai-chatbot-shopify-support/",
+      "destination": "/blog/ai-chatbot-shopify-support/",
+      "statusCode": 301
+    },
+    {
+      "source": "/etsy-seo-titles-and-tags",
+      "destination": "/blog/etsy-seo-titles-and-tags/",
+      "statusCode": 301
+    },
+    {
+      "source": "/etsy-seo-titles-and-tags/",
+      "destination": "/blog/etsy-seo-titles-and-tags/",
+      "statusCode": 301
+    },
+    {
+      "source": "/google-merchant-center-suspended",
+      "destination": "/blog/google-merchant-center-suspended/",
+      "statusCode": 301
+    },
+    {
+      "source": "/google-merchant-center-suspended/",
+      "destination": "/blog/google-merchant-center-suspended/",
+      "statusCode": 301
+    },
+    {
+      "source": "/meta-ads-for-shopify-stores",
+      "destination": "/blog/meta-ads-for-shopify-stores/",
+      "statusCode": 301
+    },
+    {
+      "source": "/meta-ads-for-shopify-stores/",
+      "destination": "/blog/meta-ads-for-shopify-stores/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sell-on-chatgpt-with-shopify",
+      "destination": "/blog/sell-on-chatgpt-with-shopify/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sell-on-chatgpt-with-shopify/",
+      "destination": "/blog/sell-on-chatgpt-with-shopify/",
+      "statusCode": 301
+    },
+    {
+      "source": "/seo-geo-aeo-explained",
+      "destination": "/blog/seo-geo-aeo-explained/",
+      "statusCode": 301
+    },
+    {
+      "source": "/seo-geo-aeo-explained/",
+      "destination": "/blog/seo-geo-aeo-explained/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-abandoned-cart-emails",
+      "destination": "/blog/shopify-abandoned-cart-emails/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-abandoned-cart-emails/",
+      "destination": "/blog/shopify-abandoned-cart-emails/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-agency-or-freelancer",
+      "destination": "/blog/shopify-agency-or-freelancer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-agency-or-freelancer/",
+      "destination": "/blog/shopify-agency-or-freelancer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-chargeback-item-not-received",
+      "destination": "/blog/shopify-chargeback-item-not-received/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-chargeback-item-not-received/",
+      "destination": "/blog/shopify-chargeback-item-not-received/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-conversion-rate-optimization-checklist",
+      "destination": "/blog/shopify-conversion-rate-optimization-checklist/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-conversion-rate-optimization-checklist/",
+      "destination": "/blog/shopify-conversion-rate-optimization-checklist/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-cro-audit-cost",
+      "destination": "/blog/shopify-cro-audit-cost/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-cro-audit-cost/",
+      "destination": "/blog/shopify-cro-audit-cost/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-emails-going-to-spam",
+      "destination": "/blog/shopify-emails-going-to-spam/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-emails-going-to-spam/",
+      "destination": "/blog/shopify-emails-going-to-spam/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-fake-abandoned-checkouts",
+      "destination": "/blog/shopify-fake-abandoned-checkouts/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-fake-abandoned-checkouts/",
+      "destination": "/blog/shopify-fake-abandoned-checkouts/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-mobile-optimization",
+      "destination": "/blog/shopify-mobile-optimization/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-mobile-optimization/",
+      "destination": "/blog/shopify-mobile-optimization/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-orders-do-not-match-meta-ga4",
+      "destination": "/blog/shopify-orders-do-not-match-meta-ga4/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-orders-do-not-match-meta-ga4/",
+      "destination": "/blog/shopify-orders-do-not-match-meta-ga4/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-payouts-on-hold",
+      "destination": "/blog/shopify-payouts-on-hold/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-payouts-on-hold/",
+      "destination": "/blog/shopify-payouts-on-hold/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-product-page-seo",
+      "destination": "/blog/shopify-product-page-seo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-product-page-seo/",
+      "destination": "/blog/shopify-product-page-seo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-products-not-showing-on-google",
+      "destination": "/blog/shopify-products-not-showing-on-google/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-products-not-showing-on-google/",
+      "destination": "/blog/shopify-products-not-showing-on-google/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-redesign-or-optimize",
+      "destination": "/blog/shopify-redesign-or-optimize/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-redesign-or-optimize/",
+      "destination": "/blog/shopify-redesign-or-optimize/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-seo-for-clothing-stores",
+      "destination": "/blog/shopify-seo-for-clothing-stores/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-seo-for-clothing-stores/",
+      "destination": "/blog/shopify-seo-for-clothing-stores/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-seo-guide",
+      "destination": "/blog/shopify-seo-guide/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-seo-guide/",
+      "destination": "/blog/shopify-seo-guide/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-shipping-not-available-at-checkout",
+      "destination": "/blog/shopify-shipping-not-available-at-checkout/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-shipping-not-available-at-checkout/",
+      "destination": "/blog/shopify-shipping-not-available-at-checkout/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-speed-optimization",
+      "destination": "/blog/shopify-speed-optimization/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-speed-optimization/",
+      "destination": "/blog/shopify-speed-optimization/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-store-audit-checklist",
+      "destination": "/blog/shopify-store-audit-checklist/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-store-audit-checklist/",
+      "destination": "/blog/shopify-store-audit-checklist/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-store-design-cost",
+      "destination": "/blog/shopify-store-design-cost/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-store-design-cost/",
+      "destination": "/blog/shopify-store-design-cost/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-store-no-reviews-build-trust",
+      "destination": "/blog/shopify-store-no-reviews-build-trust/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-store-no-reviews-build-trust/",
+      "destination": "/blog/shopify-store-no-reviews-build-trust/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-traffic-but-no-sales",
+      "destination": "/blog/shopify-traffic-but-no-sales/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-traffic-but-no-sales/",
+      "destination": "/blog/shopify-traffic-but-no-sales/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tiktok-ads-for-shopify",
+      "destination": "/blog/tiktok-ads-for-shopify/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tiktok-ads-for-shopify/",
+      "destination": "/blog/tiktok-ads-for-shopify/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ai-automation-for-shopify",
+      "destination": "/services/ai-automation-for-shopify/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ai-automation-for-shopify/",
+      "destination": "/services/ai-automation-for-shopify/",
+      "statusCode": 301
+    },
+    {
+      "source": "/bigcommerce-to-shopify-migration",
+      "destination": "/services/bigcommerce-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/bigcommerce-to-shopify-migration/",
+      "destination": "/services/bigcommerce-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ebay-to-shopify-migration",
+      "destination": "/services/ebay-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ebay-to-shopify-migration/",
+      "destination": "/services/ebay-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/etsy-seo-and-store-optimization",
+      "destination": "/services/etsy-seo-and-store-optimization/",
+      "statusCode": 301
+    },
+    {
+      "source": "/etsy-seo-and-store-optimization/",
+      "destination": "/services/etsy-seo-and-store-optimization/",
+      "statusCode": 301
+    },
+    {
+      "source": "/google-merchant-center-optimization",
+      "destination": "/services/google-merchant-center-optimization/",
+      "statusCode": 301
+    },
+    {
+      "source": "/google-merchant-center-optimization/",
+      "destination": "/services/google-merchant-center-optimization/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire-a-shopify-expert",
+      "destination": "/services/hire-a-shopify-expert/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire-a-shopify-expert/",
+      "destination": "/services/hire-a-shopify-expert/",
+      "statusCode": 301
+    },
+    {
+      "source": "/magento-to-shopify-migration",
+      "destination": "/services/magento-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/magento-to-shopify-migration/",
+      "destination": "/services/magento-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/meta-ads-for-shopify",
+      "destination": "/services/meta-ads-for-shopify/",
+      "statusCode": 301
+    },
+    {
+      "source": "/meta-ads-for-shopify/",
+      "destination": "/services/meta-ads-for-shopify/",
+      "statusCode": 301
+    },
+    {
+      "source": "/opencart-to-shopify-migration",
+      "destination": "/services/opencart-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/opencart-to-shopify-migration/",
+      "destination": "/services/opencart-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/prestashop-to-shopify-migration",
+      "destination": "/services/prestashop-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/prestashop-to-shopify-migration/",
+      "destination": "/services/prestashop-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-conversion-rate-optimization",
+      "destination": "/services/shopify-conversion-rate-optimization/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-conversion-rate-optimization/",
+      "destination": "/services/shopify-conversion-rate-optimization/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-designer-for-apparel-brands",
+      "destination": "/services/shopify-designer-for-apparel-brands/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-designer-for-apparel-brands/",
+      "destination": "/services/shopify-designer-for-apparel-brands/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-designer-for-jewelry-stores",
+      "destination": "/services/shopify-designer-for-jewelry-stores/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-designer-for-jewelry-stores/",
+      "destination": "/services/shopify-designer-for-jewelry-stores/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-expert-for-food-and-pet-brands",
+      "destination": "/services/shopify-expert-for-food-and-pet-brands/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-expert-for-food-and-pet-brands/",
+      "destination": "/services/shopify-expert-for-food-and-pet-brands/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-expert-for-print-on-demand-brands",
+      "destination": "/services/shopify-expert-for-print-on-demand-brands/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-expert-for-print-on-demand-brands/",
+      "destination": "/services/shopify-expert-for-print-on-demand-brands/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-expert-for-wellness-and-skincare-brands",
+      "destination": "/services/shopify-expert-for-wellness-and-skincare-brands/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-expert-for-wellness-and-skincare-brands/",
+      "destination": "/services/shopify-expert-for-wellness-and-skincare-brands/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-seo",
+      "destination": "/services/shopify-seo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-seo/",
+      "destination": "/services/shopify-seo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-store-design",
+      "destination": "/services/shopify-store-design/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-store-design/",
+      "destination": "/services/shopify-store-design/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-to-shopify-migration",
+      "destination": "/services/shopify-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-to-shopify-migration/",
+      "destination": "/services/shopify-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopware-to-shopify-migration",
+      "destination": "/services/shopware-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopware-to-shopify-migration/",
+      "destination": "/services/shopware-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/square-to-shopify-migration",
+      "destination": "/services/square-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/square-to-shopify-migration/",
+      "destination": "/services/square-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/squarespace-to-shopify-migration",
+      "destination": "/services/squarespace-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/squarespace-to-shopify-migration/",
+      "destination": "/services/squarespace-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tiktok-shop-setup-and-management",
+      "destination": "/services/tiktok-shop-setup-and-management/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tiktok-shop-setup-and-management/",
+      "destination": "/services/tiktok-shop-setup-and-management/",
+      "statusCode": 301
+    },
+    {
+      "source": "/webflow-to-shopify-migration",
+      "destination": "/services/webflow-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/webflow-to-shopify-migration/",
+      "destination": "/services/webflow-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/website-migration",
+      "destination": "/services/website-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/website-migration/",
+      "destination": "/services/website-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/wix-to-shopify-migration",
+      "destination": "/services/wix-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/wix-to-shopify-migration/",
+      "destination": "/services/wix-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/woocommerce-to-shopify-migration",
+      "destination": "/services/woocommerce-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/woocommerce-to-shopify-migration/",
+      "destination": "/services/woocommerce-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/wordpress-to-shopify-migration",
+      "destination": "/services/wordpress-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/wordpress-to-shopify-migration/",
+      "destination": "/services/wordpress-to-shopify-migration/",
+      "statusCode": 301
+    },
+    {
       "source": "/:dir(services|blog|pricing|de|case-studies)",
       "destination": "/:dir/",
       "statusCode": 301
