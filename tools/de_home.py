@@ -306,6 +306,25 @@ ATTR.update({
 "All services": "Alle Leistungen",
 })
 
+TXT.update({
+"We design and build Shopify stores that show": "Wir gestalten und bauen Shopify-Shops, die Ihre Produkte gut zeigen und den Kauf leicht machen, von der ersten Seite bis zum Checkout.",
+"We find where shoppers drop out": "Wir finden heraus, wo Kunden Ihren Shop verlassen, und verbessern genau diese Seiten, damit mehr Ihrer bisherigen Besucher auch kaufen.",
+"We plan, create and manage campaigns": "Wir planen, erstellen und betreuen Kampagnen, die Ihre Produkte den passenden Kunden zeigen, mit Tracking, das zeigt, was jede einzelne bringt.",
+"SEO for Shopify & Etsy": "SEO für Shopify & Etsy",
+"We fix what stops Google": "Wir beheben, was Google am Lesen Ihres Shops hindert, und verbessern dann die Kategorien, Produkte und Angebote, nach denen Kunden suchen.",
+"We shape the look, voice and message": "Wir entwickeln Aussehen, Ton und Botschaft, damit Ihre Marke leicht erkannt wird und Vertrauen schafft, in Ihrem Shop und überall, wo Sie verkaufen.",
+"Talk to us about your brand": "Sprechen wir über Ihre Marke",
+"We automate order, support and reporting": "Wir automatisieren Bestellungen, Support und Reporting, richten Chat-Assistenten für Ihren Shop ein und erstellen KI-Inhalte, die ein Mensch prüft.",
+})
+ATTR.update({
+"SJK Country Clothing Co store open": "Der Shop SJK Country Clothing Co auf einem Laptop und einem Smartphone",
+"A product page and a cart open on two phones": "Eine Produktseite und ein Warenkorb auf zwei Smartphones",
+"A sponsored post and a video ad on two phones": "Ein gesponserter Beitrag und eine Videoanzeige auf zwei Smartphones",
+"A product search for western boots on a laptop": "Eine Produktsuche nach Westernstiefeln auf einem Laptop",
+"Branded box, shopping bag, mailer and cards with the Moses Mastery logo": "Box, Tragetasche, Versandkarton und Karten mit dem Logo von Moses Mastery",
+"An order automation on a laptop and a store chat assistant on a phone": "Eine Bestell-Automatisierung auf einem Laptop und ein Shop-Chat-Assistent auf einem Smartphone",
+})
+
 def _norm(s): return " ".join(html.unescape(s).split())
 def _look(m, s):
     n = _norm(s)

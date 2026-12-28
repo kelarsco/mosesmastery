@@ -118,16 +118,6 @@ function handleSwipe(deltaX) {
 };
 
 
-const items = document.querySelectorAll("#skills li");
-
-items.forEach(li=>{
-  li.addEventListener("mouseenter", () =>{
-    document.getElementById("p-img").src = li.dataset.img;
-    document.getElementById("p-title").textContent = li.dataset.title;
-    document.getElementById("p-desc").textContent = li.dataset.desc;
-    items.forEach(x => x.classList.toggle("active", x === li)); // the row that matches the picture stays lit
-  });
-});
 
 function mmSub(btn) {
     var box = document.getElementById('mmSub'); if (!box) return;

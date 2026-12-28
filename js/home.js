@@ -51,35 +51,6 @@
     }, { passive: true });
   }
 
-  /* ---------- services: tap to open; on wide screens the picture beside the list changes too ---------- */
-  var list = document.getElementById('svList');
-  if (list) {
-    var rows = list.querySelectorAll('.sv'), pics = document.querySelectorAll('.sv-stage img');
-    var wide = window.matchMedia('(min-width: 900px)');
-    var show = function (n) {
-      each(rows, function (r, i) {
-        r.classList.toggle('is-on', i === n);
-        r.querySelector('.sv-btn').setAttribute('aria-expanded', i === n ? 'true' : 'false');
-      });
-      if (n >= 0) each(pics, function (p, i) { p.classList.toggle('is-on', i === n); });
-    };
-    each(rows, function (r, i) {
-      r.querySelector('.sv-btn').addEventListener('click', function () {
-        var open = r.classList.contains('is-on');
-        if (open && wide.matches) return;            // desktop always keeps one service showing
-        var top = this.getBoundingClientRect().top;
-        show(open ? -1 : i);
-        if (open || wide.matches) return;
-        // closing a taller row above would push this one off the screen, so hold it in view
-        var btn = this;
-        setTimeout(function () {
-          var now = btn.getBoundingClientRect().top;
-          if (now < 70) window.scrollBy({ top: now - Math.min(Math.max(top, 90), 140), behavior: reduce ? 'auto' : 'smooth' });
-        }, 360);
-      });
-    });
-  }
-
   /* ---------- things that play once when they arrive ---------- */
   if (!('IntersectionObserver' in window) || reduce) return;
 
