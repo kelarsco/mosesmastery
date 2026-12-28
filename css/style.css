@@ -4132,13 +4132,16 @@ body:has(.qf :is(input:not([type=checkbox],[type=radio]),textarea):focus) .mm-wa
 .csx .csx-lead { margin: .7rem 0 0; font: 400 1.05rem/1.55 "Inter", sans-serif; color: #555; }
 .csx-all { display: inline-flex; align-items: center; min-height: 44px; font: 600 1rem/1.3 "Inter", sans-serif; color: #0d0d0d; text-decoration: underline; text-decoration-color: #ff7300; text-decoration-thickness: 2px; text-underline-offset: 6px; }
 .csx-all:hover { color: #a83800; }
-.csx-grid { display: grid; gap: 1rem; }
-.csx-card { display: flex; flex-direction: column; overflow: hidden; border-radius: 20px; background: var(--card); color: #0d0d0d; text-align: left; }
+.csx-grid { display: grid; gap: 2.25rem; }
+.csx-card { display: flex; flex-direction: column; padding: .6rem; border: 2px solid var(--edge); border-radius: 22px; background: var(--card); color: #0d0d0d; text-align: left; --edge: #ffb700; }
+/* each case study has its own frame color, in logo order: yellow, orange, red orange */
+.csx-card:nth-child(3n + 2) { --edge: #ff7300; }
+.csx-card:nth-child(3n) { --edge: #ff3e00; }
 .csx-card:hover { color: #0d0d0d; }
 .csx-card:focus-visible { outline: 3px solid #ff7300; outline-offset: 3px; }
-.csx-pic { display: block; overflow: hidden; aspect-ratio: 3 / 2; background: #e9e6e0; }
+.csx-pic { display: block; overflow: hidden; aspect-ratio: 3 / 2; border-radius: 13px; background: #e9e6e0; }
 .csx-pic img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform .6s cubic-bezier(.23, 1, .32, 1); }
-.csx-body { display: flex; flex: 1 0 auto; flex-direction: column; padding: 1.4rem 1.3rem 1.5rem; }
+.csx-body { display: flex; flex: 1 0 auto; flex-direction: column; padding: 1.3rem .75rem 1rem; }
 .csx-meta { display: flex; flex-wrap: wrap; gap: .2rem 1rem; font: 500 .92rem/1.4 "Inter", sans-serif; color: #5c5c5c; }
 .csx-meta span:first-child { color: #a83800; font-weight: 600; }
 .csx-body :is(h2, h3) { margin: .5rem 0 .6rem; padding: 0; font: 700 1.45rem/1.18 "Inter", sans-serif; letter-spacing: -.03em; text-transform: none; text-wrap: balance; }
@@ -4162,14 +4165,15 @@ body:has(.qf :is(input:not([type=checkbox],[type=radio]),textarea):focus) .mm-wa
 @media (min-width: 1000px) {
   .csx { padding: 5.5rem var(--gx) 6.5rem; }
   .csx-head { margin-bottom: 2.8rem; }
-  .csx-grid { grid-template-columns: 7fr 5fr; gap: 1.25rem; }
+  .csx-grid { grid-template-columns: 7fr 5fr; gap: 2.75rem; }
+  .csx-card { padding: .8rem; }
   .csx-card:first-child { grid-column: 1; grid-row: 1 / span 2; }
   .csx-card:first-child .csx-pic { flex: 1 1 auto; aspect-ratio: auto; min-height: 420px; position: relative; }
   .csx-card:first-child .csx-pic img { position: absolute; inset: 0; object-position: left top; }
-  .csx-card:first-child .csx-body { flex: none; padding: 2rem 2.2rem 2.2rem; }
+  .csx-card:first-child .csx-body { flex: none; padding: 1.8rem 1.4rem 1.4rem; }
   .csx-card:first-child :is(h2, h3) { font-size: clamp(1.9rem, 2.5vw, 2.5rem); }
   .csx-card:not(:first-child) .csx-pic { aspect-ratio: 16 / 9; }
-  .csx-body { padding: 1.6rem 1.8rem 1.8rem; }
+  .csx-body { padding: 1.4rem 1rem 1.1rem; }
   .bl-page .csx { padding-bottom: 2rem; }
 }
 @media (prefers-reduced-motion: reduce) { .csx-pic img, .csx-go i { transition: none; } }
