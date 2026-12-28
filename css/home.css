@@ -358,3 +358,9 @@
   .home .project-cta { padding: 7rem var(--gx) 7.5rem; }
   .home:lang(de) .glass-text { font-size: min(clamp(3.2rem, 5.3vw, 6.4rem), 11.5vh); }
 }
+
+/* German headline is taller on phones: the photo sits higher so the face stays clear */
+@media (max-width: 480px) {
+  .home .hero { background: #0b0b0c; }
+  .home:lang(de) .hero .bg-image { background-size: auto max(72%, 160vw); background-position: 50% 0; -webkit-mask-image: linear-gradient(#000 46%, transparent 70%); mask-image: linear-gradient(#000 46%, transparent 70%); }
+}
