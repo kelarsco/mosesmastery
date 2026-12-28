@@ -3,9 +3,9 @@ Rules: no invented results, clients, testimonials or guarantees. Project roles a
 Sources are primary documentation (Shopify Help Center, Google Merchant Center Help, TikTok)."""
 
 try:
-    from offer import AUDIT_LINE, CREDIT, LAUNCH, PRICE
+    from offer import AUDIT_LINE, CREDIT
 except ImportError:
-    from tools.offer import AUDIT_LINE, CREDIT, LAUNCH, PRICE
+    from tools.offer import AUDIT_LINE, CREDIT
 
 def _tbl(rows, head):
     h = "".join(f"<th>{c}</th>" for c in head)
@@ -83,10 +83,10 @@ MONEY["shopify-conversion-rate-optimization"] = {
 ("Timeline", "<p>The timeline is written into your scope and depends on the size of the store and how soon we get access. As a guide, an audit takes less time than a rebuild, and implementation depends on how many fixes you approve. We confirm dates in writing before work starts, and we do not promise a result date for sales, because sales depend on traffic, product and price as well as the store.</p>"),
 ("What we need from you", "<ul><li>Your store link and a clear goal, such as checkout rate, average order value or paid traffic that converts.</li><li>Shopify collaborator access, and read access to your analytics if you have it.</li><li>The offers, shipping rules and returns policy you actually run, so we do not recommend something you cannot honour.</li><li>A decision maker who can approve changes.</li></ul>"),
 ("What is not included", "<ul><li>Ad spend, apps, theme licences and your Shopify plan, which you pay directly.</li><li>New photography, product copy or brand design, unless added to the scope.</li><li>Guaranteed sales, conversion rates or rankings.</li><li>Legal or tax advice for your markets.</li></ul>"),
-("Price and what affects it", "<p><strong>" + AUDIT_LINE + "</strong> You get a fixed quote in writing before you pay. The size of your store, the number of templates and the apps involved change the quote.</p><p>" + CREDIT + "</p><p>Fixes are optional and quoted separately. Ongoing conversion work is part of our monthly growth plans from $2,000 per month, with ad spend paid directly to the platforms. See <a href=\"../../pricing/\">pricing</a> for how packages work, or <a href=\"../../audit.html\">start with the free scan</a>.</p>"),
+("What the audit costs", "<p><strong>" + AUDIT_LINE + "</strong> The price is the same whatever the size of your store. The scope is confirmed in writing before you pay.</p><p>" + CREDIT + "</p><p>Fixes are optional and quoted separately. Ongoing conversion work is part of our monthly growth plans from $2,000 per month, with ad spend paid directly to the platforms. See <a href=\"../../pricing/\">pricing</a> for how packages work, or <a href=\"../../audit.html\">start with the free scan</a>.</p>"),
 ("Free scan, CRO audit or monthly CRO: which one do you need?", _stack([
  ["Free store scan", "You want a quick look today, or your store is new.", "Completely free, with no signup. A score and a ranked list, based only on your public pages. <a href=\"../../audit.html\">Run the scan</a>."],
- ["One off CRO audit", "You have steady traffic but too few orders, and want to know why before you spend more.", "A personal review that uses your analytics, with a ranked fix list. " + PRICE[0].upper() + PRICE[1:] + "." + LAUNCH],
+ ["One off CRO audit", "You have steady traffic but too few orders, and want to know why before you spend more.", "A personal review that uses your analytics, with a ranked fix list. $250, fixed price."],
  ["Monthly CRO", "You have enough traffic to test changes and want someone to keep improving the store.", "Ongoing conversion work inside a growth plan from $2,000 per month."],
 ], ["Option", "Best when", "What you get"]) + "<p>Comparing quotes? Our guide to <a href=\"../../blog/shopify-cro-audit-cost/\">what a Shopify CRO audit costs</a> lists prices that other agencies publish and the questions to ask before you pay.</p>"),
 ("How we decide what to fix first", """<p>Every audit produces more ideas than a store can act on at once, so we rank them. Three questions decide the order. How many shoppers does this step affect? How much evidence is there that it is a problem, from your analytics, session behaviour or plain usability? And how hard is it to fix and to undo?</p>
@@ -102,7 +102,7 @@ MONEY["shopify-conversion-rate-optimization"] = {
 ],
 "faqs": [
 ("What is a Shopify CRO audit?", "A Shopify CRO audit is a review that finds where visitors leave your store before buying and ranks the fixes by likely impact. It covers product pages, cart, checkout, mobile speed and trust signals."),
-("How much does a CRO audit cost?", AUDIT_LINE + " You get a fixed quote before you pay, because store size changes the work. Fixes are quoted separately. " + CREDIT),
+("How much does a CRO audit cost?", AUDIT_LINE + " The price does not change with store size. Fixes are quoted separately. " + CREDIT),
 ("Will a CRO audit increase my sales?", "It shows where the problems are and what to fix first. We cannot guarantee a sales increase, because results also depend on traffic, product, price and competition. We report real numbers, including changes that did nothing."),
 ("How is this different from the free scan?", "The free scan checks what can be measured from outside in seconds. A personal audit adds judgment on your offer, design and checkout, and uses your own analytics to see where people actually leave."),
 ("Do I need a lot of traffic first?", "You need enough visitors for the patterns to mean something. With very little traffic, the better first step is the store basics and finding traffic, then optimizing."),

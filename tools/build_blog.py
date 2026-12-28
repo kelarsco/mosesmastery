@@ -624,7 +624,7 @@ PRICING_FAQS = [
  ("Do you offer payment plans?", "Payment terms are written into your scope before work starts. If you need a larger project split into stages, mention it when you request your quote and we will confirm in writing what is possible."),
  ("What is not included in the price?", "Your Shopify plan, domain, paid apps or a paid theme licence, product photography, and ad spend are paid by you directly to the provider. Anything outside the written scope is quoted separately before we do it."),
  ("How fast can we start?", "Once you accept the written scope and the first payment is made, we confirm a start date in writing. The date depends on our current workload and on how ready your products, images and copy are."),
- ("What if I only need an audit?", "Start with the free store scan, which needs no signup. If you want a personal review of your store: " + AUDIT_LINE + " You get a fixed quote before you pay. " + CREDIT),
+ ("What if I only need an audit?", "Start with the free store scan, which needs no signup. If you want a personal review of your store: " + AUDIT_LINE + " Any fixes are quoted separately. " + CREDIT),
  ("Do you guarantee sales or rankings?", "No. Nobody can honestly promise sales or search rankings. We agree the work in writing, do it properly and report real numbers."),
 ]
 _pr_faq = "".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a_)}</p></details>" for q, a_ in PRICING_FAQS)
@@ -657,7 +657,7 @@ PRICING_BODY = """<h2 id="store">Store launch packages (one time)</h2>
 <li><strong>Never share passwords.</strong> We never need your passwords. If anyone asks you to send one in our name, do not.</li></ol>
 <h2 id="audit">Audits</h2>
 <p>The <a href="../audit.html">free store scan</a> checks speed, mobile setup, SEO basics and trust signals with no signup. If you want a person to review your store, choose the <a href="../services/shopify-conversion-rate-optimization/">Shopify CRO audit</a>.</p>
-<p><strong>""" + AUDIT_LINE + """</strong> You get a fixed quote before you pay, and any fixes are quoted separately.</p>
+<p><strong>""" + AUDIT_LINE + """</strong> Any fixes are quoted separately.</p>
 <p>""" + CREDIT + """</p>
 <h2 id="faq">Pricing questions</h2>
 <div class="sv-faq">""" + _pr_faq + """</div>

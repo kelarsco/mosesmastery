@@ -662,8 +662,8 @@ NEW = [
 
 <h2 id="ours">2. What does Moses Mastery charge for a CRO audit?</h2>
 <p><strong>Short answer:</strong> """ + AUDIT_LINE + """</p>
-<p>You deal directly with the founder, Moses Daniel, and get a list of fixes ranked by impact. You get a fixed quote before you pay. """ + CREDIT + """ See what the <a href="../../services/shopify-conversion-rate-optimization/">Shopify CRO audit</a> covers, or start with the free scan, which needs no signup.</p>
-<p class="ar-act"><a class="bl-btn" data-cta="Audit cost: quote" href="../../contact.html">Get an audit quote</a> <a class="bl-btn bl-btn-ghost" data-cta="Audit cost: free scan" href="../../audit.html">Run the free scan</a></p>
+<p>You deal directly with the founder, Moses Daniel, and get a list of fixes ranked by impact. The price does not change with the size of your store, and any fixes are quoted separately. """ + CREDIT + """ See what the <a href="../../services/shopify-conversion-rate-optimization/">Shopify CRO audit</a> covers, or start with the free scan, which needs no signup.</p>
+<p class="ar-act"><a class="bl-btn" data-cta="Audit cost: quote" href="../../contact.html">Request the $250 audit</a> <a class="bl-btn bl-btn-ghost" data-cta="Audit cost: free scan" href="../../audit.html">Run the free scan</a></p>
 
 <h2 id="drivers">3. What makes the price go up or down?</h2>
 <ul>
@@ -706,7 +706,7 @@ NEW = [
 </ul>
 
 <h2 id="free">8. What can you check for free first?</h2>
-<p>Run our <a href="../../audit.html">free Shopify store audit</a>. It scans speed, mobile, SEO basics, trust and conversion signals on your public store, and it needs no signup or email. You can also use the <a href="../../calculator.html">revenue checker</a> to see what a small conversion lift could add. Both are estimates from public data and your own numbers, not promises. If you want a fuller review after that, we give you a fixed quote before you pay. See what our <a href="../../services/shopify-conversion-rate-optimization/">Shopify CRO audit</a> covers.</p>
+<p>Run our <a href="../../audit.html">free Shopify store audit</a>. It scans speed, mobile, SEO basics, trust and conversion signals on your public store, and it needs no signup or email. You can also use the <a href="../../calculator.html">revenue checker</a> to see what a small conversion lift could add. Both are estimates from public data and your own numbers, not promises. If you want a fuller review after that, our deep audit is $250, fixed price. See what our <a href="../../services/shopify-conversion-rate-optimization/">Shopify CRO audit</a> covers.</p>
 
 <h2 id="faq">Common questions</h2>
 <h3>How much does a Shopify CRO audit cost?</h3>
