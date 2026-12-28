@@ -258,19 +258,8 @@ TXT.update({
 "Read the blog": "Blog lesen",
 })
 
-TXT.update({  # the store that builds itself
-"Watch a store": "So entsteht",
-"come together": "ein Shop",
-"Design": "Design",
-"We plan every page around how your customers shop.": "Wir planen jede Seite danach, wie Ihre Kunden einkaufen.",
-"We turn the design into a fast Shopify store that is easy to manage.": "Aus dem Design wird ein schneller Shopify-Shop, den Sie einfach selbst pflegen.",
-"Then we work on ads, SEO and testing to bring people in and help them buy.": "Danach arbeiten wir an Werbung, SEO und Tests, damit mehr Menschen kommen und leichter kaufen.",
-"Header": "Kopfzeile", "Photo": "Foto", "Name and price": "Name und Preis", "Colors": "Farben", "Button": "Button",
-"Stores featured in our": "Shops aus unserem", "portfolio": "Portfolio",
-"Canvas tote": "Stofftasche", "Add to cart": "In den Warenkorb",
-"Found on Google": "Bei Google gefunden", "Added to cart": "Im Warenkorb", "New order": "Neue Bestellung",
-})
 TXT.update({
+"27 stores": "27 Shops",
 "Explore every service": "Alle Leistungen im Überblick",
 "Shopify store design agency": "Shopify Agentur für Webdesign",
 "Shopify CRO audit and optimization": "Shopify CRO-Audit und Conversion-Optimierung",
