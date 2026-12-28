@@ -324,6 +324,7 @@ for sv in SERVICES + NICHES + MIGRATIONS:
     relh = "".join(f'<article class="bl-card"><a href="{p}blog/{r["slug"]}/" class="bl-card-img" tabindex="-1" aria-hidden="true">{cover_img(r, p)}</a><div class="bl-card-body"><p class="bl-meta"><span class="bl-tag">{r["tag"]}</span><span>{r["mins"]} min read</span></p><h3><a href="{p}blog/{r["slug"]}/">{esc(r["title"])}</a></h3></div></article>' for r in rel).replace('src="{}asset'.format(p), 'src="{}asset'.format(p))
     others = "".join(f'<li><a href="../{o["slug"]}/">{o["nav"]}</a></li>' for o in SERVICES if o["slug"] != sv["slug"])
     if sv in SERVICES or True: others += "".join(f'<li><a href="../{o["slug"]}/">Shopify for {o["nav"]}</a></li>' for o in NICHES if o["slug"] != sv["slug"])
+    more = f'\n        <h2 id="more">Other services</h2><ul>{others}</ul>' if sv.get("more", True) else ""
     page += f'''<body class="bl-page">
   {header(p, "services")}
   <main id="main">
@@ -335,8 +336,7 @@ for sv in SERVICES + NICHES + MIGRATIONS:
         <p class="bl-lead">{esc(sv["lead"])}</p>
       </header>
       <div class="ar-wrap sv-wrap"><div class="ar-body prose">{secs}
-        <h2 id="faq">Frequently asked questions</h2><div class="sv-faq">{faq}</div>
-        <h2 id="more">Other services</h2><ul>{others}</ul>
+        <h2 id="faq">Frequently asked questions</h2><div class="sv-faq">{faq}</div>{more}
       </div></div>
       <section class="ar-cta"><h2>Ready to <em>get started</em>?</h2><p>Send your store link and goals. You will get a clear reply with where we would start and a fixed quote.</p>
         <div><a class="bl-btn" href="{p}contact.html">Request a quote <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a> <a class="bl-btn bl-btn-ghost" href="https://calendly.com/onwenmoses/30min" onclick="Calendly.initPopupWidget({{url: 'https://calendly.com/onwenmoses/30min?hide_gdpr_banner=1&primary_color=f7cb1a'}});return false;">Book a call</a> <a class="bl-btn bl-btn-ghost" href="{p}audit.html" data-cta="Service: Free scan">Free store scan</a> <a class="bl-btn bl-btn-ghost" href="https://wa.me/15818095630?text=Hi%20Moses%2C%20I%20am%20interested%20in%20{esc(sv['nav']).replace('&amp;','and')}" target="_blank" rel="noopener noreferrer" data-cta="Service: WhatsApp">WhatsApp</a></div>

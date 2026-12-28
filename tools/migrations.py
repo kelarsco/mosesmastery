@@ -170,6 +170,17 @@ def _platform_page(pl):
      "related": ["shopify-agency-or-freelancer", "shopify-store-design-cost"],
     }
 
+try:
+    from migration_pages import PAGES as _OWN
+except ImportError:
+    from tools.migration_pages import PAGES as _OWN
+
+def _page(pl):
+    """The shared template, unless the platform has its own text in migration_pages.py."""
+    page = _platform_page(pl)
+    if pl["k"] in _OWN: page.update(_OWN[pl["k"]], more=False)
+    return page
+
 def build_all():
     hub = {
      "slug": HUB, "nav": "Website Migration", "title": "Website Migration to Shopify",
@@ -195,6 +206,6 @@ def build_all():
      "related": ["shopify-agency-or-freelancer", "shopify-store-design-cost"],
      "drop": True,
     }
-    return hub, [_platform_page(p) for p in PLATFORMS]
+    return hub, [_page(p) for p in PLATFORMS]
 
 HUB_PAGE, MIGRATIONS = build_all()
