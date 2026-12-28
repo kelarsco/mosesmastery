@@ -49,6 +49,47 @@
   /* ---------- things that play once when they arrive ---------- */
   if (!('IntersectionObserver' in window) || reduce) return;
 
+  /* ---------- opening: the last word rolls, the ring turns, the 3D pieces follow the pointer a little ---------- */
+  var rot = document.querySelector('.hx-rot');
+  if (rot) {
+    var de = document.documentElement.lang === 'de', roll = de ? ['Shops', 'Marken', 'Seiten'] : ['stores', 'brands', 'pages'], rk = 0;
+    var fit = function (el) { rot.style.width = Math.ceil(el.getBoundingClientRect().width) + 'px'; };
+    var refit = function () { rot.style.width = ''; fit(rot.lastElementChild); };
+    document.querySelector('.hx h1').setAttribute('aria-label', document.querySelector('.hx h1').textContent.replace(/\s+/g, ' ').replace(' .', '.').trim());
+    refit(); window.addEventListener('resize', refit);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(refit);
+    var hero = document.querySelector('.hx'), heroOn = true;
+    new IntersectionObserver(function (en) { heroOn = en[0].isIntersecting; if (heroOn) requestAnimationFrame(ringTurn); }).observe(hero);
+    setInterval(function () {
+      if (!heroOn || document.hidden) return;
+      var old = rot.lastElementChild, nw = document.createElement('span');
+      rk = (rk + 1) % roll.length; nw.className = 'hx-w enter'; nw.textContent = roll[rk]; rot.appendChild(nw); fit(nw);
+      requestAnimationFrame(function () { requestAnimationFrame(function () { nw.classList.remove('enter'); old.classList.add('leave'); }); });
+      setTimeout(function () { old.remove(); }, 260);
+    }, 1600);
+
+    var ring = document.querySelector('.hx-ring'), rsv = ring.querySelector('svg'), want = 14, spd = 14, deg = 0, rl = 0, ringOn = false;
+    var ringTurn = function (t) {
+      if (!heroOn) { ringOn = false; return; }
+      if (t === undefined || (ringOn && t === rl)) return;
+      var dt = Math.min(.05, (t - rl) / 1000); rl = t; ringOn = true;
+      spd += (want - spd) * Math.min(1, 4 * dt); deg = (deg + spd * dt) % 360;
+      rsv.style.transform = 'rotate(' + deg.toFixed(2) + 'deg)';
+      requestAnimationFrame(ringTurn);
+    };
+    ['pointerenter', 'focus'].forEach(function (e) { ring.addEventListener(e, function () { want = 90; }); });
+    ['pointerleave', 'blur'].forEach(function (e) { ring.addEventListener(e, function () { want = 14; }); });
+
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      var bits = hero.querySelectorAll('.hx-o'), far = [26, -34, 44];
+      hero.addEventListener('pointermove', function (e) {
+        var x = e.clientX / window.innerWidth - .5, y = e.clientY / window.innerHeight - .5;
+        each(bits, function (b, i) { b.style.transform = 'translate(' + (x * far[i]).toFixed(1) + 'px,' + (y * far[i]).toFixed(1) + 'px)'; });
+      }, { passive: true });
+      each(bits, function (b) { b.style.transition = 'transform .6s cubic-bezier(.16, 1, .3, 1)'; });
+    }
+  }
+
   /* ---------- store names: the row changes one name after the other, only while it is on screen ---------- */
   var slots = document.querySelector('.names-slots');
   if (slots) {

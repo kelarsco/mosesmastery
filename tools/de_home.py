@@ -16,6 +16,10 @@ TXT = {
 "AI automation": "KI-Automatisierung",
 "Get Your Free Audit": "Kostenlosen Audit anfordern",
 "See our work": "Unsere Projekte",
+"We design, build": "Wir gestalten, bauen",
+"and grow": "und optimieren",
+"stores": "Shops",
+"Free store audit ✳": "Kostenloser Audit ✳ Kostenloser Audit ✳",
 "Stores featured in our portfolio": "Shops aus unserem Portfolio",
 
 "Our Services": "Unsere Leistungen",

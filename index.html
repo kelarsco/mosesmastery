@@ -35,8 +35,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="asset/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-  <link rel="preload" as="image" href="asset/hero-still-m2.webp" media="(max-width: 769px), (max-aspect-ratio: 1/1)" fetchpriority="high">
-  <link rel="preload" as="image" href="asset/hero-still-d2.webp" media="(min-width: 770px) and (min-aspect-ratio: 1/1)" fetchpriority="high">
+  <link rel="preload" as="image" href="asset/hero/moses.webp" imagesrcset="asset/hero/moses-480.webp 480w, asset/hero/moses.webp 750w" imagesizes="(max-width: 860px) 78vw, 40vw" fetchpriority="high">
   <meta name="google-site-verification" content="UD2AMZHsmCc-H4imE3eJ9_7CSam_3R43ZW8UtyeA-p8" />
   <link rel="preload" href="/asset/fonts/inter-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
@@ -87,44 +86,33 @@
   <!-- header ends -->
 
 
-  <section class="hero">
-    <div class="bg-image"></div>
-    <!-- Video background -->
-    <video class="bg-video" muted loop playsinline preload="auto" poster="asset/hero-still-d2.webp" data-src="asset/hero-vid-d2.mp4" data-src-m="asset/hero-vid-m2.mp4" aria-hidden="true" tabindex="-1"></video>
-
-    <!-- Dark overlay -->
-
-    <!-- Foreground content -->
-    <div class="hero-content">
-      <div class="left">
-        <p class="year">© 2024–2027 Moses Mastery</p>
-
-        <h1 class="glass-text">
-          We design, build and grow
-          Shopify stores.
-        </h1>
-
-        <p class="desc">
-          Moses Mastery is a Shopify agency led by Moses Daniel, our CEO and Shopify expert. We build and redesign Shopify stores, improve product pages and checkout, and run Meta, Google and TikTok ads and SEO for eCommerce brands worldwide, including the USA, UK, Canada, Germany, Australia, etc.
-        </p>
-
-        <div class="hero-cta">
-          <a href="audit.html" class="mm-cta"><span class="mm-cta-tx">Get Your Free Audit</span><span class="mm-cta-ar" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-          <a href="#work" class="hero-link">See our work</a>
+  <section class="hx" aria-labelledby="hx-h">
+    <div class="hx-in">
+      <p class="hx-who"><b>Moses Daniel</b> <span>Founder and CEO</span></p>
+      <h1 id="hx-h"><span class="hx-ln">We design, build <i class="hx-g"><svg viewBox="0 0 100 100" aria-hidden="true"><path fill-rule="evenodd" d="M16 34h68l8 52a10 10 0 0 1-10 11H18A10 10 0 0 1 8 86zM30 34v-8a20 20 0 0 1 40 0v8H59v-8a9 9 0 0 0-18 0v8z"/></svg></i></span> <span class="hx-ln hx-ind">and grow <i class="hx-g is-spin"><svg viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="50" cy="24" rx="17" ry="22" transform="rotate(0 50 50)"/><ellipse cx="50" cy="24" rx="17" ry="22" transform="rotate(60 50 50)"/><ellipse cx="50" cy="24" rx="17" ry="22" transform="rotate(120 50 50)"/><ellipse cx="50" cy="24" rx="17" ry="22" transform="rotate(180 50 50)"/><ellipse cx="50" cy="24" rx="17" ry="22" transform="rotate(240 50 50)"/><ellipse cx="50" cy="24" rx="17" ry="22" transform="rotate(300 50 50)"/><circle cx="50" cy="50" r="20"/></svg></i></span> <span class="hx-ln">Shopify <span class="hx-rot"><span class="hx-w">stores</span></span><em>.</em> <i class="hx-g is-spin"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2l9 25 20-17-5 26 26-1-20 17 20 15-26-1 6 26-21-16-9 24-9-24-21 16 6-26-26 1 20-15L0 35l26 1-5-26 20 17z"/></svg></i></span></h1>
+      <div class="hx-row">
+        <div class="hx-main">
+          <p class="hx-say">Moses Mastery is a Shopify agency led by Moses Daniel, our CEO and Shopify expert. We build and redesign Shopify stores, improve product pages and checkout, and run Meta, Google and TikTok ads and SEO for eCommerce brands worldwide, including the USA, UK, Canada, Germany, Australia, etc.</p>
+          <div class="hx-links">
+            <a href="audit.html" class="hx-pill is-solid">Get Your Free Audit <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a href="#work" class="hx-pill">See our work</a>
+          </div>
         </div>
-      </div>
-
-      <div class="right">
-        <ul>
-          <li>Ecommerce website</li>
-          <li>conversion rate (CRO)</li>
-          <li>Brand Identity Design</li>
-          <li>Social media ads</li>
-          <li>AI automation</li>
-        </ul>
+        <a class="hx-ring" href="audit.html" aria-label="Get Your Free Audit">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><defs><path id="hxr" d="M50 50m-41 0a41 41 0 1 1 82 0a41 41 0 1 1-82 0"/></defs><text><textPath href="#hxr" textLength="252">Free store audit ✳ Free store audit ✳</textPath></text></svg>
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+        </a>
       </div>
     </div>
+    <div class="hx-stage">
+      <div class="hx-bloom" aria-hidden="true"><svg viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="50" cy="24" rx="17" ry="22" transform="rotate(0 50 50)"/><ellipse cx="50" cy="24" rx="17" ry="22" transform="rotate(60 50 50)"/><ellipse cx="50" cy="24" rx="17" ry="22" transform="rotate(120 50 50)"/><ellipse cx="50" cy="24" rx="17" ry="22" transform="rotate(180 50 50)"/><ellipse cx="50" cy="24" rx="17" ry="22" transform="rotate(240 50 50)"/><ellipse cx="50" cy="24" rx="17" ry="22" transform="rotate(300 50 50)"/><circle cx="50" cy="50" r="20"/></svg></div>
+      <img class="hx-me" src="asset/hero/moses.webp" srcset="asset/hero/moses-480.webp 480w, asset/hero/moses.webp 750w" sizes="(max-width: 860px) 78vw, 40vw" alt="Moses Daniel, founder and CEO of Moses Mastery" width="750" height="1238" fetchpriority="high" decoding="async">
+      <span class="hx-o hx-o1" aria-hidden="true"><img src="asset/hero/bag.webp" alt="" width="240" height="300" decoding="async"></span>
+      <span class="hx-o hx-o2" aria-hidden="true"><img src="asset/hero/tag.webp" alt="" width="240" height="300" decoding="async"></span>
+      <span class="hx-o hx-o3" aria-hidden="true"><img src="asset/hero/cursor.webp" alt="" width="240" height="300" decoding="async"></span>
+    </div>
   </section>
+
 
   <section class="names" aria-labelledby="names-h">
     <div class="names-head">
