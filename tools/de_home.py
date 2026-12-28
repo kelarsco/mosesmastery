@@ -317,12 +317,12 @@ TXT.update({
 "We automate order, support and reporting": "Wir automatisieren Bestellungen, Support und Reporting, richten Chat-Assistenten für Ihren Shop ein und erstellen KI-Inhalte, die ein Mensch prüft.",
 })
 ATTR.update({
-"Skincare bottles styled on a white arch": "Hautpflegeflaschen auf einem weißen Bogen vor einer sonnigen gelben Wand",
-"Hand holding three paper shopping bags": "Hand mit drei Papiertragetaschen vor einer orangefarbenen Wand",
-"Shopper in headphones": "Kundin mit Kopfhörern am Smartphone vor einer orangefarbenen Wand",
-"Magnifying glass standing": "Lupe auf einer gelben Fläche",
-"Plain matte black product box": "Schlichte mattschwarze Produktbox im Studiolicht",
-"Flowing orange and yellow": "Fließende abstrakte Form in Orange und Gelb",
+"SJK Country Clothing Co store open": "Der Shop SJK Country Clothing Co auf einem Laptop und einem Smartphone",
+"A product page and a cart open on two phones": "Eine Produktseite und ein Warenkorb auf zwei Smartphones",
+"A sponsored post and a video ad on two phones": "Ein gesponserter Beitrag und eine Videoanzeige auf zwei Smartphones",
+"A product search for western boots on a laptop": "Eine Produktsuche nach Westernstiefeln auf einem Laptop",
+"Branded box, shopping bag, mailer and cards with the Moses Mastery logo": "Box, Tragetasche, Versandkarton und Karten mit dem Logo von Moses Mastery",
+"An order automation on a laptop and a store chat assistant on a phone": "Eine Bestell-Automatisierung auf einem Laptop und ein Shop-Chat-Assistent auf einem Smartphone",
 })
 
 def _norm(s): return " ".join(html.unescape(s).split())

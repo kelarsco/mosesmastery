@@ -51,15 +51,6 @@
     }, { passive: true });
   }
 
-  /* ---------- services: a tile opens its card (wide screens, phones swipe the cards instead) ---------- */
-  var tiles = document.querySelectorAll('.svx-t'), cards = document.querySelectorAll('.svx-p');
-  each(tiles, function (t, n) {
-    t.addEventListener('click', function () {
-      each(tiles, function (x, i) { x.classList.toggle('is-on', i === n); x.setAttribute('aria-expanded', i === n ? 'true' : 'false'); });
-      each(cards, function (c, i) { c.classList.toggle('is-on', i === n); });
-    });
-  });
-
   /* ---------- things that play once when they arrive ---------- */
   if (!('IntersectionObserver' in window) || reduce) return;
 
