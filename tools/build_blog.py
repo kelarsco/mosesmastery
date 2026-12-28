@@ -12,6 +12,7 @@ from articles import ARTICLES
 from services import SERVICES, MIGRATIONS
 from niches import NICHES
 import cases
+import listicle
 from offer import AUDIT_LINE, CREDIT
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -262,6 +263,7 @@ def cluster_block(a):
     sv, rel, tool = c; ss, sl = _SV[sv]
     li = [f'<li>Service: <a href="../../services/{ss}/">{sl}</a></li>'] + [f'<li>Related guide: <a href="../{r}/">{esc(_T[r])}</a></li>' for r in rel if r in _T]
     if tool: li.append(f'<li><a href="../../{_TOOL[tool][0]}">{_TOOL[tool][1]}</a></li>')
+    if listicle.READY and a["slug"] in listicle.FROM_POSTS: li.insert(1, f'<li>Related guide: <a href="../../{listicle.SLUG}/">{esc(listicle.H1)}</a></li>')
     return '<h2 id="next-steps">Related guides and next steps</h2><ul>' + "".join(li) + "</ul>"
 for idx, a in enumerate(ARTICLES):
     p = "../../"; url = f'{SITE}/blog/{a["slug"]}/'; img = f'{SITE}/asset/blog/{a["slug"]}.jpg'
@@ -477,11 +479,12 @@ def _drop(sv):
     li = "".join(f'<li><a href="{m["slug"]}/">{esc(m["nav"])}</a></li>' for m in MIGRATIONS)
     return f'<details class="svc-drop"><summary>All platform migrations ({len(MIGRATIONS)})</summary><ul>{li}</ul></details>'
 cards = "".join(f'''<article class="bl-card"><div class="bl-card-body"><h2><a href="{sv["slug"]}/">{esc(sv["title"])}</a></h2><p>{esc(sv["desc"])}</p><a class="bl-more" href="{sv["slug"]}/">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>{_drop(sv)}</div></article>''' for sv in SERVICES)
+_agencies = f' Comparing agencies? Read our guide to the <a href="../{listicle.SLUG}/">{listicle.LINK}</a>.' if listicle.READY else ""
 page += f'''<body class="bl-page">
   {header(p, "services")}
   <main id="main">
     <section class="bl-hero"><p class="bl-kicker"><span></span>Services</p><h1>Shopify <em>services.</em></h1>
-      <p class="bl-lead">Design, conversion, search, ads and AI automation for Shopify stores, from one specialist. Choose what you need, or send your store link and we will tell you where we would start.</p></section>
+      <p class="bl-lead">Design, conversion, search, ads and AI automation for Shopify stores, from one specialist. Choose what you need, or send your store link and we will tell you where we would start.{_agencies}</p></section>
     <section class="bl-list" aria-label="Services"><div class="bl-grid">{cards}</div></section>
     <section class="bl-list" aria-label="By industry"><h2 style="max-width:1100px;margin:0 auto 1rem;padding:0 1.4rem">By industry</h2><div class="bl-grid">{ncards}</div></section>
     <section class="bl-cta"><h2>Not sure where to <em>start</em>?</h2><p>Send us your store link and we will tell you what we would fix first.</p><a class="bl-btn" href="{p}contact.html">Request a store review <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></section>
@@ -700,6 +703,32 @@ pg += f'''<body class="bl-page">
   {footer(p)}
 ''' + TAIL % (p, p, p, p)
 W(os.path.join(ROOT, "pricing", "index.html"), pg)
+
+# best Shopify agencies for small stores (copy in tools/listicle.py)
+if listicle.READY:
+    url = f"{SITE}/{listicle.SLUG}/"
+    _l_ld = ld({"@context": "https://schema.org", "@graph": [
+        {"@type": "Article", "@id": url + "#article", "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "headline": listicle.H1, "description": listicle.DESC, "image": OG,
+         "datePublished": listicle.PUBLISHED, "dateModified": listicle.UPDATED, "author": {"@type": "Person", "name": "Moses Daniel", "url": SITE + "/about.html"},
+         "publisher": {"@id": SITE + "/#org"}, "isPartOf": {"@id": SITE + "/#website"}},
+        {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": SITE + "/blog/"}, {"@type": "ListItem", "position": 3, "name": listicle.H1, "item": url}]},
+        {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a_}} for q, a_ in listicle.FAQS]}]})
+    pg = head(listicle.TITLE, listicle.DESC, url, p, OG, "article", extra=_l_ld)
+    pg += f'''<body class="bl-page">
+  {header(p, "blog")}
+  <main id="main">
+    <article class="ar">
+      <header class="ar-head">
+        <nav class="ar-crumbs" aria-label="Breadcrumb"><a href="{p}">Home</a><span>/</span><a href="{p}blog/">Blog</a><span>/</span><span aria-current="page">{esc(listicle.H1)}</span></nav>
+        <h1>{esc(listicle.H1)}</h1>
+        <p class="ar-by">By <strong><a href="{p}about.html">Moses Daniel</a></strong>, founder of Moses Mastery &middot; Updated {long_date(listicle.UPDATED)}</p>
+      </header>
+      <div class="ar-wrap sv-wrap"><div class="ar-body prose">{_stack(listicle.BODY)}</div></div>
+    </article>
+  </main>
+  {footer(p)}
+''' + TAIL % (p, p, p, p)
+    W(os.path.join(ROOT, listicle.SLUG, "index.html"), pg)
 
 # case study pages: only entries with published=true in tools/case_studies.json are built (never invent content)
 import json as _json
@@ -1133,7 +1162,7 @@ page += f'''<body class="bl-page">
 W(os.path.join(ROOT, "shopify-cost-calculator.html"), page)
 
 # ---------- 3. sitemap ----------
-urls = CASE_URLS + [("/", "1.0", "2026-10-28"), ("/services/", "0.9", "2026-10-28"), ("/projects.html", "0.8", "2026-10-27"), ("/contact.html", "0.7", "2026-10-27"), ("/about.html", "0.7", "2026-11-18"), ("/approach.html", "0.8", "2026-12-20"), ("/privacy.html", "0.2", "2026-10-28"), ("/terms.html", "0.2", "2026-11-08"), ("/refund-policy.html", "0.2", "2026-11-08"), ("/cookie-policy.html", "0.2", "2026-11-08"), ("/calculator.html", "0.7", "2026-10-29"), ("/audit.html", "0.8", "2026-12-08"), ("/pricing/", "0.9", "2026-12-24"), ("/shopify-cost-calculator.html", "0.8", "2026-12-08"), ("/blog/", "0.9", "2026-10-28")] + [(f'/services/{sv["slug"]}/', "0.9", "2026-10-28") for sv in SERVICES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-11-08") for sv in NICHES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-12-25") for sv in MIGRATIONS] + [(f'/blog/{a["slug"]}/', "0.8", UPDATED.get(a["slug"], a["date"])) for a in ARTICLES] + [("/de/" + (d["slug"] + "/" if d["slug"] else ""), "0.8", "2026-11-13") for d in DE_PAGES] + [("/de/leistungen/", "0.8", "2026-11-14"), ("/de/kontakt/", "0.7", "2026-11-14")]
+urls = CASE_URLS + [("/", "1.0", "2026-10-28"), ("/services/", "0.9", "2026-10-28"), ("/projects.html", "0.8", "2026-10-27"), ("/contact.html", "0.7", "2026-10-27"), ("/about.html", "0.7", "2026-11-18"), ("/approach.html", "0.8", "2026-12-20"), ("/privacy.html", "0.2", "2026-10-28"), ("/terms.html", "0.2", "2026-11-08"), ("/refund-policy.html", "0.2", "2026-11-08"), ("/cookie-policy.html", "0.2", "2026-11-08"), ("/calculator.html", "0.7", "2026-10-29"), ("/audit.html", "0.8", "2026-12-08"), ("/pricing/", "0.9", "2026-12-24"), *([(f"/{listicle.SLUG}/", "0.9", listicle.UPDATED)] if listicle.READY else []), ("/shopify-cost-calculator.html", "0.8", "2026-12-08"), ("/blog/", "0.9", "2026-10-28")] + [(f'/services/{sv["slug"]}/', "0.9", "2026-10-28") for sv in SERVICES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-11-08") for sv in NICHES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-12-25") for sv in MIGRATIONS] + [(f'/blog/{a["slug"]}/', "0.8", UPDATED.get(a["slug"], a["date"])) for a in ARTICLES] + [("/de/" + (d["slug"] + "/" if d["slug"] else ""), "0.8", "2026-11-13") for d in DE_PAGES] + [("/de/leistungen/", "0.8", "2026-11-14"), ("/de/kontakt/", "0.7", "2026-11-14")]
 # lastmod: the last commit that changed what a reader sees on the page (its text, title or description), or today if
 # that is being changed now. Menu, footer, style and link-only edits do not count, so shared changes never bump every page.
 import subprocess, datetime
