@@ -201,6 +201,7 @@ COVERS = {
     "seo-geo-aeo-explained": dict(h="SEO, GEO|_and AEO_|Explained for|[Shopify]", size=76, blend=True,
         at=[(697.1, 133.2), (1181.3, 133.2), (1181.3, 435.8), (697.1, 435.8)],
         screen=lambda img: rows("Get found on", "", [(LENS, "SEO", "Search results"), (SPARK, "GEO", "AI tools"), (CHAT, "AEO", "Direct answers")], h=875, font=92)),
+    "best-shopify-agencies-for-small-stores": dict(h="Best Shopify|_Agencies_ for|[Small Stores]", size=78),
     "shopify-agency-or-freelancer": dict(h="Shopify|_Agency_ or|[Freelancer?]|How to Choose", size=69),
     "shopify-conversion-rate-optimization-checklist": dict(h="[12 Fixes] for|_Your Shopify_|Conversion Rate", size=65, screen=s_store,
         at=[(679.6, 209.9), (963.4, 209.9), (994.7, 411.7), (707.1, 436.5)]),
