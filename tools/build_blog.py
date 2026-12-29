@@ -623,7 +623,7 @@ W(os.path.join(ROOT, "approach.html"), pg)
 
 # ---------- pricing page (/pricing/) ----------
 PRICING_FAQS = [
- ("How much does a Shopify designer charge?", "Our one time store packages start at $500 (Starter), $950 (Growth) and $1,500 (Premium). The final figure depends on the number of products, pages and features, and you get it as a fixed written quote before any work starts."),
+ ("How much does a Shopify designer charge?", "Our one time store packages start at $500 (Starter), $1,500 (Growth) and $5,000 (Premium). The final figure depends on the number of products, pages and features, and you get it as a fixed written quote before any work starts."),
  ("Do you offer payment plans?", "Payment terms are written into your scope before work starts. If you need a larger project split into stages, mention it when you request your quote and we will confirm in writing what is possible."),
  ("What is not included in the price?", "Your Shopify plan, domain, paid apps or a paid theme licence, product photography, and ad spend are paid by you directly to the provider. Anything outside the written scope is quoted separately before we do it."),
  ("How fast can we start?", "Once you accept the written scope and the first payment is made, we confirm a start date in writing. The date depends on our current workload and on how ready your products, images and copy are."),
@@ -635,8 +635,8 @@ PRICING_BODY = """<h2 id="store">Store launch packages (one time)</h2>
 <p>Prices are starting points. Your fixed quote depends on the number of products, pages and features. To compare with the wider market, see <a href="../blog/shopify-store-design-cost/">what Shopify website design costs</a> or use the <a href="../shopify-cost-calculator.html">store cost calculator</a>.</p>
 <table><thead><tr><th>Package</th><th>From</th><th>Included</th><th>Not included</th></tr></thead><tbody>
 <tr><td><strong>Starter</strong></td><td>$500</td><td>Conversion focused store design, product and niche research, payment gateway setup, SSL certificate setup.</td><td>Premium design and UX work, multilanguage and multicurrency setup, advanced custom features.</td></tr>
-<tr><td><strong>Growth</strong><span class="rec-badge">Recommended</span></td><td>$950</td><td>Everything in Starter, plus premium store design and UX, and multilanguage and multicurrency setup.</td><td>Advanced custom features, privacy, terms and policy pages setup.</td></tr>
-<tr><td><strong>Premium</strong></td><td>$1,500</td><td>Everything in Growth, plus advanced custom features and privacy, terms and policy pages setup.</td><td>Ongoing marketing, ad spend, and anything outside the written scope.</td></tr>
+<tr><td><strong>Growth</strong><span class="rec-badge">Recommended</span></td><td>$1,500</td><td>Everything in Starter, plus premium store design and UX, and multilanguage and multicurrency setup.</td><td>Advanced custom features, privacy, terms and policy pages setup.</td></tr>
+<tr><td><strong>Premium</strong></td><td>$5,000</td><td>Everything in Growth, plus advanced custom features scoped to your store (for example bundles, subscriptions, quizzes or app integrations), migration of products, customers and orders from another platform with redirects for your old URLs, technical SEO setup, analytics and ad pixel setup, and privacy, terms and policy pages setup.</td><td>Ongoing marketing, ad spend, paid apps or themes, and anything outside the written scope.</td></tr>
 </tbody></table>
 <h2 id="growth">Growth marketing plans (monthly)</h2>
 <p>Monthly plans are quoted to your store and goals. Ad spend is paid directly to Meta, Google and TikTok and is not included in these prices.</p>
@@ -686,7 +686,7 @@ _pr_ld = ld({"@context": "https://schema.org", "@graph": [
     {"@type": "WebPage", "@id": url + "#page", "url": url, "name": "Shopify Agency Pricing: Fixed Quotes | Moses Mastery", "isPartOf": {"@id": SITE + "/#website"}, "about": {"@id": SITE + "/#org"}},
     {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Pricing", "item": url}]},
     {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a_}} for q, a_ in PRICING_FAQS]}]})
-pg = head("Shopify Agency Pricing: Fixed Quotes | Moses Mastery", "Moses Mastery store packages from $500, $950 and $1,500, and monthly growth plans from $2,000. Written scope and a fixed quote before work starts. No guaranteed sales or rankings.", url, p, OG, "website", extra=_pr_ld)
+pg = head("Shopify Agency Pricing: Fixed Quotes | Moses Mastery", "Moses Mastery store packages from $500, $1,500 and $5,000, and monthly growth plans from $2,000. Written scope and a fixed quote before work starts. No guaranteed sales or rankings.", url, p, OG, "website", extra=_pr_ld)
 pg += f'''<body class="bl-page">
   {header(p, "price")}
   <main id="main">
@@ -695,7 +695,7 @@ pg += f'''<body class="bl-page">
         <nav class="ar-crumbs" aria-label="Breadcrumb"><a href="{p}">Home</a><span>/</span><span aria-current="page">Pricing</span></nav>
         <h1>Clear pricing. Fixed quote before work starts.</h1>
         <p class="ar-by">By <strong><a href="{p}about.html">Moses Daniel</a></strong>, founder of Moses Mastery</p>
-        <p class="bl-lead">Moses Mastery store packages are one time projects from $500 (Starter), $950 (Growth) and $1,500 (Premium). Growth marketing plans are monthly from $2,000, ad spend paid directly to platforms and not included. Every project gets a written scope and fixed quote before work starts. No guaranteed sales or rankings.</p>
+        <p class="bl-lead">Moses Mastery store packages are one time projects from $500 (Starter), $1,500 (Growth) and $5,000 (Premium). Growth marketing plans are monthly from $2,000, ad spend paid directly to platforms and not included. Every project gets a written scope and fixed quote before work starts. No guaranteed sales or rankings.</p>
       </header>
       <div class="ar-wrap sv-wrap"><div class="ar-body prose">{PRICING_BODY}</div></div>
     </article>
@@ -1126,7 +1126,7 @@ COST = """
 </div>
 <section class="calc-lead" id="costLead">
   <h2>Want a fixed quote instead of <em>a range?</em></h2>
-  <p>Send your details and we will email a fixed quote for your scope. Our <a href="services/shopify-store-design/">store launch packages</a> start at $500, $950 and $1,500, and the final price depends on your products, pages and features. Free, no obligation.</p>
+  <p>Send your details and we will email a fixed quote for your scope. Our <a href="services/shopify-store-design/">store launch packages</a> start at $500, $1,500 and $5,000, and the final price depends on your products, pages and features. Free, no obligation.</p>
   <form id="costLeadForm" class="calc-lf">
     <input type="hidden" name="access_key" value="896c5acf-3836-46a7-a264-a2d359446e95">
     <input type="hidden" name="subject" value="Cost estimator lead: fixed quote request">

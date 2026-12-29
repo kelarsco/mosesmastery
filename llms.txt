@@ -51,7 +51,7 @@ Social: https://www.linkedin.com/in/mosesmastery/, https://www.instagram.com/mos
 - [All services](https://www.mosesmastery.com/services/)
 
 ## Pricing (starting points, quoted per project; details at https://www.mosesmastery.com/pricing/)
-- Store Launch packages (one-time): Starter from $500, Growth from $950, Premium from $1,500
+- Store Launch packages (one-time): Starter from $500, Growth from $1,500, Premium from $5,000
 - One-time deep Shopify CRO audit: $250, fixed price. Credited in full toward any project started within 14 days of receiving the audit. Separate from the free store scan.
 - Growth Marketing packages (monthly, ad spend not included): Launch from $2,000, Accelerate from $6,000, Elite from $10,500
 

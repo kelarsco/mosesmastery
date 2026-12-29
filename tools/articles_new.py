@@ -225,7 +225,7 @@ NEW = [
 "desc": "What drives the cost of a Shopify store: platform and theme costs, freelancer vs agency, store size, custom features and ongoing costs, plus how to compare quotes.",
 "mins": 9, "date": "2026-11-16",
 "body": """
-<p>Shopify website design usually costs $500 to $5,000 when an existing theme is customized, and about $5,000 to $20,000 or more for a custom design from an established agency, according to published 2026 pricing guides. <a href="#ours">Our own store packages</a> start at $500, $950 and $1,500. On top of that you pay Shopify from $29 a month on yearly billing, plus any apps. For a range based on your own project, try the free <a href="../../shopify-cost-calculator.html">Shopify store cost calculator</a>.</p>
+<p>Shopify website design usually costs $500 to $5,000 when an existing theme is customized, and about $5,000 to $20,000 or more for a custom design from an established agency, according to published 2026 pricing guides. <a href="#ours">Our own store packages</a> start at $500, $1,500 and $5,000. On top of that you pay Shopify from $29 a month on yearly billing, plus any apps. For a range based on your own project, try the free <a href="../../shopify-cost-calculator.html">Shopify store cost calculator</a>.</p>
 
 <h2 id="prices">Shopify website design prices compared</h2>
 <p>We checked these figures on 27 December 2026. They are prices that agencies and guides publish, in US dollars, not quotes for your store.</p>
@@ -242,8 +242,8 @@ NEW = [
 <p><strong>Short answer:</strong> Our store packages are one time projects from $500, at the lower end of the published prices above. You get a fixed written quote before any work starts.</p>
 <table class="stack"><thead><tr><th>Package</th><th>Starts at</th><th>What you get</th></tr></thead><tbody>
 <tr><td data-label="Package"><strong>Starter</strong></td><td data-label="Starts at">$500</td><td data-label="What you get">Conversion focused store design, product and niche research, payment gateway and SSL setup</td></tr>
-<tr><td data-label="Package"><strong>Growth</strong></td><td data-label="Starts at">$950</td><td data-label="What you get">Everything in Starter, plus premium store design and UX, multilanguage and multicurrency setup</td></tr>
-<tr><td data-label="Package"><strong>Premium</strong></td><td data-label="Starts at">$1,500</td><td data-label="What you get">Everything in Growth, plus advanced custom features and privacy, terms and policy pages</td></tr>
+<tr><td data-label="Package"><strong>Growth</strong></td><td data-label="Starts at">$1,500</td><td data-label="What you get">Everything in Starter, plus premium store design and UX, multilanguage and multicurrency setup</td></tr>
+<tr><td data-label="Package"><strong>Premium</strong></td><td data-label="Starts at">$5,000</td><td data-label="What you get">Everything in Growth, plus advanced custom features, platform migration with redirects, technical SEO and analytics setup, and policy pages</td></tr>
 </tbody></table>
 <p>The final price depends on your products, pages and features. You work directly with the founder, Moses Daniel. See <a href="../../services/shopify-store-design/">Shopify store design</a> for what is included.</p>
 <p class="ar-act"><a class="bl-btn" data-cta="Design cost: quote" href="../../contact.html">Get a fixed quote</a> <a class="bl-btn bl-btn-ghost" data-cta="Design cost: calculator" href="../../shopify-cost-calculator.html">Estimate my store cost</a></p>

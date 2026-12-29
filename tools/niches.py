@@ -5,7 +5,7 @@ def _stores(items):
     li = "".join(f'<li><a href="{u}" target="_blank" rel="noopener noreferrer"><strong>{n}</strong></a> ({d})</li>' for n, u, d in items)
     return f'<p>Stores from our portfolio in this space (open any to see the live site):</p><ul>{li}</ul><p>See more on the <a href="../../projects.html">projects page</a>.</p>'
 
-PRICE = "<p>Store Launch packages are one-time projects: Starter from $500, Growth from $950 and Premium from $1,500. Growth Marketing plans (ads, CRO and ongoing optimization) start from $2,000 per month, and ad spend is paid directly to Meta, Google and TikTok. After you send your store link and goals, you receive a fixed quote. See the <a href=\"../../#price\">package details</a>.</p>"
+PRICE = "<p>Store Launch packages are one-time projects: Starter from $500, Growth from $1,500 and Premium from $5,000. Growth Marketing plans (ads, CRO and ongoing optimization) start from $2,000 per month, and ad spend is paid directly to Meta, Google and TikTok. After you send your store link and goals, you receive a fixed quote. See the <a href=\"../../#price\">package details</a>.</p>"
 
 NICHES = [
 {
@@ -170,7 +170,7 @@ NICHES = [
 ("Pricing", PRICE),
 ],
 "faqs": [
-("How much does it cost to hire a Shopify expert?", "It depends on the work. Our Store Launch packages are one-time projects: Starter from $500, Growth from $950 and Premium from $1,500. Growth Marketing plans start from $2,000 per month. You receive a fixed quote after we see your store and goals."),
+("How much does it cost to hire a Shopify expert?", "It depends on the work. Our Store Launch packages are one-time projects: Starter from $500, Growth from $1,500 and Premium from $5,000. Growth Marketing plans start from $2,000 per month. You receive a fixed quote after we see your store and goals."),
 ("Should I hire a Shopify expert or an agency?", "A solo expert often suits a clear, focused job and gives you direct contact. An agency suits large projects needing many skills. Compare the same scope, timeline and support from each."),
 ("How do I know a Shopify expert is good?", "Check live stores they worked on, ask for a written scope and timeline, and be wary of guaranteed results or requests for your password."),
 ("Do you need access to my store?", "For work on an existing store we use Shopify collaborator access, which you can remove at any time. You never need to share your password."),

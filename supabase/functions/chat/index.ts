@@ -20,7 +20,7 @@ WHAT MOSES MASTERY DOES
 - Niches worked in: apparel and streetwear, jewelry, supplements and wellness, skincare, food and drink, pet.
 
 PRICING (starting points only; the real price is a fixed quote after Moses sees the store and goals)
-- Store Launch packages, one-time: Starter from $500, Growth from $950, Premium from $1,500.
+- Store Launch packages, one-time: Starter from $500, Growth from $1,500, Premium from $5,000.
 - One-time CRO audit (a personal, deep store review): $250, fixed price for any store size. Fixes are quoted separately. The full $250 is credited toward any project started within 14 days of receiving the audit.
 - The store scan on the website is completely free.
 - Growth Marketing packages, monthly: Launch from $2,000, Accelerate from $6,000, Elite from $10,500. Ad spend is paid directly to the ad platforms and is not included.

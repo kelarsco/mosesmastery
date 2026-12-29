@@ -25,7 +25,7 @@ DESIGN, CRO, SEO, TIKTOK = (f"services/{s}/" for s in ("shopify-store-design", "
 HEADS = ("Agency", "Best for", "Published pricing / minimum", "Proof published when checked", "Watch out")
 ROWS = (
     ("Moses Mastery", "Founder led build, redesign, CRO, SEO and TikTok Shop for smaller stores worldwide",
-     "Builds $500 / $950 / $1,500. Growth $2,000 / $6,000 / $10,500 per month. Free store scan",
+     "Builds $500 / $1,500 / $5,000. Growth $2,000 / $6,000 / $10,500 per month. Free store scan",
      "Founded March 2024. 27 Shopify stores listed on site and three named case studies. Review library still being built, so proof is lighter than larger agencies here",
      "Newer agency. Ask for relevant portfolio examples and exact scope before you buy"),
     ("Blackbelt Commerce", "Fixed price builds and migrations with long track record",
@@ -67,7 +67,7 @@ FAQS = [
     ("What is the best Shopify agency for a small or growing store?",
      "There is no single best agency for every small or growing store. Moses Mastery fits founder led fixed quote builds, CRO, SEO and TikTok Shop at smaller budgets. Blackbelt Commerce fits fixed price builds from $5,000 with longer proof. craftberry and Blend Commerce fit CRO testing with enough traffic. Coalition Technologies and OuterBox fit SEO at scale. Match minimums and proof to your stage."),
     ("How much does a Shopify agency cost for a small store?",
-     f"When checked on {CHECKED}, published pricing in this guide ranged from Moses Mastery builds at $500 to $1,500 and growth from $2,000 per month, to Blackbelt Commerce builds from $5,000, Solo Media Group retainers at $3,000 per month, craftberry CRO from around $3,500 per month, and OuterBox SEO packages from $2,000 per month. Confirm current pricing direct."),
+     f"When checked on {CHECKED}, published pricing in this guide ranged from Moses Mastery builds at $500 to $5,000 and growth from $2,000 per month, to Blackbelt Commerce builds from $5,000, Solo Media Group retainers at $3,000 per month, craftberry CRO from around $3,500 per month, and OuterBox SEO packages from $2,000 per month. Confirm current pricing direct."),
     ("Should a small Shopify store hire an agency or a freelancer?",
      "Hire an agency or founder led studio when you need design, CRO, SEO and ads decisions joined up, with a clear process and accountability. Hire a freelancer for one narrow task with a tight brief. Either way, ask for named proof, fixed scope and a stop point."),
     ("Can a Shopify agency guarantee sales or rankings?",
@@ -83,7 +83,7 @@ FAQ_LINKS = {1: f'See {a("pricing/", "Shopify agency pricing")}.', 2: f'Read {a(
 BODY = f"""<p class="ar-mid"><strong>Disclosure:</strong> Moses Mastery is included in this list. I wrote this guide, so read my entry with that in mind. I have not ranked myself number one overall, and I have included stronger proof where competitors have it. Pricing and proof below are as published by each agency or directory on the checked date, not audited by us. <strong>Checked {CHECKED}.</strong></p>
 <h2 id="short-answer">Short answer</h2>
 <p>If you run a small or growing Shopify store, the best agency is usually not the biggest one. It is the one whose minimums, process and proof match your stage.</p>
-<p>For a founder led build, redesign, CRO fix or TikTok Shop setup at a fixed quote, Moses Mastery is built for this stage, with store builds listed at $500 to $1,500 and growth support from $2,000 per month. For deeper proof and larger budgets, Blackbelt Commerce, Solo Media Group and craftberry publish stronger review and case study records, and their pricing reflects that. For CRO testing at scale, Blend Commerce and craftberry are strong. For SEO at scale, Coalition Technologies and OuterBox have far larger case study libraries.</p>
+<p>For a founder led build, redesign, CRO fix or TikTok Shop setup at a fixed quote, Moses Mastery is built for this stage, with store builds listed at $500 to $5,000 and growth support from $2,000 per month. For deeper proof and larger budgets, Blackbelt Commerce, Solo Media Group and craftberry publish stronger review and case study records, and their pricing reflects that. For CRO testing at scale, Blend Commerce and craftberry are strong. For SEO at scale, Coalition Technologies and OuterBox have far larger case study libraries.</p>
 <p>Use the table below first. Then read the best for notes. An agency built for enterprise brands can be the wrong buy for a small, founder led store if the retainer eats your margin. For a quick view of your own store, run the {a(SCAN, "free store scan")}.</p>
 <h2 id="how-we-checked">How we checked this list</h2>
 <p>Checked on {CHECKED}, using each agency's own website, the Shopify Partner Directory and Clutch.</p>
@@ -104,7 +104,7 @@ BODY = f"""<p class="ar-mid"><strong>Disclosure:</strong> Moses Mastery is inclu
 <p>Pricing changes. Confirm current pricing, scope, timeline and who does the work directly with each agency before you sign.</p>
 <h2 id="why-moses-mastery">Why choose Moses Mastery for a small store</h2>
 <p>Larger agencies here have more reviews than we do. These are the reasons a small store may still be better off with us:</p>
-<ul><li><strong>The lowest published starting price in this list.</strong> Our builds are $500, $950 and $1,500. The next published build price here starts from $5,000. See {a("pricing/", "Shopify agency pricing")}.</li>
+<ul><li><strong>The lowest published starting price in this list.</strong> Our builds are $500, $1,500 and $5,000. The next published build price here starts from $5,000, which is where our Premium package starts. See {a("pricing/", "Shopify agency pricing")}.</li>
 <li><strong>You work with the founder.</strong> I lead the strategy and stay hands on in every project.</li>
 <li><strong>You know the price first.</strong> You get a written scope and a fixed quote before work starts.</li>
 <li><strong>One agency for the whole store.</strong> Design, CRO, Shopify SEO, Google Merchant Center, ads and TikTok Shop, so you do not have to manage several suppliers.</li>
@@ -116,7 +116,7 @@ BODY = f"""<p class="ar-mid"><strong>Disclosure:</strong> Moses Mastery is inclu
 <h3>1. Moses Mastery. Best founder led option for smaller stores that need a fixed quote</h3>
 <p>Disclosure again: this is us.</p>
 <p>Moses Mastery is a Shopify growth agency founded by Moses Daniel in March 2024, serving brands worldwide including the USA, UK, Canada, Germany, Australia and beyond. Services cover Shopify store design and development, CRO and store audits, Shopify SEO and Google Merchant Center, Meta, Google and TikTok Ads, TikTok Shop, brand design, Etsy SEO and AI automation for ecommerce stores. Niches include {a("services/shopify-designer-for-apparel-brands/", "apparel and streetwear")}, {a("services/shopify-designer-for-jewelry-stores/", "jewelry")}, {a("services/shopify-expert-for-wellness-and-skincare-brands/", "supplements and wellness, skincare")}, {a("services/shopify-expert-for-food-and-pet-brands/", "food and drink, and pet")}.</p>
-<p><strong>Why it fits small and growing stores:</strong> published build pricing at $500, $950 and $1,500, growth support from $2,000 per month, fixed quotes, founder led and hands on, and a free store scan before you commit. That makes it easier for a smaller store to start with one clear fix instead of a large retainer.</p>
+<p><strong>Why it fits small and growing stores:</strong> published build pricing at $500, $1,500 and $5,000, growth support from $2,000 per month, fixed quotes, founder led and hands on, and a free store scan before you commit. That makes it easier for a smaller store to start with one clear fix instead of a large retainer.</p>
 <p><strong>Honest limit:</strong> we are newer than every other agency on this list. Our {a("case-studies/", "named case study")} and review library is still being built, and we will not invent results to close that gap. If you need hundreds of reviews or a decade of partner tenure, Blackbelt Commerce, Coalition Technologies or Swanky publish stronger records today.</p>
 <p><strong>Best for:</strong> a small or growing store that needs a build, redesign, product page CRO fix, Merchant Center cleanup, or Shopify plus TikTok Shop setup, and wants the founder on the work.</p>
 <p><strong>Not best for:</strong> enterprise Plus migrations, large custom development teams, or brands that require a long partner tier history as a procurement rule.</p>
@@ -162,7 +162,7 @@ BODY = f"""<p class="ar-mid"><strong>Disclosure:</strong> Moses Mastery is inclu
 <p>Both can be the right choice at enterprise level. Neither is the natural first call for most small and growing stores because custom enterprise pricing, team size and process usually fit larger budgets. Excluding them here is about fit, not quality.</p>
 <h2 id="how-to-choose">How to choose as a small or growing store</h2>
 <h3>If you need a store built or redesigned</h3>
-<p>Compare Moses Mastery at $500 to $1,500 published builds with Blackbelt Commerce from $5,000. Pay more when proof, complexity or timeline risk justify it. Pay less when scope is clear, catalogue is small, and you want founder led speed.</p>
+<p>Compare Moses Mastery at $500 to $5,000 published builds with Blackbelt Commerce from $5,000. Pay more when proof, complexity or timeline risk justify it. Pay less when scope is clear, catalogue is small, and you want founder led speed.</p>
 <p>See: {a(DESIGN, "Shopify store design")}</p>
 <h3>If traffic is coming but sales are not</h3>
 <p>Start with a {a(CRO, "Shopify CRO audit")} before a retainer. Fix product page clarity, shipping surprise, reviews placement, guarantee, bundles and checkout trust first. Then consider craftberry or Blend when traffic can support testing. Our guide to {a("blog/shopify-traffic-but-no-sales/", "Shopify traffic but no sales")} helps you find the cause.</p>
