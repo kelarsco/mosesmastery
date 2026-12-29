@@ -243,7 +243,7 @@ NEW = [
 <table class="stack"><thead><tr><th>Package</th><th>Starts at</th><th>What you get</th></tr></thead><tbody>
 <tr><td data-label="Package"><strong>Starter</strong></td><td data-label="Starts at">$500</td><td data-label="What you get">Conversion focused store design, product and niche research, payment gateway and SSL setup</td></tr>
 <tr><td data-label="Package"><strong>Growth</strong></td><td data-label="Starts at">$1,500</td><td data-label="What you get">Everything in Starter, plus premium store design and UX, multilanguage and multicurrency setup</td></tr>
-<tr><td data-label="Package"><strong>Premium</strong></td><td data-label="Starts at">$5,000</td><td data-label="What you get">Everything in Growth, plus advanced custom features, platform migration with redirects, technical SEO and analytics setup, and policy pages</td></tr>
+<tr><td data-label="Package"><strong>Premium</strong></td><td data-label="Starts at">$5,000</td><td data-label="What you get">Everything in Growth, plus a custom premium theme with licence, advanced custom features, platform migration with redirects, technical SEO and analytics setup, and policy pages</td></tr>
 </tbody></table>
 <p>The final price depends on your products, pages and features. You work directly with the founder, Moses Daniel. See <a href="../../services/shopify-store-design/">Shopify store design</a> for what is included.</p>
 <p class="ar-act"><a class="bl-btn" data-cta="Design cost: quote" href="../../contact.html">Get a fixed quote</a> <a class="bl-btn bl-btn-ghost" data-cta="Design cost: calculator" href="../../shopify-cost-calculator.html">Estimate my store cost</a></p>
