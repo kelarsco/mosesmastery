@@ -38,3 +38,8 @@ All photos are from Pexels, free for commercial use under https://www.pexels.com
 | best-shopify-agencies-for-small-stores | https://www.pexels.com/photo/8062306/ |
 
 Some photos had blue, green, pink or purple backgrounds shifted to yellow and orange to match the logo colors (Dec 2026).
+| shopify-fees-and-profit-per-order | https://www.pexels.com/photo/5963183/ |
+| why-shoppers-leave-shopify-checkout | https://www.pexels.com/photo/5717947/ |
+| shopify-no-sales-first-month | https://www.pexels.com/photo/7034430/ |
+| shopify-return-policy-that-builds-trust | https://www.pexels.com/photo/6958425/ |
+| shopify-store-feedback-from-the-community | https://www.pexels.com/photo/3182764/ |

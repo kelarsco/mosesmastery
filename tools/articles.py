@@ -363,4 +363,5 @@ from articles_new import NEW as _NEW
 ARTICLES += _NEW
 from articles_questions import QUESTIONS as _Q
 from articles_questions_2 import QUESTIONS_2 as _Q2
-ARTICLES[:0] = _Q2 + _Q  # newest first on the blog page
+from articles_questions_3 import QUESTIONS_3 as _Q3
+ARTICLES[:0] = _Q3 + _Q2 + _Q  # newest first on the blog page

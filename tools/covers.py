@@ -168,6 +168,11 @@ def s_no_shipping(img):
 # ---------- per article: layout, headline, size, screen, corners of the screen in the 1200x630 cover ----------
 # corners run top left, top right, bottom right, bottom left. blend=True keeps the photo's own glare, for screens that are white in the photo.
 COVERS = {
+    "shopify-fees-and-profit-per-order": dict(h="Shopify Fees:|_What $100_|Really [Leaves]|You", size=76),
+    "why-shoppers-leave-shopify-checkout": dict(h="Why Buyers|_Leave Your_|Shopify|[Checkout]", size=80),
+    "shopify-no-sales-first-month": dict(h="No Sales in|_Month One?_|A [30 Day]|[Plan]", size=78),
+    "shopify-return-policy-that-builds-trust": dict(h="Shopify|_Return Policy_|That Builds|[Trust]", size=76),
+    "shopify-store-feedback-from-the-community": dict(h="Real Store|_Feedback_ from|the [Shopify]|[Community]", size=68),
     "shopify-payouts-on-hold": dict(h="Shopify|_Payouts_|[On Hold?]|Do This First", size=78),
     "shopify-chargeback-item-not-received": dict(h="Customer Says|_Not Received?_|Answer the|[Chargeback]", size=70),
     "shopify-emails-going-to-spam": dict(h="Shopify|_Emails Going_|to [Spam?]|Fix the Sender", size=72, screen=s_spam, blend=True,

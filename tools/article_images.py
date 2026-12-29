@@ -7,12 +7,69 @@ import html, os, re
 from article_drawings import DRAW, STYLE
 from article_drawings_questions import DRAW as DRAW_QUESTIONS
 from article_drawings_questions_2 import DRAW as DRAW_QUESTIONS_2
+from article_drawings_questions_3 import DRAW as DRAW_QUESTIONS_3
 from covers import in_brand
 DRAW.update(DRAW_QUESTIONS)
 DRAW.update(DRAW_QUESTIONS_2)
+DRAW.update(DRAW_QUESTIONS_3)
 
 # slug: [(h2 id, file name, width, height, alt text, caption)]
 IMAGES = {
+    "shopify-fees-and-profit-per-order": [
+        ("fees", "shopify-card-fee-by-plan", 1200, 860,
+         "Card fee on one 100 dollar order: 3 dollars 20 on Basic, 3 dollars on Grow and 2 dollars 80 on Advanced",
+         "US online card rates from Shopify's pricing page, worked out for one $100 order."),
+        ("example", "where-one-hundred-dollars-goes", 1200, 1060,
+         "Example split of a 100 dollar order: product 35, shipping 8, card fee 3.20, ads 22, apps 2, plan 1.30 and 28.50 left over",
+         "An example, not a benchmark. Your costs will differ."),
+        ("check", "break-even-ad-return", 1200, 900,
+         "Example break even ad return: 50.50 dollars left before ads, so 100 divided by 50.50 is about 2.0",
+         "The same example worked into a break even ad return."),
+    ],
+    "why-shoppers-leave-shopify-checkout": [
+        ("reasons", "why-shoppers-abandon-checkout", 1200, 1000,
+         "Bars for the top reasons shoppers leave a checkout: extra costs 40 percent, slow delivery 20, did not trust the site 19, account needed 18, long checkout 17 and errors 17",
+         "Baymard's reasons, with the just browsing group left out."),
+        ("fix", "show-total-cost-early", 1200, 900,
+         "Two carts with the same price: one hides shipping and tax until checkout, the other shows the 52 dollars 20 total from the cart",
+         "Same price, but the second cart carries no surprise."),
+        ("test", "test-your-own-checkout", 1200, 1000,
+         "Clipboard list of five checkout tests: use a phone, note every cost, count the fields, try a discount code and place one small order",
+         "Five steps to run on your own store."),
+    ],
+    "shopify-no-sales-first-month": [
+        ("which", "traffic-or-store-problem", 1200, 900,
+         "A choice: almost nobody visits means work on getting seen, visitors but no orders means work on the page",
+         "Find out which problem you have before you change anything."),
+        ("plan", "shopify-30-day-plan", 1200, 1020,
+         "Four steps over 30 days: fix the basics, get honest eyes on it, get seen for free and give a reason to buy",
+         "One focus for each week."),
+        ("plan", "tester-questions", 1200, 780,
+         "Three questions to ask each tester: what would stop you from buying, what did you not understand and what did you expect to see",
+         "Ask these after a tester tries to buy."),
+    ],
+    "shopify-return-policy-that-builds-trust": [
+        ("include", "return-policy-seven-parts", 1200, 1000,
+         "Seven parts of a return policy: window, what can be returned, how you refund, who pays postage, restocking fee, steps and timing, and contact",
+         "The parts every policy needs."),
+        ("write", "vague-or-clear-return-wording", 1200, 860,
+         "The same rule written two ways: a vague line about a reasonable time, and a clear line with 30 days, a 5 business day refund and who pays postage",
+         "Numbers beat words like reasonable."),
+        ("where", "where-to-show-returns", 1200, 900,
+         "Phone showing a product page with a 30 day returns line by the buy button, and a footer with shipping, returns and contact links",
+         "Show the policy at four places."),
+    ],
+    "shopify-store-feedback-from-the-community": [
+        ("post", "weak-or-useful-community-post", 1200, 960,
+         "Two example posts: a weak one that says why no sales help with no link or numbers, and a useful one with six parts",
+         "Give helpers what they need to answer."),
+        ("replies", "triage-store-feedback", 1200, 900,
+         "A choice: if a reply names a page and a reason, test it for two weeks. If it only asks for a call or a login, skip it",
+         "A quick way to sort replies."),
+        ("testers", "tester-task-example", 1200, 1000,
+         "A tester task, find a gift under 50 dollars and get to checkout, followed by three steps: say nothing else, watch on a phone and fix the repeat",
+         "Watching beats asking."),
+    ],
     "shopify-payouts-on-hold": [
         ("really", "shopify-payout-delay-or-hold", 1200, 980,
          "Four payout situations: just paid out needs 1 to 3 bank days, new bank account pauses 4 days, failed payout needs correct details, held or in review means Shopify needs something",
