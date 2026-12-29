@@ -30,7 +30,7 @@ DE_PAGES = [
 <li><strong>Umsetzung.</strong> Design, Entwicklung oder Optimierung direkt in Shopify.</li>
 <li><strong>Messung.</strong> Wir prüfen die Ergebnisse anhand Ihrer echten Zahlen und passen an.</li></ol>
 <p>Wir versprechen keine bestimmten Umsätze oder Rankings. Ergebnisse hängen von Produkt, Angebot, Wettbewerb und Budget ab. Wir berichten, was gemessen wurde.</p>"""),
-("Preise", "<p>Die Preise sind Ausgangspunkte in US-Dollar. <strong>Store-Launch-Pakete</strong> sind Einmalprojekte: Starter ab 500 US-Dollar, Growth ab 1.500 US-Dollar und Premium ab 5.000 US-Dollar. <strong>Growth-Marketing-Pläne</strong> laufen monatlich und beginnen bei 2.000 US-Dollar pro Monat; das Werbebudget zahlen Sie direkt an die Werbeplattformen und es ist nicht enthalten. Nach Ihrer Anfrage erhalten Sie ein Festpreis-Angebot, das zu Umfang und Zielen Ihres Shops passt. Hinweis: Preise sind netto zu verstehen; eventuell anfallende Umsatzsteuer richtet sich nach Ihrer Situation.</p>"),
+("Preise", "<p>Die Preise sind Ausgangspunkte in US-Dollar. <strong>Store-Launch-Pakete</strong> sind Einmalprojekte: Starter ab 500 US-Dollar, Growth ab 1.500 US-Dollar und Premium ab 5.000 US-Dollar. <strong>Growth-Marketing-Pläne</strong> laufen monatlich und beginnen bei 2.000 US-Dollar pro Monat; das Werbebudget zahlen Sie direkt an die Werbeplattformen und es ist nicht enthalten. Nach Ihrer Anfrage erhalten Sie ein Festpreis-Angebot, das zu Umfang und Zielen Ihres Shops passt. Hinweis: Preise sind netto zu verstehen; eventuell anfallende Umsatzsteuer richtet sich nach Ihrer Situation. Alle Pakete im Überblick finden Sie auf der Seite <a href=\"{p}de/preise/\">Preise</a>.</p>"),
 ("Kostenloser Store-Scan", "<p>Fügen Sie Ihren Shop-Link in den <a href=\"{p}audit.html\">kostenlosen Store-Scan</a> ein (Seite auf Englisch). Sie sehen in wenigen Sekunden eine Bewertung zu Ladezeit, Mobilnutzung, SEO-Grundlagen und weiteren Bereichen, ohne Anmeldung.</p>"),
 ("In welcher Sprache läuft die Zusammenarbeit?", "<p>Projekte, Angebote und Support laufen auf Englisch. Diese deutschen Seiten gibt es, damit Sie Leistungen, Ablauf und Preise vorab in Ruhe auf Deutsch nachlesen können.</p>"),
 ],
@@ -64,7 +64,7 @@ DE_PAGES = [
 <li><strong>Design und Umsetzung.</strong> Mobil zuerst, weil der Großteil des Shop-Traffics vom Smartphone kommt.</li>
 <li><strong>Test und Start.</strong> Checkout, Zahlungen, Ladezeit und Tracking werden vor dem Livegang geprüft.</li>
 <li><strong>Übergabe.</strong> Sie erhalten eine Einführung, damit Sie Produkte und Inhalte selbst pflegen können.</li></ol>"""),
-("Preise", "<p>Store-Launch-Pakete sind Einmalprojekte: <strong>Starter ab 500 US-Dollar, Growth ab 1.500 US-Dollar, Premium ab 5.000 US-Dollar</strong>. Das sind Ausgangspunkte. Nachdem Sie Ihren Shop-Link und Ihre Ziele geschickt haben, erhalten Sie ein Festpreis-Angebot, bevor die Arbeit beginnt.</p>"),
+("Preise", "<p>Store-Launch-Pakete sind Einmalprojekte: <strong>Starter ab 500 US-Dollar, Growth ab 1.500 US-Dollar, Premium ab 5.000 US-Dollar</strong>. Das sind Ausgangspunkte. Nachdem Sie Ihren Shop-Link und Ihre Ziele geschickt haben, erhalten Sie ein Festpreis-Angebot, bevor die Arbeit beginnt. Alle Pakete im Überblick finden Sie auf der Seite <a href=\"{p}de/preise/\">Preise</a>.</p>"),
 ],
 "faqs": [
 ("Was kostet ein Shopify-Shop?", "Die Store-Launch-Pakete von Moses Mastery beginnen bei 500 US-Dollar (Starter), 1.500 US-Dollar (Growth) und 5.000 US-Dollar (Premium). Der endgültige Preis hängt von der Anzahl der Produkte, Seiten und individuellen Funktionen ab."),
@@ -95,7 +95,7 @@ DE_PAGES = [
 <li><strong>Umsetzung.</strong> Wir setzen die Änderungen direkt in Shopify um.</li>
 <li><strong>Messung.</strong> Wir verfolgen Klicks, Impressionen und Positionen in der Google Search Console.</li></ol>"""),
 ("Ehrlich zu Ergebnissen", "<p>SEO braucht Zeit, bei umkämpften Begriffen oft mehrere Monate. Niemand kann Platz eins bei Google oder eine Nennung in KI-Suchen garantieren. Wir versprechen saubere Arbeit, klare Prioritäten und Berichte mit echten Zahlen.</p>"),
-("Preise", "<p>Einzelne SEO-Projekte werden als Festpreis auf Ihren Shop zugeschnitten. Fortlaufende SEO-Betreuung ist Teil der <a href=\"{p}de/meta-google-werbung-shopify/\">Growth-Marketing-Pläne</a> ab 2.000 US-Dollar pro Monat.</p>"),
+("Preise", "<p>Einzelne SEO-Projekte werden als Festpreis auf Ihren Shop zugeschnitten. Fortlaufende SEO-Betreuung ist Teil der <a href=\"{p}de/meta-google-werbung-shopify/\">Growth-Marketing-Pläne</a> ab 2.000 US-Dollar pro Monat. Alle Pakete im Überblick finden Sie auf der Seite <a href=\"{p}de/preise/\">Preise</a>.</p>"),
 ],
 "faqs": [
 ("Was ist Shopify SEO?", "Shopify SEO bedeutet, einen Shopify-Shop so zu optimieren, dass er in Suchmaschinen besser gefunden wird: durch technische Verbesserungen, optimierte Produkt- und Kategorieseiten und hilfreiche Inhalte."),
@@ -124,7 +124,7 @@ DE_PAGES = [
 <li><strong>Messung</strong>: Jede Änderung wird an Ihren Zahlen geprüft, damit Sie wissen, was funktioniert hat.</li></ul>"""),
 ("Typische Probleme, die wir finden", "<p>Langsame mobile Seiten, Produktseiten, auf denen der Warenkorb-Button untergeht, unklare Angaben zu Versand und Rückgabe, schwache Produktfotos, Bewertungen weit weg vom Preis und Checkouts mit unnötigen Hürden. Die <a href=\"{p}blog/shopify-conversion-rate-optimization-checklist/\">CRO-Checkliste mit 12 Maßnahmen</a> und die <a href=\"{p}blog/shopify-store-audit-checklist/\">Checkliste für Shop-Audits</a> (beide auf Englisch) zeigen die Vorgehensweise im Detail.</p>"),
 ("Was wir von Ihnen brauchen", "<p>Den Link zu Ihrem Shop und idealerweise Lesezugriff auf die Shopify-Analysen. Wenn noch kein Tracking eingerichtet ist, ist das der erste Schritt, denn was nicht gemessen wird, lässt sich nicht verbessern.</p>"),
-("Preise", "<p><strong>" + AUDIT_LINE_DE + "</strong> " + CREDIT_DE + "</p><p>Einzelne Optimierungen werden separat angeboten. Laufende Growth-Marketing-Pläne, die Conversion-Optimierung enthalten, beginnen bei 2.000 US-Dollar pro Monat (das Werbebudget zahlen Sie direkt an die Werbeplattformen, es ist nicht enthalten). <a href=\"{p}de/kontakt/\">Senden Sie den Link zu Ihrem Shop</a> für ein Angebot.</p>"),
+("Preise", "<p><strong>" + AUDIT_LINE_DE + "</strong> " + CREDIT_DE + "</p><p>Einzelne Optimierungen werden separat angeboten. Laufende Growth-Marketing-Pläne, die Conversion-Optimierung enthalten, beginnen bei 2.000 US-Dollar pro Monat (das Werbebudget zahlen Sie direkt an die Werbeplattformen, es ist nicht enthalten). <a href=\"{p}de/kontakt/\">Senden Sie den Link zu Ihrem Shop</a> für ein Angebot. Alle Pakete im Überblick finden Sie auf der Seite <a href=\"{p}de/preise/\">Preise</a>.</p>"),
 ],
 "faqs": [
 ("Was ist Conversion-Optimierung für Shopify?", "Conversion-Optimierung (CRO) bedeutet, Ihren Shop so zu verbessern, dass ein größerer Anteil der Besucher zu Kunden wird. Dazu werden Produktseiten, Navigation, Warenkorb, Checkout, Ladezeit und Vertrauen anhand Ihrer eigenen Shop-Daten verbessert."),
@@ -209,7 +209,7 @@ DE_PAGES = [
 <li><strong>Maßnahmenliste.</strong> Sie erhalten eine klare Liste, was nicht stimmt und was sich ändert.</li>
 <li><strong>Umsetzung.</strong> Wir setzen die Korrekturen in Shopify und im Merchant Center um.</li>
 <li><strong>Beobachtung.</strong> Wir verfolgen das Konto nach den Änderungen auf neue Warnungen.</li></ol>"""),
-("Preise", "<p>Arbeiten am Merchant Center werden auf Ihren Shop zugeschnitten angeboten, denn ein Konto mit wenigen Produkten unterscheidet sich stark von einem großen Katalog. Laufende Betreuung für Google Shopping und Werbung ist Teil der <a href=\"{p}de/meta-google-werbung-shopify/\">Growth-Marketing-Pläne</a> ab 2.000 US-Dollar pro Monat (das Werbebudget zahlen Sie direkt an Google, es ist nicht enthalten).</p>"),
+("Preise", "<p>Arbeiten am Merchant Center werden auf Ihren Shop zugeschnitten angeboten, denn ein Konto mit wenigen Produkten unterscheidet sich stark von einem großen Katalog. Laufende Betreuung für Google Shopping und Werbung ist Teil der <a href=\"{p}de/meta-google-werbung-shopify/\">Growth-Marketing-Pläne</a> ab 2.000 US-Dollar pro Monat (das Werbebudget zahlen Sie direkt an Google, es ist nicht enthalten). Alle Pakete im Überblick finden Sie auf der Seite <a href=\"{p}de/preise/\">Preise</a>.</p>"),
 ],
 "faqs": [
 ("Was ist das Google Merchant Center?", "Im Google Merchant Center laden Sie Ihre Produktdaten hoch, damit Ihre Produkte in kostenlosen Google-Einträgen und Shopping-Anzeigen erscheinen können. Bei Shopify-Shops wird es meist über den Kanal „Google & YouTube“ verbunden."),
@@ -241,13 +241,48 @@ DE_PAGES = [
 <li><strong>Überarbeitung.</strong> Wir aktualisieren zuerst die wertvollsten Listings, danach den Rest des Shops.</li>
 <li><strong>Ergebnisse prüfen.</strong> Wir kontrollieren Aufrufe, Klicks, Favoriten und Bestellungen in den Etsy-Statistiken und passen an.</li></ol>"""),
 ("Etsy und Ihr eigener Shop", "<p>Etsy ist gemieteter Traffic, deshalb bauen viele Verkäufer zusätzlich einen eigenen <a href=\"{p}de/shopify-agentur/\">Shopify-Shop</a> auf und gewinnen mit <a href=\"{p}de/shopify-seo-agentur/\">Shopify SEO</a> Kunden, die ihnen selbst gehören. Wir helfen bei beidem und sagen Ihnen ehrlich, wenn für Ihre Produkte das eine mehr Sinn ergibt als das andere.</p>"),
-("Preise", "<p>Etsy SEO wird auf Ihren Shop zugeschnitten angeboten, abhängig von der Anzahl der Listings und dem nötigen Aufwand. Senden Sie den Link zu Ihrem Shop über die Kontaktseite, dann erhalten Sie ein Festpreis-Angebot.</p>"),
+("Preise", "<p>Etsy SEO wird auf Ihren Shop zugeschnitten angeboten, abhängig von der Anzahl der Listings und dem nötigen Aufwand. Senden Sie den Link zu Ihrem Shop über die Kontaktseite, dann erhalten Sie ein Festpreis-Angebot. Alle Pakete im Überblick finden Sie auf der Seite <a href=\"{p}de/preise/\">Preise</a>.</p>"),
 ],
 "faqs": [
 ("Was ist Etsy SEO?", "Etsy SEO bedeutet, Listing-Titel, Tags, Attribute, Beschreibungen und Fotos so zu verbessern, dass die Etsy-Suche Ihre Produkte mehr passenden Käufern zeigt."),
 ("Können Sie mehr Verkäufe auf Etsy garantieren?", "Nein. Verkäufe hängen von Produkten, Preisen, Bewertungen, Wettbewerb und Saison ab. Gute Optimierung macht Listings besser auffindbar und klickbarer, aber ein Ergebnis kann niemand versprechen."),
 ("Wie lange dauert es, bis Etsy SEO wirkt?", "Manche Änderungen zeigen sich innerhalb von Tagen oder Wochen bei den Aufrufen, doch die Etsy-Suche hängt auch von Verkaufshistorie und Shop-Aktivität ab, stetige Verbesserung dauert daher länger."),
 ("Überarbeiten Sie jedes Listing?", "Wir beginnen mit den wichtigsten Listings, etwa Bestsellern und Produkten mit dem größten Potenzial, und arbeite dann den Rest ab."),
+],
+"related": [],
+},
+{
+"slug": "preise",
+"en_twin": "pricing/",
+"nav": "Preise",
+"title": "Preise: klare Festpreis-Angebote für Shopify",
+"stitle": "Shopify Agentur Preise: Festpreis-Angebote | Moses Mastery",
+"h1": "Klare Preise. Festpreis-Angebot, bevor die Arbeit beginnt.",
+"desc": "Moses Mastery Shopify-Pakete ab 500, 1.500 und 5.000 US-Dollar sowie Growth-Marketing-Pläne ab 2.000 US-Dollar pro Monat. Schriftlicher Umfang und Festpreis vor Arbeitsbeginn.",
+"lead": "Die Store-Launch-Pakete von Moses Mastery sind Einmalprojekte ab 500 US-Dollar (Starter), 1.500 US-Dollar (Growth) und 5.000 US-Dollar (Premium). Growth-Marketing-Pläne gibt es ab 2.000 US-Dollar pro Monat, das Werbebudget zahlen Sie direkt an die Plattformen. Jedes Projekt erhält vor Arbeitsbeginn einen schriftlichen Umfang und ein Festpreis-Angebot. Wir garantieren keine Verkäufe oder Rankings.",
+"sections": [
+("Store-Launch-Pakete (einmalig)", "<p>Die Preise sind Ausgangspunkte in US-Dollar. Ihr Festpreis-Angebot hängt von der Anzahl der Produkte, Seiten und Funktionen ab.</p>" + '<table class="stack"><thead><tr><th>Paket</th><th>Ab</th><th>Enthalten</th><th>Nicht enthalten</th></tr></thead><tbody><tr><td data-label="Paket"><strong>Starter</strong></td><td data-label="Ab">500 US-Dollar</td><td data-label="Enthalten">Conversion-orientiertes Shop-Design, Produkt- und Nischenrecherche, Einrichtung des Zahlungsanbieters, Einrichtung des SSL-Zertifikats.</td><td data-label="Nicht enthalten">Premium-Design und UX-Arbeit, Mehrsprachigkeit und Mehrwährungs-Einrichtung, erweiterte individuelle Funktionen.</td></tr><tr class="rec"><td data-label="Paket"><strong>Growth</strong><span class="rec-badge">Empfohlen</span></td><td data-label="Ab">1.500 US-Dollar</td><td data-label="Enthalten">Alles aus Starter, zusätzlich Premium-Shop-Design und UX sowie Einrichtung von Mehrsprachigkeit und mehreren Währungen.</td><td data-label="Nicht enthalten">Erweiterte individuelle Funktionen, Einrichtung von Datenschutz, AGB und Richtlinienseiten.</td></tr><tr><td data-label="Paket"><strong>Premium</strong></td><td data-label="Ab">5.000 US-Dollar</td><td data-label="Enthalten">Alles aus Growth, zusätzlich ein individuelles Premium-Theme mit enthaltener Lizenz, erweiterte individuelle Funktionen nach Ihrem Bedarf (zum Beispiel Bundles, Abonnements, Quizze oder App-Anbindungen), Migration von Produkten, Kunden und Bestellungen von einer anderen Plattform mit Weiterleitungen für Ihre alten URLs, technische SEO-Einrichtung, Einrichtung von Analytics und Werbe-Pixeln sowie Datenschutz, AGB und Richtlinienseiten.</td><td data-label="Nicht enthalten">Laufendes Marketing, Werbebudget, kostenpflichtige Apps und alles außerhalb des schriftlichen Umfangs.</td></tr></tbody></table>'),
+("Growth-Marketing-Pläne (monatlich)", "<p>Monatspläne werden auf Ihren Shop und Ihre Ziele zugeschnitten. Das Werbebudget zahlen Sie direkt an Meta, Google und TikTok. Es ist in diesen Preisen nicht enthalten.</p>" + '<table class="stack"><thead><tr><th>Plan</th><th>Ab pro Monat</th><th>Enthalten</th></tr></thead><tbody><tr><td data-label="Plan"><strong>Launch</strong></td><td data-label="Ab pro Monat">2.000 US-Dollar</td><td data-label="Enthalten">Conversion-Optimierung, Content-Strategie, Suchmaschinenoptimierung, automatisierte E-Mail-Flows sowie Kampagnen auf Meta, Google und TikTok.</td></tr><tr class="rec"><td data-label="Plan"><strong>Accelerate</strong><span class="rec-badge">Empfohlen</span></td><td data-label="Ab pro Monat">6.000 US-Dollar</td><td data-label="Enthalten">Alles aus Launch, zusätzlich fortgeschrittenes E-Mail-Marketing und eine Strategie für Social Proof und Bewertungen.</td></tr><tr><td data-label="Plan"><strong>Elite</strong></td><td data-label="Ab pro Monat">10.500 US-Dollar</td><td data-label="Enthalten">Alles aus Accelerate, zusätzlich laufende Performance-Optimierung, plattformübergreifendes Anzeigenmanagement und fortgeschrittene Retargeting-Funnels.</td></tr></tbody></table>'),
+("Was Ihr Angebot beeinflusst", """<ul><li><strong>Größe des Katalogs:</strong> Anzahl der Produkte, Kollektionen und Varianten.</li>
+<li><strong>Seiten und Funktionen:</strong> individuelle Abschnitte, Bundles, Abonnements, Quizze oder Anbindungen.</li>
+<li><strong>Märkte:</strong> zusätzliche Sprachen, Währungen, Steuern und Versandzonen.</li>
+<li><strong>Migration:</strong> Umzug von Produkten, Kunden und Bestellungen von einer anderen Plattform und Weiterleitung alter URLs.</li>
+<li><strong>Bereitschaft der Inhalte:</strong> ob Fotos, Produktangaben und Texte fertig sind oder noch Arbeit brauchen.</li>
+<li><strong>Termin:</strong> ein enger Starttermin kann begrenzen, was möglich ist.</li></ul>"""),
+("So laufen Zahlung und Zugang ab", """<ol><li><strong>Schriftlicher Umfang.</strong> Sie senden uns Ihren Shop-Link und Ihre Ziele. Wir antworten mit einem schriftlichen Umfang und einem Festpreis-Angebot.</li>
+<li><strong>Zahlung vor Arbeitsbeginn.</strong> Wir beginnen, nachdem Sie den Umfang angenommen und die erste Zahlung geleistet haben.</li>
+<li><strong>Korrekturrunden wie vereinbart.</strong> Die Zahl der Korrekturrunden steht in Ihrem Umfang.</li>
+<li><strong>Collaborator-Zugang.</strong> Sie geben uns Zugang über eine Shopify-Collaborator-Anfrage, Ihr Login bleibt also bei Ihnen.</li>
+<li><strong>Teilen Sie nie Passwörter.</strong> Wir brauchen Ihre Passwörter nie. Wenn jemand in unserem Namen eines verlangt, senden Sie es nicht.</li></ol>"""),
+("Audits", "<p>Der <a href=\"{p}audit.html\">kostenlose Shop-Scan</a> (Seite auf Englisch) prüft Geschwindigkeit, mobile Darstellung, SEO-Grundlagen und Vertrauenssignale, ohne Anmeldung. Wenn Sie möchten, dass ein Mensch Ihren Shop prüft, wählen Sie das <a href=\"{p}services/shopify-conversion-rate-optimization/\">Shopify CRO-Audit</a> (Seite auf Englisch).</p><p><strong>" + AUDIT_LINE_DE + "</strong> Eventuelle Korrekturen werden separat angeboten.</p><p>" + CREDIT_DE + "</p>"),
+],
+"faqs": [
+("Was verlangt ein Shopify Designer?", "Unsere einmaligen Store-Pakete beginnen bei 500 US-Dollar (Starter), 1.500 US-Dollar (Growth) und 5.000 US-Dollar (Premium). Der endgültige Preis hängt von der Anzahl der Produkte, Seiten und Funktionen ab, und Sie erhalten ihn als schriftliches Festpreis-Angebot, bevor die Arbeit beginnt."),
+("Bieten Sie Ratenzahlung an?", "Die Zahlungsbedingungen stehen vor Arbeitsbeginn in Ihrem Umfang. Wenn Sie ein größeres Projekt in Etappen aufteilen möchten, sagen Sie es bei der Angebotsanfrage, dann bestätigen wir schriftlich, was möglich ist."),
+("Was ist im Preis nicht enthalten?", "Ihr Shopify-Tarif, die Domain, kostenpflichtige Apps, eine kostenpflichtige Theme-Lizenz bei Starter und Growth (das Premium-Paket enthält eine), Produktfotografie und Werbebudget zahlen Sie direkt an den jeweiligen Anbieter. Alles außerhalb des schriftlichen Umfangs wird vor der Umsetzung separat angeboten."),
+("Wie schnell können wir starten?", "Sobald Sie den schriftlichen Umfang annehmen und die erste Zahlung geleistet ist, bestätigen wir schriftlich einen Starttermin. Er hängt von unserer aktuellen Auslastung ab und davon, wie weit Produkte, Bilder und Texte bei Ihnen vorbereitet sind."),
+("Was, wenn ich nur ein Audit brauche?", "Beginnen Sie mit dem kostenlosen Shop-Scan, der keine Anmeldung braucht. Wenn Sie eine persönliche Prüfung Ihres Shops möchten: " + AUDIT_LINE_DE + " Korrekturen werden separat angeboten. " + CREDIT_DE),
+("Garantieren Sie Verkäufe oder Rankings?", "Nein. Niemand kann Verkäufe oder Suchrankings ehrlich versprechen. Wir vereinbaren die Arbeit schriftlich, setzen sie sauber um und berichten echte Zahlen."),
 ],
 "related": [],
 },

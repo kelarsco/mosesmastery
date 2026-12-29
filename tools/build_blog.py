@@ -686,7 +686,7 @@ _pr_ld = ld({"@context": "https://schema.org", "@graph": [
     {"@type": "WebPage", "@id": url + "#page", "url": url, "name": "Shopify Agency Pricing: Fixed Quotes | Moses Mastery", "isPartOf": {"@id": SITE + "/#website"}, "about": {"@id": SITE + "/#org"}},
     {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Pricing", "item": url}]},
     {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a_}} for q, a_ in PRICING_FAQS]}]})
-pg = head("Shopify Agency Pricing: Fixed Quotes | Moses Mastery", "Moses Mastery store packages from $500, $1,500 and $5,000, and monthly growth plans from $2,000. Written scope and a fixed quote before work starts. No guaranteed sales or rankings.", url, p, OG, "website", extra=_pr_ld)
+pg = head("Shopify Agency Pricing: Fixed Quotes | Moses Mastery", "Moses Mastery store packages from $500, $1,500 and $5,000, and monthly growth plans from $2,000. Written scope and a fixed quote before work starts. No guaranteed sales or rankings.", url, p, OG, "website", extra=hreflang(SITE + "/pricing/", SITE + "/de/preise/") + _pr_ld)
 pg += f'''<body class="bl-page">
   {header(p, "price")}
   <main id="main">
