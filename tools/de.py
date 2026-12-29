@@ -30,14 +30,14 @@ DE_PAGES = [
 <li><strong>Umsetzung.</strong> Design, Entwicklung oder Optimierung direkt in Shopify.</li>
 <li><strong>Messung.</strong> Wir prüfen die Ergebnisse anhand Ihrer echten Zahlen und passen an.</li></ol>
 <p>Wir versprechen keine bestimmten Umsätze oder Rankings. Ergebnisse hängen von Produkt, Angebot, Wettbewerb und Budget ab. Wir berichten, was gemessen wurde.</p>"""),
-("Preise", "<p>Die Preise sind Ausgangspunkte in US-Dollar. <strong>Store-Launch-Pakete</strong> sind Einmalprojekte: Starter ab 500 US-Dollar, Growth ab 950 US-Dollar und Premium ab 1.500 US-Dollar. <strong>Growth-Marketing-Pläne</strong> laufen monatlich und beginnen bei 2.000 US-Dollar pro Monat; das Werbebudget zahlen Sie direkt an die Werbeplattformen und es ist nicht enthalten. Nach Ihrer Anfrage erhalten Sie ein Festpreis-Angebot, das zu Umfang und Zielen Ihres Shops passt. Hinweis: Preise sind netto zu verstehen; eventuell anfallende Umsatzsteuer richtet sich nach Ihrer Situation.</p>"),
+("Preise", "<p>Die Preise sind Ausgangspunkte in US-Dollar. <strong>Store-Launch-Pakete</strong> sind Einmalprojekte: Starter ab 500 US-Dollar, Growth ab 1.500 US-Dollar und Premium ab 5.000 US-Dollar. <strong>Growth-Marketing-Pläne</strong> laufen monatlich und beginnen bei 2.000 US-Dollar pro Monat; das Werbebudget zahlen Sie direkt an die Werbeplattformen und es ist nicht enthalten. Nach Ihrer Anfrage erhalten Sie ein Festpreis-Angebot, das zu Umfang und Zielen Ihres Shops passt. Hinweis: Preise sind netto zu verstehen; eventuell anfallende Umsatzsteuer richtet sich nach Ihrer Situation.</p>"),
 ("Kostenloser Store-Scan", "<p>Fügen Sie Ihren Shop-Link in den <a href=\"{p}audit.html\">kostenlosen Store-Scan</a> ein (Seite auf Englisch). Sie sehen in wenigen Sekunden eine Bewertung zu Ladezeit, Mobilnutzung, SEO-Grundlagen und weiteren Bereichen, ohne Anmeldung.</p>"),
 ("In welcher Sprache läuft die Zusammenarbeit?", "<p>Projekte, Angebote und Support laufen auf Englisch. Diese deutschen Seiten gibt es, damit Sie Leistungen, Ablauf und Preise vorab in Ruhe auf Deutsch nachlesen können.</p>"),
 ],
 "faqs": [
 ("Was macht Moses Mastery?", "Moses Mastery gestaltet, baut und optimiert Shopify-Shops. Dazu gehören Webdesign und Entwicklung, SEO, Conversion-Optimierung, Meta-, Google- und TikTok-Werbung, Google Merchant Center und KI-Automatisierung."),
 ("Arbeiten Sie nur mit Shopify?", "Der Schwerpunkt liegt auf Shopify. Zusätzlich gibt es Unterstützung bei der Optimierung von Etsy-Shops."),
-("Was kostet ein Shopify-Shop bei Moses Mastery?", "Store-Launch-Pakete beginnen bei 500 US-Dollar (Starter), 950 US-Dollar (Growth) und 1.500 US-Dollar (Premium). Der endgültige Preis hängt von Anzahl der Produkte, Seiten und Funktionen ab und wird als Festpreis angeboten."),
+("Was kostet ein Shopify-Shop bei Moses Mastery?", "Store-Launch-Pakete beginnen bei 500 US-Dollar (Starter), 1.500 US-Dollar (Growth) und 5.000 US-Dollar (Premium). Der endgültige Preis hängt von Anzahl der Produkte, Seiten und Funktionen ab und wird als Festpreis angeboten."),
 ("Kann ich meinen bestehenden Shop prüfen lassen?", "Ja. Nutzen Sie den kostenlosen Store-Scan oder senden Sie Ihren Shop-Link über die Kontaktseite. Sie sehen, wo wir anfangen würden."),
 ("Garantieren Sie Rankings oder Umsätze?", "Nein. Niemand kann Platz eins bei Google oder einen bestimmten Umsatz garantieren. Wir setzen sauberes Tracking auf und berichten echte Zahlen."),
 ],
@@ -64,10 +64,10 @@ DE_PAGES = [
 <li><strong>Design und Umsetzung.</strong> Mobil zuerst, weil der Großteil des Shop-Traffics vom Smartphone kommt.</li>
 <li><strong>Test und Start.</strong> Checkout, Zahlungen, Ladezeit und Tracking werden vor dem Livegang geprüft.</li>
 <li><strong>Übergabe.</strong> Sie erhalten eine Einführung, damit Sie Produkte und Inhalte selbst pflegen können.</li></ol>"""),
-("Preise", "<p>Store-Launch-Pakete sind Einmalprojekte: <strong>Starter ab 500 US-Dollar, Growth ab 950 US-Dollar, Premium ab 1.500 US-Dollar</strong>. Das sind Ausgangspunkte. Nachdem Sie Ihren Shop-Link und Ihre Ziele geschickt haben, erhalten Sie ein Festpreis-Angebot, bevor die Arbeit beginnt.</p>"),
+("Preise", "<p>Store-Launch-Pakete sind Einmalprojekte: <strong>Starter ab 500 US-Dollar, Growth ab 1.500 US-Dollar, Premium ab 5.000 US-Dollar</strong>. Das sind Ausgangspunkte. Nachdem Sie Ihren Shop-Link und Ihre Ziele geschickt haben, erhalten Sie ein Festpreis-Angebot, bevor die Arbeit beginnt.</p>"),
 ],
 "faqs": [
-("Was kostet ein Shopify-Shop?", "Die Store-Launch-Pakete von Moses Mastery beginnen bei 500 US-Dollar (Starter), 950 US-Dollar (Growth) und 1.500 US-Dollar (Premium). Der endgültige Preis hängt von der Anzahl der Produkte, Seiten und individuellen Funktionen ab."),
+("Was kostet ein Shopify-Shop?", "Die Store-Launch-Pakete von Moses Mastery beginnen bei 500 US-Dollar (Starter), 1.500 US-Dollar (Growth) und 5.000 US-Dollar (Premium). Der endgültige Preis hängt von der Anzahl der Produkte, Seiten und individuellen Funktionen ab."),
 ("Bauen Sie ein eigenes Theme oder passen Sie ein bestehendes an?", "Beides ist möglich. Viele Shops sind mit einem angepassten Premium-Theme gut bedient, das schneller und günstiger ist. Individuelle Funktionen kommen dazu, wenn der Shop sie wirklich braucht."),
 ("Funktioniert mein Shop gut auf dem Smartphone?", "Ja. Die Gestaltung geht von der mobilen Ansicht aus und wird auf echten Smartphone-Größen geprüft."),
 ("Können Sie meinen bestehenden Shopify-Shop überarbeiten?", "Ja. Ein Relaunch übernimmt Produkte, Apps und Daten und verbessert Layout, Produktseiten und Kaufprozess."),
