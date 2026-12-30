@@ -344,7 +344,7 @@ DE_PAGES = [
 "desc": "Wir ziehen Online-Shops und Websites zu Shopify um: Produkte, Kunden, Inhalte und 301-Weiterleitungen. Festpreis-Angebot vor Arbeitsbeginn, keine Garantie für Rankings.",
 "lead": "Wir migrieren Online-Shops und Websites zu Shopify. Ihre Produkte, Kunden, Inhalte und alten Adressen ziehen in den neuen Shop, das Design wird auf Shopify neu aufgebaut und der Checkout wird vor dem Livegang getestet.",
 "sections": [
-("Von welcher Plattform kommen Sie?", "<p>Jede Plattform hat eigene Stolperstellen. Die Seiten zu den einzelnen Plattformen sind auf Englisch und zeigen, was umzieht, wo besondere Sorgfalt nötig ist und wie Ihre alten Adressen weitergeleitet werden.</p><ul><li><a href=\"{p}services/wix-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">Wix zu Shopify</a></li><li><a href=\"{p}services/squarespace-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">Squarespace zu Shopify</a></li><li><a href=\"{p}services/webflow-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">Webflow zu Shopify</a></li><li><a href=\"{p}services/woocommerce-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">WooCommerce zu Shopify</a></li><li><a href=\"{p}services/wordpress-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">WordPress zu Shopify</a></li><li><a href=\"{p}services/magento-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">Magento zu Shopify</a></li><li><a href=\"{p}services/prestashop-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">PrestaShop zu Shopify</a></li><li><a href=\"{p}services/shopware-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">Shopware zu Shopify</a></li><li><a href=\"{p}services/opencart-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">OpenCart zu Shopify</a></li><li><a href=\"{p}services/bigcommerce-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">BigCommerce zu Shopify</a></li><li><a href=\"{p}services/square-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">Square zu Shopify</a></li><li><a href=\"{p}services/ebay-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">eBay zu Shopify</a></li><li><a href=\"{p}services/shopify-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">Shopify zu Shopify</a></li></ul>"),
+("Von welcher Plattform kommen Sie?", "<p>Jede Plattform hat eigene Stolperstellen. Die Seiten zu WooCommerce, Wix, Squarespace und Magento gibt es auf Deutsch, die übrigen sind auf Englisch. Sie zeigen, was umzieht, wo besondere Sorgfalt nötig ist und wie Ihre alten Adressen weitergeleitet werden.</p><ul><li><a href=\"{p}de/wix-zu-shopify-migration/\">Wix zu Shopify</a></li><li><a href=\"{p}de/squarespace-zu-shopify-migration/\">Squarespace zu Shopify</a></li><li><a href=\"{p}services/webflow-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">Webflow zu Shopify</a></li><li><a href=\"{p}de/woocommerce-zu-shopify-migration/\">WooCommerce zu Shopify</a></li><li><a href=\"{p}services/wordpress-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">WordPress zu Shopify</a></li><li><a href=\"{p}de/magento-zu-shopify-migration/\">Magento zu Shopify</a></li><li><a href=\"{p}services/prestashop-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">PrestaShop zu Shopify</a></li><li><a href=\"{p}services/shopware-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">Shopware zu Shopify</a></li><li><a href=\"{p}services/opencart-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">OpenCart zu Shopify</a></li><li><a href=\"{p}services/bigcommerce-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">BigCommerce zu Shopify</a></li><li><a href=\"{p}services/square-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">Square zu Shopify</a></li><li><a href=\"{p}services/ebay-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">eBay zu Shopify</a></li><li><a href=\"{p}services/shopify-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">Shopify zu Shopify</a></li></ul>"),
 ("Was jede Migration enthält", """<ul><li><strong>Shop-Audit:</strong> was Sie verkaufen, was Umsatz bringt, welche Apps und Anbindungen Sie nutzen.</li>
 <li><strong>Datenumzug:</strong> Produkte, Varianten, Bilder, Kollektionen, Kunden, frühere Bestellungen soweit möglich, Seiten und Blogbeiträge.</li>
 <li><strong>Design auf Shopify:</strong> ein auf Ihre Marke abgestimmtes Theme, auf Smartphones geprüft.</li>
@@ -374,3 +374,79 @@ DE_PAGES = [
 "related": [],
 },
 ]
+
+# ---------- German platform migration pages (generated from compact data) ----------
+def _mig(k, n, why, care, urls, faq_extra, hosted_note=None):
+    rows = "".join("<tr><td>%s</td><td>%s</td></tr>" % (a, b) for a, b in urls)
+    care_html = "<ul>" + "".join("<li><strong>%s.</strong> %s</li>" % (a, b if b.endswith(".") else b + ".") for a, b in care) + "</ul>"
+    return {
+    "slug": k + "-zu-shopify-migration",
+    "en_twin": "services/%s-to-shopify-migration/" % k,
+    "nav": "%s zu Shopify" % n,
+    "title": "%s zu Shopify Migration: Shop-Umzug mit Weiterleitungen" % n,
+    "stitle": "%s zu Shopify Migration | Moses Mastery" % n,
+    "h1": "%s zu Shopify migrieren, ohne Produkte, Kunden und Suchtraffic zu verlieren" % n,
+    "desc": "%s zu Shopify: Produkte, Kunden und Inhalte ziehen um, alte Adressen werden per 301 weitergeleitet, der Checkout wird vor dem Livegang getestet. Festpreis-Angebot, keine Ranking-Garantie." % n,
+    "lead": "Der Umzug von %s zu Shopify sollte nicht bedeuten, Produkte, Kunden oder Suchtraffic zu verlieren. Wir ziehen Ihren Katalog und Ihre Inhalte um, bauen das Design auf Shopify neu auf, leiten Ihre alten Adressen weiter und testen den Checkout, bevor die Domain umgestellt wird." % n,
+    "sections": [
+    ("Warum Shops von %s zu Shopify wechseln" % n, "<p>%s</p><p>Eine Migration ist ein guter Zeitpunkt, um zu beheben, was den Shop bisher ausgebremst hat. Wir planen sie so, dass Produkte, Inhalte und Sichtbarkeit in der Suche mitziehen, und sagen Ihnen früh, was nicht umziehen kann.</p>" % why),
+    ("Was wir bei der Migration von %s zu Shopify umziehen" % n, """<ul><li>Produkte, Varianten, Bilder und Preise</li><li>Kollektionen oder Kategorien</li><li>Kunden (als Datensätze, Passwörter lassen sich nicht übertragen)</li><li>Frühere Bestellungen, soweit Ihre Plattform sie exportieren kann</li><li>Blogbeiträge und Seiten mit Titeln und Beschreibungen</li><li>Eine vollständige Liste von Weiterleitungen von alten zu neuen Adressen</li></ul>"""),
+    ("Wo bei %s besondere Sorgfalt nötig ist" % n, care_html),
+    ("Alte Adressen und Weiterleitungen", "<p>Shopify nutzt feste Adressmuster wie /products/, /collections/, /pages/ und /blogs/. Ihre alten Adressen werden per dauerhafter (301) Weiterleitung darauf abgebildet, damit alte Links und Suchergebnisse weiter auf die richtige Seite führen. Typische Muster sehen so aus, die echten Adressen bestätigen wir durch einen Crawl Ihres Live-Shops:</p>"
+        '<table class="stack"><thead><tr><th>Alte Adresse (typisch)</th><th>Neue Shopify-Adresse</th></tr></thead><tbody>' + rows + "</tbody></table>"
+        "<p>Rankings können sich nach jeder Migration einige Wochen bewegen, deshalb prüfen wir nach dem Livegang die Suchdaten. Wir versprechen kein Ranking.</p>"),
+    ("So läuft die Migration ab", """<ol><li><strong>Audit.</strong> Wir prüfen Produkte, URLs, Apps, Anbindungen, Traffic-Quellen und was tatsächlich Umsatz bringt.</li>
+<li><strong>Plan und Angebot.</strong> Sie erhalten ein schriftliches Festpreis-Angebot: was umzieht, was neu gebaut wird und was entfällt.</li>
+<li><strong>Aufbau auf Shopify.</strong> Theme, Produkte, Kollektionen, Seiten, Zahlung, Versand und Steuern, auf Smartphones geprüft.</li>
+<li><strong>Datenumzug.</strong> Import in Etappen, nach jeder Etappe prüfen wir Mengen und Stichproben.</li>
+<li><strong>Weiterleitungen und SEO.</strong> Alte Adressen werden neuen zugeordnet, Titel und Beschreibungen übernommen und die Weiterleitungen in Shopify geladen.</li>
+<li><strong>Test und Livegang.</strong> Checkout, E-Mails, Tracking und Geschwindigkeit werden getestet, dann wird die Domain zu einem geplanten Zeitpunkt umgestellt.</li>
+<li><strong>Nach dem Livegang.</strong> Wir beobachten Fehler und Suchdaten in den ersten Wochen und beheben, was auftaucht.</li></ol>"""),
+    ("Zeitplan und Preis", "<p>Zeitplan und Preis hängen von der Zahl der Produkte, vom Umfang des Design-Neubaus, von der Zahl der Sprachen und von den Apps ab, auf die Sie sich verlassen. Beides erhalten Sie in einem schriftlichen Festpreis-Angebot vor Arbeitsbeginn. Wie unsere Preise funktionieren, steht auf der <a href=\"{p}de/preise/\">Preisseite</a>.</p>"),
+    ("Was eine Migration nicht leisten kann", """<ul><li>Kundenpasswörter lassen sich nicht zu Shopify übertragen. Kunden vergeben nach dem Livegang ein neues Passwort.</li><li>Ihr altes Design wird nicht kopiert. Der neue Shop entsteht auf einem Shopify-Theme.</li><li>Niemand kann Rankings oder Umsatz nach einem Umzug garantieren.</li></ul><p>Mehr zum Ablauf finden Sie auf der Seite <a href=\"{p}de/shopify-migration/\">Shopify Migration</a>.</p>"""),
+    ],
+    "faqs": [
+    ("Wie lange dauert die Migration von %s zu Shopify?" % n, "Das hängt von der Größe des Katalogs, vom Umfang des Design-Neubaus und von Ihren Apps ab. Den Zeitplan bestätigen wir in Ihrem schriftlichen Angebot, nachdem wir Ihren Shop geprüft haben."),
+    ("Verliere ich meine Google-Rankings, wenn ich %s verlasse?" % n, "Rankings können sich nach jeder Migration einige Wochen bewegen. Wir senken das Risiko, indem wir Seitentitel, Beschreibungen und Inhalte beibehalten und jede wichtige alte Adresse weiterleiten. Rankings garantieren wir nicht."),
+    ("Lassen sich Kunden und frühere Bestellungen übertragen?", "Kunden und frühere Bestellungen lassen sich in der Regel als Datensätze importieren. Passwörter lassen sich nicht übertragen, Kunden vergeben beim ersten Login ein neues."),
+    faq_extra,
+    ("Was kostet das?", "Sie erhalten nach der Prüfung Ihres Shops ein Festpreis-Angebot. Der Preis hängt von Katalog, Design-Arbeit, Sprachen und Apps ab. Wie Angebote funktionieren, steht auf der Preisseite."),
+    ],
+    "related": [],
+    }
+
+DE_PAGES += [
+_mig("woocommerce", "WooCommerce",
+  "Inhaber wechseln meist von WooCommerce, um Hosting, Plugin-Updates, Sicherheit und Geschwindigkeit nicht mehr selbst verwalten zu müssen, und um Checkout, Zahlungen und Apps in einer gehosteten Plattform zu haben.",
+  [("Variable Produkte", "WooCommerce-Attribute werden zu Shopify-Varianten. Shopify erlaubt bis zu drei Optionen pro Produkt, Produkte mit mehr Attributen brauchen daher einen Plan"),
+   ("Plugins werden zu Apps", "Abonnements, Buchungen, Mitgliedschaften und eigene Felder hängen an Plugins. Wir listen jedes Plugin auf und ersetzen es durch eine Shopify-Funktion oder App"),
+   ("Kunden und Bestellungen", "Kunden und frühere Bestellungen lassen sich als Datensätze importieren. Passwörter lassen sich nicht übertragen, Kunden vergeben nach dem Livegang ein neues"),
+   ("Eigene Felder", "Felder aus Plugins wie ACF werden, wenn sie noch gebraucht werden, zu Shopify-Metafeldern")],
+  [("/product/produktname/", "/products/produktname"), ("/product-category/kategoriename/", "/collections/kategoriename"), ("/beitragstitel/", "/blogs/news/beitragstitel"), ("/cart/ und /checkout/", "Shopify-Warenkorb und -Checkout (keine Weiterleitung nötig)")],
+  ("Wird mein WordPress-Blog mit meinem WooCommerce-Shop umgezogen?", "Das ist möglich. Beiträge können in den Shopify-Blog ziehen, oder der Blog bleibt unter einer eigenen Adresse auf WordPress. Wir empfehlen die Variante, die Ihren Suchtraffic am besten schützt.")),
+_mig("wix", "Wix",
+  "Inhaber wechseln meist von Wix, wenn der Shop über das hinauswächst, wofür ein Website-Baukasten gedacht ist: mehr Produkte, mehr Marketing-Werkzeuge, mehr Vertriebskanäle oder ein Checkout, den sie besser kontrollieren wollen.",
+  [("Das Design lässt sich nicht übertragen", "Wix-Layouts lassen sich nicht exportieren. Der Shop wird auf einem Shopify-Theme neu aufgebaut, das ist auch der Moment, das Design zu verbessern"),
+   ("Produkte kommen aus einer CSV", "Wix Stores exportiert Produkte als CSV-Datei. Wir bereinigen sie, ordnen Optionen den Shopify-Varianten zu und laden Bilder neu hoch"),
+   ("Wix-Apps und Extras", "Wix Bookings, Members und ähnliche Funktionen haben kein Eins-zu-eins-Gegenstück. Wir ersetzen sie durch Shopify-Apps oder eine einfachere Lösung"),
+   ("Blog und Seiten", "Blogbeiträge und Seiten werden getrennt von den Produkten umgezogen, daher führen wir ihre Titel, Beschreibungen und URLs in einer Weiterleitungsliste")],
+  [("/product-page/produktname", "/products/produktname"), ("/category/kategoriename", "/collections/kategoriename"), ("/post/beitragstitel", "/blogs/news/beitragstitel"), ("/about-us", "/pages/about-us")],
+  ("Kann ich meine Domain behalten, wenn sie bei Wix registriert ist?", "Ja. Sie können die Domain bei Wix lassen und auf Shopify zeigen lassen oder sie zu einem anderen Anbieter umziehen. Wir planen den Wechsel so, dass der alte Shop online bleibt, bis der neue bereit ist.")),
+_mig("squarespace", "Squarespace",
+  "Inhaber wechseln meist von Squarespace, wenn sie ein größeres App-Angebot, mehr Kontrolle über Produkte und Varianten oder Vertriebskanäle wie TikTok Shop und Google Merchant Center an einer Stelle verwalten wollen.",
+  [("Produkte aus CSV", "Squarespace exportiert Produkte als CSV-Datei. Varianten und Optionen werden auf die Shopify-Struktur umgestellt"),
+   ("Blogbeiträge", "Squarespace exportiert Blog-Inhalte als XML-Datei. Wir wandeln Beiträge in den Shopify-Blog um und behalten die ursprünglichen Veröffentlichungsdaten, soweit möglich"),
+   ("Mitgliedschaften und digitale Produkte", "Mitgliederbereiche und manche Setups für digitale Produkte funktionieren auf Shopify anders und werden mit Apps neu gebaut, deshalb klären wir sie früh"),
+   ("Design", "Squarespace-Templates ziehen nicht um. Der Shop entsteht auf einem Shopify-Theme mit Ihrem Branding")],
+  [("/shop/p/produktname", "/products/produktname"), ("/shop/c/kategoriename", "/collections/kategoriename"), ("/blog/beitragstitel", "/blogs/news/beitragstitel"), ("/about", "/pages/about")],
+  ("Können Produkte, Blog und E-Mail-Abläufe von Squarespace gemeinsam umziehen?", "Ja, in getrennten Schritten. Produkte und Blogbeiträge werden importiert, Willkommens- und Bestell-E-Mails werden in Shopify oder Ihrem E-Mail-Tool neu aufgebaut.")),
+_mig("magento", "Magento",
+  "Inhaber wechseln meist von Magento, um Entwicklungs- und Hosting-Aufwand zu senken und für Routineänderungen und Updates nicht mehr von einem Entwickler abhängig zu sein.",
+  [("Große Kataloge", "Magento-Kataloge können groß und komplex sein. Wir importieren in Etappen und prüfen nach jeder Etappe die Mengen bei Produkten, Varianten und Bildern"),
+   ("Eigene Attribute", "Magento-Attribute werden zu Shopify-Produktfeldern oder Metafeldern. Wir entscheiden, welche für Filter gebraucht werden und welche entfallen können"),
+   ("Store Views und Sprachen", "Mehrere Store Views, Währungen und Sprachen planen wir mit Shopify Markets und Übersetzungs-Apps"),
+   ("Kundengruppen und Preisregeln", "Preise für Kundengruppen und komplexe Regeln ziehen nicht eins zu eins um. Wir klären vor dem Angebot, wie Shopify sie abbildet")],
+  [("/produktname.html", "/products/produktname"), ("/kategoriename.html", "/collections/kategoriename"), ("/blog/beitragstitel", "/blogs/news/beitragstitel"), ("/customer/account", "/account")],
+  ("Kann ein großer Magento-Katalog zu Shopify umziehen?", "Ja. Große Kataloge werden in Paketen umgezogen und nach jedem Paket geprüft. Die Hauptarbeit liegt darin, Attribute zu bereinigen und zu entscheiden, welche Daten Sie noch brauchen.")),
+]
+
