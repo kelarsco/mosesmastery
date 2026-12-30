@@ -91,6 +91,18 @@
         headers: { apikey: C.supabaseAnonKey, 'Content-Type': 'application/json', Prefer: 'return=minimal' }, body: JSON.stringify(body) }).catch(function () {});
     } catch (_) {}
   }
+  /* optional: Google Tag Manager, which carries Google Analytics 4. The container ID is public and comes from gtmId in js/config.js.
+     Not started for visitors in European time zones (consent banner needed first). Key events are mirrored to it by mirror() below. */
+  (function () {
+    var id = C.gtmId || (T && T.gtmId);
+    if (!id || !/^GTM-[A-Z0-9]{4,10}$/.test(id) || /^Europe\//.test(tz)) return;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+    var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtm.js?id=' + id;
+    document.head.appendChild(s);
+  })();
   /* mirror key events to GA4 and Clarity when those are installed on the page (safe no-ops otherwise) */
   function mirror(n, p) {
     try { if (typeof window.gtag === 'function') window.gtag('event', n, p || {}); } catch (_) {}
