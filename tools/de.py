@@ -326,7 +326,7 @@ DE_PAGES = [
 ("NutritionGo (Vereinigtes Königreich)", "<p><strong>Umzug einer britischen Supplement-Marke von eBay zu Shopify.</strong> Die Marke verkaufte nur über eBay. Wir haben sie in einen eigenen Shop überführt und danach Vertriebskanäle, Werbung und automatische E-Mails eingerichtet. <a href=\"{p}case-studies/nutritiongo/\" hreflang=\"en\" lang=\"en\">Fallstudie lesen (Englisch)</a></p>"),
 ("Prince Supplements (Vereinigtes Königreich)", "<p><strong>Shopify-Redesign und Werbung für eine britische Supplement-Marke.</strong> Ein komplettes Shop-Redesign, 16 neue Produkte und Arbeit an Meta- und TikTok-Werbung. <a href=\"{p}case-studies/prince-supplements/\" hreflang=\"en\" lang=\"en\">Fallstudie lesen (Englisch)</a></p>"),
 ("SJK Country Clothing Co (Australien)", "<p><strong>Neuer Auftritt und Social Media für einen australischen Western-Shop.</strong> Ein hochwertiges Theme, mehr Produkte, Conversion-Arbeit und Social-Media-Betreuung. <a href=\"{p}case-studies/australian-store-redesign/\" hreflang=\"en\" lang=\"en\">Fallstudie lesen (Englisch)</a></p>"),
-("Ähnliches vor?", "<p>Senden Sie uns Ihren Shop-Link, dann sagen wir Ihnen, was wir zuerst ändern würden, mit Festpreis-Angebot. Sehen Sie sich auch unsere <a href=\"{p}projects.html\" hreflang=\"en\" lang=\"en\">Projekte</a> an (Englisch).</p>"),
+("Ähnliches vor?", "<p>Senden Sie uns Ihren Shop-Link, dann sagen wir Ihnen, was wir zuerst ändern würden, mit Festpreis-Angebot. Sehen Sie sich auch unsere <a href=\"{p}de/projekte/\">Projekte</a> an.</p>"),
 ],
 "faqs": [
 ("Warum zeigen Sie keine Umsatzzahlen?", "Wir veröffentlichen nur Zahlen, die ein Kunde ausdrücklich freigegeben hat. Alles andere bleibt privat, und wir erfinden nichts."),
@@ -561,7 +561,7 @@ DE_PAGES += [_ebay, _s2s]
 # ---------- German niche service pages ----------
 def _stores_de(items):
     li = "".join('<li><a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>%s</strong></a> (%s)</li>' % (u, n, d) for n, u, d in items)
-    return '<p>Shops aus unserem Portfolio in diesem Bereich (öffnen Sie einen, um die Live-Seite zu sehen):</p><ul>%s</ul><p>Mehr dazu auf der <a href=\"{p}projects.html\" hreflang=\"en\" lang=\"en\">Projektseite</a> (Englisch).</p>' % li
+    return '<p>Shops aus unserem Portfolio in diesem Bereich (öffnen Sie einen, um die Live-Seite zu sehen):</p><ul>%s</ul><p>Mehr dazu auf der <a href=\"{p}de/projekte/\">Projektseite</a>.</p>' % li
 
 _PRICE_DE = ("Preise", "<p>Die Store-Launch-Pakete sind einmalige Projekte: Starter ab 500 US-Dollar, Growth ab 1.500 US-Dollar und Premium ab 5.000 US-Dollar. Growth-Marketing-Pläne (Werbung, Conversion-Optimierung und laufende Optimierung) beginnen bei 2.000 US-Dollar pro Monat, das Werbebudget zahlen Sie direkt an Meta, Google und TikTok. Nachdem Sie uns Ihren Shop-Link und Ihre Ziele geschickt haben, erhalten Sie ein Festpreis-Angebot. Alle Details stehen auf der <a href=\"{p}de/preise/\">Preisseite</a>.</p>")
 

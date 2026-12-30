@@ -113,7 +113,7 @@ def footer(p):
 # ---------- German variants (used by /de/ pages) ----------
 def header_de(p, active="", en_url=""):
     nav = [("Start", p + "de/", "home"), ("Leistungen", p + "de/leistungen/", "leist"),
-           ("Fallstudien", p + "case-studies/", "cases"), ("Kostenloser Scan", p + "audit.html", "scan"), ("Kontakt", p + "de/kontakt/", "contact")]
+           ("Fallstudien", p + "de/fallstudien/", "cases"), ("Kostenloser Scan", p + "audit.html", "scan"), ("Kontakt", p + "de/kontakt/", "contact")]
     des = "".join(f'<a href="{h}"{" aria-current=\"page\"" if k == active else ""}>{t}</a>' for t, h, k in nav[1:])
     des += f'<a href="{p}{en_url}" hreflang="en" lang="en">English</a>'
     mob = "".join(f'<a href="{h}"{" class=\"is-active\" aria-current=\"page\"" if k == active else ""} style="--i:{i}">{t}</a>' for i, (t, h, k) in enumerate(nav))
@@ -156,7 +156,7 @@ def header_de(p, active="", en_url=""):
 def footer_de(p):
     soc = "".join(f'<a href="{u}" target="_blank" rel="noopener noreferrer" aria-label="{l}"><i class="{i}" aria-hidden="true"></i></a>' for l, s, i, u in SOCIALS)
     sv = "".join(f'<li><a href="{h}">{t}</a></li>' for h, t in ((p + "de/shopify-agentur/", "Shopify Agentur &amp; Webdesign"), (p + "de/shopify-seo-agentur/", "Shopify SEO Agentur"), (p + "de/shopify-conversion-optimierung/", "Conversion-Optimierung"), (p + "de/meta-google-werbung-shopify/", "Meta- &amp; Google-Werbung"), (p + "de/ki-automatisierung-shopify/", "KI-Automatisierung"), (p + "de/google-merchant-center-hilfe/", "Google Merchant Center"), (p + "de/etsy-seo-und-shop-optimierung/", "Etsy SEO")))
-    co = "".join(f'<li><a href="{h}">{t}</a></li>' for h, t in ((p + "de/", "Start"), (p + "case-studies/", "Fallstudien (Englisch)"), (p + "de/blog/", "Blog"), (p + "de/kontakt/", "Kontakt"), (p + "audit.html", "Kostenloser Store-Scan"), (p, "English version")))
+    co = "".join(f'<li><a href="{h}">{t}</a></li>' for h, t in ((p + "de/", "Start"), (p + "de/fallstudien/", "Fallstudien"), (p + "de/projekte/", "Projekte"), (p + "de/blog/", "Blog"), (p + "de/kontakt/", "Kontakt"), (p + "audit.html", "Kostenloser Store-Scan"), (p, "English version")))
     return f'''<!-- mm-footer -->
   <footer class="mm-foot">
     <div class="mm-foot-in">
