@@ -251,4 +251,74 @@ DE_ARTICLES = [
 <p>Testen Sie nach jeder App-Installation, jeder Theme-Änderung und jedem größeren Inhalts-Update, und führen Sie monatlich eine vollständige Prüfung durch.</p>
 """,
 },
+
+{
+"slug": "warum-kaeufer-den-shopify-checkout-abbrechen",
+"en_slug": "why-shoppers-leave-shopify-checkout",
+"title": "Warum Käufer Ihren Shopify-Checkout verlassen (und was Sie beheben können)",
+"stitle": "Shopify Checkout-Abbruch: Gründe und Lösungen | Moses Mastery",
+"desc": "Warum brechen Käufer den Shopify-Checkout ab? Die Studienlage zu Zusatzkosten, Kontozwang, Vertrauen und langsamer Lieferung und was Sie als Shop-Betreiber sofort verbessern können.",
+"tag": "Conversion",
+"mins": 7,
+"date": "2026-12-30",
+"cover_h": "Warum Käufer|_Ihren Shopify_|[Checkout]|verlassen",
+"cover_size": 66,
+"body": """
+<p>Käufer verlassen den Checkout meist, weil die Gesamtsumme höher ist als erwartet, weil sie ein Konto anlegen sollten oder weil sie dem Shop ihre Karte nicht anvertrauen. Manche gehen aus Gründen, die Sie nicht ändern können, etwa weil sie Preise vergleichen. Andere Gründe können Sie beheben. Zeigen Sie die Gesamtkosten früh, erlauben Sie den Kauf als Gast, bieten Sie vertraute Zahlungsarten an und machen Sie Lieferung und Rückgabe vor dem Zahlungsschritt klar.</p>
+
+<h2 id="normal">1. Ist es normal, die meisten Warenkörbe zu verlieren?</h2>
+<p><strong>Kurze Antwort:</strong> Ja. Etwa 7 von 10 Warenkörben werden abgebrochen.</p>
+<p>Das <a href="https://baymard.com/blog/cart-abandonment-rate" rel="noopener">Baymard Institute</a> (Englisch) mittelt 50 Studien aus den Jahren 2006 bis 2025 und kommt auf 70,22 %. Die Spanne der Studien reicht von 55 % bis 84 %. Baymard fand außerdem, dass 42 % der US-Online-Käufer einen Warenkorb abgebrochen haben, weil sie nur stöberten oder noch nicht kaufen wollten. Ein Teil Ihres Verlusts sind also schlicht Leute, die nachdenken, und kein Checkout holt sie zurück.</p>
+
+<h2 id="reasons">2. Warum gehen Käufer?</h2>
+<p><strong>Kurze Antwort:</strong> Kosten, Lieferzeit, Vertrauen und Aufwand, in dieser Reihenfolge.</p>
+<p>Unten steht Baymards Liste der Gründe, ohne die Gruppe „nur gestöbert“. Mehrfachnennungen waren möglich, die Zahlen ergeben deshalb nicht 100.</p>
+<table class="stack"><thead><tr><th>Grund, den Käufer nannten</th><th>Anteil</th><th>Was ein Shop-Betreiber tun kann</th></tr></thead><tbody>
+<tr><td data-label="Grund, den Käufer nannten"><strong>Zusatzkosten zu hoch (Versand, Steuern, Gebühren)</strong></td><td data-label="Anteil">40 %</td><td data-label="Was ein Shop-Betreiber tun kann">Versand und Steuern früh zeigen und eine Freigrenze für kostenlosen Versand nennen</td></tr>
+<tr><td data-label="Grund, den Käufer nannten"><strong>Lieferung dauerte zu lange</strong></td><td data-label="Anteil">20 %</td><td data-label="Was ein Shop-Betreiber tun kann">Die Lieferzeit auf der Produktseite nennen</td></tr>
+<tr><td data-label="Grund, den Käufer nannten"><strong>Kein Vertrauen, die Karte hier einzugeben</strong></td><td data-label="Anteil">19 %</td><td data-label="Was ein Shop-Betreiber tun kann">Klare Richtlinien, echte Kontaktdaten und vertraute Zahlungsarten</td></tr>
+<tr><td data-label="Grund, den Käufer nannten"><strong>Die Seite verlangte ein Konto</strong></td><td data-label="Anteil">18 %</td><td data-label="Was ein Shop-Betreiber tun kann">Kauf als Gast ermöglichen</td></tr>
+<tr><td data-label="Grund, den Käufer nannten"><strong>Checkout zu lang oder zu kompliziert</strong></td><td data-label="Anteil">17 %</td><td data-label="Was ein Shop-Betreiber tun kann">Felder kürzen, einen klaren Weg lassen</td></tr>
+<tr><td data-label="Grund, den Käufer nannten"><strong>Die Seite hatte Fehler oder stürzte ab</strong></td><td data-label="Anteil">17 %</td><td data-label="Was ein Shop-Betreiber tun kann">Nach jeder Änderung auf dem Smartphone testen</td></tr>
+<tr><td data-label="Grund, den Käufer nannten"><strong>Rückgaberegel unbefriedigend</strong></td><td data-label="Anteil">13 %</td><td data-label="Was ein Shop-Betreiber tun kann">Die Regel leicht auffindbar und fair gestalten</td></tr>
+<tr><td data-label="Grund, den Käufer nannten"><strong>Gesamtsumme vorab nicht sichtbar</strong></td><td data-label="Anteil">12 %</td><td data-label="Was ein Shop-Betreiber tun kann">Eine Warenkorb-Übersicht mit allen Kosten</td></tr>
+<tr><td data-label="Grund, den Käufer nannten"><strong>Karte wurde abgelehnt</strong></td><td data-label="Anteil">10 %</td><td data-label="Was ein Shop-Betreiber tun kann">Eine zweite Zahlungsart anbieten</td></tr>
+<tr><td data-label="Grund, den Käufer nannten"><strong>Zu wenige Zahlungsarten</strong></td><td data-label="Anteil">9 %</td><td data-label="Was ein Shop-Betreiber tun kann">Die Zahlungsarten ergänzen, die Ihre Käufer erwarten</td></tr>
+</tbody></table>
+<p>Alle Zahlen stammen aus <a href="https://baymard.com/blog/average-cart-abandonment-rate" rel="noopener">derselben Baymard-Studie</a> (Englisch). Sie ist auf die USA ausgerichtet. Verstehen Sie sie daher als Richtung für Ihren eigenen Checkout, nicht als Zahl für Ihren Markt.</p>
+
+<h2 id="fix">3. Was können Sie in Shopify ändern?</h2>
+<p><strong>Kurze Antwort:</strong> Alles in der Tabelle, was mit Kosten, Vertrauen und Klarheit zu tun hat.</p>
+<ul>
+<li><strong>Nennen Sie die Kosten vor dem Checkout.</strong> Zeigen Sie Versandkosten und Lieferzeit auf der Produktseite und im Warenkorb. Bieten Sie ab einem bestimmten Wert kostenlosen Versand an, sagen Sie das im Warenkorb.</li>
+<li><strong>Erzwingen Sie keine Konten.</strong> Suchen Sie in den Checkout-Einstellungen die Option, die Kundenkonten optional macht. Die Bezeichnungen im Admin ändern sich, suchen Sie daher in den Einstellungen nach „Konten“.</li>
+<li><strong>Bieten Sie die Zahlungsarten an, die Ihre Käufer erwarten.</strong> Mindestens Wallets und Karten, dazu die lokalen Zahlungsarten Ihres Marktes. In Deutschland gehören dazu oft PayPal, Kauf auf Rechnung und Lastschrift.</li>
+<li><strong>Zeigen Sie, dass Sie ein echtes Unternehmen sind.</strong> Eine Kontaktseite, eine Geschäftsadresse oder ein Land und klare Seiten zu Versand und Rückgabe. Baymard weist darauf hin, dass <a href="https://baymard.com/blog/footer-needs-return-shipping-links" rel="noopener">Käufer vor dem Kauf im Footer nach Rückgabe- und Versandlinks suchen</a> (Englisch).</li>
+<li><strong>Halten Sie die Seite schnell und fehlerfrei.</strong> Viele zusätzliche Apps im Checkout bedeuten mehr Stellen, an denen etwas brechen kann.</li>
+</ul>
+<p>Shopify vereinheitlicht einen großen Teil des Checkouts, Sie ändern also nicht jeden Teil. Sie steuern die Informationen drumherum und das, was der Käufer sieht, bevor er dort ankommt.</p>
+
+<h2 id="test">4. Wie testen Sie Ihren eigenen Checkout?</h2>
+<p><strong>Kurze Antwort:</strong> Kaufen Sie in Ihrem eigenen Shop auf dem Smartphone.</p>
+<ol>
+<li>Nutzen Sie eine mobile Verbindung und einen Browser, in dem Sie nicht als Inhaber angemeldet sind.</li>
+<li>Legen Sie ein Produkt in den Warenkorb, öffnen Sie ihn und notieren Sie jede Kostenposition, die Sie sehen.</li>
+<li>Gehen Sie zum Checkout und zählen Sie die Felder, die Sie ausfüllen müssen.</li>
+<li>Probieren Sie ein zweites Land, wenn Sie ins Ausland liefern, und einen Rabattcode.</li>
+<li>Geben Sie eine kleine echte Bestellung auf und erstatten Sie sie danach.</li>
+</ol>
+<p>Bitten Sie jemanden, der den Shop noch nie gesehen hat, dasselbe zu tun, und schauen Sie dabei zu. Wo er stockt, fangen Sie an.</p>
+
+<h2 id="faq">Fragen von Shop-Betreibern</h2>
+<h3>Ist eine Abbruchquote von 70 % schlecht?</h3>
+<p>Das ist der Durchschnitt vieler Studien, keine Note. Vergleichen Sie Ihre eigene Zahl im Zeitverlauf und beheben Sie die Ursachen aus der Tabelle oben.</p>
+<h3>Lösen E-Mails zu abgebrochenen Warenkörben das Problem?</h3>
+<p>Sie holen einige Käufer zurück, beheben aber nicht die Gründe, warum Leute gegangen sind. Setzen Sie zuerst die Verbesserungen um, dann die E-Mails. Lesen Sie dazu unsere <a href="{r}blog/shopify-abandoned-cart-emails/" hreflang="en" lang="en">Anleitung für einen einfachen Ablauf mit drei E-Mails</a> (Englisch).</p>
+<h3>Warum sehe ich abgebrochene Checkouts, die gefälscht aussehen?</h3>
+<p>Bots können sie erzeugen. Unser Leitfaden zu <a href="{r}blog/shopify-fake-abandoned-checkouts/" hreflang="en" lang="en">gefälschten abgebrochenen Checkouts</a> (Englisch) erklärt, wie Sie sie erkennen.</p>
+<h3>Sollte ich mehr Zahlungsarten anbieten?</h3>
+<p>Bieten Sie die an, die Ihre Käufer erwarten. Neun Prozent der Käufer in Baymards Studie nannten fehlende Zahlungsarten, es spielt also eine Rolle, ist aber nicht die größte Ursache.</p>
+<p>Möchten Sie, dass wir Ihren Checkout prüfen? Sehen Sie sich unsere Seite zur <a href="{r}de/shopify-conversion-optimierung/">Conversion-Optimierung</a> an oder <a href="{r}de/kontakt/">senden Sie uns Ihren Shop-Link</a>.</p>
+""",
+},
 ]
