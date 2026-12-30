@@ -334,4 +334,43 @@ DE_PAGES = [
 ],
 "related": [],
 },
+{
+"slug": "shopify-migration",
+"en_twin": "services/website-migration/",
+"nav": "Shopify Migration",
+"title": "Shopify Migration: Ihren Online-Shop sicher umziehen",
+"stitle": "Shopify Migration: Shop-Umzug mit Weiterleitungen | Moses Mastery",
+"h1": "Shopify Migration: Ihr Shop zieht um, Ihre Produkte, Kunden und Adressen kommen mit",
+"desc": "Wir ziehen Online-Shops und Websites zu Shopify um: Produkte, Kunden, Inhalte und 301-Weiterleitungen. Festpreis-Angebot vor Arbeitsbeginn, keine Garantie für Rankings.",
+"lead": "Wir migrieren Online-Shops und Websites zu Shopify. Ihre Produkte, Kunden, Inhalte und alten Adressen ziehen in den neuen Shop, das Design wird auf Shopify neu aufgebaut und der Checkout wird vor dem Livegang getestet.",
+"sections": [
+("Von welcher Plattform kommen Sie?", "<p>Jede Plattform hat eigene Stolperstellen. Die Seiten zu den einzelnen Plattformen sind auf Englisch und zeigen, was umzieht, wo besondere Sorgfalt nötig ist und wie Ihre alten Adressen weitergeleitet werden.</p><ul><li><a href=\"{p}services/wix-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">Wix zu Shopify</a></li><li><a href=\"{p}services/squarespace-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">Squarespace zu Shopify</a></li><li><a href=\"{p}services/webflow-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">Webflow zu Shopify</a></li><li><a href=\"{p}services/woocommerce-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">WooCommerce zu Shopify</a></li><li><a href=\"{p}services/wordpress-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">WordPress zu Shopify</a></li><li><a href=\"{p}services/magento-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">Magento zu Shopify</a></li><li><a href=\"{p}services/prestashop-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">PrestaShop zu Shopify</a></li><li><a href=\"{p}services/shopware-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">Shopware zu Shopify</a></li><li><a href=\"{p}services/opencart-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">OpenCart zu Shopify</a></li><li><a href=\"{p}services/bigcommerce-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">BigCommerce zu Shopify</a></li><li><a href=\"{p}services/square-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">Square zu Shopify</a></li><li><a href=\"{p}services/ebay-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">eBay zu Shopify</a></li><li><a href=\"{p}services/shopify-to-shopify-migration/\" hreflang=\"en\" lang=\"en\">Shopify zu Shopify</a></li></ul>"),
+("Was jede Migration enthält", """<ul><li><strong>Shop-Audit:</strong> was Sie verkaufen, was Umsatz bringt, welche Apps und Anbindungen Sie nutzen.</li>
+<li><strong>Datenumzug:</strong> Produkte, Varianten, Bilder, Kollektionen, Kunden, frühere Bestellungen soweit möglich, Seiten und Blogbeiträge.</li>
+<li><strong>Design auf Shopify:</strong> ein auf Ihre Marke abgestimmtes Theme, auf Smartphones geprüft.</li>
+<li><strong>Weiterleitungen und SEO:</strong> alte Adressen werden per 301-Weiterleitung auf neue abgebildet, Seitentitel und Beschreibungen werden übernommen.</li>
+<li><strong>Zahlung, Versand und Steuern:</strong> eingerichtet und getestet.</li>
+<li><strong>Livegang und Nachbetreuung:</strong> ein geplanter Domain-Wechsel und Korrekturen in den ersten Wochen.</li></ul>"""),
+("So läuft eine Migration ab", """<ol><li><strong>Audit.</strong> Wir prüfen Produkte, URLs, Apps, Anbindungen, Traffic-Quellen und was tatsächlich Umsatz bringt.</li>
+<li><strong>Plan und Angebot.</strong> Sie erhalten ein schriftliches Festpreis-Angebot: was umzieht, was neu gebaut wird und was entfällt.</li>
+<li><strong>Aufbau auf Shopify.</strong> Theme, Produkte, Kollektionen, Seiten, Zahlung, Versand und Steuern, auf Smartphones geprüft.</li>
+<li><strong>Datenumzug.</strong> Produkte, Kunden, Bestellungen und Inhalte werden in Etappen importiert, nach jeder Etappe prüfen wir Mengen und Stichproben.</li>
+<li><strong>Weiterleitungen und SEO.</strong> Wir ordnen alte Adressen neuen zu, übernehmen Titel und Beschreibungen und laden die Weiterleitungen in Shopify.</li>
+<li><strong>Test und Livegang.</strong> Checkout, E-Mails, Tracking und Geschwindigkeit werden getestet, dann wird die Domain zu einem geplanten Zeitpunkt umgestellt.</li>
+<li><strong>Nach dem Livegang.</strong> Wir beobachten Fehler und Suchdaten in den ersten Wochen und beheben, was auftaucht.</li></ol>"""),
+("Was sich nicht übertragen lässt", """<ul><li><strong>Kundenpasswörter.</strong> Kunden vergeben nach dem Livegang ein neues Passwort.</li>
+<li><strong>Ihr altes Design.</strong> Es wird auf einem Shopify-Theme neu aufgebaut.</li>
+<li><strong>Plugin- oder App-Funktionen,</strong> die Shopify nicht auf dieselbe Weise bietet. Sie werden durch Apps oder eine einfachere Lösung ersetzt, und wir listen sie vor dem Angebot auf.</li></ul><p>Rankings können sich nach jeder Migration einige Wochen bewegen. Wir schützen sie mit Weiterleitungen und übernommenen Metadaten, garantieren aber weder Rankings noch Umsatz.</p>"""),
+("Preis und Zeitplan", "<p>Jede Migration wird nach der Prüfung Ihres Shops angeboten. Der Preis hängt von der Zahl der Produkte, vom Umfang des Design-Neubaus, von Sprachen und Apps ab. Sie erhalten ein schriftliches Festpreis-Angebot vor Arbeitsbeginn. Mehr dazu auf unserer <a href=\"{p}de/preise/\">Preisseite</a>.</p>"),
+],
+"faqs": [
+("Welche Plattformen migrieren Sie zu Shopify?", "Wix, Squarespace, Webflow, WooCommerce, WordPress, Magento, PrestaShop, Shopware, OpenCart, BigCommerce, Square, eBay und andere Shopify-Shops. Steht Ihre Plattform nicht dabei, senden Sie uns den Link, und wir sagen Ihnen, was möglich ist."),
+("Geht mein Shop während der Migration offline?", "Nein. Der neue Shop wird aufgebaut und getestet, während der alte weiter verkauft. Nur der letzte Domain-Wechsel braucht ein kurzes, geplantes Zeitfenster."),
+("Verliere ich meine Suchmaschinen-Rankings?", "Rankings können sich nach jeder Migration einige Wochen bewegen. Wir behalten Titel, Beschreibungen und Inhalte bei, leiten jede wichtige alte Adresse weiter und prüfen nach dem Livegang die Suchdaten. Garantieren kann das niemand."),
+("Können sich Kunden mit ihrem alten Passwort anmelden?", "Nein. Shopify kann keine Passwörter importieren. Kunden werden eingeladen, ein neues zu vergeben."),
+("Was kostet eine Migration?", "Sie erhalten nach der Prüfung Ihres Shops ein Festpreis-Angebot. Was den Preis beeinflusst, steht auf der Preisseite."),
+("Können Sie das Design beim Umzug verbessern?", "Ja. Das Design wird auf Shopify ohnehin neu aufgebaut, daher ist es der beste Moment, Produktseiten, Navigation und mobile Darstellung zu verbessern."),
+],
+"related": [],
+},
 ]
