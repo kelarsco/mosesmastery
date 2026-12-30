@@ -286,4 +286,52 @@ DE_PAGES = [
 ],
 "related": [],
 },
+{
+"slug": "unser-vorgehen",
+"en_twin": "approach.html",
+"nav": "Unser Vorgehen",
+"title": "Unser Vorgehen: So läuft ein Shopify-Projekt bei Moses Mastery",
+"stitle": "Unser Vorgehen: Audit, Festpreis, Umsetzung | Moses Mastery",
+"h1": "Unser Vorgehen: Jeder Shop ist anders, der Ablauf bleibt gleich.",
+"desc": "So arbeiten wir: Audit, schriftliches Festpreis-Angebot, Umsetzung, Launch mit Tracking und laufendes Wachstum. Ehrlicher Umfang, keine erfundenen Zahlen.",
+"lead": "Wir finden zuerst heraus, was Ihren Shop tatsächlich ausbremst, beheben die größten Punkte zuerst und messen, was sich verändert hat. Hier sehen Sie, wie ein Projekt von der ersten Nachricht bis zum ersten Ergebnisbericht abläuft.",
+"sections": [
+("1. Audit: Wir schauen hin, bevor wir etwas anfassen", "<p>Wir prüfen Ihren Shop, Ihren Traffic und Ihre Zahlen, um zu sehen, wo Besucher abspringen und warum. Sie können mit dem <a href=\"{p}audit.html\">kostenlosen Store-Scan</a> (Seite auf Englisch) beginnen, der Geschwindigkeit und häufige Probleme prüft. Danach gehen wir in einem Gespräch tiefer. Am Ende erhalten Sie eine kurze Liste, was wir zuerst ändern würden und warum.</p>"),
+("2. Angebot: klarer Umfang, Festpreis", "<p>Umfang, Leistungen, Zeitplan und Preis legen wir schriftlich fest, bevor die Arbeit beginnt. Werbebudget zahlen Sie direkt an die Werbeplattform, es steckt nie versteckt in unserem Honorar. Die Einzelheiten stehen in unseren Bedingungen und der Rückerstattungsrichtlinie (beide auf Englisch).</p>"),
+("3. Umsetzung: Wir gestalten und verbessern den Shop", "<p>Wir arbeiten zuerst an dem, was den Umsatz beeinflusst: Produktseiten, Kollektionsseiten, Warenkorb und Checkout, mobile Darstellung und Ladegeschwindigkeit. Den Zugang geben Sie uns über die Collaborator- oder Mitarbeiter-Einladung der jeweiligen Plattform, nie über ein geteiltes Passwort. Je nach Projekt ist das <a href=\"{p}de/shopify-agentur/\">Shopify Webdesign</a>, <a href=\"{p}de/shopify-conversion-optimierung/\">Conversion-Optimierung</a> oder <a href=\"{p}de/shopify-seo-agentur/\">Shopify SEO</a>.</p>"),
+("4. Launch: Wir veröffentlichen und richten Tracking ein", "<p>Wir veröffentlichen die Änderungen sorgfältig, prüfen sie auf echten Smartphones und Desktops und richten Tracking ein, damit sich jede Änderung messen lässt. Nichts geht live, was wir nicht getestet haben.</p>"),
+("5. Wachstum: Werbung, Tests und Berichte", "<p>Sobald der Shop gut konvertiert, können wir Meta-, Google- und TikTok-Werbung schalten und weitere Verbesserungen testen. Sie erhalten verständliche Berichte darüber, was wir geändert haben, was die Zahlen zeigen und was wir als Nächstes vorhaben.</p>"),
+("Was Sie von uns erwarten können", """<ul><li><strong>Ehrlicher Umfang:</strong> Wir sagen Ihnen, wenn etwas nicht hilft, und verkaufen keine Arbeit, die Sie nicht brauchen.</li>
+<li><strong>Keine erfundenen Zahlen:</strong> Wir versprechen keinen bestimmten Umsatzanstieg, keine Rankings und keinen Werbe-Ertrag, denn Ergebnisse hängen von Produkt, Preis, Traffic und Markt ab.</li>
+<li><strong>Klare Kommunikation:</strong> ein fester Ansprechpartner und regelmäßige Updates. Wir arbeiten remote mit Marken weltweit, darunter USA, Großbritannien, Kanada, Deutschland, Australien und weitere.</li>
+<li><strong>Das Ergebnis gehört Ihnen:</strong> Sobald ein Projekt vollständig bezahlt ist, gehören Ihnen die für Sie erstellten Arbeitsergebnisse.</li></ul>"""),
+],
+"faqs": [
+("Wie läuft ein Projekt bei Ihnen ab?", "Audit, schriftliches Festpreis-Angebot, Umsetzung, Launch mit Tracking und danach auf Wunsch laufendes Wachstum mit Werbung, Tests und Berichten."),
+("Brauchen Sie mein Shopify-Passwort?", "Nein. Wir brauchen nie Ihre Passwörter. Sie geben uns Zugang über eine Collaborator-Anfrage, Ihr Login bleibt bei Ihnen."),
+("Garantieren Sie Verkäufe oder Rankings?", "Nein. Niemand kann Verkäufe oder Suchrankings ehrlich versprechen. Wir vereinbaren die Arbeit schriftlich, setzen sie sauber um und berichten echte Zahlen."),
+],
+"related": [],
+},
+{
+"slug": "fallstudien",
+"en_twin": "case-studies/",
+"nav": "Fallstudien",
+"title": "Shopify-Fallstudien: Wo Shops starteten und was wir getan haben",
+"stitle": "Shopify Fallstudien: echte Projekte | Moses Mastery",
+"h1": "Shopify-Fallstudien: Ausgangslage und unsere Arbeit",
+"desc": "Fallstudien von Moses Mastery: Umzug von eBay zu Shopify, Redesign und Werbung für Supplement-Marken, neuer Auftritt für einen australischen Western-Shop. Ohne erfundene Zahlen.",
+"lead": "Hier sehen Sie, wo jeder Shop gestartet ist und welche Arbeit wir daran geleistet haben. Umsatzzahlen lassen wir weg, denn wir veröffentlichen nur Zahlen, die ein Kunde freigegeben hat. Die Fallstudien selbst sind auf Englisch.",
+"sections": [
+("NutritionGo (Vereinigtes Königreich)", "<p><strong>Umzug einer britischen Supplement-Marke von eBay zu Shopify.</strong> Die Marke verkaufte nur über eBay. Wir haben sie in einen eigenen Shop überführt und danach Vertriebskanäle, Werbung und automatische E-Mails eingerichtet. <a href=\"{p}case-studies/nutritiongo/\" hreflang=\"en\" lang=\"en\">Fallstudie lesen (Englisch)</a></p>"),
+("Prince Supplements (Vereinigtes Königreich)", "<p><strong>Shopify-Redesign und Werbung für eine britische Supplement-Marke.</strong> Ein komplettes Shop-Redesign, 16 neue Produkte und Arbeit an Meta- und TikTok-Werbung. <a href=\"{p}case-studies/prince-supplements/\" hreflang=\"en\" lang=\"en\">Fallstudie lesen (Englisch)</a></p>"),
+("SJK Country Clothing Co (Australien)", "<p><strong>Neuer Auftritt und Social Media für einen australischen Western-Shop.</strong> Ein hochwertiges Theme, mehr Produkte, Conversion-Arbeit und Social-Media-Betreuung. <a href=\"{p}case-studies/australian-store-redesign/\" hreflang=\"en\" lang=\"en\">Fallstudie lesen (Englisch)</a></p>"),
+("Ähnliches vor?", "<p>Senden Sie uns Ihren Shop-Link, dann sagen wir Ihnen, was wir zuerst ändern würden, mit Festpreis-Angebot. Sehen Sie sich auch unsere <a href=\"{p}projects.html\" hreflang=\"en\" lang=\"en\">Projekte</a> an (Englisch).</p>"),
+],
+"faqs": [
+("Warum zeigen Sie keine Umsatzzahlen?", "Wir veröffentlichen nur Zahlen, die ein Kunde ausdrücklich freigegeben hat. Alles andere bleibt privat, und wir erfinden nichts."),
+("Sind die Kunden mit der Veröffentlichung einverstanden?", "Wir führen nur Projekte auf, bei denen die Veröffentlichung abgestimmt ist. Fragen zu einzelnen Projekten beantworten wir gern direkt."),
+],
+"related": [],
+},
 ]
