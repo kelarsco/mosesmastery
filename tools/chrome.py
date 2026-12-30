@@ -156,7 +156,7 @@ def header_de(p, active="", en_url=""):
 def footer_de(p):
     soc = "".join(f'<a href="{u}" target="_blank" rel="noopener noreferrer" aria-label="{l}"><i class="{i}" aria-hidden="true"></i></a>' for l, s, i, u in SOCIALS)
     sv = "".join(f'<li><a href="{h}">{t}</a></li>' for h, t in ((p + "de/shopify-agentur/", "Shopify Agentur &amp; Webdesign"), (p + "de/shopify-seo-agentur/", "Shopify SEO Agentur"), (p + "de/shopify-conversion-optimierung/", "Conversion-Optimierung"), (p + "de/meta-google-werbung-shopify/", "Meta- &amp; Google-Werbung"), (p + "de/ki-automatisierung-shopify/", "KI-Automatisierung"), (p + "de/google-merchant-center-hilfe/", "Google Merchant Center"), (p + "de/etsy-seo-und-shop-optimierung/", "Etsy SEO")))
-    co = "".join(f'<li><a href="{h}">{t}</a></li>' for h, t in ((p + "de/", "Start"), (p + "case-studies/", "Fallstudien (Englisch)"), (p + "de/kontakt/", "Kontakt"), (p + "audit.html", "Kostenloser Store-Scan"), (p, "English version")))
+    co = "".join(f'<li><a href="{h}">{t}</a></li>' for h, t in ((p + "de/", "Start"), (p + "case-studies/", "Fallstudien (Englisch)"), (p + "de/blog/", "Blog"), (p + "de/kontakt/", "Kontakt"), (p + "audit.html", "Kostenloser Store-Scan"), (p, "English version")))
     return f'''<!-- mm-footer -->
   <footer class="mm-foot">
     <div class="mm-foot-in">

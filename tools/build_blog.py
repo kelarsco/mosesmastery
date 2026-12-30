@@ -281,7 +281,9 @@ for idx, a in enumerate(ARTICLES):
     related = [r for r in ARTICLES if r["slug"] != a["slug"]]
     related = (related[idx:] + related[:idx])[:3] if related else []
     rel = "".join(f'''<article class="bl-card"><a href="../{r["slug"]}/" class="bl-card-img" tabindex="-1" aria-hidden="true">{cover_img(r, p)}</a><div class="bl-card-body"><p class="bl-meta"><span class="bl-tag">{r["tag"]}</span><span>{r["mins"]} min read</span></p><h3><a href="../{r["slug"]}/">{esc(r["title"])}</a></h3></div></article>''' for r in related)
-    page = head(STITLES.get(a["slug"], a["title"] + " | Moses Mastery"), a["desc"], url, p, img, "article", ld({"@context": "https://schema.org", "@graph": graph}))
+    from de_blog import DE_ARTICLES as _DEA
+    _tw = {x["en_slug"]: x["slug"] for x in _DEA}
+    page = head(STITLES.get(a["slug"], a["title"] + " | Moses Mastery"), a["desc"], url, p, img, "article", (hreflang(url, f'{SITE}/de/blog/{_tw[a["slug"]]}/') if a["slug"] in _tw else "") + ld({"@context": "https://schema.org", "@graph": graph}))
     page += f'''<body class="bl-page">
   {header(p, "blog")}
   <main id="main">
@@ -1171,7 +1173,76 @@ page += f'''<body class="bl-page">
 W(os.path.join(ROOT, "shopify-cost-calculator.html"), page)
 
 # ---------- 3. sitemap ----------
-urls = CASE_URLS + [("/", "1.0", "2026-10-28"), ("/services/", "0.9", "2026-10-28"), ("/projects.html", "0.8", "2026-10-27"), ("/contact.html", "0.7", "2026-10-27"), ("/about.html", "0.7", "2026-11-18"), ("/approach.html", "0.8", "2026-12-20"), ("/privacy.html", "0.2", "2026-10-28"), ("/terms.html", "0.2", "2026-11-08"), ("/refund-policy.html", "0.2", "2026-11-08"), ("/cookie-policy.html", "0.2", "2026-11-08"), ("/calculator.html", "0.7", "2026-10-29"), ("/audit.html", "0.8", "2026-12-08"), ("/pricing/", "0.9", "2026-12-24"), *([(f"/{listicle.SLUG}/", "0.9", listicle.UPDATED)] if listicle.READY else []), ("/shopify-cost-calculator.html", "0.8", "2026-12-08"), ("/blog/", "0.9", "2026-10-28")] + [(f'/services/{sv["slug"]}/', "0.9", "2026-10-28") for sv in SERVICES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-11-08") for sv in NICHES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-12-25") for sv in MIGRATIONS] + [(f'/blog/{a["slug"]}/', "0.8", UPDATED.get(a["slug"], a["date"])) for a in ARTICLES] + [("/de/" + (d["slug"] + "/" if d["slug"] else ""), "0.8", "2026-11-13") for d in DE_PAGES] + [("/de/leistungen/", "0.8", "2026-11-14"), ("/de/kontakt/", "0.7", "2026-11-14")]
+# ---------- 2c. German blog (/de/blog/) ----------
+from de_blog import DE_ARTICLES
+import covers as _covers
+for _d in DE_ARTICLES:
+    _covers.COVERS[_d["slug"]] = dict(h=_d["cover_h"], size=_d["cover_size"], photo=_d["en_slug"])
+def _de_card(d, p):
+    return (f'<article class="bl-card"><a href="{p}de/blog/{d["slug"]}/" class="bl-card-img" tabindex="-1" aria-hidden="true">'
+            f'<img src="{p}asset/blog/{d["slug"]}.jpg" alt="{esc(d["title"], True)}" width="1200" height="630" loading="lazy" decoding="async"></a>'
+            f'<div class="bl-card-body"><p class="bl-meta"><span class="bl-tag">{d["tag"]}</span><span>{d["mins"]} Min. Lesezeit</span></p>'
+            f'<h3><a href="{p}de/blog/{d["slug"]}/">{esc(d["title"])}</a></h3><p>{esc(d["desc"])}</p></div></article>')
+_months = ["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"]
+def _de_date(iso):
+    y, m, d_ = iso.split("-"); return f"{int(d_)}. {_months[int(m) - 1]} {y}"
+_DE_SV = ("shopify-agentur", "Shopify Agentur")
+for idx, d in enumerate(DE_ARTICLES):
+    p = "../../../"; url = f'{SITE}/de/blog/{d["slug"]}/'; en_url = f'{SITE}/blog/{d["en_slug"]}/'; img = f'{SITE}/asset/blog/{d["slug"]}.jpg'
+    body = d["body"].replace("{r}", p)
+    toc = re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', body)
+    toc_html = "".join(f'<li><a href="#{i}">{re.sub(r"^\d+\.\s*", "", t)}</a></li>' for i, t in toc)
+    faq_q = re.findall(r"<h3>(.*?)</h3>\s*<p>(.*?)</p>", body.split('id="faq"')[-1], re.S)
+    strip = lambda s_: re.sub(r"<[^>]+>", "", html.unescape(s_)).strip()
+    graph = [ORG, PERSON,
+        {"@type": "BlogPosting", "@id": url + "#post", "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "headline": d["title"], "description": d["desc"],
+         "image": [img], "datePublished": d["date"], "dateModified": d["date"], "author": {"@id": SITE + "/#person"}, "publisher": {"@id": SITE + "/#org"},
+         "articleSection": d["tag"], "inLanguage": "de", "wordCount": len(re.sub(r"<[^>]+>", " ", body).split())},
+        {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": SITE + "/de/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": SITE + "/de/blog/"}, {"@type": "ListItem", "position": 3, "name": d["title"], "item": url}]},
+        {"@type": "FAQPage", "inLanguage": "de", "mainEntity": [{"@type": "Question", "name": strip(q), "acceptedAnswer": {"@type": "Answer", "text": strip(a_)}} for q, a_ in faq_q]}]
+    others = [x for x in DE_ARTICLES if x["slug"] != d["slug"]]
+    rel = "".join(_de_card(x, p) for x in others)
+    ss = _DE_SV[0]
+    dec = decorate(body).replace("Quick answer", "Kurzantwort")
+    page = head(d["stitle"], d["desc"], url, p, img, "article", hreflang(en_url, url) + ld({"@context": "https://schema.org", "@graph": graph}), lang="de", locale="de_DE")
+    page += f"""<body class="bl-page">
+  {header_de(p, "", "blog/" + d["en_slug"] + "/")}
+  <main id="main">
+    <article class="ar" itemscope itemtype="https://schema.org/BlogPosting">
+      <header class="ar-head">
+        <nav class="ar-crumbs" aria-label="Brotkrumen"><a href="{p}de/">Start</a><span>/</span><a href="../">Blog</a><span>/</span><span aria-current="page">{esc(d["tag"])}</span></nav>
+        <p class="bl-meta"><span class="bl-tag">{d["tag"]}</span><time datetime="{d["date"]}" itemprop="datePublished">{_de_date(d["date"])}</time><span>{d["mins"]} Min. Lesezeit</span></p>
+        <h1 itemprop="headline">{esc(d["title"])}</h1>
+        <p class="ar-by">Von <strong><a href="{p}about.html" hreflang="en" lang="en">Moses Daniel</a></strong>, Gründer von Moses Mastery</p>
+        <p class="ar-by"><a href="{p}blog/{d["en_slug"]}/" hreflang="en" lang="en">Read this article in English</a></p>
+      </header>
+      <figure class="ar-cover"><img src="{p}asset/blog/{d["slug"]}.jpg" alt="{esc(d["title"], True)}" width="1200" height="630" fetchpriority="high"></figure>
+      <div class="ar-wrap">
+        <aside class="ar-toc" aria-label="Auf dieser Seite"><p>Auf dieser Seite</p><ol>{toc_html}</ol></aside>
+        <div class="ar-body prose" itemprop="articleBody">{dec}</div>
+      </div>
+      <section class="ar-cta"><h2>Sie möchten, dass wir das für Sie erledigen?</h2><p>Sie haben den Leitfaden gelesen. Wenn Sie es lieber gleich richtig machen lassen, senden Sie uns Ihren Shop-Link. Wir sagen Ihnen, was wir zuerst ändern würden, mit Festpreis-Angebot und ohne Verpflichtung.</p>
+        <div><a class="bl-btn" data-cta="DE Blog end: Hire us" href="{p}de/{ss}/">Shopify Agentur beauftragen <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a> <a class="bl-btn bl-btn-ghost" data-cta="DE Blog end: Contact" href="{p}de/kontakt/">Kontakt aufnehmen</a></div></section>
+    </article>
+    <section class="bl-related" aria-label="Weitere Artikel"><h2>Weiterlesen</h2><div class="bl-grid bl-grid-3">{rel}</div></section>
+  </main>
+  {footer_de(p)}
+""" + TAIL % (p, p, p, p)
+    W(os.path.join(ROOT, "de", "blog", d["slug"], "index.html"), page)
+# hub
+_hp = "../../"
+_hub = head("Shopify Blog auf Deutsch: Leitfäden für Shop-Betreiber | Moses Mastery", "Praktische Leitfäden zu Shopify: Agentur oder Freelancer, Redesign oder Optimierung und Geschwindigkeit. Ehrlich, ohne erfundene Zahlen.", f"{SITE}/de/blog/", _hp, OG, "website", hreflang(f"{SITE}/blog/", f"{SITE}/de/blog/"), lang="de", locale="de_DE")
+_hub += f"""<body class="bl-page">
+  {header_de(_hp, "", "blog/")}
+  <main id="main">
+    <section class="bl-hero"><h1>Shopify Blog: praktische Leitfäden</h1><p>Ehrliche Antworten für Shop-Betreiber, ohne erfundene Zahlen. Weitere Artikel gibt es auf <a href="{_hp}blog/" hreflang="en" lang="en">Englisch</a>.</p></section>
+    <section class="bl-list"><div class="bl-grid bl-grid-3">{"".join(_de_card(x, _hp) for x in DE_ARTICLES)}</div></section>
+  </main>
+  {footer_de(_hp)}
+""" + TAIL % (_hp, _hp, _hp, _hp)
+W(os.path.join(ROOT, "de", "blog", "index.html"), _hub)
+
+urls = CASE_URLS + [("/", "1.0", "2026-10-28"), ("/services/", "0.9", "2026-10-28"), ("/projects.html", "0.8", "2026-10-27"), ("/contact.html", "0.7", "2026-10-27"), ("/about.html", "0.7", "2026-11-18"), ("/approach.html", "0.8", "2026-12-20"), ("/privacy.html", "0.2", "2026-10-28"), ("/terms.html", "0.2", "2026-11-08"), ("/refund-policy.html", "0.2", "2026-11-08"), ("/cookie-policy.html", "0.2", "2026-11-08"), ("/calculator.html", "0.7", "2026-10-29"), ("/audit.html", "0.8", "2026-12-08"), ("/pricing/", "0.9", "2026-12-24"), *([(f"/{listicle.SLUG}/", "0.9", listicle.UPDATED)] if listicle.READY else []), ("/shopify-cost-calculator.html", "0.8", "2026-12-08"), ("/blog/", "0.9", "2026-10-28")] + [(f'/services/{sv["slug"]}/', "0.9", "2026-10-28") for sv in SERVICES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-11-08") for sv in NICHES] + [(f'/services/{sv["slug"]}/', "0.8", "2026-12-25") for sv in MIGRATIONS] + [(f'/blog/{a["slug"]}/', "0.8", UPDATED.get(a["slug"], a["date"])) for a in ARTICLES] + [("/de/" + (d["slug"] + "/" if d["slug"] else ""), "0.8", "2026-11-13") for d in DE_PAGES] + [("/de/blog/", "0.8", "2026-12-30")] + [(f'/de/blog/{d["slug"]}/', "0.8", d["date"]) for d in DE_ARTICLES] + [("/de/leistungen/", "0.8", "2026-11-14"), ("/de/kontakt/", "0.7", "2026-11-14")]
 # lastmod: the last commit that changed what a reader sees on the page (its text, title or description), or today if
 # that is being changed now. Menu, footer, style and link-only edits do not count, so shared changes never bump every page.
 import subprocess, datetime
@@ -1206,7 +1277,7 @@ print("built:", len(ARTICLES), "articles; header/footer refreshed on", ", ".join
 # ---------- 4. optional: cover images ----------
 if "--covers" in sys.argv:
     import covers
-    covers.render(ARTICLES + ([{"slug": listicle.SLUG}] if listicle.READY else []), ROOT)
+    covers.render(ARTICLES + [{"slug": d["slug"]} for d in DE_ARTICLES] + ([{"slug": listicle.SLUG}] if listicle.READY else []), ROOT)
     print("covers rendered")
 if "--pictures" in sys.argv:
     article_images.render(ROOT)

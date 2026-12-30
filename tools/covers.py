@@ -256,7 +256,7 @@ def warp(w, h, corners):
 
 
 def page(a, root):
-    c = dict(COVERS[a["slug"]], photo=a["slug"])
+    c = dict(COVERS[a["slug"]]); c.setdefault("photo", a["slug"])
     img = lambda n: "file://" + os.path.join(root, "tools", "cover-photos", n + ".jpg")
     screen = ""
     if "screen" in c:

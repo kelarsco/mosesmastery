@@ -1,0 +1,254 @@
+"""German blog articles (/de/blog/). Genuine German copy, same facts as the English twin, no invented results.
+{r} = path prefix back to the site root. {en} = the English twin article URL path. Edit here, then run: python3 tools/build_blog.py [--covers]
+Inline pictures are left out on purpose: the English ones carry English text."""
+
+DE_ARTICLES = [
+{
+"slug": "shopify-agentur-oder-freelancer",
+"en_slug": "shopify-agency-or-freelancer",
+"title": "Shopify Agentur oder Freelancer: So treffen Sie die richtige Wahl",
+"stitle": "Shopify Agentur oder Freelancer? Entscheidungshilfe | Moses Mastery",
+"desc": "Shopify Agentur oder Freelancer? So entscheiden Sie nach Umfang, Budget und Risiko, was Sie vor der Zahlung fragen sollten und welche Warnsignale es gibt.",
+"tag": "Beauftragen",
+"mins": 6,
+"date": "2026-12-30",
+"cover_h": "Shopify|_Agentur_ oder|[Freelancer?]|So wählen Sie",
+"cover_size": 69,
+"body": """
+<p>Beauftragen Sie einen Freelancer oder ein kleines Studio, wenn die Aufgabe klar und begrenzt ist, etwa Produktseiten zu verbessern, ein Theme zu beschleunigen oder das Merchant Center einzurichten. Beauftragen Sie eine größere Agentur, wenn Sie mehrere Fähigkeiten gleichzeitig brauchen, ein Team, das auch bei Urlaub und Krankheit weiterarbeitet, und formales Projektmanagement. Keine der beiden Möglichkeiten ist besser. Die richtige Wahl hängt von Umfang, Budget und dem Risiko ab, das Sie tragen können.</p>
+
+<h2 id="difference">Was ist der Unterschied zwischen einer Shopify Agentur und einem Freelancer?</h2>
+<p><strong>Kurze Antwort:</strong> Ein Freelancer ist eine einzelne Person, die die Arbeit erledigt. Eine Agentur ist ein Team, das Design, Entwicklung und Marketing auf Spezialisten verteilt.</p>
+<table><thead><tr><th></th><th>Freelancer</th><th>Kleines Studio</th><th>Größere Agentur</th></tr></thead><tbody><tr><td>Wer arbeitet</td><td>Eine Person</td><td>Ein kleines Team</td><td>Spezialisten in verschiedenen Rollen</td></tr><tr><td>Typischer Preis</td><td>Oft niedriger</td><td>Mittel</td><td>Oft höher</td></tr><tr><td>Geeignet für</td><td>Klare, abgegrenzte Aufgaben</td><td>Design plus etwas Marketing</td><td>Komplexe Projekte und laufendes Wachstum</td></tr><tr><td>Worauf achten</td><td>Verfügbarkeit und Abhängigkeit von einer Person</td><td>Ausufernder Umfang</td><td>Account Manager statt Macher</td></tr></tbody></table>
+
+<ul>
+<li><strong>Freelancer oder Einzelspezialist.</strong> Eine Person erledigt die Arbeit. Meist sprechen Sie mit demjenigen, der auch baut. Die Preise sind oft niedriger, die Verfügbarkeit hängt aber von einer Person ab.</li>
+<li><strong>Kleines Studio.</strong> Einige wenige Leute, oft mit einer Leitung, mit der Sie direkt sprechen. Eine gute Mitte für klar umrissene Projekte.</li>
+<li><strong>Größere Agentur.</strong> Account Manager, Designer, Entwickler und Strategen. Mehr Prozess und mehr Absicherung, meist zu einem höheren Preis.</li>
+</ul>
+
+<h2 id="when-freelancer">2. Wann passen ein Freelancer oder ein kleines Studio?</h2>
+<ul>
+<li>Die Aufgabe hat einen klaren Anfang und ein klares Ende, zum Beispiel ein Audit, ein Umbau der Produktseite oder eine Geschwindigkeitskorrektur.</li>
+<li>Sie möchten mit der Person sprechen, die die Arbeit macht.</li>
+<li>Ihr Budget ist begrenzt und Sie können ein klares Briefing schreiben.</li>
+</ul>
+
+<h2 id="when-agency">3. Wann passt eine größere Agentur?</h2>
+<ul>
+<li>Sie brauchen Design, Entwicklung, Werbung und E-Mail aus einer Hand.</li>
+<li>Das Projekt ist groß, zum Beispiel eine Migration mit vielen Produkten und Anbindungen.</li>
+<li>Sie brauchen ein Team, das weiterarbeitet, wenn eine Person ausfällt.</li>
+</ul>
+
+<h2 id="ask">Was sollten Sie fragen, bevor Sie einen Shopify-Experten beauftragen?</h2>
+<p><strong>Kurze Antwort:</strong> Fragen Sie, wer die Arbeit tatsächlich macht, lassen Sie sich Shops zeigen, an denen er gearbeitet hat, und klären Sie, was schriftlich festgehalten ist und was nicht enthalten ist.</p>
+
+<ol>
+<li><strong>Wer macht die Arbeit tatsächlich?</strong> Die Person, die Sie kennenlernen, sollte nach der Unterschrift nicht ausgetauscht werden.</li>
+<li><strong>Kann ich Shops sehen, an denen Sie gearbeitet haben?</strong> Besuchen Sie sie selbst. Seien Sie vorsichtig bei Screenshots ohne Live-Shop.</li>
+<li><strong>Was genau ist enthalten?</strong> Lassen Sie sich den Umfang schriftlich geben: Seiten, Korrekturrunden, Werkzeuge und Zeitplan.</li>
+<li><strong>Wie und wann zahle ich?</strong> Klare Bedingungen, eine schriftliche Rückerstattungsrichtlinie und ein festgelegter Zeitraum für Korrekturen sind ein gutes Zeichen.</li>
+<li><strong>Wem gehört die Arbeit?</strong> Ihnen sollten Ihr Shop, Ihre Konten und Ihre Dateien gehören. Geben Sie nie Passwörter heraus, die Sie später nicht ändern könnten. Nutzen Sie stattdessen Mitarbeiter- oder Collaborator-Zugang.</li>
+<li><strong>Wie berichten Sie über den Fortschritt?</strong> Fragen Sie, was Sie zu sehen bekommen und wie oft.</li>
+</ol>
+
+<h2 id="warning">Welche Warnsignale gibt es bei der Wahl einer Shopify Agentur?</h2>
+<p><strong>Kurze Antwort:</strong> Die wichtigsten sind eine garantierte Umsatzsteigerung oder ein garantiertes Ranking, keine überprüfbaren Beispiele und kein schriftlicher Umfang.</p>
+
+<ul>
+<li>Eine garantierte Umsatzsteigerung oder ein garantiertes Ranking. Beides kann niemand versprechen.</li>
+<li>Keine Live-Beispiele oder Beispiele, die Sie nicht überprüfen können.</li>
+<li>Ein vager Umfang und keine schriftlichen Bedingungen.</li>
+<li>Druck, sich noch heute zu entscheiden.</li>
+<li>Die Bitte um Ihr Hauptpasswort statt um Collaborator-Zugang.</li>
+</ul>
+
+<h2 id="decide">6. Wie entscheiden Sie?</h2>
+<p>Schreiben Sie auf, was erledigt werden soll, wie hoch Ihr Budget ist und bis wann es fertig sein muss. Passt es zu einer klaren Aufgabe, bitten Sie zwei oder drei Freelancer oder kleine Studios um einen schriftlichen Umfang und vergleichen Sie. Reicht es über viele Fachgebiete, holen Sie Angebote von Agenturen ein und vergleichen Sie dieselben Punkte. Beginnen Sie, wenn möglich, mit einem kleinen bezahlten Auftrag oder einem kostenlosen Audit, und beurteilen Sie die Anbieter danach, wie klar und ehrlich sie sind. Der <a href="{r}shopify-cost-calculator.html" hreflang="en" lang="en">Shopify-Kostenrechner</a> (Englisch) zeigt typische Preisspannen für einen Freelancer oder ein kleines Studio und für eine Agentur bei Ihrer Shop-Größe, damit Sie wissen, wie ein fairer Preis aussieht.</p>
+
+<h2 id="help">Möchten Sie zuerst eine zweite Meinung?</h2>
+<p>Sie können den <a href="{r}audit.html" hreflang="en" lang="en">kostenlosen Store-Scan</a> (Englisch) nutzen, um zu sehen, was repariert werden muss, und uns dann <a href="{r}de/kontakt/">von Ihrem Projekt erzählen</a>. Wir sagen Ihnen gern offen, wenn ein anderer Anbieter besser zu Ihnen passt. Wie wir arbeiten, sehen Sie auf den Seiten <a href="{r}de/shopify-agentur/">Shopify Agentur</a> und <a href="{r}de/shopify-conversion-optimierung/">Conversion-Optimierung</a>.</p>
+
+<h2 id="faq">Häufige Fragen</h2>
+<h3>Ist ein Freelancer günstiger als eine Shopify Agentur?</h3>
+<p>Oft ja, aber nicht immer. Vergleichen Sie den schriftlichen Umfang, nicht nur den Preis, denn ein günstigeres Angebot ohne Korrekturrunden oder Tests kann später mehr kosten.</p>
+<h3>Ist ein Freelancer riskanter?</h3>
+<p>Das Risiko liegt in der Verfügbarkeit und der Abhängigkeit von einer Person. Sie senken es mit klaren schriftlichen Bedingungen, Collaborator-Zugang zu Ihrem Shop und dokumentierter Arbeit.</p>
+<h3>Wie viel sollte ich im Voraus zahlen?</h3>
+<p>Eine allgemeingültige Zahl gibt es nicht. Welche Bedingungen auch gelten, sie sollten vor der Zahlung schriftlich festgehalten sein, mit klarer Rückerstattungs- und Korrekturregelung.</p>
+<h3>Sollte ich einem Designer mein Shopify-Passwort geben?</h3>
+<p>Nein. Laden Sie ihn als Mitarbeiter oder Collaborator mit nur den nötigen Berechtigungen ein, damit Sie den Zugang jederzeit entfernen können.</p>
+<h3>Kann eine Agentur mehr Umsatz garantieren?</h3>
+<p>Kein ehrlicher Anbieter kann das. Gute Arbeit verbessert den Shop und die Chancen, aber die Ergebnisse hängen von Ihren Produkten, Ihrem Traffic und Ihrem Markt ab.</p>
+""",
+},
+{
+"slug": "shopify-redesign-oder-optimierung",
+"en_slug": "shopify-redesign-or-optimize",
+"title": "Shopify Redesign oder Optimierung: Was braucht Ihr Shop?",
+"stitle": "Shopify Redesign oder Optimierung: Was braucht Ihr Shop? | Moses Mastery",
+"desc": "Redesign oder Optimierung für Ihren Shopify-Shop? Anzeichen für beides, was ein Redesign umfasst und wie Sie entscheiden, ohne Budget zu verschwenden.",
+"tag": "Design",
+"mins": 6,
+"date": "2026-12-30",
+"cover_h": "Shopify:|[Redesign]|oder|_Optimierung?_",
+"cover_size": 70,
+"body": """
+<p>Wenn ein Shop nicht läuft, ist der erste Gedanke oft, mit einem neuen Design von vorn zu beginnen. Manchmal stimmt das. Oft bringen gezielte Verbesserungen den Großteil des Gewinns zu einem Bruchteil von Kosten und Risiko. So erkennen Sie, welcher Weg zu Ihrem Shop passt.</p>
+
+<h2 id="difference">Der Unterschied in einem Satz</h2>
+<p><strong>Optimierung</strong> verbessert, was da ist, indem sie bestimmte Probleme anhand von Daten behebt. <strong>Ein Redesign</strong> ändert Struktur, Aussehen und oft auch die Technik des Shops. Optimierung ist risikoärmer und läuft fortlaufend. Ein Redesign ist ein größeres Projekt mit klarem Anfang und Ende.</p>
+
+<h2 id="redesign-signs">Anzeichen, dass Sie ein Redesign brauchen</h2>
+<ul>
+<li>Das Theme ist veraltet, stark verändert und schwer zu pflegen.</li>
+<li>Der Shop ist langsam, aus Gründen, die sich nur durch einen Neubau beheben lassen.</li>
+<li>Ihre Marke oder Ihr Sortiment hat sich verändert, und die Website bildet das nicht mehr ab.</li>
+<li>Navigation und Seitenstruktur passen nicht mehr dazu, wie Sie heute verkaufen.</li>
+<li>Die mobile Darstellung ist schlecht, und sie auszubessern würde mehr kosten als ein Neubau.</li>
+</ul>
+
+<h2 id="optimize-signs">Anzeichen, dass Optimierung genügt</h2>
+<ul>
+<li>Das Design ist solide, aber bestimmte Seiten konvertieren schlecht.</li>
+<li>Der Traffic ist gut, aber die Rate bei „In den Warenkorb“ oder im Checkout ist niedrig.</li>
+<li>Konkrete Probleme sind bekannt, etwa schwache Produktseiten oder langsame Bilder.</li>
+<li>Sie haben Angebote, Botschaften oder Versandgrenzen noch nicht getestet.</li>
+</ul>
+
+<h2 id="risks">Die Risiken eines Redesigns</h2>
+<p>Ein Redesign kann den Umsatz senken, wenn es Dinge entfernt, die funktioniert haben. Schützen Sie sich, indem Sie Ihre erfolgreichsten Seiten und URLs behalten, für jede geänderte URL eine Weiterleitung einrichten, SEO-Elemente wie Titel und Inhalte erhalten und Ihre Zahlen vor und nach dem Livegang verfolgen.</p>
+
+<h2 id="process">So sieht ein guter Redesign-Prozess aus</h2>
+<ol>
+<li><strong>Audit</strong> des aktuellen Shops und seiner Daten.</li>
+<li><strong>Ziele festlegen,</strong> die messbar sind, etwa mobile Conversion oder Ladegeschwindigkeit.</li>
+<li><strong>Struktur planen:</strong> Navigation, Kollektionen und wichtige Vorlagen.</li>
+<li><strong>Gestalten</strong> der wichtigsten Seiten und eines einheitlichen Komponentensystems.</li>
+<li><strong>Bauen</strong> auf einem schlanken Theme, mit nur den Apps, die ihren Platz verdienen.</li>
+<li><strong>Testen</strong> auf echten Geräten, einschließlich Checkout, vor dem Livegang.</li>
+<li><strong>Starten und beobachten</strong> und Probleme schnell beheben.</li>
+</ol>
+
+<h2 id="decide">So entscheiden Sie</h2>
+<p>Beginnen Sie mit einem Audit. Findet es eine Handvoll behebbarer Probleme, optimieren Sie zuerst und schauen Sie, wie weit Sie damit kommen. Findet es tiefe strukturelle Probleme, planen Sie ein Redesign mit messbaren Zielen. In beiden Fällen entscheiden Sie mit Daten statt nur nach Geschmack.</p>
+<p>Sie sind nicht sicher, was zu Ihrem Shop passt? <a href="{r}de/kontakt/">Melden Sie sich</a> und senden Sie uns Ihren Shop-Link für eine ehrliche Empfehlung.</p>
+
+<h2 id="faq">Häufige Fragen</h2>
+<h3>Wie lange dauert ein Shopify Redesign?</h3>
+<p>Das hängt von Größe und Komplexität ab. Ein kleiner Shop mit klarem Briefing kann einige Wochen brauchen. Größere Kataloge mit eigenen Funktionen dauern länger.</p>
+<h3>Schadet ein Redesign meinem SEO?</h3>
+<p>Es kann schaden, wenn URLs, Inhalte und Metadaten nachlässig geändert werden. Planen Sie Weiterleitungen und behalten Sie, was bereits rankt.</p>
+""",
+},
+{
+"slug": "shopify-geschwindigkeit-optimieren",
+"en_slug": "shopify-speed-optimization",
+"title": "Shopify Geschwindigkeit optimieren: Was einen Shop mobil ausbremst und wie Sie es beheben",
+"stitle": "Shopify Geschwindigkeit optimieren: Ladezeit mobil verbessern | Moses Mastery",
+"desc": "Was einen Shopify-Shop mobil langsam macht und wie Sie es beheben: Bilder, Apps, Theme-Code, Skripte von Drittanbietern und Schriften. Praktische Checkliste ohne versprochene Scores.",
+"tag": "Geschwindigkeit",
+"mins": 8,
+"date": "2026-12-30",
+"cover_h": "Warum ist Ihr|_Shopify-Shop_|mobil [langsam?]",
+"cover_size": 70,
+"body": """
+<p>Um einen Shopify-Shop schneller zu machen, verkleinern Sie zu große Bilder, entfernen Sie Apps, die Sie nicht brauchen, kürzen Sie schwere Theme-Abschnitte und räumen Sie Skripte von Drittanbietern wie Chat-Widgets und Werbe-Pixel auf. Arbeiten Sie in dieser Reihenfolge und messen Sie nach jeder Änderung. Das Hosting übernimmt Shopify bereits, deshalb ist meist das, was dem Shop hinzugefügt wurde, der Bremsklotz.</p>
+<p>Die Geschwindigkeit stimmt, aber Besucher am Smartphone kaufen trotzdem nicht? Dann lesen Sie unseren Leitfaden zur <a href="{r}blog/shopify-mobile-optimization/" hreflang="en" lang="en">mobilen Optimierung</a> (Englisch) mit Produktseite, Buttons und Checkout.</p>
+
+<h2 id="why-slow">Warum ist mein Shopify-Shop langsam?</h2>
+<p><strong>Kurze Antwort:</strong> Ordnen Sie zu, was Sie sehen, und beginnen Sie bei der wahrscheinlichen Ursache.</p>
+<table class="stack"><thead><tr><th>Was Sie sehen</th><th>Wahrscheinliche Ursache</th><th>Erste Maßnahme</th></tr></thead><tbody>
+<tr><td data-label="Was Sie sehen">Das Bild ganz oben erscheint spät</td><td data-label="Wahrscheinliche Ursache">Ein sehr großes Foto, Video oder ein Slider ganz oben</td><td data-label="Erste Maßnahme">Ein komprimiertes Bild verwenden und zuerst laden</td></tr>
+<tr><td data-label="Was Sie sehen">Die Seite bleibt leer und erscheint dann auf einmal</td><td data-label="Wahrscheinliche Ursache">Ein langsames Skript blockiert die Seite</td><td data-label="Erste Maßnahme">Die App oder den Tag finden, der es hinzufügt</td></tr>
+<tr><td data-label="Was Sie sehen">Die Seite springt beim Laden</td><td data-label="Wahrscheinliche Ursache">Bilder ohne festgelegte Größe, spät geladene Banner oder Pop-ups</td><td data-label="Erste Maßnahme">Bildgrößen festlegen und Platz für Banner reservieren</td></tr>
+<tr><td data-label="Was Sie sehen">Tippen und Menüs reagieren langsam</td><td data-label="Wahrscheinliche Ursache">Zu viele Skripte laufen gleichzeitig</td><td data-label="Erste Maßnahme">Ungenutzte Apps, Tags und Pixel entfernen</td></tr>
+<tr><td data-label="Was Sie sehen">Nur Kollektionsseiten sind langsam</td><td data-label="Wahrscheinliche Ursache">Zu viele Produkte laden gleichzeitig</td><td data-label="Erste Maßnahme">Seitenumbruch aktivieren, weniger Produkte pro Seite zeigen</td></tr>
+</tbody></table>
+
+<h2 id="measure">1. Wie messen Sie die Geschwindigkeit Ihres Shopify-Shops?</h2>
+<p><strong>Testen Sie Ihren Shop mobil mit Google PageSpeed Insights, denn diese Ansicht zählt am meisten.</strong> Geben Sie Ihre Startseite, eine Kollektionsseite und eine Produktseite ein, denn jede lädt anders. Schauen Sie auf die Liste der Verbesserungsmöglichkeiten und auf diese drei Messwerte:</p>
+<table class="stack"><thead><tr><th>Messwert</th><th>Bedeutung</th><th>Gut</th></tr></thead><tbody>
+<tr><td data-label="Messwert"><strong>LCP</strong></td><td data-label="Bedeutung">Wie lange der Hauptinhalt braucht, um zu erscheinen</td><td data-label="Gut">2,5 Sekunden oder weniger</td></tr>
+<tr><td data-label="Messwert"><strong>INP</strong></td><td data-label="Bedeutung">Wie schnell die Seite auf ein Tippen reagiert</td><td data-label="Gut">200 Millisekunden oder weniger</td></tr>
+<tr><td data-label="Messwert"><strong>CLS</strong></td><td data-label="Bedeutung">Wie stark die Seite beim Laden springt</td><td data-label="Gut">0,1 oder weniger</td></tr>
+</tbody></table>
+<p>Shopify erfasst diese Werte auch von Ihren echten Besuchern. Die Zusammenfassung finden Sie unter Onlineshop, dann Themes, und die vollständigen <a href="https://help.shopify.com/en/manual/online-store/web-performance/web-performance-reports" rel="noopener">Web-Performance-Berichte</a> (Englisch) unter Analysen. Vertrauen Sie diesen mehr als einem einzelnen Test, denn sie zeigen, was Käufer tatsächlich erleben.</p>
+<p>Die Werte schwanken zwischen Messungen etwas. Testen Sie deshalb mehrmals und konzentrieren Sie sich auf die größten Punkte im Bericht statt auf die Gesamtzahl. Mit unserem <a href="{r}audit.html" hreflang="en" lang="en">kostenlosen Store-Scan</a> (Englisch) sehen Sie Ihr Geschwindigkeitsergebnis neben den Prüfungen zu SEO, Mobilgeräten und Conversion.</p>
+
+<h2 id="images">2. Bremsen Bilder Ihren Shop aus?</h2>
+<p><strong>Zu große Bilder sind die häufigste Ursache und die am einfachsten zu behebende.</strong> Ein Produktfoto, das in sehr großer Größe hochgeladen wurde, zwingt ein Smartphone, weit mehr Daten zu laden, als nötig.</p>
+<ul>
+<li>Verkleinern Sie Bilder vor dem Hochladen auf die Größe, in der sie tatsächlich angezeigt werden.</li>
+<li>Nutzen Sie JPEG für Fotos und PNG nur, wenn Sie einen transparenten Hintergrund brauchen. Shopify liefert dann optimierte Versionen aus.</li>
+<li>Laden Sie das Hauptbild ganz oben auf der Seite nicht verzögert, sondern zuerst.</li>
+<li>Laden Sie Bilder weiter unten auf der Seite verzögert (Lazy Loading).</li>
+</ul>
+
+<h2 id="apps">3. Bremsen zu viele Apps einen Shopify-Shop aus?</h2>
+<p><strong>Ja, oft. Viele Apps fügen Skripte hinzu, die auf jeder Seite laden, auch dort, wo sie nicht gebraucht werden.</strong> Gehen Sie Ihre App-Liste durch und fragen Sie, was jede App tut, ob Sie sie noch nutzen und ob das Theme dasselbe von Haus aus könnte.</p>
+<ul>
+<li>Entfernen Sie Apps, die Sie nicht mehr nutzen, und prüfen Sie, dass sie keinen Code im Theme zurückgelassen haben.</li>
+<li>Ersetzen Sie mehrere kleine Apps durch ein Werkzeug oder eine eingebaute Theme-Funktion.</li>
+<li>Testen Sie die Geschwindigkeit vor und nach dem Entfernen einer App, damit Sie wissen, was sie gekostet hat.</li>
+</ul>
+
+<h2 id="theme">4. Kann Ihr Theme das Problem sein?</h2>
+<p><strong>Ja. Schwere Slider, automatisch startende Videos, Animationen und viele Abschnitte erhöhen das Gewicht.</strong> <a href="https://help.shopify.com/en/manual/online-store/web-performance/improving-web-performance" rel="noopener">Shopify</a> (Englisch) nennt Theme, Apps und Code von Drittanbietern als größte Faktoren und rät von zu vielen Abschnitten auf einer Seite ab. Eine einfachere Startseite lädt meist schneller und konvertiert oft besser, weil Käufer die Hauptbotschaft und die Produkte früher finden.</p>
+<ul>
+<li>Kürzen Sie den Hero-Slider auf ein starkes Bild oder ein einzelnes kurzes Video.</li>
+<li>Entfernen Sie Abschnitte, zu denen niemand scrollt.</li>
+<li>Halten Sie das Theme aktuell und fügen Sie keinen eigenen Code hinzu, der doppelt macht, was es schon kann.</li>
+</ul>
+
+<h2 id="scripts">5. Wie wirken sich Skripte von Drittanbietern auf die Geschwindigkeit aus?</h2>
+<p><strong>Chat-Widgets, Werbe-Pixel, Bewertungs-Widgets, Pop-ups und Analysewerkzeuge laden zusätzlichen Code, und zusammen kann das viel werden.</strong> Einige brauchen Sie, aber nicht alle müssen sofort laden.</p>
+<ul>
+<li>Listen Sie jedes Tracking- und Marketing-Skript Ihres Shops auf.</li>
+<li>Entfernen Sie Doppelungen, etwa dasselbe Pixel, das zwei Apps installiert haben.</li>
+<li>Verzögern Sie nicht wesentliche Skripte, wenn möglich, bis die Seite geladen ist.</li>
+</ul>
+
+<h2 id="fonts">6. Was ist mit Schriften?</h2>
+<p><strong>Zu viele Schriften und Schriftschnitte verlangsamen die erste Darstellung.</strong> Nutzen Sie ein oder zwei Schriftfamilien, nur die Schnitte, die Sie brauchen, und lassen Sie Text in einer Ersatzschrift erscheinen, während die eigene lädt.</p>
+
+<h2 id="order">Was sollten Sie zuerst beheben?</h2>
+<ol>
+<li><strong>Notieren Sie die heutigen Werte</strong> für Startseite, eine Kollektion und eine Produktseite auf dem Smartphone.</li>
+<li><strong>Beheben Sie das oberste Bild</strong> auf jeder dieser Seiten.</li>
+<li><strong>Entfernen Sie ungenutzte Apps</strong> einzeln und testen Sie nach jeder.</li>
+<li><strong>Kürzen Sie schwere Abschnitte,</strong> Slider und automatisch startende Videos.</li>
+<li><strong>Räumen Sie Tags und Pixel auf,</strong> beginnend mit Doppelungen.</li>
+<li><strong>Prüfen Sie nach einigen Wochen erneut</strong> in den Berichten von Shopify, damit echte Besuche enthalten sind.</li>
+</ol>
+<p>Sichern Sie eine Kopie Ihres Themes, bevor Sie Code ändern. Wenn ein Schritt Code erfordert, bei dem Sie unsicher sind, hören Sie auf und fragen Sie einen Entwickler.</p>
+
+<h2 id="mistakes">Häufige Fehler bei der Geschwindigkeit</h2>
+<ul>
+<li>Einem perfekten Score nachjagen, statt zuerst die größten Punkte zu beheben.</li>
+<li>Eine „Speed-Booster“-App installieren, die selbst Skripte hinzufügt.</li>
+<li>Nur die Startseite testen und Produkt- und Kollektionsseiten ignorieren.</li>
+<li>Mit einer schnellen Büroverbindung statt mit einem typischen Smartphone testen.</li>
+<li>Viele Änderungen auf einmal machen, sodass Sie nicht erkennen, was geholfen hat.</li>
+</ul>
+
+<h2 id="help">Möchten Sie Hilfe dabei?</h2>
+<p>Die Geschwindigkeit gehört zu den ersten Dingen, die wir bei einem Shopify-CRO-Audit prüfen, neben Produktseiten, Warenkorb und Checkout. Mehr dazu auf der Seite <a href="{r}de/shopify-conversion-optimierung/">Conversion-Optimierung</a>. Ist Ihr Shop langsam und Sie wissen nicht, warum, <a href="{r}de/kontakt/">senden Sie uns Ihren Shop-Link</a>, und wir sagen Ihnen, was Sie zuerst beheben sollten. Unsere <a href="{r}blog/shopify-conversion-rate-optimization-checklist/" hreflang="en" lang="en">CRO-Checkliste</a> (Englisch) zeigt, wo die Geschwindigkeit unter den übrigen Maßnahmen steht.</p>
+
+<h2 id="faq">Häufige Fragen</h2>
+<h3>Was ist eine gute Geschwindigkeit für einen Shopify-Shop auf dem Smartphone?</h3>
+<p>Googles Richtwert: Der Hauptinhalt sollte mobil in etwa 2,5 Sekunden oder weniger erscheinen. Ihre realen Werte hängen von Theme, Apps und den Geräten Ihrer Besucher ab, betrachten Sie den Laborwert daher als Orientierung.</p>
+<h3>Warum ist mein Shopify-Shop trotz schnellem Theme langsam?</h3>
+<p>Meist wegen Apps, Skripten von Drittanbietern und großen Bildern, die zum Theme hinzukommen. Das Theme ist nur ein Teil dessen, was lädt.</p>
+<h3>Macht das Löschen einer App meinen Shop schneller?</h3>
+<p>Oft ja, wenn die App auf jeder Seite Skripte geladen hat. Manche Apps hinterlassen nach dem Entfernen Code, prüfen Sie daher Ihre Theme-Dateien oder lassen Sie einen Entwickler aufräumen.</p>
+<h3>Brauche ich eine Speed-App für Shopify?</h3>
+<p>Meist nicht zuerst. Das Entfernen von Unnötigem kostet nichts, während eine Speed-App eine weitere Sache zum Laden hinzufügt. Probieren Sie eine aus, vergleichen Sie Ihre Werte vorher und nachher.</p>
+<h3>Beeinflusst die Ladegeschwindigkeit das Google-Ranking?</h3>
+<p>Google nutzt die Seitenerfahrung als eines von vielen Signalen, und die Geschwindigkeit entscheidet auch, ob Käufer bleiben und kaufen. Erwarten Sie nicht, dass die Geschwindigkeit allein Ihre Rankings verändert.</p>
+<h3>Wie oft sollte ich die Geschwindigkeit meines Shops testen?</h3>
+<p>Testen Sie nach jeder App-Installation, jeder Theme-Änderung und jedem größeren Inhalts-Update, und führen Sie monatlich eine vollständige Prüfung durch.</p>
+""",
+},
+]
