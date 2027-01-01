@@ -668,9 +668,9 @@ PRICING_BODY = """<h2 id="store">Store launch packages (one time)</h2>
 <h2 id="growth">Growth marketing plans (monthly)</h2>
 <p>Monthly plans are quoted to your store and goals. Ad spend is paid directly to Meta, Google and TikTok and is not included in these prices.</p>
 <table><thead><tr><th>Plan</th><th>From per month</th><th>Included</th></tr></thead><tbody>
-<tr><td><strong>Launch</strong></td><td>$2,000</td><td>Conversion rate optimization, content strategy, search engine optimization, automated email flows, and Meta, Google and TikTok ad campaigns.</td></tr>
-<tr><td><strong>Accelerate</strong><span class="rec-badge">Recommended</span></td><td>$6,000</td><td>Everything in Launch, plus advanced email marketing and a social proof and review strategy.</td></tr>
-<tr><td><strong>Elite</strong></td><td>$10,500</td><td>Everything in Accelerate, plus continuous performance optimization, multiplatform ad management and advanced retargeting funnels.</td></tr>
+<tr><td><strong>Launch</strong><a class="pk-btn pk-alt" data-cta="Pricing: Choose Launch" href="../contact.html?package=Launch">Choose Launch</a></td><td>$2,000</td><td>Conversion rate optimization, content strategy, search engine optimization, automated email flows, and Meta, Google and TikTok ad campaigns.</td></tr>
+<tr><td><strong>Accelerate</strong><span class="rec-badge">Recommended</span><a class="pk-btn" data-cta="Pricing: Choose Accelerate" href="../contact.html?package=Accelerate">Choose Accelerate</a></td><td>$6,000</td><td>Everything in Launch, plus advanced email marketing and a social proof and review strategy.</td></tr>
+<tr><td><strong>Elite</strong><a class="pk-btn pk-alt" data-cta="Pricing: Choose Elite" href="../contact.html?package=Elite">Choose Elite</a></td><td>$10,500</td><td>Everything in Accelerate, plus continuous performance optimization, multiplatform ad management and advanced retargeting funnels.</td></tr>
 </tbody></table>
 <h2 id="quote">What affects your quote</h2>
 <ul><li><strong>Size of the catalogue:</strong> the number of products, collections and variants.</li>
