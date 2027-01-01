@@ -105,7 +105,7 @@ TXT = {
 "Store Launch Packages": "Store-Launch-Pakete",
 "Prices are starting points. Your fixed quote": "Die Preise sind Ausgangspunkte (in US-Dollar). Ihr Festpreis-Angebot hängt von der Anzahl der Produkte, Seiten und Funktionen ab.",
 "Starter": "Starter",
-"Our platform partners": "Unsere Plattform Partner",
+"Platforms we work with": "Plattformen, mit denen wir arbeiten",
 "Your store, your ads and your email, looked after by one team.": "Ihr Shop, Ihre Werbung und Ihre E Mails, betreut von einem Team.",
 "Store design, builds and migrations.": "Shop Design, Aufbau und Migration.",
 "Search, Merchant Center and ads.": "Suche, Merchant Center und Anzeigen.",
