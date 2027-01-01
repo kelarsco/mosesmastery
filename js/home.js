@@ -66,17 +66,17 @@
         el.textContent = pool[k]; el.className = 'nm in' + (k % 2 ? '' : ' alt');
         void el.offsetWidth;                       // start the new name above, then let it settle
         el.classList.remove('in');
-      }, 450);
+      }, 260);
     };
     var turn = function () {
       if (!seen || document.hidden) return;
       var n = perRow();
-      for (var i = 0; i < n; i++) (function (i, k) { setTimeout(function () { swap(marks[i], k); }, i * 140); })(i, (at + i) % pool.length);
+      for (var i = 0; i < n; i++) (function (i, k) { setTimeout(function () { swap(marks[i], k); }, i * 70); })(i, (at + i) % pool.length);
       at = (at + n) % pool.length;
     };
     new IntersectionObserver(function (en) {
       seen = en[en.length - 1].isIntersecting;
-      clearInterval(timer); if (seen) timer = setInterval(turn, 3200);
+      clearInterval(timer); if (seen) timer = setInterval(turn, 2600);
     }, { threshold: 0.2 }).observe(slots);
   }
 
