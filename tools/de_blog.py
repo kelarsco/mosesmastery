@@ -440,4 +440,123 @@ DE_ARTICLES = [
 <p>Prüfen Sie zuerst das Tracking, dann Angebot, Creative, Zielseite und zuletzt die Zielgruppe. Die Ursache liegt meist vor dem Targeting.</p>
 """,
 },
+{
+"slug": "ki-automatisierung-fuer-shopify-shops",
+"en_slug": "ai-automation-for-shopify-stores",
+"title": "KI und Automatisierung für Shopify Shops: Was Sie zuerst automatisieren sollten",
+"stitle": "KI Automatisierung für Shopify Shops: Was zuerst? | Moses Mastery",
+"desc": "Welche Aufgaben in einem Shopify Shop sich mit KI und Automatisierung sinnvoll abnehmen lassen: Support, Produkttexte, E-Mail, Lager, Berichte und die Risiken.",
+"tag": "KI",
+"mins": 7,
+"date": "2027-01-02",
+"cover_h": "KI und|_Automatisierung_|für [Shopify]",
+"cover_size": 66,
+"body": """
+<p>Ein Shop bringt viel Wiederkehrendes mit sich: dieselben Kundenfragen beantworten, ähnliche Produkttexte schreiben, Lagerbestände prüfen, Berichte bauen. Automatisierung und KI können einen großen Teil davon übernehmen, solange Sie die richtigen Aufgaben wählen und bei allem, was Kunden sehen, einen Menschen verantwortlich halten.</p>
+<p>Das Ziel ist nicht, Ihr Urteilsvermögen zu ersetzen. Es geht darum, Zeit für die Arbeit zurückzugewinnen, die das Geschäft wirklich wachsen lässt: Produkt, Angebote und Kundenbeziehungen.</p>
+
+<h2 id="first">Was Sie zuerst automatisieren sollten</h2>
+<p>Beginnen Sie mit Aufgaben, die häufig, regelbasiert und risikoarm sind. Wenn Sie etwas mehr als ein paarmal pro Woche tun und die Schritte immer ähnlich sind, ist es ein Kandidat. Lassen Sie alles außen vor, was Erstattungen über die Richtlinie hinaus, rechtliche Formulierungen oder heikle Kundensituationen betrifft, bis Sie sorgfältig getestet haben.</p>
+
+<h2 id="support">1. Vorsortierung im Kundenservice</h2>
+<p>Ein KI-Chat-Assistent kann häufige Fragen beantworten, etwa zum Bestellstatus, zu Lieferzeiten und zur Rückgaberichtlinie, und dafür Ihre eigenen Richtlinienseiten als Quelle nutzen. Richten Sie ihn so ein, dass er an einen Menschen übergibt, wenn er unsicher ist oder der Kunde es wünscht. Lesen Sie die Gespräche wöchentlich durch und aktualisieren Sie sein Wissen, wenn er etwas falsch beantwortet.</p>
+
+<h2 id="product-content">2. Produkttexte und Listing-Inhalte</h2>
+<p>KI kann aus Ihren Produktdaten erste Entwürfe für Titel, Beschreibungen und Meta-Tags erstellen. Behandeln Sie diese als Entwürfe: Fakten prüfen, Ihren Markenton beibehalten und keine Aussagen treffen, die Sie nicht belegen können. Eine Vorlage und ein kurzer Styleguide halten das Ergebnis über Hunderte Produkte hinweg einheitlich.</p>
+
+<h2 id="email">3. E-Mail- und SMS-Flows</h2>
+<p>Willkommens-, Warenkorbabbruch-, Nachkauf- und Rückgewinnungs-Flows laufen automatisch, sobald sie aufgebaut sind. KI kann helfen, Varianten und Betreffzeilen zum Testen zu schreiben. Behalten Sie Einwilligung und Abmelderegeln im Blick, denn diese Nachrichten sind in vielen Ländern reguliert.</p>
+
+<h2 id="inventory">4. Lagerbestand und Bestandswarnungen</h2>
+<p>Automatisierungen können Sie benachrichtigen, wenn ein Produkt knapp wird, ausverkaufte Artikel ausblenden oder markieren oder Produkte auf eine Nachbestellliste setzen. Werkzeuge wie Shopify Flow lösen solche Aktionen ohne eigenen Code durch Ereignisse im Shop aus.</p>
+
+<h2 id="orders">5. Bestellungen zuordnen und markieren</h2>
+<p>Versehen Sie Bestellungen per Regel automatisch mit Markierungen (hoher Wert, Erstkäufer, Vorbestellung, riskante Adresse), damit Ihr Team sie richtig bearbeitet. Leiten Sie verschiedene Produkte an verschiedene Fulfillment-Partner, ohne von Hand zu kopieren.</p>
+
+<h2 id="reports">6. Berichte und Zusammenfassungen</h2>
+<p>Statt jede Woche dieselbe Tabelle zu bauen, können Sie eine Zusammenfassung von Umsatz, Top-Produkten, Werbeausgaben und Retouren automatisch in Ihr Postfach oder einen Team-Kanal schicken lassen. KI kann eine verständliche Zusammenfassung dessen ergänzen, was sich geändert hat. Prüfen Sie die Zahlen aber an der Quelle, bevor Sie danach handeln.</p>
+
+<h2 id="creative">7. Varianten für Anzeigen und Social Media</h2>
+<p>KI-Werkzeuge können Bild- und Videovarianten, Bildunterschriften und Einstiege zum Testen liefern. Stellen Sie Ihr Produkt in jedem Material korrekt dar, beachten Sie die Regeln jeder Werbeplattform zu KI-generierten Medien und prüfen Sie das Ergebnis immer vor der Veröffentlichung.</p>
+
+<h2 id="risks">Risiken im Griff behalten</h2>
+<ul>
+<li><strong>Genauigkeit:</strong> KI kann falsche Dinge sehr überzeugt behaupten. Prüfen Sie alles, was Kunden sehen.</li>
+<li><strong>Datenschutz:</strong> Fügen Sie keine personenbezogenen Kundendaten in Werkzeuge ein, ohne zu prüfen, wie sie gespeichert und verwendet werden.</li>
+<li><strong>Markenton:</strong> Geben Sie dem Werkzeug Beispiele Ihres Tons und bearbeiten Sie das Ergebnis.</li>
+<li><strong>Zu viel Automatisierung:</strong> Kunden sollten immer einen Menschen erreichen können.</li>
+</ul>
+<p>Was wir in diesem Bereich anbieten, steht auf der Seite <a href="{r}de/ki-automatisierung-shopify/">KI Automatisierung für Shopify</a>. Oder <a href="{r}de/kontakt/">senden Sie uns Ihren Shop-Link</a>.</p>
+
+<h2 id="faq">Fragen von Shop-Betreibern</h2>
+<h3>Muss ich programmieren können, um meinen Shop zu automatisieren?</h3>
+<p>Für viele Aufgaben nicht. No-Code-Werkzeuge und eingebaute Automatisierung decken viel ab. Individuelle Anbindungen helfen, wenn Sie ungewöhnliche Systeme oder höhere Mengen haben.</p>
+<h3>Schadet KI-Content meiner SEO?</h3>
+<p>Suchmaschinen kommt es darauf an, ob Inhalte hilfreich und korrekt sind, nicht darauf, wie sie entstanden sind. Ungeprüfte, generische Texte in großer Menge sind riskant. Bearbeitete, wirklich nützliche Inhalte sind in Ordnung.</p>
+""",
+},
+{
+"slug": "shopify-warenkorbabbruch-e-mails",
+"en_slug": "shopify-abandoned-cart-emails",
+"title": "Shopify Warenkorbabbruch E-Mails: Ein einfacher Ablauf mit drei E-Mails",
+"stitle": "Shopify Warenkorbabbruch E-Mails: Einfacher Ablauf | Moses Mastery",
+"desc": "So richten Sie Warenkorbabbruch E-Mails für Shopify ein: was Shopify schon kann, ein einfacher Ablauf mit drei E-Mails, Formulierungen, Fehler und Erfolgskontrolle.",
+"tag": "E-Mail",
+"mins": 6,
+"date": "2027-01-02",
+"cover_h": "Warenkorb-|_abbruch_|[E-Mails]",
+"cover_size": 86,
+"body": """
+<p>Ein Ablauf für Warenkorbabbruch-E-Mails ist eine kurze Reihe automatischer E-Mails an Personen, die den Checkout begonnen, aber nicht abgeschlossen haben. Eine einfache Version besteht aus drei E-Mails: eine schlichte Erinnerung bald danach, am nächsten Tag eine Antwort auf wahrscheinliche Zweifel und ein paar Tage später eine letzte Erinnerung. Shopify kann einfache E-Mails zu abgebrochenen Checkouts selbst versenden, Sie können also ohne zusätzliche App starten.</p>
+
+<h2 id="why">1. Warum sind Warenkorbabbruch-E-Mails wichtig?</h2>
+<p>Viele Käufer, die den Checkout erreichen, gehen ohne Kauf wieder. Sie werden abgelenkt, vergleichen Preise oder sorgen sich wegen des Versands. Eine Erinnerung kostet fast nichts und geht an jemanden, der schon klares Interesse gezeigt hat. Deshalb ist sie meist einer der ersten E-Mail-Flows, die sich einzurichten lohnen.</p>
+
+<h2 id="shopify">2. Was macht Shopify bereits für Sie?</h2>
+<p>Im Shopify Admin können Sie automatische E-Mails zu abgebrochenen Checkouts aktivieren und festlegen, wie lange nach dem Abbruch sie verschickt werden. Shopify bietet mehrere Verzögerungen an, etwa eine Stunde oder einen Tag. Die genauen Optionen können sich ändern, prüfen Sie sie also in Ihrem Admin. Die eingebaute E-Mail kann einige Verkäufe zurückholen, ist aber einfach gehalten. Ein eigenes E-Mail-Werkzeug erlaubt mehrere E-Mails und Änderungen am Text.</p>
+
+<h2 id="flow">3. Wie sieht ein einfacher Ablauf mit drei E-Mails aus?</h2>
+<ol>
+<li><strong>E-Mail 1: eine Erinnerung, etwa eine Stunde danach.</strong> Halten Sie sie kurz. Zeigen Sie die zurückgelassenen Produkte, einen klaren Button zurück zum Warenkorb und einen Satz, der das Weitermachen leicht macht. Noch kein Rabatt.</li>
+<li><strong>E-Mail 2: Zweifel beantworten, etwa einen Tag danach.</strong> Leute gehen oft wegen Versandkosten, Lieferzeit, Rückgabe oder mangelndem Vertrauen. Gehen Sie direkt darauf ein, ergänzen Sie einige echte Bewertungen, falls vorhanden, und verlinken Sie Ihre Versand- und Rückgaberichtlinie.</li>
+<li><strong>E-Mail 3: ein letzter Anstoß, zwei bis drei Tage danach.</strong> Erinnern Sie daran, dass der Warenkorb noch gespeichert ist. Wenn Sie einen Anreiz bieten möchten, dann hier und klein, damit Kunden nicht lernen, auf Rabatte zu warten.</li>
+</ol>
+
+<h2 id="writing">4. Wie sollten Sie die E-Mails schreiben?</h2>
+<ul>
+<li><strong>Betreffzeilen, die sagen, worum es geht.</strong> Zum Beispiel „Sie haben etwas im Warenkorb gelassen“. Vermeiden Sie Tricks und falsche Dringlichkeit.</li>
+<li><strong>Das Produkt zeigen.</strong> Foto, Name und Preis, damit man sich erinnert, was man wollte.</li>
+<li><strong>Ein Hauptbutton.</strong> „Zurück zu meinem Warenkorb“.</li>
+<li><strong>Kurz und mobilfreundlich.</strong> Die meisten lesen E-Mails auf dem Smartphone.</li>
+<li><strong>Eine echte Antwortadresse.</strong> Das schafft Vertrauen und lässt Fragen zu.</li>
+</ul>
+
+<h2 id="mistakes">5. Welche Fehler verschenken die Chance?</h2>
+<ul>
+<li>Einen Rabatt schon in der allerersten E-Mail zu schicken, sodass jeder Kunde lernt, absichtlich abzubrechen.</li>
+<li>Zu viele E-Mails zu schnell zu senden.</li>
+<li>Falsche Countdowns oder Hinweise wie „nur noch 2 verfügbar“, die nicht stimmen. Sie schaden dem Vertrauen.</li>
+<li>Die E-Mails vor dem Einschalten nicht auf dem Smartphone zu prüfen.</li>
+<li>Die Regeln zur Einwilligung in Ihrem Markt zu ignorieren. Die Regeln unterscheiden sich zwischen den USA, Großbritannien und der EU. Prüfen Sie daher die für Sie geltenden Anforderungen. Das ist keine Rechtsberatung.</li>
+</ul>
+
+<h2 id="measure">6. Woran erkennen Sie, dass es funktioniert?</h2>
+<p>Schauen Sie, wie viele abgebrochene Checkouts nach dem Start der E-Mails zu Bestellungen werden, und vergleichen Sie mit den Wochen davor. Ändern Sie immer nur eine Sache, etwa die Betreffzeile oder die Verzögerung, und geben Sie jeder Änderung genug Zeit. Kleine Shops haben oft zu wenige abgebrochene Warenkörbe für schnelle Tests. Bringen Sie daher zuerst die Grundlagen in Ordnung.</p>
+
+<h2 id="before">Was sollten Sie vor den E-Mails beheben?</h2>
+<p>E-Mails holen Käufer zurück, die interessiert waren. Gehen viele wegen einer langsamen Seite, überraschender Versandkosten im Checkout oder mangelnden Vertrauens, beheben Sie zuerst das. Das <a href="{r}audit.html" hreflang="en" lang="en">kostenlose Store-Audit</a> (Englisch) zeigt Probleme bei Geschwindigkeit, Vertrauen und Conversion, und der <a href="{r}calculator.html" hreflang="en" lang="en">Umsatz-Rechner</a> (Englisch) zeigt, was eine kleine Verbesserung bringen könnte. Unsere Leistung <a href="{r}de/shopify-conversion-optimierung/">Shopify Conversion-Optimierung</a> deckt die Checkout-Seite ab, und <a href="{r}de/kontakt/">Sie können uns kontaktieren</a>, wenn Sie Hilfe beim Einrichten des Ablaufs möchten.</p>
+
+<h2 id="faq">Fragen von Shop-Betreibern</h2>
+<h3>Lohnen sich Warenkorbabbruch-E-Mails für einen kleinen Shop?</h3>
+<p>Meist ja, denn die eingebauten Shopify E-Mails kosten nichts. Starten Sie damit und verbessern Sie den Text, sobald Sie mehr Traffic haben.</p>
+<h3>Wie viele Warenkorbabbruch-E-Mails sollte ich senden?</h3>
+<p>Drei sind ein sinnvoller Anfang. Mehr kann aufdringlich wirken, und eine einzige lässt oft Verkäufe liegen.</p>
+<h3>Sollte ich einen Rabatt anbieten?</h3>
+<p>Nicht in der ersten E-Mail. Wenn Sie einen anbieten, heben Sie ihn für die letzte E-Mail auf und halten Sie ihn klein.</p>
+<h3>Wann sollte die erste E-Mail rausgehen?</h3>
+<p>Bald nach dem Abbruch, oft innerhalb etwa einer Stunde, solange sich der Käufer noch erinnert, was er wollte. Prüfen Sie, welche Verzögerungen Ihr Shopify Admin anbietet.</p>
+<h3>Darf ich diese E-Mails an jeden senden, der einen Warenkorb abbricht?</h3>
+<p>Das hängt von der Einwilligung und den Regeln dort ab, wo Ihre Kunden leben. Prüfen Sie die Anforderungen Ihrer Märkte, bevor Sie den Ablauf einschalten.</p>
+""",
+},
 ]
