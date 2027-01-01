@@ -370,3 +370,22 @@
 .ar-body tr.rec td{background:rgba(255,91,0,.09)}
 .ar-body tr.rec td:first-child{box-shadow:inset 4px 0 0 #ff5b00}
 @media(max-width:640px){.ar-body table.stack tr.rec{border:2px solid #ff5b00;background:rgba(255,91,0,.07)}.ar-body table.stack tr.rec td{background:none;box-shadow:none}.ar-body .rec-badge{margin:.4rem 0 0;display:block;width:max-content;padding:.22rem .7rem}}
+
+/* blog search */
+.bl-search { max-width: 1280px; margin: 0 auto; padding: 0 2rem 1.2rem; }
+.bl-search form { position: relative; max-width: 44rem; }
+.bl-search input[type=search] { width: 100%; box-sizing: border-box; font: 500 1rem/1.2 "Inter", sans-serif; color: #111; background: #fff; border: 2px solid #111; border-radius: 999px; padding: 1rem 3rem 1rem 3rem; -webkit-appearance: none; appearance: none; }
+.bl-search input[type=search]::placeholder { color: #6b6b6b; }
+.bl-search input[type=search]:focus { outline: none; border-color: #d94e00; box-shadow: 0 0 0 4px rgba(217,78,0,.18); }
+.bl-search input[type=search]::-webkit-search-cancel-button { display: none; }
+.bl-search .bl-s-ico { position: absolute; left: 1.1rem; top: 50%; transform: translateY(-50%); width: 1.15rem; height: 1.15rem; pointer-events: none; }
+.bl-search .bl-s-clear { position: absolute; right: .5rem; top: 50%; transform: translateY(-50%); border: 0; background: #111; color: #fff; width: 2.2rem; height: 2.2rem; border-radius: 50%; font: 700 1.1rem/1 "Inter", sans-serif; cursor: pointer; }
+.bl-chips { display: flex; gap: .5rem; overflow-x: auto; padding: .9rem 0 .2rem; margin: 0 -2rem; padding-left: 2rem; padding-right: 2rem; scrollbar-width: none; }
+.bl-chips::-webkit-scrollbar { display: none; }
+.bl-chip { flex: 0 0 auto; border: 1.5px solid #111; background: transparent; color: #111; border-radius: 999px; padding: .5rem 1rem; font: 600 .86rem/1 "Inter", sans-serif; cursor: pointer; min-height: 2.4rem; }
+.bl-chip[aria-pressed=true] { background: #111; color: #fff; }
+.bl-count { margin: .8rem 0 0; font: 500 .9rem/1.3 "Inter", sans-serif; color: #555; }
+.bl-empty { max-width: 1280px; margin: 0 auto; padding: 1rem 2rem 3rem; font: 500 1.05rem/1.5 "Inter", sans-serif; color: #333; }
+.bl-empty a { color: #d94e00; font-weight: 700; }
+.bl-card[hidden] { display: none !important; }
+@media (max-width: 760px) { .bl-search { padding: 0 1.2rem 1rem; } .bl-chips { margin: 0 -1.2rem; padding-left: 1.2rem; padding-right: 1.2rem; } .bl-empty { padding: 1rem 1.2rem 3rem; } }

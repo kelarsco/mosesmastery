@@ -110,12 +110,32 @@ def cover_img(a, p, cls="", eager=False):
             + ('fetchpriority="high"' if eager else 'loading="lazy" decoding="async"') + '>')
 def excerpt(a): return a["desc"]
 
+
+def search_bar(lang, tags):
+    de = lang == "de"
+    ph = "Artikel suchen, z. B. Checkout, SEO, Kosten" if de else "Search articles, e.g. checkout, SEO, fees"
+    lab = "Artikel durchsuchen" if de else "Search the blog"
+    one, many, allc = ("1 Artikel", "{n} Artikel", "{n} Artikel") if de else ("1 article", "{n} articles", "{n} articles")
+    _seen = {}
+    for t in tags:
+        _seen.setdefault(t.lower(), t.capitalize() if t.isupper() and (len(t) > 3 or t == "ADS") else t)
+    chips = "".join(f'<button type="button" class="bl-chip" data-t="{esc(k, True)}" aria-pressed="false">{esc(v)}</button>' for k, v in sorted(_seen.items()))
+    clr = "Suche löschen" if de else "Clear search"
+    return (f'<section class="bl-search" aria-label="{lab}"><form role="search" autocomplete="off">'
+            f'<svg class="bl-s-ico" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>'
+            f'<input id="bl-q" type="search" name="q" placeholder="{ph}" aria-label="{lab}" enterkeyhint="search" data-one="{one}" data-many="{many}" data-all="{allc}">'
+            f'<button type="button" id="bl-clear" class="bl-s-clear" aria-label="{clr}" hidden>&times;</button></form>'
+            f'<div class="bl-chips" role="group" aria-label="{"Themen" if de else "Topics"}">{chips}</div><p class="bl-count" id="bl-count" aria-live="polite"></p></section>')
+def empty_box(lang):
+    if lang == "de":
+        return '<p class="bl-empty" id="bl-empty" hidden>Keine Artikel gefunden. Versuchen Sie ein anderes Wort oder <a href="../kontakt/">stellen Sie uns Ihre Frage direkt</a>.</p>'
+    return '<p class="bl-empty" id="bl-empty" hidden>No articles match that search. Try another word, or <a href="../contact.html">ask us your question directly</a>.</p>'
 # --- listing
 p = "../"
 cards = ""
 for i, a in enumerate(ARTICLES):
     cards += f'''
-      <article class="bl-card">
+      <article class="bl-card" data-t="{esc(a["tag"].lower(), True)}" data-s="{esc(a["title"] + " " + excerpt(a) + " " + a["tag"], True)}">
         <a href="{a["slug"]}/" class="bl-card-img" tabindex="-1" aria-hidden="true">{cover_img(a, p)}</a>
         <div class="bl-card-body">
           <p class="bl-meta"><span class="bl-tag">{a["tag"]}</span><time datetime="{a["date"]}">{long_date(a["date"])}</time><span>{a["mins"]} min read</span></p>
@@ -138,10 +158,12 @@ page += f'''<body class="bl-page">
       <h1>Insights &amp; <em>Articles.</em></h1>
       <p class="bl-lead">Practical guides on Shopify, conversion, SEO, ads and AI for eCommerce brands. No fluff, just what to do next.</p>
     </section>
+    {search_bar("en", sorted({a["tag"] for a in ARTICLES}))}
     <section class="bl-list" aria-label="Articles">
       <div class="bl-grid">{cards}
       </div>
     </section>
+    {empty_box("en")}
     <section class="bl-cta">
       <h2>Want these ideas applied to <em>your store</em>?</h2>
       <p>Send us your store link and we&rsquo;ll tell you where we&rsquo;d start.</p>
@@ -149,6 +171,7 @@ page += f'''<body class="bl-page">
     </section>
   </main>
   {footer(p)}
+<script src="../js/blog-search.js" defer></script>
 ''' + TAIL % (p, p, p, p)
 W(os.path.join(ROOT, "blog", "index.html"), page)
 
@@ -1180,7 +1203,7 @@ import covers as _covers
 for _d in DE_ARTICLES:
     _covers.COVERS[_d["slug"]] = dict(h=_d["cover_h"], size=_d["cover_size"], photo=_d["en_slug"])
 def _de_card(d, p):
-    return (f'<article class="bl-card"><a href="{p}de/blog/{d["slug"]}/" class="bl-card-img" tabindex="-1" aria-hidden="true">'
+    return (f'<article class="bl-card" data-t="{esc(d["tag"].lower(), True)}" data-s="{esc(d["title"] + " " + d["desc"] + " " + d["tag"], True)}"><a href="{p}de/blog/{d["slug"]}/" class="bl-card-img" tabindex="-1" aria-hidden="true">'
             f'<img src="{p}asset/blog/{d["slug"]}.jpg" alt="{esc(d["title"], True)}" width="1200" height="630" loading="lazy" decoding="async"></a>'
             f'<div class="bl-card-body"><p class="bl-meta"><span class="bl-tag">{d["tag"]}</span><span>{d["mins"]} Min. Lesezeit</span></p>'
             f'<h3><a href="{p}de/blog/{d["slug"]}/">{esc(d["title"])}</a></h3><p>{esc(d["desc"])}</p></div></article>')
@@ -1237,9 +1260,12 @@ _hub += f"""<body class="bl-page">
   {header_de(_hp, "", "blog/")}
   <main id="main">
     <section class="bl-hero"><h1>Shopify Blog: praktische Leitfäden</h1><p>Ehrliche Antworten für Shop-Betreiber, ohne erfundene Zahlen. Weitere Artikel gibt es auf <a href="{_hp}blog/" hreflang="en" lang="en">Englisch</a>.</p></section>
+    {search_bar("de", sorted({x["tag"] for x in DE_ARTICLES}))}
     <section class="bl-list"><div class="bl-grid bl-grid-3">{"".join(_de_card(x, _hp) for x in DE_ARTICLES)}</div></section>
+    {empty_box("de")}
   </main>
   {footer_de(_hp)}
+<script src="../../js/blog-search.js" defer></script>
 """ + TAIL % (_hp, _hp, _hp, _hp)
 W(os.path.join(ROOT, "de", "blog", "index.html"), _hub)
 
