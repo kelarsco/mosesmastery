@@ -383,7 +383,8 @@
 .bl-chips { display: flex; gap: .5rem; overflow-x: auto; padding: .9rem 0 .2rem; margin: 0 -2rem; padding-left: 2rem; padding-right: 2rem; scrollbar-width: none; }
 .bl-chips::-webkit-scrollbar { display: none; }
 .bl-chip { flex: 0 0 auto; border: 1.5px solid #111; background: transparent; color: #111; border-radius: 999px; padding: .5rem 1rem; font: 600 .86rem/1 "Inter", sans-serif; cursor: pointer; min-height: 2.4rem; }
-.bl-chip[aria-pressed=true] { background: #111; color: #fff; }
+.bl-chip[aria-pressed=true] { background: #d94e00; border-color: #d94e00; color: #fff; }
+.bl-chip { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
 .bl-count { margin: .8rem 0 0; font: 500 .9rem/1.3 "Inter", sans-serif; color: #555; }
 .bl-empty { max-width: 1280px; margin: 0 auto; padding: 1rem 2rem 3rem; font: 500 1.05rem/1.5 "Inter", sans-serif; color: #333; }
 .bl-empty a { color: #d94e00; font-weight: 700; }

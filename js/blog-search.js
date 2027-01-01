@@ -11,7 +11,7 @@
     var q = norm(box.value), words = q ? q.split(' ') : [], n = 0;
     cards.forEach(function (c) {
       var ok = (!tagNow || c._t === tagNow) && words.every(function (w) { return c._s.indexOf(w) > -1; });
-      c.hidden = !ok; if (ok) n++;
+      c.hidden = !ok; if (ok) { n++; c.classList.add('in'); }
     });
     empty.hidden = n > 0;
     count.textContent = (words.length || tagNow) ? (n === 1 ? T.one : T.many.replace('{n}', n)) : T.all.replace('{n}', cards.length);
@@ -25,6 +25,8 @@
       tagNow = b.getAttribute('data-t') === tagNow ? '' : b.getAttribute('data-t');
       chips.forEach(function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-t') === tagNow && tagNow ? 'true' : 'false'); });
       run();
+      var top = count.getBoundingClientRect().top + window.pageYOffset - 90;
+      try { window.scrollTo({ top: top, behavior: 'smooth' }); } catch (e) { window.scrollTo(0, top); }
     });
   });
   clear.addEventListener('click', function () { box.value = ''; tagNow = ''; chips.forEach(function (x) { x.setAttribute('aria-pressed', 'false'); }); run(); box.focus(); });
