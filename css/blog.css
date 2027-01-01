@@ -390,3 +390,9 @@
 .bl-empty a { color: #d94e00; font-weight: 700; }
 .bl-card[hidden] { display: none !important; }
 @media (max-width: 760px) { .bl-search { padding: 0 1.2rem 1rem; } .bl-chips { margin: 0 -1.2rem; padding-left: 1.2rem; padding-right: 1.2rem; } .bl-empty { padding: 1rem 1.2rem 3rem; } }
+
+/* pricing: choose package buttons */
+.ar-body .pk-btn{display:block;width:max-content;margin-top:.7rem;padding:.7rem 1.2rem;border-radius:999px;background:#ff5b00;color:#fff;font:700 .9rem/1 "Inter",sans-serif;text-decoration:none;min-height:2.6rem;box-sizing:border-box;display:flex;align-items:center}
+.ar-body .pk-btn:hover{background:#d94e00;color:#fff}
+.ar-body .pk-btn.pk-alt{background:transparent;color:#111;border:1.5px solid #111}
+.ar-body .pk-btn.pk-alt:hover{background:#111;color:#fff}
