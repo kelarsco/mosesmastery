@@ -1201,7 +1201,7 @@ W(os.path.join(ROOT, "shopify-cost-calculator.html"), page)
 from de_blog import DE_ARTICLES
 import covers as _covers
 for _d in DE_ARTICLES:
-    _covers.COVERS[_d["slug"]] = dict(h=_d["cover_h"], size=_d["cover_size"], photo=_d["en_slug"])
+    _covers.COVERS[_d["slug"]] = dict(h=_d["cover_h"], size=_d["cover_size"], photo=_d["en_slug"], dx=_d.get("cover_dx", 0))
 def _de_card(d, p):
     return (f'<article class="bl-card" data-t="{esc(d["tag"].lower(), True)}" data-s="{esc(d["title"] + " " + d["desc"] + " " + d["tag"], True)}"><a href="{p}de/blog/{d["slug"]}/" class="bl-card-img" tabindex="-1" aria-hidden="true">'
             f'<img src="{p}asset/blog/{d["slug"]}.jpg" alt="{esc(d["title"], True)}" width="1200" height="630" loading="lazy" decoding="async"></a>'

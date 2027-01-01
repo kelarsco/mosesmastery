@@ -321,4 +321,123 @@ DE_ARTICLES = [
 <p>Möchten Sie, dass wir Ihren Checkout prüfen? Sehen Sie sich unsere Seite zur <a href="{r}de/shopify-conversion-optimierung/">Conversion-Optimierung</a> an oder <a href="{r}de/kontakt/">senden Sie uns Ihren Shop-Link</a>.</p>
 """,
 },
+{
+"slug": "shopify-store-audit-checkliste",
+"en_slug": "shopify-store-audit-checklist",
+"title": "Shopify Store Audit: Die Checkliste, bevor Sie Geld in Werbung stecken",
+"stitle": "Shopify Store Audit Checkliste: Was Sie vor Werbung prüfen | Moses Mastery",
+"desc": "Shopify Store Audit als Checkliste: Geschwindigkeit, Mobilgeräte, Produktseiten, Checkout, Tracking, SEO und Vertrauen prüfen, bevor Sie Geld in Traffic investieren.",
+"tag": "Audit",
+"mins": 7,
+"date": "2027-01-01",
+"cover_h": "Shopify|_Store Audit_|[Checkliste]",
+"cover_size": 88,
+"cover_dx": 20,
+"body": """
+<p>Ein Store Audit ist eine strukturierte Prüfung von allem, was darüber entscheidet, ob Besucher kaufen: wie schnell die Seite lädt, wie klar das Angebot ist, wie reibungslos sich der Checkout anfühlt und ob Sie Ihren Daten trauen können. Wer ihn vor Werbung oder einem Redesign durchführt, spart Geld, weil er zeigt, wo die Probleme wirklich liegen.</p>
+
+<h2 id="goals">1. Ziel und Zahlen festlegen</h2>
+<p>Notieren Sie Ihre aktuelle Conversion-Rate, den durchschnittlichen Bestellwert, die Retourenquote und Ihre Traffic-Quellen. Ohne Ausgangspunkt können Sie nicht beurteilen, ob eine Änderung geholfen hat. Halten Sie auch Ihr Hauptziel für das nächste Quartal fest: mehr Bestellungen, ein höherer Bestellwert oder mehr Wiederkäufe.</p>
+
+<h2 id="speed">2. Geschwindigkeit und technischer Zustand</h2>
+<ul>
+<li>Testen Sie Startseite, eine Kategorie und eine Produktseite in PageSpeed Insights auf dem Smartphone.</li>
+<li>Suchen Sie nach zu großen Bildern, ungenutzten Apps und Skripten sowie springenden Layouts. Mehr dazu lesen Sie in unserer Anleitung, <a href="{r}de/blog/shopify-geschwindigkeit-optimieren/">wie Sie einen Shopify Shop schneller machen</a>.</li>
+<li>Prüfen Sie defekte Links, fehlende Bilder und 404-Fehler.</li>
+<li>Vergewissern Sie sich, dass der Shop auf gängigen Smartphones und Browsern gut funktioniert.</li>
+</ul>
+
+<h2 id="first-screen">3. Startseite und erster Eindruck</h2>
+<p>Erklärt der erste Bildschirm, was Sie verkaufen und für wen? Gibt es einen klaren nächsten Schritt? Sind Bestseller und wichtige Kategorien leicht erreichbar? Wirkt das Design im Vergleich zu Mitbewerbern glaubwürdig?</p>
+
+<h2 id="navigation">4. Navigation und Suche</h2>
+<p>Prüfen Sie, ob die Kategorien Sinn ergeben, das Menü nicht überladen ist und die Suche passende Treffer liefert, auch bei Tippfehlern. Schauen Sie in den Bericht zu Suchbegriffen, um zu sehen, was Kunden suchen und nicht finden.</p>
+
+<h2 id="product-pages">5. Produktseiten</h2>
+<ul>
+<li>Bilder: genug Perspektiven, gute Qualität, ein Bild in Alltagssituation.</li>
+<li>Text: Nutzen zuerst, technische Angaben klar, keine kopierten Herstellertexte.</li>
+<li>Varianten: leicht auswählbar, nicht verfügbare Optionen deutlich markiert.</li>
+<li>Bewertungen: echt, sichtbar und aktuell.</li>
+<li>Versand und Rückgabe: nahe am Kaufen-Button angegeben.</li>
+</ul>
+
+<h2 id="cart-checkout">6. Warenkorb und Checkout</h2>
+<p>Geben Sie eine Testbestellung auf Ihrem Smartphone auf. Notieren Sie jeden Schritt, der langsam, verwirrend oder überraschend wirkt. Prüfen Sie Versandkosten, Steuern, Rabattcodes und Zahlungsarten. Kontrollieren Sie, dass die Bestätigungs-E-Mails ankommen und richtig aussehen.</p>
+
+<h2 id="tracking">7. Tracking und Datenqualität</h2>
+<p>Prüfen Sie, ob Google Analytics, das Meta-Pixel und andere Tags Käufe genau einmal und mit dem richtigen Wert erfassen. Doppelte oder fehlende Ereignisse führen zu falschen Entscheidungen. Kontrollieren Sie außerdem, dass Cookie-Banner und Datenschutzeinstellungen zu den Regeln der Länder passen, in die Sie verkaufen.</p>
+
+<h2 id="seo">8. SEO-Grundlagen</h2>
+<p>Prüfen Sie Title-Tags und Meta-Beschreibungen, die Überschriftenstruktur, Alt-Texte von Bildern, Texte auf Kategorieseiten und den Indexierungsstatus in der Search Console. Suchen Sie nach doppelten Seiten und dünnen Inhalten und achten Sie darauf, dass wichtige Seiten in der Sitemap stehen.</p>
+
+<h2 id="trust">9. Vertrauen und Richtlinien</h2>
+<p>Kunden suchen nach Kontaktdaten, einer Über-uns-Seite, klaren Richtlinien, sicherer Bezahlung und echten Bewertungen. Stellen Sie sicher, dass all das vorhanden, leicht zu finden und korrekt ist.</p>
+
+<h2 id="retention">10. E-Mail, SMS und Kundenbindung</h2>
+<p>Prüfen Sie, ob Willkommens-, Warenkorbabbruch-, Nachkauf- und Rückgewinnungs-Flows existieren und funktionieren. Schauen Sie auf Ihre Wiederkaufrate und darauf, ob Kunden einen Grund haben, zurückzukommen.</p>
+
+<h2 id="prioritize">11. Verbesserungen priorisieren</h2>
+<p>Listen Sie auf, was Sie gefunden haben, und ordnen Sie jeden Punkt nach vermutetem Effekt und Aufwand. Beginnen Sie mit Dingen, die viel bringen und wenig kosten, etwa einem defekten Checkout-Schritt oder komprimierten Titelbildern. Größere Projekte wie ein neues Produktseiten-Design planen Sie danach.</p>
+<p>Wenn Sie einen zweiten Blick möchten, lesen Sie, was unsere Seite zur <a href="{r}de/shopify-conversion-optimierung/">Conversion-Optimierung</a> umfasst, oder <a href="{r}de/kontakt/">senden Sie uns Ihren Shop-Link</a>.</p>
+
+<h2 id="faq">Fragen von Shop-Betreibern</h2>
+<h3>Wie oft sollte ich meinen Shop prüfen?</h3>
+<p>Ein vollständiges Audit ein- bis zweimal im Jahr und eine kürzere Kontrolle nach jeder größeren Änderung an Theme, Apps oder Tracking.</p>
+<h3>Kann ich unseren eigenen Shop prüfen?</h3>
+<p>Ja. Ein Blick von außen hilft trotzdem, denn Sie kennen Ihre Seite zu gut, um zu sehen, was neue Besucher verwirrt.</p>
+""",
+},
+{
+"slug": "meta-werbung-fuer-shopify-shops",
+"en_slug": "meta-ads-for-shopify-stores",
+"title": "Meta Werbung für Shopify Shops: Einrichtung, Anzeigen und Skalierung",
+"stitle": "Meta Werbung für Shopify: Einrichtung, Creative, Skalierung | Moses Mastery",
+"desc": "So schalten Sie Meta Werbung (Facebook und Instagram) für einen Shopify Shop: Tracking, Kampagnenstruktur, Creative-Tests, Budget und der richtige Zeitpunkt zum Skalieren.",
+"tag": "Werbung",
+"mins": 8,
+"date": "2027-01-01",
+"cover_h": "Meta Werbung|_für Shopify:_|Von der Einrichtung|zum [Skalieren]",
+"cover_size": 70,
+"body": """
+<p>Die Werbeplattform von Meta, zu der Facebook und Instagram gehören, ist einer der häufigsten Wege, auf denen Shopify Marken neue Kunden finden. Sie kann aber auch schnell Budget verbrennen, wenn die Grundlagen schwach sind. Dieser Leitfaden behandelt die Grundlagen in der Reihenfolge, die die teuersten Fehler vermeidet.</p>
+
+<h2 id="before">Bevor Sie Geld ausgeben: die Grundlagen klären</h2>
+<p>Werbung verstärkt, was schon da ist. Ist Ihre Produktseite unklar, Ihr Angebot schwach oder Ihre Seite langsam, macht Werbung diese Probleme teurer. Bringen Sie zuerst die Basis in Ordnung und beantworten Sie eine Frage: Wie viel muss ein Kunde Ihnen wert sein, damit sich Werbung lohnt?</p>
+
+<h2 id="tracking">1. Tracking sauber einrichten</h2>
+<p>Installieren Sie das Meta-Pixel und die Conversions API über den Facebook und Instagram Kanal von Shopify oder eine andere vertrauenswürdige Anbindung. Verifizieren Sie Ihre Domain und testen Sie, ob Kauf, In den Warenkorb und Checkout starten korrekt und mit den richtigen Werten ausgelöst werden. Falsche Daten bringen dem Algorithmus die falschen Dinge bei.</p>
+
+<h2 id="numbers">2. Ihre Zahlen kennen</h2>
+<p>Ermitteln Sie Ihre Bruttomarge, Ihren Break-even-ROAS (Return on Ad Spend) und Ihre Ziel-Kosten pro Neukunde. Bleiben nach Produktkosten und Versand 40 % Marge, brauchen Sie einen ROAS über 2,5, um bei der ersten Bestellung ohne weitere Kosten auf null zu kommen. Ohne diese Zahlen können Sie eine Kampagne nicht beurteilen.</p>
+
+<h2 id="structure">3. Die Kampagnenstruktur einfach halten</h2>
+<p>Für die meisten kleinen und mittleren Shops schlagen wenige Kampagnen viele zersplitterte. Trennen Sie Neukundenansprache (Leute, die noch nicht gekauft haben) von Retargeting (Besucher, Warenkörbe, frühere Kunden). Geben Sie jeder Anzeigengruppe genug Budget, um Daten zu sammeln, und ändern Sie nicht täglich Einstellungen, denn jede größere Änderung kann die Lernphase neu starten.</p>
+
+<h2 id="creative">4. Das Creative als wichtigsten Hebel behandeln</h2>
+<p>Bei Meta übernimmt die Anzeige selbst einen Großteil der Zielgruppenansprache. Testen Sie unterschiedliche Ansätze, nicht nur kleine Varianten: ein Problem als Einstieg, eine Kundenbewertung, eine Vorführung, einen Vergleich, ein Unboxing. Kurze Videos im Hochformat, für das Smartphone gemacht, funktionieren meist gut, testen Sie aber Ihre eigene Zielgruppe. Die ersten Sekunden müssen zählen, das Produkt muss klar zu sehen sein und ein einfaches Angebot gehört dazu.</p>
+
+<h2 id="offer">5. Das Angebot klar machen</h2>
+<p>Sagen Sie, was Sie verkaufen, warum es besser ist und was der Kunde bekommt (kostenloser Versand, ein Set, eine Garantie). Halten Sie Aussagen wahr und im Einklang mit den Werberichtlinien von Meta, besonders bei Gesundheits-, Beauty- und Finanzprodukten.</p>
+
+<h2 id="landing">6. Anzeige und Zielseite aufeinander abstimmen</h2>
+<p>Leiten Sie den Traffic auf die Seite, die zur Anzeige passt, meist ein bestimmtes Produkt oder eine fokussierte Kategorie statt der Startseite. Die Seite sollte das Versprechen der Anzeige in Überschrift und Bildern aufgreifen, damit Käufer wissen, dass sie richtig sind.</p>
+
+<h2 id="testing">7. Diszipliniert testen</h2>
+<p>Ändern Sie jeweils nur eine wichtige Variable, geben Sie Tests genug Budget für ein aussagekräftiges Ergebnis und halten Sie fest, was Sie lernen. Ein einfaches Testprotokoll mit Einstieg, Format, Angebot und Ergebnis wird mit der Zeit sehr wertvoll.</p>
+
+<h2 id="scaling">8. Vorsichtig skalieren</h2>
+<p>Ist eine Kampagne über einen angemessenen Zeitraum profitabel, erhöhen Sie das Budget in moderaten Schritten statt es über Nacht zu verdoppeln, und bringen Sie weiter neue Creatives, denn Anzeigen ermüden. Beobachten Sie Frequenz, Kosten pro Kauf und Ihren Gesamtgewinn, nicht nur den von der Plattform gemeldeten ROAS.</p>
+
+<h2 id="retarget">9. Kundenbindung nicht vergessen</h2>
+<p>Einen Kunden zu gewinnen ist teuer, also holen Sie aus jedem möglichst viel heraus. E-Mail- und SMS-Flows, Angebote nach dem Kauf und Treuevorteile erhöhen den Kundenwert. So können Sie mehr für die Neukundengewinnung ausgeben und trotzdem Gewinn machen.</p>
+<p>Mehr dazu, wie wir Anzeigen betreuen, finden Sie auf der Seite <a href="{r}de/meta-google-werbung-shopify/">Meta und Google Werbung für Shopify</a>. Oder <a href="{r}de/kontakt/">senden Sie uns Ihren Shop-Link</a>.</p>
+
+<h2 id="faq">Fragen von Shop-Betreibern</h2>
+<h3>Wie viel sollte ich für Meta Werbung ausgeben?</h3>
+<p>Genug, um aussagekräftige Daten zu sammeln, ohne Geld zu riskieren, das Sie nicht verlieren können. Beginnen Sie mit einem Testbudget, bei dem Sie ruhig bleiben, und skalieren Sie nur, was sich als profitabel erweist.</p>
+<h3>Warum konvertieren meine Anzeigen nicht?</h3>
+<p>Prüfen Sie zuerst das Tracking, dann Angebot, Creative, Zielseite und zuletzt die Zielgruppe. Die Ursache liegt meist vor dem Targeting.</p>
+""",
+},
 ]
