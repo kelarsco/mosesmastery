@@ -429,3 +429,8 @@
 .home .pt-card p{margin:0;font-size:.95rem;line-height:1.5;opacity:.7}
 @media(max-width:900px){.home .pt-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:420px){.home .pt-card{padding:1.5rem .8rem 1.2rem}.home .pt-mark{font-size:1.55rem;height:2.8rem}.home .pt-inf{font-size:1.9rem}.home .pt-name{font-size:.95rem}.home .pt-card p{font-size:.88rem}}
+.home .pt-mark img{display:block;height:2.4rem;width:auto;max-width:80%;object-fit:contain}
+.home .pt-shopify .pt-mark img{height:3rem}
+.home .pt-meta .pt-mark img{height:1.7rem}
+.home .pt-google .pt-mark img{height:2rem}
+.home .ptn-note{margin:1.6rem auto 0;max-width:36rem;font-size:.8rem;line-height:1.5;opacity:.55}
