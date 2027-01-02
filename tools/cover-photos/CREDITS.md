@@ -43,3 +43,7 @@ Some photos had blue, green, pink or purple backgrounds shifted to yellow and or
 | shopify-no-sales-first-month | https://www.pexels.com/photo/7034430/ |
 | shopify-return-policy-that-builds-trust | https://www.pexels.com/photo/6958425/ |
 | shopify-store-feedback-from-the-community | https://www.pexels.com/photo/3182764/ |
+
+## Original illustrations
+
+These five covers are original illustrations drawn by tools/cover_art.py, with no third party material, so they need no credit: sell-to-germany-and-eu-from-shopify, shopify-product-images-size-and-format, shopify-product-structured-data, shopify-google-analytics-4-setup, how-to-choose-a-shopify-theme.
