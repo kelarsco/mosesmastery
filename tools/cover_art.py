@@ -13,6 +13,21 @@ def box(x, y, w, h, top="#fff", side="#ffe1c2", tape="#17110c"):
             f'<div style="position:absolute;left:12%;bottom:18%;width:34%;height:10px;border-radius:6px;background:#17110c33"></div></div>')
 
 ART = {
+"bigcommerce-open-payment-provider-fee": f'''
+ <div style="position:absolute;left:60px;top:110px;width:430px;height:270px;border-radius:26px;background:#17110c;{SH};transform:rotate(-7deg)">
+  <div style="height:56px;background:#ffc400;margin-top:44px"></div>
+  <div style="display:flex;gap:14px;padding:34px 40px">{bar(120,18,"#ffffff88")}{bar(80,18,"#ffffff55")}</div></div>
+ <div style="position:absolute;right:44px;bottom:70px;width:250px;height:250px;border-radius:50%;background:#fff;{SH};display:flex;align-items:center;justify-content:center;font:800 104px/1 Inter,Arial,sans-serif;color:#ff5b00">%</div>''',
+"bigcommerce-to-shopify-seo-redirects": f'''
+ <div style="position:absolute;left:44px;top:90px;width:250px;height:300px;border-radius:22px;background:#fff;{SH}"><div style="height:50px;background:#17110c;border-radius:22px 22px 0 0"></div><div style="padding:26px;display:flex;flex-direction:column;gap:16px">{bar(170,18)}{bar(120,14)}{bar(150,14)}</div></div>
+ <div style="position:absolute;right:44px;bottom:90px;width:250px;height:300px;border-radius:22px;background:#fff;{SH}"><div style="height:50px;background:#ff5b00;border-radius:22px 22px 0 0"></div><div style="padding:26px;display:flex;flex-direction:column;gap:16px">{bar(170,18)}{bar(120,14)}{bar(150,14)}</div></div>
+ <svg style="position:absolute;left:0;top:0" width="660" height="630"><path d="M240 420 C 300 500, 360 500, 400 440" fill="none" stroke="#17110c" stroke-width="14" stroke-linecap="round"/><path d="M380 412 L410 444 L372 458" fill="none" stroke="#17110c" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg>''',
+"bigcommerce-to-shopify-what-transfers": f'''
+ <div style="position:absolute;left:110px;top:90px;width:430px;height:450px;border-radius:26px;background:#fff;{SH};padding:40px 40px;display:flex;flex-direction:column;gap:30px">
+  <div style="display:flex;gap:22px;align-items:center"><i style="display:block;width:46px;height:46px;border-radius:12px;background:#ff5b00"></i>{bar(220,20)}</div>
+  <div style="display:flex;gap:22px;align-items:center"><i style="display:block;width:46px;height:46px;border-radius:12px;background:#ff5b00"></i>{bar(170,20)}</div>
+  <div style="display:flex;gap:22px;align-items:center"><i style="display:block;width:46px;height:46px;border-radius:12px;background:#ff5b00"></i>{bar(240,20)}</div>
+  <div style="display:flex;gap:22px;align-items:center"><i style="display:block;width:46px;height:46px;border-radius:12px;background:#17110c22;border:4px dashed #17110c66"></i>{bar(190,20)}</div></div>''',
 "sell-to-germany-and-eu-from-shopify": f'''
  <svg style="position:absolute;left:0;top:0" width="660" height="630"><path d="M70 520 C 180 330, 330 330, 430 200" fill="none" stroke="#fff" stroke-width="8" stroke-dasharray="4 20" stroke-linecap="round"/>
  <g transform="translate(430,110)"><path d="M0 90 C0 40 90 40 90 90 C90 125 45 160 45 190 C45 160 0 125 0 90Z" fill="#17110c" style="{SH}"/><circle cx="45" cy="88" r="20" fill="#fff"/></g></svg>

@@ -47,3 +47,5 @@ Some photos had blue, green, pink or purple backgrounds shifted to yellow and or
 ## Original illustrations
 
 These five covers are original illustrations drawn by tools/cover_art.py, with no third party material, so they need no credit: sell-to-germany-and-eu-from-shopify, shopify-product-images-size-and-format, shopify-product-structured-data, shopify-google-analytics-4-setup, how-to-choose-a-shopify-theme.
+
+- bigcommerce-open-payment-provider-fee, bigcommerce-to-shopify-seo-redirects, bigcommerce-to-shopify-what-transfers: original illustrations drawn in tools/cover_art.py. Placeholders until stock photos are supplied. No third party material.

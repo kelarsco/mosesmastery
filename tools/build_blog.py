@@ -182,6 +182,9 @@ STITLES = {
     "shopify-product-structured-data": "Shopify Product Structured Data for Google",
     "shopify-google-analytics-4-setup": "Google Analytics 4 for Shopify: Setup and Checks",
     "how-to-choose-a-shopify-theme": "How to Choose a Shopify Theme: Free vs Paid",
+    "bigcommerce-open-payment-provider-fee": "BigCommerce Payment Fee 2026: Move to Shopify?",
+    "bigcommerce-to-shopify-seo-redirects": "BigCommerce to Shopify Redirects and SEO Plan",
+    "bigcommerce-to-shopify-what-transfers": "BigCommerce to Shopify: What Moves and What Does Not",
     "shopify-payouts-on-hold": "Shopify Payouts on Hold? What to Do First",
     "shopify-chargeback-item-not-received": "Item Not Received Chargeback on Shopify: What to Do",
     "shopify-emails-going-to-spam": "Shopify Emails Going to Spam? How to Fix It",
@@ -240,9 +243,12 @@ UPDATED.update({s: "2026-12-25" for s in ("shopify-seo-guide","shopify-conversio
 UPDATED.update({a["slug"]: "2026-12-27" for a in ARTICLES if a["slug"] in article_images.IMAGES and a["date"] < "2026-12-27"})
 _T = {a["slug"]: a["title"] for a in ARTICLES}
 _SV = {"cro": ("shopify-conversion-rate-optimization", "Shopify conversion rate optimization"), "design": ("shopify-store-design", "Shopify store design"), "seo": ("shopify-seo", "Shopify SEO"),
-       "gmc": ("google-merchant-center-optimization", "Google Merchant Center optimization"), "meta": ("meta-ads-for-shopify", "Meta ads for Shopify"), "etsy": ("etsy-seo-and-store-optimization", "Etsy SEO and store optimization"), "ai": ("ai-automation-for-shopify", "AI automation for Shopify")}
+       "gmc": ("google-merchant-center-optimization", "Google Merchant Center optimization"), "meta": ("meta-ads-for-shopify", "Meta ads for Shopify"), "etsy": ("etsy-seo-and-store-optimization", "Etsy SEO and store optimization"), "ai": ("ai-automation-for-shopify", "AI automation for Shopify"), "migration": ("bigcommerce-to-shopify-migration", "BigCommerce to Shopify migration")}
 _TOOL = {"audit": ("audit.html", "Run the free store audit"), "calc": ("calculator.html", "Try the free revenue checker"), "cost": ("shopify-cost-calculator.html", "Estimate your cost with the free Shopify store cost calculator")}
 CLUSTERS = {
+ "bigcommerce-open-payment-provider-fee": ("migration", ["bigcommerce-to-shopify-seo-redirects", "bigcommerce-to-shopify-what-transfers", "shopify-fees-and-profit-per-order"], "cost"),
+ "bigcommerce-to-shopify-seo-redirects": ("migration", ["bigcommerce-to-shopify-what-transfers", "bigcommerce-open-payment-provider-fee", "shopify-google-analytics-4-setup"], "audit"),
+ "bigcommerce-to-shopify-what-transfers": ("migration", ["bigcommerce-to-shopify-seo-redirects", "bigcommerce-open-payment-provider-fee", "shopify-store-audit-checklist"], "audit"),
  "sell-to-germany-and-eu-from-shopify": ("design", ["shopify-fees-and-profit-per-order", "shopify-return-policy-that-builds-trust", "shopify-shipping-not-available-at-checkout"], "cost"),
  "shopify-product-images-size-and-format": ("cro", ["shopify-speed-optimization", "shopify-mobile-optimization", "shopify-product-page-seo"], "audit"),
  "shopify-product-structured-data": ("seo", ["shopify-product-page-seo", "shopify-products-not-showing-on-google", "google-merchant-center-suspended"], "audit"),
@@ -278,7 +284,7 @@ CLUSTERS = {
  "ai-automation-for-shopify-stores": ("ai", ["ai-chatbot-shopify-support", "shopify-abandoned-cart-emails"], None),
  "ai-chatbot-shopify-support": ("ai", ["ai-automation-for-shopify-stores", "shopify-agency-or-freelancer"], None),
 }
-CTA_WHAT = {"cro": "turning more visitors into buyers", "design": "your Shopify store design", "seo": "your Shopify SEO", "gmc": "Google Merchant Center", "meta": "your ads", "etsy": "your Etsy shop", "ai": "automating your store"}
+CTA_WHAT = {"cro": "turning more visitors into buyers", "design": "your Shopify store design", "seo": "your Shopify SEO", "gmc": "Google Merchant Center", "meta": "your ads", "etsy": "your Etsy shop", "ai": "automating your store", "migration": "moving your store to Shopify"}
 def cta_svc(a):
     c = CLUSTERS.get(a["slug"]); k = c[0] if c else "design"
     ss, sl = _SV[k]; return ss, sl
@@ -288,7 +294,7 @@ def mid_cta(body, a, p):
     parts = re.split(r'(?=<h2 id=")', body)
     if len(parts) < 6 or a.get("nomid"): return body  # nomid: the topic is not a job we can do for them
     ss, sl = cta_svc(a)
-    box = f'<aside class="ar-mid"><p><strong>Short on time?</strong> We can do this for you. <a data-cta="Blog mid: Free quote" href="{p}contact.html">Get a free quote</a> or <a data-cta="Blog mid: Service page" href="{p}services/{ss}/">see our {sl.lower() if sl[:3] not in ("Goo","Met","Ets","Sho","AI ") else sl} service</a>.</p></aside>'
+    box = f'<aside class="ar-mid"><p><strong>Short on time?</strong> We can do this for you. <a data-cta="Blog mid: Free quote" href="{p}contact.html">Get a free quote</a> or <a data-cta="Blog mid: Service page" href="{p}services/{ss}/">see our {sl.lower() if sl[:3] not in ("Goo","Met","Ets","Sho","AI ","Big") else sl} service</a>.</p></aside>'
     parts.insert(5 if 'id="ours"' in body else 3, box); return "".join(parts)  # keep clear of the "what we charge" buttons
 def cluster_block(a):
     c = CLUSTERS.get(a["slug"])

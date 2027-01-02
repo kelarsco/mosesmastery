@@ -179,6 +179,8 @@ def _page(pl):
     """The shared template, unless the platform has its own text in migration_pages.py."""
     page = _platform_page(pl)
     if pl["k"] in _OWN: page.update(_OWN[pl["k"]], more=False)
+    if pl["k"] == "bigcommerce":  # platform specific guides, linked from the service page
+        page["related"] = ["bigcommerce-open-payment-provider-fee", "bigcommerce-to-shopify-seo-redirects", "bigcommerce-to-shopify-what-transfers"]
     return page
 
 def build_all():
