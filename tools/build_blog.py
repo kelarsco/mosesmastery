@@ -177,6 +177,11 @@ W(os.path.join(ROOT, "blog", "index.html"), page)
 
 # --- articles
 STITLES = {
+    "sell-to-germany-and-eu-from-shopify": "Selling to Germany and the EU From Shopify: Setup Guide",
+    "shopify-product-images-size-and-format": "Shopify Product Image Size, Format and Alt Text",
+    "shopify-product-structured-data": "Shopify Product Structured Data for Google",
+    "shopify-google-analytics-4-setup": "Google Analytics 4 for Shopify: Setup and Checks",
+    "how-to-choose-a-shopify-theme": "How to Choose a Shopify Theme: Free vs Paid",
     "shopify-payouts-on-hold": "Shopify Payouts on Hold? What to Do First",
     "shopify-chargeback-item-not-received": "Item Not Received Chargeback on Shopify: What to Do",
     "shopify-emails-going-to-spam": "Shopify Emails Going to Spam? How to Fix It",
@@ -238,6 +243,11 @@ _SV = {"cro": ("shopify-conversion-rate-optimization", "Shopify conversion rate 
        "gmc": ("google-merchant-center-optimization", "Google Merchant Center optimization"), "meta": ("meta-ads-for-shopify", "Meta ads for Shopify"), "etsy": ("etsy-seo-and-store-optimization", "Etsy SEO and store optimization"), "ai": ("ai-automation-for-shopify", "AI automation for Shopify")}
 _TOOL = {"audit": ("audit.html", "Run the free store audit"), "calc": ("calculator.html", "Try the free revenue checker"), "cost": ("shopify-cost-calculator.html", "Estimate your cost with the free Shopify store cost calculator")}
 CLUSTERS = {
+ "sell-to-germany-and-eu-from-shopify": ("design", ["shopify-fees-and-profit-per-order", "shopify-return-policy-that-builds-trust", "shopify-shipping-not-available-at-checkout"], "cost"),
+ "shopify-product-images-size-and-format": ("cro", ["shopify-speed-optimization", "shopify-mobile-optimization", "shopify-product-page-seo"], "audit"),
+ "shopify-product-structured-data": ("seo", ["shopify-product-page-seo", "shopify-products-not-showing-on-google", "google-merchant-center-suspended"], "audit"),
+ "shopify-google-analytics-4-setup": ("meta", ["shopify-orders-do-not-match-meta-ga4", "meta-ads-for-shopify-stores", "shopify-conversion-rate-optimization-checklist"], "audit"),
+ "how-to-choose-a-shopify-theme": ("design", ["shopify-redesign-or-optimize", "shopify-speed-optimization", "shopify-store-design-cost"], "cost"),
  "shopify-payouts-on-hold": ("cro", ["shopify-chargeback-item-not-received", "shopify-fake-abandoned-checkouts"], "audit"),
  "shopify-chargeback-item-not-received": ("ai", ["shopify-payouts-on-hold", "shopify-emails-going-to-spam"], None),
  "shopify-emails-going-to-spam": ("ai", ["shopify-abandoned-cart-emails", "shopify-fake-abandoned-checkouts"], None),
